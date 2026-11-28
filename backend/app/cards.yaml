@@ -82137,9 +82137,9 @@
   wants_keywords:
     - Lariat
     - Clothesline
-- name: The Refinery
-  db_uuid: 9d702f23e40940ddb50ba58f995a6cd8
-  srg_url: https://supershowthegame.com/product/the-refinery/
+- name: The Refinery (V2)
+  db_uuid: 9edef0ec73e447d1be954b29e0840295
+  srgpc_url: https://www.srgpc.net/competitor-the-refinery/
   card_type: TrioCompetitorCard
   power: 24
   technique: 27
@@ -82149,8 +82149,81 @@
   grapple: 15
   card_text: Your opponent's Gimmick, Finish cards in their discard pile, and Entrance cards without "L.F.F." in the name are blank.
   tags: []
+  related_cards:
+    - f602d739628746ee8620999d09310727
+    - ecfddbb19fbb45d2847e30dc6a027832
+    - e4717f091f0e489a9e0b16d29cf73fb1
+    - 2862f5de471b45539cbc9fedbe11aeb5
+    - a6edec7629c74333afc0be9086e933d7
+    - a447d6f29dfb49bea3c66717163ca459
+  related_finishes:
+    - 656c2520eb6c496e80069ca99cf0b8bc
+    - 742e8da273424578a715c0772cb5aac9
+    - 3907daa0bb044dc78c34c5617cd8ca15
   wants_keywords:
     - L.F.F
+- name: The Refinery (V1)
+  db_uuid: 9d702f23e40940ddb50ba58f995a6cd8
+  srg_url: https://supershowthegame.com/product/the-refinery/
+  srgpc_url: https://www.srgpc.net/competitor-the-refinery/
+  card_type: TrioCompetitorCard
+  power: 24
+  technique: 27
+  agility: 30
+  strike: 18
+  submission: 21
+  grapple: 15
+  card_text: Your opponent's Gimmick, Finish cards in their discard pile, and Entrance cards without "L.F.F." in the name are blank.
+  tags: []
+  related_cards:
+    - 9cbb880d1b93435f9db7624ad7eb90c9
+    - 3082d7f6edfc4caea30323be09014bd1
+    - 0918f14ad10747579672a1976e96a3ae
+    - 8e7340565e01403d99eb2026d2d49765
+  related_finishes:
+    - 656c2520eb6c496e80069ca99cf0b8bc
+    - 742e8da273424578a715c0772cb5aac9
+    - 3907daa0bb044dc78c34c5617cd8ca15
+  wants_keywords:
+    - L.F.F
+- name: Distillation
+  db_uuid: 656c2520eb6c496e80069ca99cf0b8bc
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Technique
+
+    +8 to Strike
+
+    Shuffle up to 5 cards from your discard pile into your deck.  Draw 2 cards.'
+  tags: []
+- name: The Anvil of Change
+  db_uuid: 742e8da273424578a715c0772cb5aac9
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +1 to Agility
+
+    +7 to Grapple
+
+    Your opponent shuffles their hand into their deck and adds half that number of cards from the top of their deck to their hand (rounded down).'
+  tags: []
+- name: The Crucible
+  db_uuid: 3907daa0bb044dc78c34c5617cd8ca15
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +6 to Grapple
+
+    If the Crowd Meter is 3 or greater, this card is also a Lead.'
+  tags: []
 - name: The Sheepish Inquisition
   db_uuid: f65df52d4a1c487d964cfff2ffccd179
   srg_url: https://supershowthegame.com/product/the-sheepish-inquisition/

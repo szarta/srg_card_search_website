@@ -81758,6 +81758,7 @@
 - name: Shovel Club
   db_uuid: 9e6ce3f2e2af4005a7b9f246f32b310c
   srg_url: https://supershowthegame.com/product/shovel-club/
+  srgpc_url: https://www.srgpc.net/cards/competitors/shovel-club/
   card_type: TrioCompetitorCard
   power: 21
   technique: 30
@@ -81771,8 +81772,31 @@
 
     Your cards with "Shovel" in the name are also #14 #19 and #22.'
   tags: []
+  related_cards:
+    - f6b76009bcb4461994a9d8bd57dd9ac4
+    - 87f6c1678eaa4008bbdc8c3df45d36fa
+    - 79d6196f1e334e54beba5be194847bc5
+    - 77ebbb073d5d453c8a1d3c5fc552897e
+    - 183c91a3aa75493fb106835743668d78
+    - 5d762e9b0091476e82e97ea73034fefa
+    - 01d7da804407400684e6243d0bc5774a
+    - 3e393847dd0940018f4921d4b6dd9c3a
+  related_finishes:
+    - 08c67abcaf6e41a6a92ffea30fe66fc3
   wants_keywords:
     - Shovel
+- name: Alpacalypse
+  db_uuid: 08c67abcaf6e41a6a92ffea30fe66fc3
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Power
+
+    +10 to Agility
+
+    When this card is in your discard pile and your opponent stops a card with "Shovel" in the name or "Disqualification" in the text, draw 2 cards.'
+  tags: []
 - name: Southern Hospitality
   db_uuid: 723f21b13472491898c22de91325ca8e
   srg_url: https://supershowthegame.com/product/southern-hospitality/
@@ -83839,6 +83863,16 @@
   card_text: 'If you have another Grapple in play, shuffle 1 Grapple from your discard pile into your deck and draw 1 card.
 
     If you have "Turn the Tables" in play, your Finish rolls are +1.'
+  tags: []
+- name: I'll Beat You To Death
+  db_uuid: 6c7549598f4a4f2299d98dd6c1cd82d3
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: 'If you have another Submission or Follow Up in play, your next turn roll is +1.
+
+    You opponent''s Submissions with "If Stopped" in the text have blanked text.'
   tags: []
 - name: Death Shooter
   db_uuid: cb1902a6e29c421fb8d2f16fc619ae8e

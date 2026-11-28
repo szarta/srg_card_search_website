@@ -1979,12 +1979,19 @@
   card_type: EntranceCard
   card_text: 'At the start of the match, your opponent may allow you to search your deck for #2 or #12; add that card to your hand and shuffle your deck.  If they do not, their first turn roll is -2.  Your "Swift Arm Wrestling" has the added text: "Draw 2 cards."'
   tags: []
-- name: Backed by the Grandmachine
+- name: Backed By The SNF Crew
+  db_uuid: 72136bb4883e468897cf15ce0ab7457f
+  card_type: EntranceCard
+  card_text: 'Twice per match:
+
+    When you would bury any number of cards from your hand for a Gimmick, draw 1 card; if the effect came from your opponent''s Gimmick, draw 1 additional card.'
+  tags: []
+- name: Backed By the Grandmachine
   db_uuid: 602fdd091bc647358ec5530ec4c8104e
   card_type: EntranceCard
   card_text: 'Once a match: If you ended your turn without playing a card, shuffle 2 cards from your discard pile into your deck.'
   tags: []
-- name: Backed by The Grumpy Groupies
+- name: Backed By The Grumpy Groupies
   db_uuid: e36e342b06dd4893af23fd741fc16b24
   srg_url: https://supershowthegame.com/product/entrance-backed-by-grumpy-groupies/
   card_type: EntranceCard
@@ -1992,7 +1999,7 @@
 
     When you would bump, your opponent''s Turn Roll is instead -1.'
   tags: []
-- name: Backed by The Rack
+- name: Backed By The Rack
   db_uuid: a7a4aa18020042398cfd6b0ac0da3809
   srg_url: https://supershowthegame.com/product/candymam-val-alt-art-w-backed-by-the-rack/
   card_type: EntranceCard
@@ -90982,6 +90989,15 @@
     Once per match:
 
     It is considered Crowd Meter 2 for your card effects with "Ladder" in the name.'
+  tags: []
+- name: L.F.F. Triple Threat Triad Title Belt
+  db_uuid: 60d4b2edad4c47e8a9195497ec97a733
+  card_type: EntranceCard
+  card_text: 'Your deck may contain 1 additional Skill Requirement card.
+
+    When your opponents both roll the same skill for a turn roll, draw 2 cards.
+
+    The winner of the match wins this card.'
   tags: []
 - name: L.F.F. Under-World Title Belt
   db_uuid: fae3c232c18c4afeae73889a67b7a3a0

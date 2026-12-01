@@ -74422,6 +74422,54 @@
 
     When you roll Agility: Flip 2 cards and shuffle 2 cards from your discard pile into your deck.'
   tags: []
+  related_finishes:
+    - 4c0cf4a2f1044770864391826afb7d66
+    - 7bf4818cf0c745b59a6b80593dbc1820
+    - 08524f6b525f4ecab04a56cfe4e54587
+- name: Charging Darkness Spear
+  db_uuid: 4c0cf4a2f1044770864391826afb7d66
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Power
+
+    +9 to Technique
+
+    If you have 3 or more cards in play with "Charge", "Charging", or "Run" in the name, your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 1dae36dc92644db29c58fb55ac773690
+- name: Practical Magick
+  db_uuid: 7bf4818cf0c745b59a6b80593dbc1820
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +6 to Grapple
+
+    Search your deck or discard pile for 1 card and add it to your hand.
+
+    Shuffle your deck.'
+  tags: []
+  related_cards:
+    - 1dae36dc92644db29c58fb55ac773690
+- name: Past, Present, and Future
+  db_uuid: 08524f6b525f4ecab04a56cfe4e54587
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+10 to Technique
+
+    +9 to Submission
+
+    Shuffle 3 Strikes from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 1dae36dc92644db29c58fb55ac773690
 - name: BugVsEveryone
   db_uuid: 6908d1b5831b40d7840875f5558a1f84
   card_type: TrioCompetitorCard
@@ -87324,7 +87372,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: Your Power and Submission are +1 for each other card you ahve in play with "Ring Step" in the name.
+  card_text: Your Power and Submission are +1 for each other card you have in play with "Ring Step" in the name.
   tags:
     - Logoless
   wants_keywords:
@@ -94879,7 +94927,7 @@
 
     +1 to Agility
 
-    Your opponent flips 1 card for each card you ahve in play with "Head", "Shoulder", "Knee", or "Toe" in the name.'
+    Your opponent flips 1 card for each card you have in play with "Head", "Shoulder", "Knee", or "Toe" in the name.'
   tags: []
   related_cards:
     - 38ca3e5cc07e42ff8920de764675b5b6

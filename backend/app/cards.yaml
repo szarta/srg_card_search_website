@@ -95138,6 +95138,65 @@
   related_cards:
     - 63f7476894324ad6a5f0fff08e01771f
     - 909bc2dbd32c42e3bb06177eb37a618e
+- name: Union Management
+  db_uuid: 9b9593c9dd1549bc9369ab33220b0f5a
+  card_type: TrioCompetitorCard
+  power: 30
+  technique: 27
+  agility: 24
+  strike: 15
+  submission: 21
+  grapple: 18
+  card_text: 'When your Gimmick would be blanked, your opponent''s Gimmick is blanked instead.
+
+    When you roll Technique, choose 1: Draw 1 card, put the bottom card of your deck on top of your deck, or your opponent buries 1 card in their hand.'
+  tags: []
+  related_finishes:
+    - ba5d9eefe19841c195aec1f382fe4442
+    - 2de4ec12fd464b8881c7de0050b26bed
+    - 4e70e8d25e2844dd8f38cdcc1200791a
+- name: Heckin' Union Strike
+  db_uuid: ba5d9eefe19841c195aec1f382fe4442
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Strike
+
+    After your Finish roll your opponent chooses 1:  They get 1 Breakout roll this turn or your next 3 turn rolls are +4.'
+  tags: []
+  related_cards:
+    - 9b9593c9dd1549bc9369ab33220b0f5a
+- name: Double Safety Violation
+  db_uuid: 2de4ec12fd464b8881c7de0050b26bed
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +8 to Grapple
+
+    For the rest of the match choose 2 options for your Gimmick instead.'
+  tags: []
+  related_cards:
+    - 9b9593c9dd1549bc9369ab33220b0f5a
+- name: Death By Slideshow
+  db_uuid: 4e70e8d25e2844dd8f38cdcc1200791a
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +4 to Submission
+
+    +7 to Grapple
+
+    Your Strike skill is +1 for each line of text you have in play (Max +15).'
+  tags: []
+  related_cards:
+    - 9b9593c9dd1549bc9369ab33220b0f5a
 - name: National Champs
   db_uuid: e55f954eca824842a0bf7f9fbd90ae62
   card_type: TrioCompetitorCard

@@ -13487,7 +13487,7 @@
   deck_card_number: 12
   card_text: If your opponent has a Stop in play, draw 2 cards.
   tags: []
-- name: Raise The Dead (Grapple, Technique)
+- name: Raise The Dead (Submission, Technique)
   db_uuid: 6f992635e10e4478838254efbc1d4526
   srgpc_url: https://www.srgpc.net/cards/12/raise-the-dead/
   card_type: MainDeckCard
@@ -13499,7 +13499,7 @@
     Add 1 card from your discard pile to your hand.'
   tags: []
   requirements:
-    - min_grapple: 10
+    - min_submission: 10
     - min_technique: 9
 - name: Ready to Rumble
   db_uuid: 09f77610a2ec48f5ac653ffbd8c8fbc2

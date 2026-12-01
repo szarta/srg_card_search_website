@@ -82024,6 +82024,56 @@
 
     Your opponent buries 1 card in their hand, take 1 Finish card from your discard pile and add it to your hand, and choose 1 card you opponent has in play and put it in their discard pile.'
   tags: []
+  related_finishes:
+    - db7187d21fa945a18d0b66c2ed966f0d
+    - a83993f679384fb99c5ebdbe386812a0
+    - a1b30481fe9a4055864132b870180742
+- name: Elite Superkicks
+  db_uuid: db7187d21fa945a18d0b66c2ed966f0d
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Strike
+
+    Flip 3 cards.
+
+    Flip 2 cards.
+
+    Flip 1 card.
+
+    Bury 6 cards in your discard pile.'
+  tags: []
+  related_cards:
+    - eb0bfdfa24d74cd6b9ff1267ede82460
+- name: Double Meltzer Driver
+  db_uuid: a83993f679384fb99c5ebdbe386812a0
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Power
+
+    +6 to Grapple
+
+    Take 8 cards from your discard pile and shuffle them into your deck.
+
+    Draw 4 cards.'
+  tags: []
+  related_cards:
+    - eb0bfdfa24d74cd6b9ff1267ede82460
+- name: Too Sweet Sharpshooters
+  db_uuid: a1b30481fe9a4055864132b870180742
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+15 to Submission
+
+    Take 5 cards from your discard pile and shuffle them into your deck.'
+  tags: []
+  related_cards:
+    - eb0bfdfa24d74cd6b9ff1267ede82460
 - name: The Family
   db_uuid: cc5b7ec583cd42d099a84abf9d2cbdfd
   srg_url: https://supershowthegame.com/product/the-family-face-card-only/

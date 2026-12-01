@@ -74114,7 +74114,7 @@
   grapple: 14
   card_text: When your opponent moves any number of cards from your discard pile with their card effect or Gimmick, copy that effect until the end of the turn. (Your skills cannot be increased in this way.)
   tags: []
-- name: Biggest Man in All the Land
+- name: The Biggest Man In The Land
   db_uuid: bb68774ff47d4d2493d1a13cea5061f1
   srgpc_url: https://www.srgpc.net/competitor/the-biggest-man-in-the-land/
   card_type: TrioCompetitorCard
@@ -74130,6 +74130,50 @@
 
     Your "Beat & Batter with the Kendo Stick" is also #16.'
   tags: []
+  related_finishes:
+    - f7b0aeaf07e946b2adf7d10beaa61f95
+    - 5d85c0fc51e1454d9c40ed7a986c034e
+    - c419381677714af48409fed529450a54
+- name: The Biggest Lariat™
+  db_uuid: f7b0aeaf07e946b2adf7d10beaa61f95
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+7 to Agility
+
+    +2 to Strike
+
+    If your opponent''s Gimmick is blank, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - bb68774ff47d4d2493d1a13cea5061f1
+- name: From The Heavens To Hell
+  db_uuid: 5d85c0fc51e1454d9c40ed7a986c034e
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Technique
+
+    +1 to Grapple
+
+    If your opponent''s Gimmick is blank, this card cannot be stopped by Skill Requirement cards.'
+  tags: []
+  related_cards:
+    - bb68774ff47d4d2493d1a13cea5061f1
+- name: The Biggest Rack™
+  db_uuid: c419381677714af48409fed529450a54
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'Your opponent''s Gimmick is blank.
+
+    If your opponent''s first Breakout roll is 30, you win the match via pinfall.'
+  tags: []
+  related_cards:
+    - bb68774ff47d4d2493d1a13cea5061f1
 - name: Birdbada
   db_uuid: aa9340f3542f4f82a2dd1264ccacd75d
   srg_url: https://supershowthegame.com/product/birdbada-competitor-only/

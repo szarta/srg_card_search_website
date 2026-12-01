@@ -95138,6 +95138,67 @@
   related_cards:
     - 63f7476894324ad6a5f0fff08e01771f
     - 909bc2dbd32c42e3bb06177eb37a618e
+- name: Transcendence
+  db_uuid: 54b4c0551f5e4e999bab96bd604881ce
+  card_type: TrioCompetitorCard
+  power: 18
+  technique: 24
+  agility: 30
+  strike: 15
+  submission: 27
+  grapple: 21
+  card_text: Triple the numbers immediately after "+" in the text of your cards without the "Transcendence" logo.
+  tags: []
+  related_finishes:
+    - f9f0dc53dea541feb4d85e04d4e36bcb
+    - 07000c86d0a14decb248e48d62f96ce0
+    - b01a17366df941539f6b4bc27521ff83
+- name: 'Breaking Free: Overcoming Obstacles'
+  db_uuid: f9f0dc53dea541feb4d85e04d4e36bcb
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    + to your Strike skill equal to the difference between your Agility and your opponent''s Agility
+
+    If your Gimmick is blank, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - 54b4c0551f5e4e999bab96bd604881ce
+- name: Warrior's Reflection
+  db_uuid: 07000c86d0a14decb248e48d62f96ce0
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Power
+
+    +6 to Grapple
+
+    Each player buries 4 cards in their hand.
+
+    Flip 3 cards.
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 54b4c0551f5e4e999bab96bd604881ce
+- name: Blooming 18
+  db_uuid: b01a17366df941539f6b4bc27521ff83
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Submission
+
+    +8 to Grapple
+
+    For the next 3 turns, when your opponent would draw for Gimmick or card effects, you draw 1 card instead.'
+  tags: []
+  related_cards:
+    - 54b4c0551f5e4e999bab96bd604881ce
 - name: Union Management
   db_uuid: 9b9593c9dd1549bc9369ab33220b0f5a
   card_type: TrioCompetitorCard

@@ -82361,6 +82361,52 @@
 
     Quadruple the numbers in your "Back in Business".'
   tags: []
+  related_finishes:
+    - 8ff3bd3730ea45ee9f92dd123aa25d7d
+    - 38e1faf9050741df8988ee0e83d17ee7
+    - b7ce870212774b8fa11784b410b719c9
+- name: Business Maker
+  db_uuid: 8ff3bd3730ea45ee9f92dd123aa25d7d
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+8 to Strike
+
+    +5 to Grapple
+
+    If your opponent breaks out, put up to 1 Lead from your discard pile or hand into play.'
+  tags: []
+  related_cards:
+    - 2d3a5ba6dec64071a6881680c832569b
+- name: Letter of Termination
+  db_uuid: 38e1faf9050741df8988ee0e83d17ee7
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Agility
+
+    +3 to Grapple
+
+    When this card is in your discard pile, your Power is +1 during turn rolls and if your opponent stops a card with "Business" in the name, add this card to your hand.'
+  tags: []
+  related_cards:
+    - 2d3a5ba6dec64071a6881680c832569b
+- name: It's Nothing Personal...
+  db_uuid: b7ce870212774b8fa11784b410b719c9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+10 to Technique
+
+    +3 to Submission
+
+    If you don''t say "Hardy Har Har" your card has blank text.'
+  tags: []
+  related_cards:
+    - 2d3a5ba6dec64071a6881680c832569b
 - name: 'Sheep Shearing Potion #91'
   db_uuid: a7a0c8a923e54cf39cde4b30c5f817b1
   srg_url: https://supershowthegame.com/product/13-sheep-shearing-potion-91/

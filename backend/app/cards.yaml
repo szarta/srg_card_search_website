@@ -77145,8 +77145,54 @@
 
     Your Finish and breakout rolls are +2 for each card you have in play with "Leg" in the name (Max +6).'
   tags: []
+  related_finishes:
+    - 307a2f2f76ea4849977b5847cee744cc
+    - a0d475b39c0d4c739a09054d228d89a8
+    - 3cfbccf62b8b4e47b0f0818d10a59b9e
   wants_keywords:
     - Leg
+- name: Extraordinary Leg Drop
+  db_uuid: 307a2f2f76ea4849977b5847cee744cc
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'If stopped, shuffle 1 card with "Leg" in the name from your discard pile into your deck.
+
+    If your opponent breaks out, add 1 non Finish card with "Leg" in the name from your discard pile into play.'
+  tags: []
+  related_cards:
+    - 1314440f282c473dbb9499d5a4b48601
+  wants_keywords:
+    - Leg
+- name: Legendary Back Drop
+  db_uuid: a0d475b39c0d4c739a09054d228d89a8
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+12 to Agility
+
+    +6 to Submission
+
+    Shuffle 3 cards with "Leg" in the name from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 1314440f282c473dbb9499d5a4b48601
+  wants_keywords:
+    - Leg
+- name: Legendary Gut Shot
+  db_uuid: 3cfbccf62b8b4e47b0f0818d10a59b9e
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'Your Finish roll is +2.
+
+    Double the maximum in your Gimmick.'
+  tags: []
+  related_cards:
+    - 1314440f282c473dbb9499d5a4b48601
 - name: Lil' G
   db_uuid: 496ad29ce2d1416396e74a12026172b2
   srg_url: https://supershowthegame.com/product/lil-g/

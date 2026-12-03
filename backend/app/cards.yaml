@@ -2986,6 +2986,14 @@
   card_text: Your opponent buries 1 card in their hand. Your next turn roll is +1.
   tags: []
   text_lines_count: 3
+- name: Smoke House Special
+  db_uuid: 1ae243eb82714655bbb920b17b2fd9eb
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 10
+  card_text: If you have another Lead in play, if your next turn roll is Power, Technique, or Agility, you may bump.
+  tags: []
 - name: Back Cracker Potion
   db_uuid: 054ca7fcbc1a48649094ba4b7bf0965a
   card_type: MainDeckCard
@@ -4131,6 +4139,16 @@
   card_text: 'Your opponent discards 1 random card from their hand.
 
     Bury 2 cards in any player''s discard pile.'
+  tags: []
+- name: Your End Has Arrived
+  db_uuid: 1d16a0d6cc5a41f181a13bf222d23c22
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
+
+    The player with fewest cards in hand draws 1 card.'
   tags: []
 - name: Ring Collapse
   db_uuid: 6175890040484215ade0d29c08b2639d
@@ -5377,7 +5395,7 @@
 
     If this card is flipped, you may add it to your hand.'
   tags: []
-- name: Hook the Top Rope
+- name: Hook The Top Rope
   db_uuid: e855d6b79b3c4ff5853098e1cac5538b
   srg_url: https://supershowthegame.com/product/20-hook-the-top-rope/
   srgpc_url: https://www.srgpc.net/cards/20/hook-the-top-rope/
@@ -25712,6 +25730,16 @@
   card_text: 'If this is a Tag Team match, stop any Submission.
 
     Your Tag Team partner draws 1 card.'
+  tags: []
+- name: King's Whip
+  db_uuid: c705c79f422d46df860ca9aba10e51f6
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 27
+  card_text: 'Stop any Follow Up Strike or Finish Strike.
+
+    Your opponent cannot increase your Breakout rolls or number of Breakout rolls.'
   tags: []
 - name: A Small Fortune
   db_uuid: b235c776b425411e9d3e355d84718782
@@ -82635,6 +82663,18 @@
 
     You may play an additional card this turn. If you have "Getting Over" in play, your opponent''s Gimmick is blank.'
   tags: []
+- name: Madness Choke
+  db_uuid: 8c0ba3fef80443b38a10f4e07dc26c7f
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: 'Search your deck for up to 3 cards and put them in your discard pile.
+
+    Shuffle your deck.
+
+    Draw 1 card.'
+  tags: []
 - name: Top Rope Skull Hold
   db_uuid: be13d39a093c469db02cb7be2bef9203
   srg_url: https://supershowthegame.com/product/15-top-rope-skull-hold/
@@ -84036,6 +84076,14 @@
 
     If you have "Enjoy Everything" in play, your opponent''s Gimmick is blank.'
   tags: []
+- name: Extreme XP-Cution
+  db_uuid: f68b26753f0644dda93f6e42a00ae80b
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 17
+  card_text: If you have 2 other Follow Ups in play, your opponent's Gimmick is blank.
+  tags: []
 - name: Cradle Powerbomb
   db_uuid: 9ce01d792f904e928770292cafd089aa
   card_type: MainDeckCard
@@ -84362,6 +84410,14 @@
   card_text: 'The Crowd Meter is +1.
 
     If this card is flipped by "Set up the Table", add it to your hand.'
+  tags: []
+- name: A Good Brother Beatdown
+  db_uuid: cf8b9776ec7b40838b912a71ea0e8b6b
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: Your Power is +2 during your turn.
   tags: []
 - name: Erupting Llama Finger!!!
   db_uuid: 9daa1cc9628441e9bae9fac6a22d5e70

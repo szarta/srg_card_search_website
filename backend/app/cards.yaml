@@ -3386,11 +3386,10 @@
   related_finishes:
     - ac693f80214649c9a71bf99186efb3eb
     - 63034684664a4ac9ba689abb6cc2aa97
-    - 015aecb201074dbb929a9c9cd8b0ea46
     - 0110a42912a14654909036fbf5903406
   wants_keywords:
     - Super
-- name: El Super Smash (#28)
+- name: El Super Smash
   db_uuid: ac693f80214649c9a71bf99186efb3eb
   srg_url: https://supershowthegame.com/product/el-super-hombre/
   card_type: MainDeckCard
@@ -3406,6 +3405,7 @@
     - d149b71b56624078bea5794ee597e7b1
     - b70afdfa287e4ca6be73ee9f03c863ea
     - 9c5ed320ddcc4a8bb3e330b1f4e9e395
+    - fd985b74087c4062abff78c8179f9afb
 - name: El Super Slam
   db_uuid: 63034684664a4ac9ba689abb6cc2aa97
   srg_url: https://supershowthegame.com/product/el-super-hombre/
@@ -3422,6 +3422,7 @@
     - d149b71b56624078bea5794ee597e7b1
     - b70afdfa287e4ca6be73ee9f03c863ea
     - 9c5ed320ddcc4a8bb3e330b1f4e9e395
+    - fd985b74087c4062abff78c8179f9afb
 - name: El Super Hold
   db_uuid: 0110a42912a14654909036fbf5903406
   card_type: MainDeckCard
@@ -3437,22 +3438,7 @@
     - d149b71b56624078bea5794ee597e7b1
     - b70afdfa287e4ca6be73ee9f03c863ea
     - 9c5ed320ddcc4a8bb3e330b1f4e9e395
-- name: El Superhold
-  db_uuid: 015aecb201074dbb929a9c9cd8b0ea46
-  srg_url: https://supershowthegame.com/product/el-super-hombre/
-  card_type: MainDeckCard
-  atk_type: Submission
-  play_order: Finish
-  deck_card_number: 30
-  card_text: '+3 to Technique
-
-    +3 to Submission'
-  tags: []
-  related_cards:
-    - 59a06bccbea64d1bb1d6301449190e81
-    - d149b71b56624078bea5794ee597e7b1
-    - b70afdfa287e4ca6be73ee9f03c863ea
-    - 9c5ed320ddcc4a8bb3e330b1f4e9e395
+    - fd985b74087c4062abff78c8179f9afb
 - name: Freedom Belle - Iku Zo
   db_uuid: 13d73960938c418f9f0cecc7145ac830
   srg_url: https://supershowthegame.com/product/freedom-belle-iku-zo/
@@ -34500,6 +34486,7 @@
   tags: []
   related_cards:
     - f45bbd93c4b14c91bb85df10e4a82c31
+    - 84cb37cd84ad4bc5b545fc1ae68d09b9
 - name: Twist the Bones & Bend the Back
   db_uuid: 51f1eb48a18a46b086aae75951af2a58
   card_type: MainDeckCard
@@ -34514,6 +34501,7 @@
   tags: []
   related_cards:
     - f45bbd93c4b14c91bb85df10e4a82c31
+    - 84cb37cd84ad4bc5b545fc1ae68d09b9
 - name: Right Here in My Arms
   db_uuid: 8883243f50324c1d9d0637ac113d70e0
   card_type: MainDeckCard
@@ -34528,6 +34516,7 @@
   tags: []
   related_cards:
     - f45bbd93c4b14c91bb85df10e4a82c31
+    - 84cb37cd84ad4bc5b545fc1ae68d09b9
 - name: Italian Bombada
   db_uuid: a7aba02de8f84413b3ff42bc12d2f320
   srgpc_url: https://www.srgpc.net/cards/competitors/italian-bombada/
@@ -34660,6 +34649,9 @@
     - 7ad7c5dc5ad74946bda122243834dba0
     - 395e666caa52440f9d4504f67cc66fca
     - 33b66606501c420a8251d33edefa2424
+    - 4f09a0c1a78848c885e9f0d025fdfa4e
+    - d1e52d7ce67840538b9430f719996d91
+    - 6a2d7a624f404e93b68c2de2fd399ab7
 - name: The Price Point
   db_uuid: 7ad7c5dc5ad74946bda122243834dba0
   card_type: MainDeckCard
@@ -34672,6 +34664,8 @@
   tags: []
   related_cards:
     - 29b3e5e107ca46fc9e766b37fa0cf857
+    - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
 - name: The Uneven Exchange
   db_uuid: 395e666caa52440f9d4504f67cc66fca
   card_type: MainDeckCard
@@ -34684,6 +34678,8 @@
   tags: []
   related_cards:
     - 29b3e5e107ca46fc9e766b37fa0cf857
+    - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
 - name: The 49er Arm Grinder
   db_uuid: 33b66606501c420a8251d33edefa2424
   card_type: MainDeckCard
@@ -34694,6 +34690,8 @@
   tags: []
   related_cards:
     - 29b3e5e107ca46fc9e766b37fa0cf857
+    - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
   wants_keywords:
     - Arm
 - name: The Gold Standard (V3)
@@ -34711,6 +34709,9 @@
     When your opponent stops a card with "Arm" or "Break" in the name, you may put that card into play and your next turn roll is +2.'
   tags: []
   related_finishes:
+    - 7ad7c5dc5ad74946bda122243834dba0
+    - 395e666caa52440f9d4504f67cc66fca
+    - 33b66606501c420a8251d33edefa2424
     - 4f09a0c1a78848c885e9f0d025fdfa4e
     - d1e52d7ce67840538b9430f719996d91
     - 6a2d7a624f404e93b68c2de2fd399ab7
@@ -34732,7 +34733,9 @@
     If stopped, flip 3 cards or shuffle 3 cards from your discard pile into your deck.'
   tags: []
   related_cards:
+    - 29b3e5e107ca46fc9e766b37fa0cf857
     - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
 - name: The Boon Breaker
   db_uuid: d1e52d7ce67840538b9430f719996d91
   card_type: MainDeckCard
@@ -34744,7 +34747,9 @@
     If you roll Power or Grapple for your Finish roll, your Finish roll is +2.'
   tags: []
   related_cards:
+    - 29b3e5e107ca46fc9e766b37fa0cf857
     - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
 - name: Fortune's Fall
   db_uuid: 6a2d7a624f404e93b68c2de2fd399ab7
   card_type: MainDeckCard
@@ -34758,7 +34763,29 @@
     You may use your Gimmick 1 additional time this match.'
   tags: []
   related_cards:
+    - 29b3e5e107ca46fc9e766b37fa0cf857
     - 87513ca437054060ab73e60297242359
+    - 91e6dad22a4a4d91b2d51f5d625ef037
+- name: The Gold Standard (V4)
+  db_uuid: 91e6dad22a4a4d91b2d51f5d625ef037
+  card_type: SingleCompetitorCard
+  power: 6
+  technique: 10
+  agility: 7
+  strike: 5
+  submission: 9
+  grapple: 8
+  card_text: 'During your turn:
+
+    When you hit a foil card, draw 1 card.'
+  tags: []
+  related_finishes:
+    - 7ad7c5dc5ad74946bda122243834dba0
+    - 395e666caa52440f9d4504f67cc66fca
+    - 33b66606501c420a8251d33edefa2424
+    - 4f09a0c1a78848c885e9f0d025fdfa4e
+    - d1e52d7ce67840538b9430f719996d91
+    - 6a2d7a624f404e93b68c2de2fd399ab7
 - name: Varius
   db_uuid: 5097d05f3632489d910adf649a49738c
   srgpc_url: https://www.srgpc.net/cards/competitors/varius/
@@ -38942,7 +38969,7 @@
   tags: []
   related_cards:
     - 9d772bb04b9d462ba46019b2a6922d8d
-- name: EDM
+- name: EDM (V1)
   db_uuid: a9b14669549e4cae8ac0f5ceb1b63aef
   srg_url: https://supershowthegame.com/product/edm/
   srgpc_url: https://www.srgpc.net/cards/competitors/edm/
@@ -38955,6 +38982,24 @@
   submission: 8
   grapple: 7
   card_text: When your opponent's turn roll is 10 you may draw 1 card.
+  tags: []
+  related_finishes:
+    - 37e09229ff264057aa229e88053cc49d
+    - d851688448d743b887504d08fb4d843b
+    - 29a0cf0aa2c6461293cb11049dc5fbff
+    - 79728c0583d748cc8946cac114bb86da
+- name: EDM (V2)
+  db_uuid: 301b0594bba440d6a7fe7d669724f050
+  card_type: SingleCompetitorCard
+  power: 6
+  technique: 9
+  agility: 10
+  strike: 5
+  submission: 8
+  grapple: 7
+  card_text: 'When your target rolls 10 or greater for their turn roll:
+
+    If you have equal or fewer cards in your hand than your target, draw 2 cards.'
   tags: []
   related_finishes:
     - 37e09229ff264057aa229e88053cc49d
@@ -38974,6 +39019,7 @@
   related_cards:
     - a9b14669549e4cae8ac0f5ceb1b63aef
     - 4546e97dd60b4490a4d69f62c2bdaea5
+    - 301b0594bba440d6a7fe7d669724f050
 - name: The Beat Drop (V1)
   db_uuid: d851688448d743b887504d08fb4d843b
   card_type: MainDeckCard
@@ -38987,6 +39033,7 @@
   related_cards:
     - a9b14669549e4cae8ac0f5ceb1b63aef
     - 4546e97dd60b4490a4d69f62c2bdaea5
+    - 301b0594bba440d6a7fe7d669724f050
 - name: The Beat Drop (V2)
   db_uuid: 79728c0583d748cc8946cac114bb86da
   card_type: MainDeckCard
@@ -39002,6 +39049,7 @@
   related_cards:
     - a9b14669549e4cae8ac0f5ceb1b63aef
     - 4546e97dd60b4490a4d69f62c2bdaea5
+    - 301b0594bba440d6a7fe7d669724f050
 - name: Tearin' Up the 1's & 2's
   db_uuid: 29a0cf0aa2c6461293cb11049dc5fbff
   card_type: MainDeckCard
@@ -39015,6 +39063,7 @@
   related_cards:
     - a9b14669549e4cae8ac0f5ceb1b63aef
     - 4546e97dd60b4490a4d69f62c2bdaea5
+    - 301b0594bba440d6a7fe7d669724f050
 - name: Dr. Jake Hill
   db_uuid: ed3ee94858c249e69bd462512b65c825
   srg_url: https://supershowthegame.com/product/dr-jake-hill-new-sub-finish/
@@ -41508,7 +41557,7 @@
   tags: []
   related_cards:
     - 1cea3fa2e2ae4fe7bd34ab3fe624d296
-- name: Chamomile T
+- name: Chamomile T (V1)
   db_uuid: 309e9641dda648c09f80a98fa92efc16
   srgpc_url: https://www.srgpc.net/cards/competitors/chamomile-t/
   card_type: SingleCompetitorCard
@@ -41520,6 +41569,23 @@
   submission: 9
   grapple: 5
   card_text: When you roll Agility, you may draw 1 card and then bury 1 card in your hand.
+  tags: []
+  related_finishes:
+    - ffffca1dabb0493f9e79c5c4db2dce28
+    - 7c307191598143dfb4e03b4428ff2f9d
+    - aa50c83b9f924f4ca191f11ab00274ec
+- name: Chamomile T (V2)
+  db_uuid: c10ab4d529054dd7ae08bfcb46f2cc7a
+  card_type: SingleCompetitorCard
+  power: 6
+  technique: 7
+  agility: 10
+  strike: 9
+  submission: 8
+  grapple: 5
+  card_text: 'When you roll Agility or Submission for your turn roll:
+
+    Shuffle 1 card from your hand into your deck, and draw 1 card.'
   tags: []
   related_finishes:
     - ffffca1dabb0493f9e79c5c4db2dce28
@@ -45031,7 +45097,7 @@
   related_finishes:
     - ac693f80214649c9a71bf99186efb3eb
     - 63034684664a4ac9ba689abb6cc2aa97
-    - 015aecb201074dbb929a9c9cd8b0ea46
+    - 0110a42912a14654909036fbf5903406
   wants_keywords:
     - Super
 - name: Ellis Taylor
@@ -63871,7 +63937,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: WHen this card is in your discard pile and you roll Agility for your turn roll, you may bury your hand then add this card to your hand.
+  card_text: When this card is in your discard pile and you roll Agility for your turn roll, you may bury your hand then add this card to your hand.
   tags: []
   related_cards:
     - e1b8cc42d0774c118785d02b296909f3
@@ -66027,6 +66093,25 @@
     - 808ba25516244898996d93ca33500c35
     - 0b1099b9116c465bb003708c3524877f
     - ff2a915ef87046cfa33cbd4561b68c73
+- name: Sage the Wiccan Witch (V3)
+  db_uuid: 3cd9c71b9bc0435f9ac5e341ee1905e9
+  card_type: SingleCompetitorCard
+  power: 10
+  technique: 5
+  agility: 7
+  strike: 9
+  submission: 6
+  grapple: 8
+  card_text: 'When you roll Power:
+
+    Flip 2 cards or add 1 card with "Potion" or "Spell" in the name from your discard pile to your hand.'
+  tags: []
+  related_finishes:
+    - 2b02699126e24231992f676db15290c5
+    - 8be49c901dd348b8a4f3df749ae5e1d7
+    - 808ba25516244898996d93ca33500c35
+    - 0b1099b9116c465bb003708c3524877f
+    - ff2a915ef87046cfa33cbd4561b68c73
 - name: The Seven Wonders (V1)
   db_uuid: 2b02699126e24231992f676db15290c5
   card_type: MainDeckCard
@@ -66038,6 +66123,7 @@
   related_cards:
     - a378da2c21714848b68236126756ca50
     - 04ee2101e644473f9327c2333d8183c8
+    - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
 - name: The Seven Wonders (V2)
@@ -66052,6 +66138,7 @@
   tags: []
   related_cards:
     - a378da2c21714848b68236126756ca50
+    - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
@@ -66067,6 +66154,7 @@
   tags: []
   related_cards:
     - a378da2c21714848b68236126756ca50
+    - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
@@ -66084,6 +66172,7 @@
   tags: []
   related_cards:
     - a378da2c21714848b68236126756ca50
+    - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
@@ -66101,6 +66190,7 @@
   tags: []
   related_cards:
     - a378da2c21714848b68236126756ca50
+    - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
@@ -75833,7 +75923,6 @@
   related_finishes:
     - ac693f80214649c9a71bf99186efb3eb
     - 63034684664a4ac9ba689abb6cc2aa97
-    - 015aecb201074dbb929a9c9cd8b0ea46
     - 0110a42912a14654909036fbf5903406
 - name: El Super Hombre (V3)
   db_uuid: b70afdfa287e4ca6be73ee9f03c863ea
@@ -75854,7 +75943,23 @@
   related_finishes:
     - ac693f80214649c9a71bf99186efb3eb
     - 63034684664a4ac9ba689abb6cc2aa97
-    - 015aecb201074dbb929a9c9cd8b0ea46
+    - 0110a42912a14654909036fbf5903406
+- name: El Super Hombre (V4)
+  db_uuid: fd985b74087c4062abff78c8179f9afb
+  card_type: SingleCompetitorCard
+  power: 10
+  technique: 6
+  agility: 5
+  strike: 8
+  submission: 7
+  grapple: 9
+  card_text: 'When you roll Power for your turn roll:
+
+    Draw 1 card and your next turn roll is +1.'
+  tags: []
+  related_finishes:
+    - ac693f80214649c9a71bf99186efb3eb
+    - 63034684664a4ac9ba689abb6cc2aa97
     - 0110a42912a14654909036fbf5903406
 - name: El Super Hombre (Super Lucha)
   db_uuid: 05c82b62b0484199bd4ba46b8e32d8e9
@@ -77126,7 +77231,7 @@
     - 15851bc2c96e46c48cfca56efbc21abf
     - b31797be00f4497da27270db447b17fc
     - 5095837d36ee465a9add4fb94f314c1a
-- name: Fireball!
+- name: Fireball! (La Fenix)
   db_uuid: 15851bc2c96e46c48cfca56efbc21abf
   card_type: MainDeckCard
   atk_type: Strike
@@ -78218,6 +78323,9 @@
     - ec5e9a23deef40e2b8320cea670c9e2c
     - 775ff113c4694b499b4bf38eafd4c97b
     - 3a71d7cbcb4b4c0c8cd49d1149222d91
+    - 31291a4274d144d098349e183b1e5258
+    - 51f1eb48a18a46b086aae75951af2a58
+    - 8883243f50324c1d9d0637ac113d70e0
 - name: Take That, You Big Grump!
   db_uuid: ec5e9a23deef40e2b8320cea670c9e2c
   card_type: MainDeckCard
@@ -84410,6 +84518,16 @@
   card_text: 'The Crowd Meter is +1.
 
     If this card is flipped by "Set up the Table", add it to your hand.'
+  tags: []
+- name: Fireball (#22)
+  db_uuid: e57f47edb44948799a0ed1642842a2dc
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'During your opponent''s next turn, they randomly reveal a card in their hand until they reveal a playable card; they must play that card.
+
+    If stopped, you lose the match via disqualification.'
   tags: []
 - name: A Good Brother Beatdown
   db_uuid: cf8b9776ec7b40838b912a71ea0e8b6b

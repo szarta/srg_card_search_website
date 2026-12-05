@@ -28629,6 +28629,63 @@
   related_cards:
     - 7a8377ee227f42819a017bb69ad3e181
     - 9f936d7e3c5f41f18eda93e9644d6726
+- name: Blue Dragon
+  db_uuid: 07f2562558534daa833f5c2922f99429
+  card_type: SingleCompetitorCard
+  power: 7
+  technique: 10
+  agility: 9
+  strike: 6
+  submission: 5
+  grapple: 8
+  card_text: 'When you roll Grapple for your turn roll: Look at the top 2 cards of your deck, add 1 to your hand and bury the other.'
+  tags: []
+  related_finishes:
+    - 7f164a9047f34ca292a179c61a95b7f4
+    - 214bbe6aa60846549ce9d329b9887f9e
+    - 4b8e4d47c2fd40808378416da22d196a
+- name: Shining Wizard (Blue Dragon)
+  db_uuid: 7f164a9047f34ca292a179c61a95b7f4
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +3 to Strike
+
+    Draw 2 cards.'
+  tags: []
+  related_cards:
+    - 07f2562558534daa833f5c2922f99429
+- name: T.P.K.
+  db_uuid: 214bbe6aa60846549ce9d329b9887f9e
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +2 to Grapple
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 07f2562558534daa833f5c2922f99429
+- name: Blue Dragon Sleeper
+  db_uuid: 4b8e4d47c2fd40808378416da22d196a
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +4 to Submission
+
+    Shuffle up to 4 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 07f2562558534daa833f5c2922f99429
 - name: Long Balls Larry
   db_uuid: 1a63c5024be045dfb7f6be8b22c050b9
   srgpc_url: https://www.srgpc.net/cards/competitors/long-balls-larry/
@@ -92962,7 +93019,7 @@
   wants_keywords:
     - Drop
     - Slam
-- name: Shining Wizard
+- name: Shining Wizard (#28)
   db_uuid: 5379161d50d5479daad33ff37fa836d1
   card_type: MainDeckCard
   atk_type: Strike

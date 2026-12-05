@@ -85578,6 +85578,13 @@
 
     Shuffle your deck.'
   tags: []
+- name: Star Spangled Serenade By Alexander Slamilton
+  db_uuid: eaaf94166351451da77c20a0940c3426
+  card_type: EntranceCard
+  card_text: 'Once per match:
+
+    When you are targeted by a Gimmick, you may choose a new target for that effect until the end of the turn or turn roll.'
+  tags: []
 - name: Katie Scarlett Kicks Off The Match
   db_uuid: 4a4709e485664604b404ac1816c90e53
   card_type: EntranceCard
@@ -85953,6 +85960,69 @@
   related_cards:
     - 6060f5b0056140c9a39e3128cdebae7f
     - 3cc05805288f4e449952b5d86889671f
+- name: Mr. Piñata
+  db_uuid: 7df818545fb6404282ea8fbfbcb9cef8
+  card_type: SingleCompetitorCard
+  power: 8
+  technique: 9
+  agility: 10
+  strike: 7
+  submission: 6
+  grapple: 5
+  card_text: When your opponent hits a card, flip 1 card, if that card matches the move type of the card hit, add it to your hand.
+  tags:
+    - Super Lucha
+  related_finishes:
+    - 03974a22e9324ea0926dc9209942ef4b
+    - c771fe4989f944f8968c6a8910e5bff9
+    - be22d793c6034d10934aae8c7d1cb5e3
+- name: Piñanton Bomb!
+  db_uuid: 03974a22e9324ea0926dc9209942ef4b
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Technique
+
+    +1 to Strike
+
+    Once per turn:
+
+    You may discard 1 card from your hand to re-roll your Finish roll.'
+  tags:
+    - Super Lucha
+  related_cards:
+    - 7df818545fb6404282ea8fbfbcb9cef8
+- name: The Sweet Spot!
+  db_uuid: c771fe4989f944f8968c6a8910e5bff9
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Strike
+
+    +3 to Grapple
+
+    Look at your opponent''s hand, choose 1 card and discard it.'
+  tags:
+    - Super Lucha
+  related_cards:
+    - 7df818545fb6404282ea8fbfbcb9cef8
+- name: ¡A Ver Si Te Gusta!
+  db_uuid: be22d793c6034d10934aae8c7d1cb5e3
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Strike
+
+    +2 to Submission
+
+    Your opponent flips 1 card, if that card is a Submission, they get 1 Breakout roll this turn.'
+  tags:
+    - Super Lucha
+  related_cards:
+    - 7df818545fb6404282ea8fbfbcb9cef8
 - name: Supersonica
   db_uuid: 4bcdec3ecc6445fbb9be4aa897d17972
   card_type: SingleCompetitorCard

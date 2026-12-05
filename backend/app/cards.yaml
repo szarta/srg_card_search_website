@@ -37824,7 +37824,7 @@
   tags: []
   related_cards:
     - 2eef1e4ccbf4488b9c3967144b1bac84
-- name: Jinni
+- name: Jinni (V1)
   db_uuid: 1c18904ccacf43ab856c9c603373f7d2
   srgpc_url: https://www.srgpc.net/cards/competitors/jinni/
   card_type: SingleCompetitorCard
@@ -37841,6 +37841,76 @@
     - 53ec49a05c9c4d8fad6accb7bebfcdf4
     - 56647332c4524a7b948caa93bf754f0f
     - 3ec2f6a94fee4a158534330e4b5e6409
+    - 920fad57568c4113b073f47b4e3500ff
+    - 621eb573f3544edcb5ec76156e5a0889
+    - 1ba6e24444504748a0bf8e71a0a6ba00
+- name: Jinni (V2)
+  db_uuid: a909a10236bd4a02b7403eca8dabf384
+  card_type: SingleCompetitorCard
+  power: 10
+  technique: 5
+  agility: 9
+  strike: 6
+  submission: 7
+  grapple: 8
+  card_text: 'Once during your opponent''s turn: You may reveal a Finish card from your hand, shuffle it into your deck, and draw 2 cards.'
+  tags: []
+  related_finishes:
+    - 53ec49a05c9c4d8fad6accb7bebfcdf4
+    - 56647332c4524a7b948caa93bf754f0f
+    - 3ec2f6a94fee4a158534330e4b5e6409
+    - 920fad57568c4113b073f47b4e3500ff
+    - 621eb573f3544edcb5ec76156e5a0889
+    - 1ba6e24444504748a0bf8e71a0a6ba00
+- name: Barq Al-Jinn
+  db_uuid: 920fad57568c4113b073f47b4e3500ff
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +4 to Strike
+
+    If your opponent breaks out, you may shuffle this card into your deck, and draw 2 cards.'
+  tags: []
+  related_cards:
+    - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
+- name: Seven Realms Slam
+  db_uuid: 621eb573f3544edcb5ec76156e5a0889
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +1 to Strike
+
+    +1 to Grapple
+
+    Draw 1 card.
+
+    Your next turn roll is +1.
+
+    If you revealed this card with your Gimmick on the previous turn or this turn roll, increase these bonuses sevenfold.'
+  tags: []
+  related_cards:
+    - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
+- name: Eternal Binding
+  db_uuid: 1ba6e24444504748a0bf8e71a0a6ba00
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'Your Finish roll is +1.
+
+    You may discard 1 Finish from your hand to force your opponent to re-roll a Breakout roll.'
+  tags: []
+  related_cards:
+    - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
 - name: The Heart's Whisper
   db_uuid: 53ec49a05c9c4d8fad6accb7bebfcdf4
   card_type: MainDeckCard
@@ -37855,6 +37925,7 @@
   tags: []
   related_cards:
     - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
 - name: Thousand and One Nights
   db_uuid: 56647332c4524a7b948caa93bf754f0f
   card_type: MainDeckCard
@@ -37869,6 +37940,7 @@
   tags: []
   related_cards:
     - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
 - name: Night Drag
   db_uuid: 3ec2f6a94fee4a158534330e4b5e6409
   card_type: MainDeckCard
@@ -37883,6 +37955,7 @@
   tags: []
   related_cards:
     - 1c18904ccacf43ab856c9c603373f7d2
+    - a909a10236bd4a02b7403eca8dabf384
 - name: King Bjorn
   db_uuid: 1ea91ed2c91747f7806571a25debc498
   srg_url: https://supershowthegame.com/product/king-bjorn/

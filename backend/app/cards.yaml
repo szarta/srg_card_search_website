@@ -236,7 +236,7 @@
   tags: []
   wants_keywords:
     - Spine
-- name: The Rising Sun
+- name: The Rising Sun (V1)
   db_uuid: 83a18825be1b4a83bcbc1392a5bcb585
   srg_url: https://supershowthegame.com/product/the-rising-sun/
   srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
@@ -249,6 +249,23 @@
   submission: 10
   grapple: 6
   card_text: Whenever you roll Technique, draw 1 card.
+  tags: []
+  related_finishes:
+    - fd05369cc86241898b47a1846d2d13e7
+    - 813b7639865341f7bca992dbf6931f76
+    - a175f29cdf774861b4d762e749e093d9
+- name: The Rising Sun (V2)
+  db_uuid: fdbfeaf54aef4033bcced0dc0f98e9bf
+  card_type: SingleCompetitorCard
+  power: 5
+  technique: 9
+  agility: 7
+  strike: 8
+  submission: 10
+  grapple: 6
+  card_text: 'When you roll Technique:
+
+    If you have equal or fewer cards in your hand than your target, draw 2 cards.'
   tags: []
   related_finishes:
     - fd05369cc86241898b47a1846d2d13e7
@@ -269,6 +286,7 @@
   tags: []
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
 - name: The Sunset Suplex
   db_uuid: 813b7639865341f7bca992dbf6931f76
   srg_url: https://supershowthegame.com/product/the-rising-sun/
@@ -284,6 +302,7 @@
   tags: []
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
 - name: Circle of the Sun
   db_uuid: a175f29cdf774861b4d762e749e093d9
   srg_url: https://supershowthegame.com/product/the-rising-sun/
@@ -295,6 +314,7 @@
   tags: []
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
 - name: Cleanse Piledriver
   db_uuid: 130caabed2a3440b9ff1013d1520459f
   card_type: MainDeckCard
@@ -68166,6 +68186,23 @@
     - ceb7539d7d62404dbfedfcd5afbce48b
     - 171fb89bc21b4c47bac16ccb8ad12c88
     - 0f2a78e5a39e42c19da24a3ec34a096d
+- name: Snake Pitt (V4)
+  db_uuid: 8bca245613454ab3ab336ead18c2f1df
+  card_type: SingleCompetitorCard
+  power: 6
+  technique: 8
+  agility: 7
+  strike: 9
+  submission: 5
+  grapple: 10
+  card_text: 'When you roll Power for your turn roll:
+
+    +1 to Strike and +5 to Submission until the start of your next turn (Max +5 to each).'
+  tags: []
+  related_finishes:
+    - ceb7539d7d62404dbfedfcd5afbce48b
+    - 171fb89bc21b4c47bac16ccb8ad12c88
+    - 0f2a78e5a39e42c19da24a3ec34a096d
 - name: The Snake Bite
   db_uuid: ceb7539d7d62404dbfedfcd5afbce48b
   card_type: MainDeckCard
@@ -68184,6 +68221,7 @@
     - 2089cbfc2a414f49843cf15b434ea359
     - 330b2b0143044d47b08f54881ff6d293
     - 666536238d51453381fc0f4394b29e34
+    - 8bca245613454ab3ab336ead18c2f1df
 - name: Jumping Piledriver
   db_uuid: 171fb89bc21b4c47bac16ccb8ad12c88
   card_type: MainDeckCard
@@ -68202,6 +68240,7 @@
     - 2089cbfc2a414f49843cf15b434ea359
     - 330b2b0143044d47b08f54881ff6d293
     - 666536238d51453381fc0f4394b29e34
+    - 8bca245613454ab3ab336ead18c2f1df
 - name: The Constriction
   db_uuid: 0f2a78e5a39e42c19da24a3ec34a096d
   card_type: MainDeckCard
@@ -68218,6 +68257,7 @@
     - 2089cbfc2a414f49843cf15b434ea359
     - 330b2b0143044d47b08f54881ff6d293
     - 666536238d51453381fc0f4394b29e34
+    - 8bca245613454ab3ab336ead18c2f1df
 - name: Sofa King Eddy Fury
   db_uuid: 066f269d111b4003ad7c426b77cdea5e
   srg_url: https://supershowthegame.com/product/sofa-king-eddy-fury/

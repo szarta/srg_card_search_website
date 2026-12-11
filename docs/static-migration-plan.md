@@ -587,6 +587,7 @@ server "get-diced.com" {
     location match "^/card/([%w%-]+)$"       { request rewrite "/card/%1.html" }
     location match "^/cards/slug/([%w%-]+)$" { request rewrite "/cards/slug/%1.json" }
     location match "^/cards/(%x+)$"          { request rewrite "/cards/%1.json" }
+    location match "^/browse/([%w%-]+)$"     { request rewrite "/browse/%1.html" }   # added 2026-12-11: the header links here
 
     # SPA routes (query strings such as ?shared= must survive the rewrite: TEST).
     location match "^/(table|decks|finish%-calculator|privacy|submit%-missing%-card|submit%-missing%-image)/?$" {

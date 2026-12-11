@@ -7,8 +7,9 @@ on this machine; the public host only receives files.
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
     invoke build                           # cards.yaml + images -> static_build/out
     invoke check                           # mobile-contract checks on the output
-    invoke deploy --host H                 # DRY RUN: prints what it would do
-    invoke deploy --host H --apply         # build, check, push, switch
+    invoke deploy                          # DRY RUN: prints what it would do
+    invoke deploy --apply                  # build, check, push, switch
+                                           # (--host defaults to get-diced-static-deploy)
 
 Card data and images flow out to the host. No user data lives on it: shared
 lists belong to decks.get-diced.com, which polls data/cards/manifest.json.
@@ -67,7 +68,11 @@ def images(c, src, dry_run=False):
 
 @task(help={"skip_mobile": "skip the SQLite/manifests (faster page iteration)"})
 def build(c, skip_mobile=False):
-    """Build static_build/out from cards.yaml (+ check saved lists if backed up)."""
+    """Validate cards.yaml, then build static_build/out (+ check saved lists if backed up)."""
+    # Runs first and stops the build (and so deploy) on failure. It is the only
+    # duplicate-db_uuid check: build.py's uuid maps are last-wins, so a
+    # copy/paste duplicate would silently drop a card from pages and the DB.
+    c.run(f"python backend/app/validate_cards.py {CARDS}", pty=False)
     args = "--skip-mobile" if skip_mobile else ""
     if LISTS_BACKUP.exists():  # e.g. a dump from the decks node
         args += f" --shared-lists {LISTS_BACKUP}"
@@ -115,24 +120,73 @@ def _run(c, cmd, apply):
         c.run(cmd)
 
 
-@task(help={"host": "ssh destination, e.g. deploy@new-box", "apply": "actually run"})
-def deploy(c, host, apply=False):
+# OpenBSD ships only openrsync: no `rsync` in PATH on the host and no
+# --link-dest. Every rsync names the remote binary explicitly.
+RSYNC = "rsync -a --rsync-path=openrsync"
+DEFAULT_HOST = "get-diced-static-deploy"  # ssh alias: non-wheel user owning the docroot
+
+
+IMAGE_DIRS = ("fullsize", "thumbnails", "mobile")
+
+
+def _guard_images(c, host, force):
+    """Stop if the host has a newer, different copy of any image we'd push.
+
+    One ssh call lists mtime/size for every image on the host (BSD stat)."""
+    out = c.run(f"ssh {host} 'cd {H_IMAGES} && find {' '.join(IMAGE_DIRS)} "
+                f"-type f -name \\*.webp -exec stat -f \"%m %z %N\" {{}} +'",
+                hide=True).stdout
+    remote = {}
+    for line in out.splitlines():
+        m, z, n = line.split(" ", 2)
+        remote[n] = (int(m), int(z))
+    newer = []
+    for d in IMAGE_DIRS:
+        for f in (IMAGES / d).rglob("*.webp"):
+            rel = f.relative_to(IMAGES).as_posix()
+            st = f.stat()
+            r = remote.get(rel)
+            if r and r[0] > int(st.st_mtime) and r != (int(st.st_mtime), st.st_size):
+                newer.append(rel)
+    print(f"image guard: {len(remote)} on host, {len(newer)} newer there than here")
+    for n in newer[:20]:
+        print("  host newer:", n)
+    if newer and not force:
+        raise SystemExit("refusing to overwrite newer host images: pull them "
+                         "first, or pass --force-images if the local ones are right")
+
+
+@task(help={"host": f"ssh destination (default {DEFAULT_HOST})", "apply": "actually run",
+            "force_images": "push images even where the host copy is newer"})
+def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False):
     """Build -> check -> push images -> push release -> switch.
 
     Order matters for installed apps: images land before the manifest that
     lists them, and the DB + its manifest switch together (same release dir),
     so a client never sees a hash for a DB that isn't there yet. rsync writes
-    to temp files and renames (never --inplace), so no file is ever partial."""
+    to temp files and renames (never --inplace), so no file is ever partial
+    and files shared by hardlink with older releases are never modified."""
     if apply:
         build(c)
         check(c)
     rel = time.strftime("%Y%m%d-%H%M%S")
+    new = f"{H_RELEASES}/{rel}"
+    # Deploys come from more than one machine, so an older local copy must never
+    # replace a newer one on the host. openrsync has no --update, hence
+    # _guard_images. It relies on real local mtimes: copy images with
+    # rsync -a / cp -p, never plain cp.
+    _guard_images(c, host, force_images)
     # No --delete: an incomplete local images folder must never remove images
     # the app may still need. Pruning images is a deliberate, separate step.
-    _run(c, f"rsync -a {IMAGES}/fullsize {IMAGES}/thumbnails "
+    # Only the three subdirs go: build.py's images/.image_pairs.json stays local.
+    _run(c, f"{RSYNC} {IMAGES}/fullsize {IMAGES}/thumbnails "
             f"{IMAGES}/mobile {host}:{H_IMAGES}/", apply)
-    _run(c, f"rsync -a --delete --link-dest={H_CURRENT}/ "
-            f"{OUT}/ {host}:{H_RELEASES}/{rel}/", apply)
+    # Stand-in for --link-dest: hardlink-copy the live release on the host,
+    # then sync over it. Unchanged files stay shared; changed ones get new
+    # inodes. On the very first deploy there is no `current` to copy.
+    _run(c, f"ssh {host} 'mkdir {new} && if [ -d {H_CURRENT}/ ]; then "
+            f"cd {H_CURRENT}/ && pax -rwl -p e . {new}; fi'", apply)
+    _run(c, f"{RSYNC} --delete {OUT}/ {host}:{new}/", apply)
     # BSD ln: -h stops it following the existing symlink into the old release.
     _run(c, f"ssh {host} 'ln -sfh releases/{rel} {H_CURRENT} && "
             f"ls -1d {H_RELEASES}/* | sort -r | tail -n +{KEEP_RELEASES + 1} "

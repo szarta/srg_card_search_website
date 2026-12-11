@@ -11,3 +11,6 @@ frontend/dist
 static_build/out/
 static_build/.image-hash-cache.json
 static_build/shared-lists-backup/
+
+# stale copies kept when replacing images (see docs/get-diced-static-handoff.md)
+backend/app/images-stale-*/

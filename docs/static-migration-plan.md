@@ -274,8 +274,10 @@ Measured on the prototype (6,874 cards):
 | Search index | 2.1 MB raw, **475 KB gzip -9** |
 | **Total per release (excl. images, SPA)** | **52 MB, 27.5k files** |
 
-Releases are rsynced with `--link-dest`, so unchanged files are hardlinks and a
-release costs only what changed.
+Each release starts as a hardlink copy of the live one (`pax -rwl` on the host;
+OpenBSD's openrsync has no `--link-dest`), then is rsynced over. Unchanged files
+stay hardlinks, and a release costs only what changed (about 2 MB for a one-card
+change, measured 2026-12-11).
 
 ### 3.3 Search index
 
@@ -361,17 +363,32 @@ pip install invoke        # into ~/data/srg_venv; everything else is already the
 # every update
 edit cards.yaml / run `invoke images --src <scans>`
 git commit && git push
-invoke deploy --host deploy@<host>            # dry run: prints every command
-invoke deploy --host deploy@<host> --apply
+invoke deploy                                 # dry run: prints every command
+invoke deploy --apply                         # --host defaults to get-diced-static-deploy
 ```
 
 `deploy` does, in order:
 
-1. Build. It refuses cards without a `db_uuid`, and refuses stale mobile images.
+1. Build. `validate_cards.py` runs first and stops the build on duplicate or
+   malformed `db_uuid`s, bad card types or stats, and dangling `related_*`
+   references. It is the only uniqueness check: `build.py`'s uuid maps are
+   last-wins, so a copy/paste duplicate would silently drop a card. Image URLs,
+   the mobile DB and every collection and deck on `decks.get-diced.com` are keyed
+   by `db_uuid`, so this guards the whole contract. Then `build.py` refuses cards
+   without a `db_uuid`, and stale mobile images.
 2. `invoke check`: the mobile contract.
-3. rsync images, adding new and changing changed, never deleting.
-4. rsync the release into `releases/<timestamp>/` (`--link-dest` against current).
-5. Atomically switch the `current` symlink and keep the last 5 releases.
+3. Image guard: one ssh call lists every image's mtime and size on the host. If
+   any host copy is newer than the local one and differs, stop (deploys come
+   from carbon or dev-921, and the trees can drift; openrsync has no
+   `--update`). `--force-images` overrides. This trusts mtimes, so copy images
+   between machines with `rsync -a` or `cp -p`, never plain `cp`.
+4. rsync images (`--rsync-path=openrsync`), adding new and changing changed,
+   never deleting.
+5. On the host, `mkdir releases/<timestamp>` and hardlink-copy `current` into it
+   (`pax -rwl -p e`; skipped on the very first deploy). Then rsync the build
+   over it with `--delete`. rsync writes to a temp file and renames, so changed
+   files get new inodes and older releases are never modified.
+6. Atomically switch the `current` symlink and keep the last 5 releases.
 
 The decks node picks up the new card data on its own by polling the export
 manifest (§5.4). Saved lists never touch this pipeline.
@@ -382,8 +399,10 @@ cards) stays available. The decks node, or you against a dump of it, can run it.
 Rollback is re-pointing `current` at the previous release. Nothing is built on
 the host, and the host has no git checkout, Python, Node or Postgres.
 
-`validate_cards.py`, which `workflow.sh` calls, **isn't in git**. It must exist only
-on the server. Copy it into the repo and have `invoke build` call it first.
+`validate_cards.py`, which `workflow.sh` calls, used to exist only on the
+server. It is now in the repo at `backend/app/validate_cards.py` (byte-identical
+to the server copy) and `invoke build` runs it first (2026-12-11). The old box
+must not be retired before that, since it was the only duplicate-`db_uuid` check.
 
 ### Phase 1: static build alongside the current site (no traffic change)
 
@@ -403,7 +422,8 @@ on the server. Copy it into the repo and have `invoke build` call it first.
    from a local `httpd`/`python -m http.server` of the build, then diff the
    manifest shapes, the DB `.dump`, the image-manifest entries and a sample of
    shared lists.
-5. Bring in `validate_cards.py`; add the invoke tasks to the README.
+5. ~~Bring in `validate_cards.py`~~ (done 2026-12-11, wired into `invoke build`);
+   add the invoke tasks to the README.
 
 Exit: the SPA runs against the static build locally, and `contract_diff` is clean.
 
@@ -455,16 +475,21 @@ Nothing public points at it yet.
 1. Linode: OpenBSD isn't a stock image. Install from the `miniroot` image onto
    a raw disk (Linode's documented custom-distro path). Q10.
 2. Base system only:
-   - `httpd`, `acme-client`, `pf`, `openrsync` (base; confirm it supports
-     `--link-dest` on that release, otherwise `pkg_add rsync`)
-   - user `deploy`, SSH key only. In `authorized_keys`, restrict it with
-     `restrict,command=` to rsync into `/var/www/htdocs/get-diced` and the
-     symlink switch.
+   - `httpd`, `acme-client`, `pf`, `openrsync`. Confirmed on 8.0: openrsync
+     has no `--link-dest` and no `--update`, and there's no `rsync` in `PATH`,
+     so every rsync passes `--rsync-path=openrsync`. We stay base-only (no
+     `pkg_add rsync`); §3.2 and the deploy steps above work around both.
+   - user `deploy`, SSH key only, `restrict` in `authorized_keys`. Not in
+     wheel; owns only `/var/www/htdocs/get-diced`. (Built 2026-12-11 without a
+     `command=` wrapper: the non-wheel, docroot-only user is the limit. A
+     forced-command wrapper can come later.)
    - `sshd`: no root login, no passwords.
    - `pf`: allow 22 (limit to your IPs if practical), 80, 443; `max-src-conn-rate`
      on 443.
 3. `httpd.conf` as in §4.4; get a staging cert first (see §4.5).
-4. Deploy to it with `invoke deploy --host deploy@<new-ip> --apply`.
+4. Deploy to it with `invoke deploy --apply` (alias `get-diced-static-deploy`).
+   Done 2026-12-11: host `get-diced-static`, 172.239.53.61, OpenBSD 8.0; see
+   `docs/get-diced-static-handoff.md`.
 5. Test without DNS:
    - `curl --resolve get-diced.com:443:<new-ip> …` against every route in §2.1
    - `contract_diff.py` against the new IP
@@ -488,7 +513,15 @@ Nothing public points at it yet.
 nginx and data. Nothing user-written lives on either box. After 2 quiet weeks
 (and with your approval), take the final `pg_dump` and decommission the old box.
 
-### 4.4 Draft `httpd.conf` (untested, verify against `httpd.conf(5)` on the target release)
+### 4.4 Draft `httpd.conf` (port-80 version live on the new host since 2026-12-11)
+
+**Rewrites are re-matched.** After `request rewrite`, httpd matches the
+locations again against the new path. The first draft sent
+`/api/cards/manifest` → `/api/cards/manifest.json` straight into the `/api/*`
+404 and broke every mobile sync route. Rule: **any rewrite target that falls
+under a `block` location needs its own `pass` location above it.** The `/card/`,
+`/cards/` and SPA rewrites only work because nothing later catches their targets;
+keep it that way when adding rules.
 
 ```
 types {
@@ -538,6 +571,9 @@ server "get-diced.com" {
     location "/api/cards/manifest"  { request rewrite "/api/cards/manifest.json" }
     location "/api/cards/database"  { request rewrite "/api/cards/srg_cards_mobile.db" }
     location "/api/images/manifest" { request rewrite "/api/images/manifest.json" }
+    location "/api/cards/manifest.json"       { pass }   # rewrite targets: see above
+    location "/api/cards/srg_cards_mobile.db" { pass }
+    location "/api/images/manifest.json"      { pass }
     location "/api/*" { block return 404 }     # never fall through to the SPA
 
     # Cards: clean URLs, no directory redirects.
@@ -560,7 +596,7 @@ Points to verify on the real box:
   app's QR codes and old links use).
 - `gzip-static` is available on the installed release. The build would then also
   emit `.gz` siblings for `.html/.json/.js/.css/.db`.
-- `Last-Modified`/`If-Modified-Since` behaviour.
+- ~~`Last-Modified`/`If-Modified-Since` behaviour.~~ Confirmed: 304.
 - `httpd` speaks HTTP/1.1 only, which is the requirement.
 - TLS: `acme-client` must write the **full chain**. Android 8+ (the app's
   minSdk 26) trusts ISRG Root X1.

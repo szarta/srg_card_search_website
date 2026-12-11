@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}SRG Supershow Card Search | get-diced.com{% endblock %}</title>
+{% block head %}{% endblock %}
+<link rel="icon" href="/favicon.ico">
+<style>
+body{margin:0;background:#111;color:#eee;font:16px/1.5 system-ui,sans-serif}
+a{color:#7dd3fc}main{max-width:960px;margin:0 auto;padding:1rem}
+header{padding:.75rem 1rem;background:#1c1c1c}header a{color:#fff;font-weight:700;text-decoration:none}
+.card{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:1.5rem}
+@media(max-width:700px){.card{grid-template-columns:1fr}}
+.card img{width:100%;border-radius:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:0;list-style:none}
+.stats li{background:#222;border-radius:8px;padding:.4rem;text-align:center}
+.tags span{display:inline-block;background:#333;border-radius:4px;padding:0 .4rem;margin:.1rem}
+.text{white-space:pre-line}
+</style>
+</head>
+<body>
+<header><a href="/">get-diced.com</a> · <a href="/browse/main-deck">Browse</a></header>
+<main>{% block body %}{% endblock %}</main>
+</body>
+</html>

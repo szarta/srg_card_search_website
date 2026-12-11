@@ -8,10 +8,10 @@ on this machine; the public host only receives files.
     invoke build                           # cards.yaml + images -> static_build/out
     invoke check                           # mobile-contract checks on the output
     invoke deploy --host H                 # DRY RUN: prints what it would do
-    invoke deploy --host H --apply         # pull lists, build, check, push, switch
+    invoke deploy --host H --apply         # build, check, push, switch
 
-Card data and images flow out to the host; saved shared lists (user data,
-created on the host) flow back and are never overwritten by a deploy.
+Card data and images flow out to the host. No user data lives on it: shared
+lists belong to decks.get-diced.com, which polls data/cards/manifest.json.
 
 Requires: pip install -r static_build/requirements.txt
 """
@@ -29,14 +29,13 @@ ROOT = Path(__file__).resolve().parent
 CARDS = ROOT / "backend/app/cards.yaml"
 IMAGES = ROOT / "backend/app/images"
 OUT = ROOT / "static_build/out"
-LISTS_BACKUP = ROOT / "static_build/shared-lists-backup"  # gitignored
+LISTS_BACKUP = ROOT / "static_build/shared-lists-backup"  # optional, gitignored
 
 # Host layout (OpenBSD httpd chroots to /var/www; paths below are host paths).
 H_BASE = "/var/www/htdocs/get-diced"
 H_RELEASES = f"{H_BASE}/releases"   # one dir per deploy, hardlinked to the last
 H_CURRENT = f"{H_BASE}/current"     # symlink httpd serves as its root
 H_IMAGES = f"{H_BASE}/images"       # separate tree: 930 MB, never per-release
-H_LISTS = f"{H_BASE}/shared-lists"  # USER DATA written on the host: pull only
 KEEP_RELEASES = 5
 
 # What installed Android apps (com.srg.inventory <= 1.0.19) deserialize.
@@ -70,7 +69,7 @@ def images(c, src, dry_run=False):
 def build(c, skip_mobile=False):
     """Build static_build/out from cards.yaml (+ check saved lists if backed up)."""
     args = "--skip-mobile" if skip_mobile else ""
-    if LISTS_BACKUP.exists():
+    if LISTS_BACKUP.exists():  # e.g. a dump from the decks node
         args += f" --shared-lists {LISTS_BACKUP}"
     _py(c, args)
 
@@ -117,21 +116,13 @@ def _run(c, cmd, apply):
 
 
 @task(help={"host": "ssh destination, e.g. deploy@new-box", "apply": "actually run"})
-def pull_lists(c, host, apply=False):
-    """Back up saved shared lists from the host (never pushes)."""
-    LISTS_BACKUP.mkdir(parents=True, exist_ok=True)
-    _run(c, f"rsync -a {host}:{H_LISTS}/ {LISTS_BACKUP}/", apply)
-
-
-@task(help={"host": "ssh destination, e.g. deploy@new-box", "apply": "actually run"})
 def deploy(c, host, apply=False):
-    """Pull lists -> build -> check -> push images -> push release -> switch.
+    """Build -> check -> push images -> push release -> switch.
 
     Order matters for installed apps: images land before the manifest that
     lists them, and the DB + its manifest switch together (same release dir),
     so a client never sees a hash for a DB that isn't there yet. rsync writes
     to temp files and renames (never --inplace), so no file is ever partial."""
-    pull_lists(c, host, apply)
     if apply:
         build(c)
         check(c)

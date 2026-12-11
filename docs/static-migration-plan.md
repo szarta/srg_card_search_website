@@ -19,13 +19,15 @@ Decisions already made (2026-12-10):
 
 | | Today | After |
 |---|---|---|
-| Public host | Ubuntu, nginx → gunicorn/FastAPI → Postgres, `srg` engine binary, Discord bot, Run It Back | OpenBSD, base `httpd` + `acme-client`, **files only** (with one optional exception: the shared-list write shim, §5.1) |
-| Publish | `git push`, then `ssh get-diced` and run `backend/app/workflow.sh` (pull, rebuild Postgres, mobile DB, manifests on the server) and separately rsync images | `invoke deploy --host … --apply` on your machine: pull saved lists back, build, check contract, rsync images, rsync release, switch symlink |
+| Public host | Ubuntu, nginx → gunicorn/FastAPI → Postgres, `srg` engine binary, Discord bot, Run It Back | OpenBSD, base `httpd` + `acme-client`, **files only**. Shared lists (and future login/deckbuilding) move to a separate `decks.get-diced.com` node; get-diced only redirects to it (§5.1) |
+| Publish | `git push`, then `ssh get-diced` and run `backend/app/workflow.sh` (pull, rebuild Postgres, mobile DB, manifests on the server) and separately rsync images | `invoke deploy --host … --apply` on your machine: build, check contract, rsync images, rsync release, switch symlink. No user data on this path. |
 | Secrets on public host | `RIB_SECRET_KEY`, `SRG_MATCH_TOKEN_SECRET` (if set), `DISCORD_TOKEN`, Postgres password | TLS private key and ACME account key only (both unavoidable; both created on the box) |
 | Installed Android app | works | works unchanged: same URLs, same bytes/shapes (verified, §2) |
 
-The one thing that can't be fully static is **creating** shared lists. The
-installed app POSTs them (§2.3). You choose how to handle that (§5.1).
+The one thing that can't be static is **creating** shared lists, which the
+installed app POSTs (§2.3). They move to their own node, `decks.get-diced.com`,
+which can later grow logins and deckbuilding. get-diced redirects to it (§5.1)
+and publishes the card data it needs (§5.4).
 
 ---
 
@@ -70,8 +72,8 @@ Users: **W** = website, **A** = Android app (com.srg.inventory 1.0.19),
 
 | Route | Users | Notes | Options (you decide, §5) |
 |---|---|---|---|
-| `POST /api/shared-lists` | **A** (3 call sites), W (CreateList share, ArticlePage QR) | Writes user data. The app hardcodes the URL. | shim / drop / hybrid (§5.1) |
-| `GET /api/shared-lists/{id}` | **A** (QR scan, paste link, deck import), W | Read-only | **Static** per-list JSON (§5.1) |
+| `POST /api/shared-lists` | **A** (3 call sites), W (CreateList share, ArticlePage QR) | Writes user data. The app hardcodes the URL. | **Redirect to `decks.get-diced.com`** (§5.1) |
+| `GET /api/shared-lists/{id}` | **A** (QR scan, paste link, deck import), W | Read-only | **Redirect to `decks.get-diced.com`** (§5.1) |
 | `DELETE /api/shared-lists/{id}` | nobody (declared in the app, never called) | **Unauthenticated: anyone can delete any list** | **Drop** |
 | `GET /api/shared-lists?limit&offset` | nobody | **Unauthenticated: lists every list, so enumerate-then-delete works** | **Drop** |
 | `POST /api/submissions/missing-card` | W | Writes `.txt` to `uploads/` | drop+link / minimal API (§5.2) |
@@ -192,8 +194,8 @@ OkHttp sends `Accept-Encoding: gzip` and decompresses transparently. HTTP/1.1 is
 | 2 | `api/cards/srg_cards_mobile.db` | `request rewrite`; `.db` → `application/octet-stream` |
 | 3 | `api/images/manifest.json` | `request rewrite` |
 | 4, 5 | `images/…` (separate tree, not per-release) | plain files |
-| 7 | `shared-lists/<id>.json` (user-data tree, outside releases) | `request rewrite` |
-| 6 | see §5.1 | the only write path |
+| 7 | `decks.get-diced.com` | `307` redirect (§5.1) |
+| 6 | `decks.get-diced.com` | `307` redirect (§5.1); the only write path, and it's off this host |
 
 Versioning and caching: the **manifest is the version**. It's small, always
 revalidated, and carries the SHA-256 of the DB and of every image. Bulky files
@@ -241,6 +243,8 @@ cards/slug/<slug>.json          legacy GET /cards/slug/{slug} shape (bot)
 browse/<type>.html              per card type
 data/search-index.<hash>.json   client search index (immutable, hashed name)
 data/index.json                 {index: "/data/search-index.<hash>.json", fields, card_count}
+data/cards/cards.<hash>.json    full card export for machine consumers (decks node, §5.4)
+data/cards/manifest.json        {version, generated, hash, card_count, file}
 sitemap.xml, robots.txt, favicon.ico, google….html
 api/cards/manifest.json         mobile
 api/cards/srg_cards_mobile.db   mobile
@@ -251,7 +255,6 @@ Outside the release (persistent on the host):
 
 ```
 images/{fullsize,thumbnails,mobile}/xx/<uuid>.webp   930 MB, rsynced incrementally
-shared-lists/<id>.json                               user data (§5.1)
 ```
 
 **Slug collisions.** Seven names collide when slugified: `muta-lock`,
@@ -364,12 +367,17 @@ invoke deploy --host deploy@<host> --apply
 
 `deploy` does, in order:
 
-1. Pull saved shared lists from the host into `static_build/shared-lists-backup/`.
-2. Build, warning about any saved list that references a card no longer in `cards.yaml`.
-3. `invoke check`: the mobile contract.
-4. rsync images, adding new and changing changed, never deleting.
-5. rsync the release into `releases/<timestamp>/` (`--link-dest` against current).
-6. Atomically switch the `current` symlink and keep the last 5 releases.
+1. Build. It refuses cards without a `db_uuid`, and refuses stale mobile images.
+2. `invoke check`: the mobile contract.
+3. rsync images, adding new and changing changed, never deleting.
+4. rsync the release into `releases/<timestamp>/` (`--link-dest` against current).
+5. Atomically switch the `current` symlink and keep the last 5 releases.
+
+The decks node picks up the new card data on its own by polling the export
+manifest (§5.4). Saved lists never touch this pipeline.
+
+`build.py --shared-lists <dir>` (the check that flags lists referencing missing
+cards) stays available. The decks node, or you against a dump of it, can run it.
 
 Rollback is re-pointing `current` at the previous release. Nothing is built on
 the host, and the host has no git checkout, Python, Node or Postgres.
@@ -385,11 +393,12 @@ on the server. Copy it into the repo and have `invoke build` call it first.
    `bySlug`. Replace every `fetch('/cards…')` (Home, TableView, CardLink,
    CardImage, DeckGridFromNames, CreateList, ArticlePage). Card links become
    real `/card/<slug>` navigations to the static pages.
-3. Article QR codes: precompute each article deck's shared list at build time,
-   with a deterministic id (`uuid5(article slug + deck hash)`), as a static
-   `shared-lists/<id>.json`. The QR keeps the `create-list?shared=<id>` form, so
-   the app scans it unchanged, and viewing an article no longer creates a new
-   DB row each time someone opens its share dialog.
+3. Article QR codes: compute each article deck's list at build time, with a
+   deterministic id (`uuid5(article slug + deck hash)`), and publish them as
+   `data/article-decks.json`. The decks node imports them with its card data
+   (§5.4), so they exist there under those ids. The QR keeps the
+   `create-list?shared=<id>` form, so the app scans it unchanged, and opening an
+   article's share dialog no longer creates a new DB row every time.
 4. Write `scripts/contract_diff.py`: fetch every mobile URL from production and
    from a local `httpd`/`python -m http.server` of the build, then diff the
    manifest shapes, the DB `.dump`, the image-manifest entries and a sample of
@@ -409,10 +418,11 @@ Needs your approval: changes nginx and the deploy on the current box.
 3. nginx still proxies to FastAPI for: `POST /api/shared-lists`,
    `/api/submissions/*`, `/api/rib/*`, `/api/decks/*`, `/api/games/*`, and the
    `/run-it-back` SPA.
-4. Export all existing shared lists to `shared-lists/<id>.json`
-   (`backup_shared_lists.py` already reads them), and serve
-   `GET /api/shared-lists/<id>` statically. If the shim (§5.1 A) is chosen, the
-   POST handler also writes a JSON file there from now on.
+4. Stand up the interim `decks.get-diced.com` (§5.1): the existing shared-lists
+   router only, against the existing Postgres data, with DELETE and list-all
+   removed. Then switch `/api/shared-lists*` and `/create-list?shared=` on
+   get-diced to the 307/302 redirects. Test the redirects with the app on an
+   emulator before changing anything public.
 5. Remove the bot-UA `/card-meta` rewrite; static pages cover crawlers.
 6. Watch nginx logs for a week: 404s and any remaining hits on `/cards?…`
    (third-party users of the old API, Q9).
@@ -466,16 +476,16 @@ Nothing public points at it yet.
 1. T-48 h: lower the TTL on the `get-diced.com` A/AAAA records (and `www`, if
    it exists, Q6) to 300 s.
 2. Cert handover (§4.5): the new box holds a valid production cert **before** DNS moves.
-3. Freeze: deploy the same release to both boxes. Copy `shared-lists/` from old to new.
+3. Freeze: deploy the same release to both boxes. Shared lists need no copy:
+   both boxes redirect to `decks.get-diced.com`, which is a separate DNS name and
+   doesn't move in this cutover.
 4. Flip A/AAAA to the new box.
-5. During the TTL tail, both boxes take traffic. Any lists created on the old
-   box after the copy are pulled again 1 h and 24 h later. Ids are UUIDs, so
-   merging is a plain copy with no conflicts.
+5. During the TTL tail, both boxes take traffic and serve identical files.
 6. Watch `httpd` logs for 404s on the paths in §2.1 and §1.1.
 7. Keep the old box running, unchanged, for at least 2 weeks.
 
 **Rollback:** flip DNS back (5-minute TTL). The old box still has its cert,
-nginx and data. Copy back any lists created on the new box. After 2 quiet weeks
+nginx and data. Nothing user-written lives on either box. After 2 quiet weeks
 (and with your approval), take the final `pg_dump` and decommission the old box.
 
 ### 4.4 Draft `httpd.conf` (untested, verify against `httpd.conf(5)` on the target release)
@@ -507,17 +517,22 @@ server "get-diced.com" {
     hsts max-age 31536000
     root "/htdocs/get-diced/current"
     gzip-static                          # serves foo.gz if present (7.1+)
-    connection max request body 65536    # only the shim (if any) accepts bodies
+    connection max request body 1024     # static only: nothing accepts bodies
     errdocs "/htdocs/get-diced/current/errdocs"
 
-    # Images and saved lists live outside releases.
+    # Images live outside releases.
     location "/images/*" { root "/htdocs/get-diced"; }
-    location match "^/api/shared%-lists/([%w%-]+)$" {
-        root "/htdocs/get-diced"
-        request rewrite "/shared-lists/%1.json"
+
+    # Shared lists live on the decks node (§5.1). 307 keeps POST + body.
+    location "/api/shared-lists*" {
+        block return 307 "https://decks.get-diced.com$REQUEST_URI"
     }
-    # (shim only) POST /api/shared-lists -> FastCGI, see §5.1 A
-    # location "/api/shared-lists" { fastcgi socket "/run/shared-lists.sock" }
+    location match "^/create%-list" {      # only links that carry ?shared=
+        # httpd can't match on the query string; the SPA's create-list page
+        # redirects client-side when ?shared= is present (or move create-list
+        # to the decks site entirely and redirect unconditionally here).
+        request rewrite "/index.html"
+    }
 
     # Mobile sync: same URLs as today.
     location "/api/cards/manifest"  { request rewrite "/api/cards/manifest.json" }
@@ -531,7 +546,7 @@ server "get-diced.com" {
     location match "^/cards/(%x+)$"          { request rewrite "/cards/%1.json" }
 
     # SPA routes (query strings such as ?shared= must survive the rewrite: TEST).
-    location match "^/(create%-list|table|decks|finish%-calculator|privacy|submit%-missing%-card|submit%-missing%-image)/?$" {
+    location match "^/(table|decks|finish%-calculator|privacy|submit%-missing%-card|submit%-missing%-image)/?$" {
         request rewrite "/index.html"
     }
     location match "^/decks/[%w%-]+$" { request rewrite "/index.html" }
@@ -575,26 +590,68 @@ sync fails until it's fixed.
 
 ## 5. Decisions for you
 
-### 5.1 Creating shared lists (the only write path the app depends on)
+### 5.1 Shared lists → `decks.get-diced.com` (recommended)
 
-The installed app POSTs to `https://get-diced.com/api/shared-lists` from three
-screens and shows the returned URL. Reading lists can be static; creating them
-can't.
+Shared lists are popular and may grow into deckbuilding with logins, so they
+deserve a real application. That application belongs **on its own node**, the
+same way PvP gets its own host. get-diced stays 100% static and never holds a
+session secret or user data.
 
-| Option | Installed apps | Host surface | Notes |
-|---|---|---|---|
-| **A. Minimal write shim** | keep working | One tiny FastCGI program under `httpd`. `POST` only: validate JSON shape, cap body (64 KB) and cards (e.g. 500), check uuids against `data/uuids.txt` from the build, write `shared-lists/<uuid4>.json`, return `{id,url,message}`. No DB, **no secrets**. `pf` rate limit. | Best as a static Go binary inside the chroot (`net/http/fcgi`, ~150 lines), or perl under `slowcgi`. Lists flow back to your machine on every deploy. |
-| **B. Drop creation** | share shows "Share failed", **no data loss**; scanning existing QR codes still works | none | Web sharing switches to lists encoded in the URL fragment (no server). The app needs an update to share that way. |
-| **C. A now, B later** (recommended) | keep working | shim until the app update reaches most installs, then removed | Smallest change that breaks no one. The app update makes sharing serverless and can still read `shared=` links. |
+**How installed apps keep working.** They hardcode
+`https://get-diced.com/api/shared-lists` and parse `shared=<id>` from links.
+httpd can't proxy, but it can redirect:
 
-Either way: `DELETE /api/shared-lists/{id}` and the list-all endpoint are dropped.
+| Request on get-diced (static httpd) | Response |
+|---|---|
+| `POST /api/shared-lists` | `307` → `https://decks.get-diced.com/api/shared-lists` (307 keeps method and body) |
+| `GET /api/shared-lists/<id>` | `307` → `https://decks.get-diced.com/api/shared-lists/<id>` |
+| `GET /create-list?shared=<id>` (links and QR codes already in circulation) | Served by the SPA as today, which fetches the list through the redirect above. httpd can't branch on query strings, so if `create-list` moves to the decks site, the SPA page redirects client-side when `?shared=` is present. |
+
+httpd locations match paths, not methods. That's fine here because the two
+`/api/shared-lists` paths differ, and the decks node simply doesn't implement
+list-all or DELETE.
+
+The decks node must return the **same shapes** as today (§2.1 rows 6 and 7),
+including a `url` of the form `/create-list?shared=<id>`. The app prefixes that
+with `https://get-diced.com`, and the 302 above carries the user on to the decks
+site, so old and new links both work.
+
+**Expected app behaviour (must be tested on an emulator before cutover):**
+
+| Call site | HTTP client | Expected with 307 |
+|---|---|---|
+| Collection share, Decks share (Retrofit) | OkHttp 4.12 | follows 307, re-sends the POST body to the new host. Works. |
+| Every list read: QR scan, paste link, deck import | OkHttp / `HttpURLConnection` GET | follows the redirect (https → https). Works. |
+| DeckEditor share (`HttpURLConnection` POST) | Android's built-in client | likely **does not** follow 307 for POST, so the user sees the existing "Share failed" toast. **No data loss.** Fixed by an app update that calls `decks.get-diced.com` directly. |
+
+If the emulator test shows the Retrofit POST doesn't follow, the fallback is
+`relayd` (OpenBSD base) in front of httpd, forwarding just `/api/shared-lists*`
+to the decks node. That works but adds a forwarding path through the static box,
+so it's second choice.
+
+**Interim, until the new decks site exists:** run the existing FastAPI
+shared-lists router (only that router, nothing else) as `decks.get-diced.com`.
+It can stay on the current box after Phase 3 strips RIB and the bot, or move to
+a small new node. It already returns the exact shapes the app expects and
+already holds every list in Postgres, so no data has to move. Fix the two
+unauthenticated routes (DELETE, list-all) first.
+
+**What get-diced no longer does:** store lists, pull them back on deploy, or
+check them against `cards.yaml`. The decks node does all three; see §5.4. The
+prototype's `invoke pull-lists` and `build --shared-lists` move there.
+
+Alternatives considered:
+
+- A FastCGI write shim on the static box. That puts user data on the public box,
+  and you'd have to move it off later anyway.
+- Dropping list creation. That breaks a popular feature.
 
 ### 5.2 Missing-card / missing-image submissions
 
 Options:
 
 - **Drop** and link to a GitHub issue template (the repo is public), or an email address or form.
-- **Keep** as a second endpoint in the shim. That brings back the unauthenticated upload surface.
+- **Keep**, as an endpoint on the decks node (never on get-diced). It's still an unauthenticated upload surface unless it sits behind the decks login.
 
 Recommendation: drop and link. Existing `uploads/` are archived in Phase 3.
 
@@ -602,6 +659,38 @@ Recommendation: drop and link. Existing `uploads/` are archived in Phase 3.
 
 18 MB, zero runtime cost, and it lets the bot or any third party keep working.
 Recommendation: keep. Drop it if the Phase 2 logs show no external use.
+
+### 5.4 How `decks.get-diced.com` gets card and image data
+
+get-diced publishes everything as static public files, so the decks node needs
+no credentials or private channel. It reads what anyone can read.
+
+- **Images: hotlink.** Pages on the decks site use
+  `<img src="https://get-diced.com/images/{thumbnails,fullsize}/xx/<uuid>.webp">`.
+  Cross-origin `<img>` needs no CORS, and nothing is copied.
+- **Card data: mirror it server-side, same pattern as the app.** OpenBSD `httpd`
+  can't send `Access-Control-Allow-Origin`, so pages on `decks.get-diced.com`
+  can't `fetch()` JSON from get-diced. Instead the decks node:
+  1. polls `https://get-diced.com/data/cards/manifest.json`
+     (`{version, generated, hash, card_count, file}`), on a timer and when told to;
+  2. when the hash changes, downloads the referenced
+     `data/cards/cards.<hash>.json` (all `cards.yaml` fields, normalized) and
+     checks its SHA-256;
+  3. loads it into its own DB and serves it to its own pages from its own origin.
+
+  The build adds this export next to the search index. It's one more file of
+  about the same size, using the same write-if-changed logic. Alternatively,
+  `invoke deploy` could push the export to the decks node over SSH, but polling
+  keeps get-diced's deploy free of a second host's credentials.
+- **Integrity against card changes** (which you make often). On each import the
+  decks node reports saved lists or decks that reference a uuid no longer present
+  (a removed card, or a uuid that changed). The rule stays the same: never
+  regenerate a `db_uuid`. The get-diced build already refuses a card without
+  one, and the decks node should refuse an import that drops more than N cards
+  at once.
+- **Login, if added, is scoped to the decks host.** Cookies are host-only (no
+  `Domain=` attribute), so they're never sent to get-diced, and its session
+  secret, DB and backups live only on that node.
 
 ---
 
@@ -618,7 +707,7 @@ Recommendation: keep. Drop it if the Phase 2 logs show no external use.
 | Postgres password | **hardcoded in `backend/app/database.py`, in a public repo** | Treat as compromised. No Postgres on the new host. Rotate it on the old box, and read it from the environment on any machine that keeps Postgres. |
 | TLS private key, ACME account key | certbot on the old box | `/etc/ssl/private` and `/etc/acme`, root 0600, created on the box. Unavoidable. |
 | Deploy SSH key | — | Private half on your machine only; public half restricted in `authorized_keys` |
-| Shim (§5.1 A) | — | needs **no** secret |
+| Decks node (§5.1) | — | Holds its own DB credentials and, later, its session secret, **on that node only** |
 
 Result: **no application secrets on the public host.**
 
@@ -627,7 +716,7 @@ Result: **no application secrets on the public host.**
 | Data | Fate |
 |---|---|
 | Card tables in Postgres | Derived from `cards.yaml`. Not migrated; included in the archive dump anyway. |
-| `shared_lists` | Exported to `shared-lists/<id>.json` (same response shape). They keep being served, backed up locally on every deploy, and checked against `cards.yaml` on every build. |
+| `shared_lists` | Stay in Postgres and are served by the interim decks node (§5.1). Backups and integrity checks against card data happen there (§5.4). Included in the Phase 3 archive dump too. |
 | `rib_users` (emails + key hashes), `rib_decks`, `rib_game_records`, `rib_matches` | Full `pg_dump -Fc` in Phase 3, encrypted, kept on your machine plus offline. **Not on the public host. Not deleted.** It's the reference data for the app's own storage. `rib_users` holds emails (PII), so set a retention date (Q11). |
 | `uploads/missing_cards`, `uploads/missing_images` | Tarball in the same archive |
 
@@ -635,7 +724,11 @@ Result: **no application secrets on the public host.**
 
 ## 7. Open questions
 
-1. **Shared-list creation:** A, B or C (§5.1)? This blocks the OpenBSD config.
+1. **Shared lists → `decks.get-diced.com`** (§5.1). This needs a new DNS name
+   and cert, both of which need your approval. OK to run the existing
+   FastAPI shared-lists router there as the interim? On the current box after
+   Phase 3, or on a new small node? Once the emulator test passes, an app update
+   pointing straight at the decks host would also fix the DeckEditor share path.
 2. **Submissions:** drop and link, or keep (§5.2)? If dropping, where should the link point?
 3. **Legacy card JSON:** keep (§5.3)?
 4. **Discord bot:** retire for good, or re-host elsewhere later? It works

@@ -11,6 +11,7 @@ writes a self-contained tree that any plain file server can host:
   cards/slug/<slug>.json      legacy GET /cards/slug/{slug} shape (compat)
   data/search-index.<h>.json  client-side search index (content-hashed name)
   data/index.json             pointer to the current index file + counts
+  data/cards/manifest.json    full card export manifest (decks node polls this)
   browse/<type>.html          browse pages per card type
   sitemap.xml
   api/cards/manifest.json     mobile: DB manifest   (served at /api/cards/manifest)
@@ -455,6 +456,26 @@ def main() -> None:
             {"index": "/" + idx_name, "fields": INDEX_FIELDS, "card_count": len(cards)}
         ),
     )
+
+    # Full card export for machine consumers (decks.get-diced.com). Same
+    # manifest-with-hash pattern as the mobile sync: poll the manifest, fetch
+    # the hashed file only when the hash changes.
+    export = compact_json(
+        [{k: v for k, v in api_card(c, by_uuid, depth=1).items()
+          if k not in ("related_cards", "related_finishes")}
+         | {"slug": slugs[c["db_uuid"]],
+            "related_card_uuids": c.get("related_cards") or [],
+            "related_finish_uuids": c.get("related_finishes") or []}
+         for c in cards]
+    ).encode()
+    ex_hash = hashlib.sha256(export).hexdigest()
+    ex_name = f"data/cards/cards.{ex_hash[:12]}.json"
+    w.write(ex_name, export)
+    prev = read_json(args.out / "data/cards/manifest.json")
+    if not (prev and prev.get("hash") == ex_hash):
+        prev = {"version": 1, "generated": datetime.now().isoformat(),
+                "hash": ex_hash, "card_count": len(cards), "file": "/" + ex_name}
+    w.write("data/cards/manifest.json", json.dumps(prev, indent=2))
 
     # Browse pages
     by_type = defaultdict(list)

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { slugify } from "../lib/slug";
+import { findCardByName } from "../lib/cardIndex";
 
 export default function CardImage({ name }) {
   const [card, setCard] = useState(null);
@@ -11,31 +11,15 @@ export default function CardImage({ name }) {
     setNotFound(false);
     setCard(null);
 
-    const s = slugify(name);
-
-    // 1) Try slug
-    fetch(`/cards/slug/${s}`)
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((data) => {
-        if (!cancelled) setCard(data);
+    // Exact slug, then exact name (case-insensitive), from the search index.
+    findCardByName(name)
+      .then((c) => {
+        if (cancelled) return;
+        if (c) setCard(c);
+        else setNotFound(true);
       })
       .catch(() => {
-        // 2) Fallback: exact name from search results only
-        fetch(`/cards?q=${encodeURIComponent(name)}&limit=50`)
-          .then((r) => (r.ok ? r.json() : { items: [] }))
-          .then((d) => {
-            if (cancelled) return;
-            const items = Array.isArray(d.items) ? d.items : [];
-            const bySlug = items.find((c) => slugify(c.name) === s);
-            const byName = items.find(
-              (c) => c.name?.toLowerCase() === name.toLowerCase()
-            );
-            if (bySlug || byName) setCard(bySlug || byName);
-            else setNotFound(true);
-          })
-          .catch(() => {
-            if (!cancelled) setNotFound(true);
-          });
+        if (!cancelled) setNotFound(true);
       });
 
     return () => {

@@ -31,6 +31,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -190,7 +191,7 @@ def index_row(c: dict, slug: str) -> list:
         c["name"],
         slug,
         c["card_type"],
-        c.get("card_text") or "",
+        c.get("card_text"),
         c.get("tags") or [],
         [c.get(s) for s in STATS] if c["card_type"] in COMPETITOR_TYPES else None,
         c.get("division"),
@@ -198,18 +199,22 @@ def index_row(c: dict, slug: str) -> list:
         c.get("atk_type"),
         c.get("play_order"),
         1 if c.get("is_banned") else 0,
-        sorted({k for r in (c.get("requirements") or []) for k in r}) or None,
+        c.get("requirements") or None,
         c.get("release_set"),
         c.get("errata_text"),
         (c.get("related_cards") or []) or None,
         (c.get("related_finishes") or []) or None,
+        c.get("srg_url"),
+        c.get("srgpc_url"),
+        c.get("comments"),
+        1 if c.get("spotlight") else 0,
     ]
 
 
 INDEX_FIELDS = (
     "uuid name slug type text tags stats(power,technique,agility,strike,submission,grapple) "
     "division deck_no atk_type play_order banned requirements release_set errata "
-    "related_cards related_finishes"
+    "related_cards related_finishes srg_url srgpc_url comments spotlight"
 ).split()
 
 
@@ -356,6 +361,8 @@ def main() -> None:
     ap.add_argument("--images", type=Path, default=ROOT / "backend/app/images")
     ap.add_argument("--out", type=Path, default=ROOT / "static_build/out")
     ap.add_argument("--skip-mobile", action="store_true")
+    ap.add_argument("--spa", type=Path,
+                    help="Vite build output (frontend/dist) to publish at the site root")
     ap.add_argument("--shared-lists", type=Path,
                     help="dir of saved shared-list JSON (pulled from the server) "
                          "to check against cards.yaml")
@@ -457,16 +464,13 @@ def main() -> None:
         ),
     )
 
-    # Full card export for machine consumers (decks.get-diced.com). Same
+    # Full card export for machine consumers (decks.get-diced.com, srg_sim).
+    # Every cards.yaml field verbatim, including ones the website never reads
+    # (wants_keywords, text_lines_count, ...), plus the URL slug. Same
     # manifest-with-hash pattern as the mobile sync: poll the manifest, fetch
     # the hashed file only when the hash changes.
     export = compact_json(
-        [{k: v for k, v in api_card(c, by_uuid, depth=1).items()
-          if k not in ("related_cards", "related_finishes")}
-         | {"slug": slugs[c["db_uuid"]],
-            "related_card_uuids": c.get("related_cards") or [],
-            "related_finish_uuids": c.get("related_finishes") or []}
-         for c in cards]
+        [c | {"slug": slugs[c["db_uuid"]]} for c in cards]
     ).encode()
     ex_hash = hashlib.sha256(export).hexdigest()
     ex_name = f"data/cards/cards.{ex_hash[:12]}.json"
@@ -520,6 +524,22 @@ def main() -> None:
                             args.out.parent / ".image-hash-cache.json", prev)
         w.write("api/images/manifest.json", json.dumps(im, indent=2))
         t_mobile = time.perf_counter()
+
+    # The SPA (search, table, create-list, articles, ...). Copied through the
+    # writer so unchanged files keep their mtimes, and pruned like the rest.
+    if args.spa:
+        if not (args.spa / "index.html").exists():
+            sys.exit(f"--spa {args.spa}: no index.html (run `npm run build` in frontend/)")
+        for p in sorted(args.spa.rglob("*")):
+            if p.is_file():
+                w.write(p.relative_to(args.spa).as_posix(), p.read_bytes())
+
+    # Pre-compressed siblings for httpd's `gzip-static` (it serves foo.gz when
+    # the client accepts gzip). Only the big text assets the SPA loads on every
+    # visit; mtime=0 keeps the bytes identical across rebuilds.
+    for rel in sorted(w.paths):
+        if re.fullmatch(r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)", rel):
+            w.write(rel + ".gz", gzip.compress((args.out / rel).read_bytes(), 9, mtime=0))
 
     if args.skip_mobile:
         # Keep the previous mobile outputs: pruning them would 404 the app's

@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import CardLink from "../components/CardLink";
 import CardImage from "../components/CardImage";
 import DeckGridFromNames from "../components/DeckGridFromNames";
+import { cardsByNames } from "../lib/cardIndex";
 
 // Parse [[[Name]]] (big image) and [[Name]] (link) inline
 function renderBracketInline(text, keyPrefix = "t") {
@@ -91,13 +92,7 @@ function buildDeckPayload(names, cardMap) {
 // Resolve names to cards, build the deck structure, create a shared list, and
 // return the full shareable URL.
 async function createSharedDeck(names, title, articleTitle) {
-  const response = await fetch("/cards/by-names", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ names }),
-  });
-  if (!response.ok) throw new Error("Failed to fetch cards");
-  const data = await response.json();
+  const data = await cardsByNames(names);
 
   const cardMap = indexCardsByName(data.rows || []);
   const { slots, cardUuids } = buildDeckPayload(names, cardMap);

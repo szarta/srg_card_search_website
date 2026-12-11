@@ -4,6 +4,7 @@ import SearchBar from "../components/SearchBar";
 import CardGrid from "../components/CardGrid";
 import Footer from "../components/Footer";
 import { appendInt } from "../lib/cardExport";
+import { searchCards } from "../lib/cardIndex";
 
 const STAT_KEYS = ["power", "agility", "strike", "submission", "grapple", "technique"];
 const STAT_OP_KEYS = STAT_KEYS.map((k) => `${k}_op`);
@@ -51,7 +52,7 @@ function filtersToSearchParams(f, pageVal, limitVal) {
   return sp;
 }
 
-// Translate UI filters into the backend's /cards query string.
+// Translate UI filters into /cards query parameters (searched client-side).
 function buildFetchParams(f, pNum, lNum) {
   const params = new URLSearchParams();
 
@@ -85,10 +86,7 @@ function buildFetchParams(f, pNum, lNum) {
 
 // Fetch a page of cards; returns { items, totalCount } or throws.
 async function fetchCardsData(f, pNum, lNum) {
-  const params = buildFetchParams(f, pNum, lNum);
-  const res = await fetch(`/cards?${params.toString()}`);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
+  const data = await searchCards(buildFetchParams(f, pNum, lNum));
   return {
     items: Array.isArray(data?.items) ? data.items : [],
     totalCount: Number.isFinite(data?.total_count) ? data.total_count : 0,

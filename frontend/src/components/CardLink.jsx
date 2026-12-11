@@ -1,36 +1,25 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { slugify } from "../lib/slug";
+import { findCardByName, cardSlug } from "../lib/cardIndex";
 
 export default function CardLink({ name }) {
   const [card, setCard] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
-    const s = slugify(name);
 
-    // 1) Precise slug endpoint
-    fetch(`/cards/slug/${s}`)
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((data) => {
-        if (!cancelled) setCard(data);
+    // Exact slug, then exact name (case-insensitive), from the search index.
+    // The link uses the build's slug, which is unique even when names collide.
+    findCardByName(name)
+      .then(async (c) => {
+        if (!c) return null;
+        return { name: c.name, slug: await cardSlug(c.db_uuid) };
+      })
+      .then((c) => {
+        if (!cancelled) setCard(c);
       })
       .catch(() => {
-        // 2) Fallback: search, but only accept exact name matches
-        fetch(`/cards?q=${encodeURIComponent(name)}&limit=50`)
-          .then((r) => (r.ok ? r.json() : { items: [] }))
-          .then((d) => {
-            if (cancelled) return;
-            const items = Array.isArray(d.items) ? d.items : [];
-            const bySlug = items.find((c) => slugify(c.name) === s);
-            const byName = items.find(
-              (c) => c.name?.toLowerCase() === name.toLowerCase()
-            );
-            setCard(bySlug || byName || null);
-          })
-          .catch(() => {
-            if (!cancelled) setCard(null);
-          });
+        if (!cancelled) setCard(null);
       });
 
     return () => {
@@ -40,14 +29,12 @@ export default function CardLink({ name }) {
 
   if (!card) return <span className="italic">{name}</span>;
 
-  const s = slugify(card.name); // canonical slug link
   return (
     <Link
-      to={`/card/${s}`}
+      to={`/card/${card.slug}`}
       className="text-cyan-300 hover:text-cyan-200 underline underline-offset-2"
     >
       {card.name}
     </Link>
   );
 }
-

@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import DeckGridFromNames from "../components/DeckGridFromNames.jsx";
+import { cardsByNames, cardsByUuids } from "../lib/cardIndex";
 
 function useQuery() {
   const { search } = useLocation();
@@ -33,14 +34,8 @@ async function fetchSharedListData(sharedId) {
 
   const sharedList = await res.json();
 
-  // Convert UUIDs back to card data
-  const cardRes = await fetch("/cards/by-uuids", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ uuids: sharedList.card_uuids }),
-  });
-  if (!cardRes.ok) throw new Error(`HTTP ${cardRes.status}`);
-  const cardData = await cardRes.json();
+  // Convert UUIDs back to card data (client-side, from the search index)
+  const cardData = await cardsByUuids(sharedList.card_uuids);
 
   return {
     name: sharedList.name || "",
@@ -68,15 +63,9 @@ async function fetchCuratedListText(slug) {
   return null;
 }
 
-// Resolve card names to rows via the batch endpoint.
+// Resolve card names to rows (client-side, from the search index).
 async function buildListRows(names) {
-  const res = await fetch("/cards/by-names", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ names }),
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
+  const data = await cardsByNames(names);
   return { rows: data.rows || [], unmatched: data.unmatched || [] };
 }
 

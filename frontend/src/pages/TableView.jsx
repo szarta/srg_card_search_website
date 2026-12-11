@@ -7,8 +7,8 @@ import {
   toHTMLNoCSS,
   triggerDownload,
 } from "../lib/cardExport";
+import { searchCards } from "../lib/cardIndex";
 
-const SAFE_CHUNK = 100; // stay within backend validators
 
 const STAT_KEYS = ["power", "agility", "strike", "submission", "grapple", "technique"];
 
@@ -104,38 +104,12 @@ function parseFilters(searchParams) {
   return filters;
 }
 
-// Fetch every matching row in SAFE_CHUNK-sized pages. Returns null if cancelled.
+// Every matching row at once (the search runs client-side, so no paging
+// against a server limit). Returns null if cancelled.
 async function fetchAllRows(filters, isCancelled) {
-  const limit = SAFE_CHUNK;
-
-  // first call to get total_count
-  const firstResp = await fetch(`/cards?${buildQuery(filters, limit, 0).toString()}`);
-  if (!firstResp.ok) throw new Error(`HTTP ${firstResp.status}`);
-  const firstData = await firstResp.json();
+  const data = await searchCards(buildQuery(filters, Number.MAX_SAFE_INTEGER, 0));
   if (isCancelled()) return null;
-
-  const total = Number.isFinite(firstData?.total_count) ? firstData.total_count : 0;
-  const acc = Array.isArray(firstData?.items) ? firstData.items.slice() : [];
-
-  // remaining chunks
-  const requests = [];
-  for (let offset = acc.length; offset < total; offset += limit) {
-    const q = buildQuery(filters, limit, offset);
-    requests.push(
-      fetch(`/cards?${q.toString()}`).then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
-      })
-    );
-  }
-
-  const chunks = requests.length ? await Promise.all(requests) : [];
-  if (isCancelled()) return null;
-
-  for (const d of chunks) {
-    if (Array.isArray(d?.items)) acc.push(...d.items);
-  }
-  return { rows: acc, total };
+  return { rows: data.items, total: data.total_count };
 }
 
 // Scrollable results table with sticky header.

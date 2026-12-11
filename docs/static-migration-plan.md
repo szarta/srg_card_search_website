@@ -243,7 +243,9 @@ cards/slug/<slug>.json          legacy GET /cards/slug/{slug} shape (bot)
 browse/<type>.html              per card type
 data/search-index.<hash>.json   client search index (immutable, hashed name)
 data/index.json                 {index: "/data/search-index.<hash>.json", fields, card_count}
-data/cards/cards.<hash>.json    full card export for machine consumers (decks node, §5.4)
+data/cards/cards.<hash>.json    full card export for machine consumers (decks node §5.4,
+                                srg_sim): every cards.yaml field verbatim (incl.
+                                wants_keywords, text_lines_count) + slug
 data/cards/manifest.json        {version, generated, hash, card_count, file}
 sitemap.xml, robots.txt, favicon.ico, google….html
 api/cards/manifest.json         mobile
@@ -284,8 +286,12 @@ change, measured 2026-12-11).
 One JSON array of positional rows. Column names are published in `data/index.json`:
 
 `uuid, name, slug, type, text, tags, stats[6], division, deck_no, atk_type,
-play_order, banned, requirement-stats, release_set, errata, related_cards,
-related_finishes`
+play_order, banned, requirements, release_set, errata, related_cards,
+related_finishes, srg_url, srgpc_url, comments, spotlight`
+
+(2026-12-11: full `requirements` and the last four columns were added so the
+SPA gets every field `GET /cards` returned; 2.5 MB raw, **505 KB gzip**.
+`frontend/src/lib/cardIndex.js` decodes it by the names in `fields`.)
 
 That covers every filter `GET /cards` supports today: substring on
 name/text/tags, type, attack type, play order, deck-number range, banned, set,
@@ -414,11 +420,20 @@ must not be retired before that, since it was the only duplicate-`db_uuid` check
 ### Phase 1: static build alongside the current site (no traffic change)
 
 1. Finish the generator: site styling on card and browse pages, robots.txt, 404 page.
-2. Port the SPA data layer. Add a `cardIndex.js` that loads `data/index.json`
-   and the index, and implements `search(filters)`, `byUuids`, `byNames` and
-   `bySlug`. Replace every `fetch('/cards…')` (Home, TableView, CardLink,
-   CardImage, DeckGridFromNames, CreateList, ArticlePage). Card links become
-   real `/card/<slug>` navigations to the static pages.
+2. Port the SPA data layer. **Done 2026-12-11:** `frontend/src/lib/cardIndex.js`
+   implements `searchCards` (`GET /cards`), `cardsByUuids`, `cardsByNames`,
+   `findCardByName` and `cardSlug`, returning the backend's JSON shapes; every
+   `fetch('/cards…')` in Home, TableView, CardLink, CardImage,
+   DeckGridFromNames, CreateList and ArticlePage now calls it, and CardDetail
+   reads the static compat JSON. `frontend/scripts/parity.mjs` diffs it against
+   a live backend (31 `/cards` queries plus by-names/by-uuids, every field of
+   every item): all match production. `invoke build` runs the Vite build and
+   `build.py --spa` publishes it at the root, with `.gz` siblings of the index
+   and assets for `gzip-static`. In-app card links still open the SPA's
+   CardDetail (now fed by `/cards/<uuid>.json`); a direct visit gets the static
+   page. Still to do here: shared lists and submissions (need the decks node /
+   §5.2), curated `/lists/*` (Q5), and dropping Run It Back from the bundle
+   (Phase 3; `/run-it-back` 404s on the new host meanwhile).
 3. Article QR codes: compute each article deck's list at build time, with a
    deterministic id (`uuid5(article slug + deck hash)`), and publish them as
    `data/article-decks.json`. The decks node imports them with its card data
@@ -602,8 +617,9 @@ Points to verify on the real box:
 
 - `request rewrite` keeps the query string (`/create-list?shared=…` is what the
   app's QR codes and old links use).
-- `gzip-static` is available on the installed release. The build would then also
-  emit `.gz` siblings for `.html/.json/.js/.css/.db`.
+- `gzip-static` is available on the installed release. The build emits `.gz`
+  siblings for the search index and the SPA's `assets/*.{js,css,wasm}` (the only
+  big per-visit downloads); httpd needs `gzip-static` in the server block.
 - ~~`Last-Modified`/`If-Modified-Since` behaviour.~~ Confirmed: 304.
 - `httpd` speaks HTTP/1.1 only, which is the requirement.
 - TLS: `acme-client` must write the **full chain**. Android 8+ (the app's

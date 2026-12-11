@@ -6,7 +6,7 @@ on this machine; the public host only receives files.
 
     invoke uuids                           # new cards get db_uuids (cards.yaml, in place)
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
-    invoke build                           # cards.yaml + images -> static_build/out
+    invoke build                           # cards.yaml + SPA -> static_build/out
     invoke check                           # mobile-contract checks on the output
     invoke deploy                          # DRY RUN: prints what it would do
     invoke deploy --apply                  # build, check, push, switch
@@ -33,6 +33,7 @@ PY = sys.executable  # the venv running invoke; works without activating it
 CARDS = ROOT / "backend/app/cards.yaml"
 IMAGES = ROOT / "backend/app/images"
 OUT = ROOT / "static_build/out"
+FRONTEND = ROOT / "frontend"
 LISTS_BACKUP = ROOT / "static_build/shared-lists-backup"  # optional, gitignored
 
 # Host layout (OpenBSD httpd chroots to /var/www; paths below are host paths).
@@ -80,15 +81,29 @@ def images(c, src, dry_run=False):
     )
 
 
-@task(help={"skip_mobile": "skip the SQLite/manifests (faster page iteration)"})
-def build(c, skip_mobile=False):
-    """Assign new UUIDs, validate cards.yaml, then build static_build/out."""
+@task
+def spa(c):
+    """Build the Vite SPA (search, table, create-list, ...) into frontend/dist."""
+    with c.cd(str(FRONTEND)):
+        if not (FRONTEND / "node_modules").exists():
+            c.run("npm ci", pty=False)
+        c.run("npm run build", pty=False)
+
+
+@task(help={"skip_mobile": "skip the SQLite/manifests (faster page iteration)",
+            "skip_spa": "reuse the last frontend/dist instead of rebuilding it"})
+def build(c, skip_mobile=False, skip_spa=False):
+    """Assign new UUIDs, validate cards.yaml, build the SPA, then static_build/out."""
     uuids(c)
     # Runs first and stops the build (and so deploy) on failure. It is the only
     # duplicate-db_uuid check: build.py's uuid maps are last-wins, so a
     # copy/paste duplicate would silently drop a card from pages and the DB.
     c.run(f"{PY} backend/app/validate_cards.py {CARDS}", pty=False)
-    args = "--skip-mobile" if skip_mobile else ""
+    if not skip_spa:
+        spa(c)
+    args = f"--spa {FRONTEND / 'dist'}"
+    if skip_mobile:
+        args += " --skip-mobile"
     if LISTS_BACKUP.exists():  # e.g. a dump from the decks node
         args += f" --shared-lists {LISTS_BACKUP}"
     _py(c, args)

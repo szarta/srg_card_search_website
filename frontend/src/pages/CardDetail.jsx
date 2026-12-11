@@ -4,6 +4,7 @@ import Pagination from "../components/Pagination";
 import { slugify } from "../lib/slug";
 import SEO from "../components/SEO";
 import JsonLd from "../components/JsonLd";
+import { cardJsonUrl, cardSlug } from "../lib/cardIndex";
 
 /* ----- constants outside the component (no eslint deps warnings) ----- */
 const COMPETITOR_TYPES = [
@@ -274,10 +275,9 @@ export default function CardDetail() {
 
   // Fetch card by uuid or slug
   useEffect(() => {
-    const isUuid = /^[0-9a-f]{32}$/i.test(idOrSlug);
-    const url = isUuid ? `/cards/${idOrSlug}` : `/cards/slug/${idOrSlug}`;
-    fetch(url)
-      .then((res) => res.json())
+    // Static compat JSON from the build (same shape as the old API).
+    fetch(cardJsonUrl(idOrSlug))
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
       .then((data) => {
         setCard(data);
         setRelCardsPage(1);
@@ -286,7 +286,17 @@ export default function CardDetail() {
       .catch(console.error);
   }, [idOrSlug]);
 
-  const slug = useMemo(() => (card?.name ? slugify(card.name) : ""), [card]);
+  // The build's slug, not slugify(name): colliding names get "<slug>-<uuid8>".
+  const [slug, setSlug] = useState("");
+  useEffect(() => {
+    setSlug("");
+    if (!card?.db_uuid) return;
+    let cancelled = false;
+    cardSlug(card.db_uuid)
+      .then((s) => { if (!cancelled) setSlug(s || slugify(card.name)); })
+      .catch(() => { if (!cancelled) setSlug(slugify(card.name)); });
+    return () => { cancelled = true; };
+  }, [card]);
 
   const copySlugUrl = () => {
     if (!slug) return;

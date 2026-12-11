@@ -5,20 +5,14 @@ import Pagination from "./Pagination";
 import { slugify } from "../lib/slug";
 import { QRCodeSVG } from "qrcode.react";
 import { computeColumns, toCSV, toHTMLNoCSS, triggerDownload } from "../lib/cardExport";
+import { cardsByNames, findCardByName } from "../lib/cardIndex";
 
-// POST a page of names to the batch endpoint; returns the matched rows (or []).
+// Resolve a page of names in one batch; returns the matched rows (or []).
 async function fetchBatchRows(pageNames) {
   try {
-    const resp = await fetch("/cards/by-names", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ names: pageNames }),
-    });
-    if (resp.ok) {
-      const data = await resp.json();
-      return Array.isArray(data?.rows) ? data.rows : [];
-    }
-  } catch { /* ignore network/parse errors and fall through */ }
+    const data = await cardsByNames(pageNames);
+    return Array.isArray(data?.rows) ? data.rows : [];
+  } catch { /* ignore load errors and fall through */ }
   return [];
 }
 
@@ -35,29 +29,14 @@ function indexRows(batchRows) {
   return { bySlug, byNameLower };
 }
 
-// Resolve a single name: batch index first, then slug lookup, then search fallback.
+// Resolve a single name: batch result first, then exact slug/name in the index.
 async function resolveCardByName(n, bySlug, byNameLower) {
-  const s = slugify(n);
-  let row = bySlug.get(s) || byNameLower.get(n.toLowerCase());
+  const row = bySlug.get(slugify(n)) || byNameLower.get(n.toLowerCase());
   if (row) return row;
-
   try {
-    const r = await fetch(`/cards/slug/${s}`);
-    if (r.ok) row = await r.json();
-  } catch { /* ignore network/parse errors and fall through */ }
-  if (row) return row;
-
-  try {
-    const r2 = await fetch(`/cards?q=${encodeURIComponent(n)}&limit=50`);
-    if (r2.ok) {
-      const d2 = await r2.json();
-      const items = Array.isArray(d2?.items) ? d2.items : [];
-      row =
-        items.find((c) => slugify(c.name) === s) ||
-        items.find((c) => c.name?.toLowerCase() === n.toLowerCase());
-    }
-  } catch { /* ignore network/parse errors and fall through */ }
-  return row || null;
+    return await findCardByName(n);
+  } catch { /* ignore load errors */ }
+  return null;
 }
 
 // Resolve a page of names into { fetched, missing }. Missing names get a

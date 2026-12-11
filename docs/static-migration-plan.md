@@ -361,15 +361,22 @@ deliberately plain and still needs the site's styling.
 pip install invoke        # into ~/data/srg_venv; everything else is already there
 
 # every update
-edit cards.yaml / run `invoke images --src <scans>`
-git commit && git push
+edit cards.yaml (new cards: leave db_uuid out or null)
+invoke uuids                                  # mints their UUIDs into cards.yaml
+invoke images --src <scans>                   # if there are scans (runs uuids too)
+git commit && git push                        # deploy refuses an uncommitted cards.yaml
 invoke deploy                                 # dry run: prints every command
 invoke deploy --apply                         # --host defaults to get-diced-static-deploy
 ```
 
 `deploy` does, in order:
 
-1. Build. `validate_cards.py` runs first and stops the build on duplicate or
+1. Build. `invoke uuids` runs first: any card without a `db_uuid` gets a new
+   `uuid4` and `cards.yaml` is rewritten in place in the loader's format
+   (`backend/app/cards_yaml.py`, the helpers split out of
+   `load_cards_from_yaml.py`, so no Postgres; a no-op file is left untouched).
+   This replaces the old `create_db.py` + `load_cards_from_yaml.py` round trip.
+   Then `validate_cards.py` runs and stops the build on duplicate or
    malformed `db_uuid`s, bad card types or stats, and dangling `related_*`
    references. It is the only uniqueness check: `build.py`'s uuid maps are
    last-wins, so a copy/paste duplicate would silently drop a card. Image URLs,

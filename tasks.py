@@ -4,6 +4,7 @@ get-diced publish workflow (PROTOTYPE -- see docs/static-migration-plan.md).
 Replaces "git push, ssh in, run backend/app/workflow.sh". Everything is built
 on this machine; the public host only receives files.
 
+    invoke uuids                           # new cards get db_uuids (cards.yaml, in place)
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
     invoke build                           # cards.yaml + images -> static_build/out
     invoke check                           # mobile-contract checks on the output
@@ -21,12 +22,14 @@ from __future__ import annotations
 
 import json
 import sqlite3
+import sys
 import time
 from pathlib import Path
 
 from invoke import task
 
 ROOT = Path(__file__).resolve().parent
+PY = sys.executable  # the venv running invoke; works without activating it
 CARDS = ROOT / "backend/app/cards.yaml"
 IMAGES = ROOT / "backend/app/images"
 OUT = ROOT / "static_build/out"
@@ -54,25 +57,37 @@ MOBILE_CARDS_COLUMNS = (
 
 
 def _py(c, args: str):
-    c.run(f"python static_build/build.py {args}", pty=False)
+    c.run(f"{PY} static_build/build.py {args}", pty=False)
+
+
+@task
+def uuids(c):
+    """Give new cards (no db_uuid) a UUID and normalize cards.yaml in place.
+
+    Replaces the create_db.py + load_cards_from_yaml.py round trip: same
+    helpers (backend/app/cards_yaml.py), no Postgres. The new UUIDs exist only
+    in the rewritten cards.yaml, so commit it before deploying."""
+    c.run(f"{PY} backend/app/cards_yaml.py {CARDS}", pty=False)
 
 
 @task(help={"src": "folder of new scans", "dry_run": "print actions only"})
 def images(c, src, dry_run=False):
     """Convert scans to fullsize + thumbnail + mobile WebP (helpers/convert_images.py)."""
+    uuids(c)  # convert_images skips cards without a db_uuid
     c.run(
-        f"python helpers/convert_images.py --yaml {CARDS} --src {src} --out {IMAGES}"
+        f"{PY} helpers/convert_images.py --yaml {CARDS} --src {src} --out {IMAGES}"
         + (" --dry-run" if dry_run else "")
     )
 
 
 @task(help={"skip_mobile": "skip the SQLite/manifests (faster page iteration)"})
 def build(c, skip_mobile=False):
-    """Validate cards.yaml, then build static_build/out (+ check saved lists if backed up)."""
+    """Assign new UUIDs, validate cards.yaml, then build static_build/out."""
+    uuids(c)
     # Runs first and stops the build (and so deploy) on failure. It is the only
     # duplicate-db_uuid check: build.py's uuid maps are last-wins, so a
     # copy/paste duplicate would silently drop a card from pages and the DB.
-    c.run(f"python backend/app/validate_cards.py {CARDS}", pty=False)
+    c.run(f"{PY} backend/app/validate_cards.py {CARDS}", pty=False)
     args = "--skip-mobile" if skip_mobile else ""
     if LISTS_BACKUP.exists():  # e.g. a dump from the decks node
         args += f" --shared-lists {LISTS_BACKUP}"
@@ -157,8 +172,9 @@ def _guard_images(c, host, force):
 
 
 @task(help={"host": f"ssh destination (default {DEFAULT_HOST})", "apply": "actually run",
-            "force_images": "push images even where the host copy is newer"})
-def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False):
+            "force_images": "push images even where the host copy is newer",
+            "allow_dirty": "deploy even if cards.yaml isn't committed"})
+def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False, allow_dirty=False):
     """Build -> check -> push images -> push release -> switch.
 
     Order matters for installed apps: images land before the manifest that
@@ -169,6 +185,12 @@ def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False):
     if apply:
         build(c)
         check(c)
+        # Published UUIDs are permanent: images, the mobile DB and saved
+        # collections/decks key on them. Don't ship ones that exist only in
+        # an uncommitted cards.yaml, where a checkout or reset would lose them.
+        if c.run(f"git diff --quiet HEAD -- {CARDS}", warn=True).failed and not allow_dirty:
+            raise SystemExit("cards.yaml has uncommitted changes (new UUIDs?): "
+                             "commit it first, or pass --allow-dirty")
     rel = time.strftime("%Y%m%d-%H%M%S")
     new = f"{H_RELEASES}/{rel}"
     # Deploys come from more than one machine, so an older local copy must never

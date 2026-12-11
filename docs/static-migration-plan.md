@@ -640,6 +640,36 @@ unauthenticated routes (DELETE, list-all) first.
 check them against `cards.yaml`. The decks node does all three; see §5.4. The
 prototype's `invoke pull-lists` and `build --shared-lists` move there.
 
+#### Decks node API: anonymous by default, accounts optional
+
+Requirements (2026-12-10): the app stays unauthenticated, so anyone must be able
+to **create a list without logging in**. Signing in is optional and adds the
+ability to **maintain** a collection of lists and decks. The app can be updated
+to a new API.
+
+| Capability | Who | Mechanism |
+|---|---|---|
+| Create a list or deck | anyone | `POST /api/v2/lists`, returning `{id, url, edit_token}` |
+| Read a list or deck | anyone holding the id | `GET /api/v2/lists/{id}`. Ids are random UUIDv4 (unguessable); there is **no** list-all or search over other people's lists |
+| Edit or delete one list | whoever created it | `edit_token`: random 256-bit, shown once; the server stores only its SHA-256 (same pattern as today's RIB access keys). Sent as `Authorization: Bearer <edit_token>` on `PUT`/`DELETE /api/v2/lists/{id}` |
+| Keep a collection of decks/lists across devices | signed-in user | account session (web: host-only cookie on `decks.get-diced.com`; app: bearer token from a sign-in flow) |
+| Claim anonymous lists into an account | signed-in user | `POST /api/v2/me/claim` with one or more `edit_token`s. The app keeps its tokens locally, so signing in later adopts everything already shared from that device |
+| v1 compatibility | installed apps | `POST /api/shared-lists` and `GET /api/shared-lists/{id}` with today's exact shapes (§2.1), reached through get-diced's 307. They create v2 lists with no `edit_token` returned (old clients can't store one). No DELETE, no list-all. |
+
+Guardrails for anonymous writes, since they're the public attack surface:
+- cap the body size and the number of cards; validate every uuid against the card mirror (§5.4)
+- cap name/description lengths and escape them on render
+- rate-limit per IP (pf or the app)
+- keep no PII for anonymous lists
+
+None of this touches get-diced. The migration only needs the v1 rows (the
+interim router already provides them). Everything else is the decks project.
+
+**App update (when convenient):** call `https://decks.get-diced.com/api/v2/…`
+directly, store `edit_token`s, and keep parsing `shared=<id>` links. That
+removes the dependency on redirects, including the DeckEditor POST that likely
+doesn't follow a 307. get-diced keeps the redirects for older installs.
+
 Alternatives considered:
 
 - A FastCGI write shim on the static box. That puts user data on the public box,
@@ -729,6 +759,8 @@ Result: **no application secrets on the public host.**
    FastAPI shared-lists router there as the interim? On the current box after
    Phase 3, or on a new small node? Once the emulator test passes, an app update
    pointing straight at the decks host would also fix the DeckEditor share path.
+   Decks-node sign-in method (passkeys, email magic link, OAuth) can wait. It
+   doesn't block this migration.
 2. **Submissions:** drop and link, or keep (§5.2)? If dropping, where should the link point?
 3. **Legacy card JSON:** keep (§5.3)?
 4. **Discord bot:** retire for good, or re-host elsewhere later? It works

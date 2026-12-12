@@ -11,6 +11,7 @@ import SubmitMissingImage from "./pages/SubmitMissingImage";
 import CreateList from "./pages/CreateList";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import FinishCalculator from "./pages/FinishCalculator";
+import NotFound from "./pages/NotFound";
 import { AuthProvider } from "./auth/AuthContext";
 import RequireAuth from "./auth/RequireAuth";
 import Login from "./pages/RunItBack/Login";
@@ -120,6 +121,7 @@ const router = createBrowserRouter([
       { path: "/submit-missing-image", element: <SubmitMissingImage /> },
       { path: "/finish-calculator", element: <FinishCalculator /> },
       { path: "/privacy", element: <PrivacyPolicy /> },
+      { path: "*", element: <NotFound /> },
 
       // Run It Back — the only login-gated section. AuthProvider is scoped
       // here so the public pages above never trigger an auth check. The login

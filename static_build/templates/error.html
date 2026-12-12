@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{# httpd error documents (httpd.conf `errdocs`). httpd fills in $RESPONSE_CODE
+   and $HTTP_ERROR when it serves err.html; 404.html is used for 404s. #}
+{% block title %}{{ heading }} | get-diced.com{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block body %}
+<h1>{{ heading }}</h1>
+<p>{{ message }}</p>
+{% if not_found %}
+<p id="suggest" hidden>Looking for a card? <a id="suggest-link" href="/">Search for “<span id="suggest-q"></span>”</a></p>
+{% endif %}
+<p><a href="/">Search all cards</a> · <a href="/browse/main-deck">Browse by card type</a> · <a href="/create-list">Create a list</a></p>
+{% if not_found %}
+<script>
+// A renamed card's old link (/card/<slug>, /cards/slug/<slug>) is the likeliest
+// 404: offer a search for the words in it. Bare uuids aren't worth searching.
+(function () {
+  var m = location.pathname.match(/^\/cards?\/(?:slug\/)?([^\/.]+)/);
+  if (!m || /^[0-9a-f]{32}$/i.test(m[1])) return;
+  // Search is a plain substring match on the name, so "hornet v2" would miss
+  // "Hornet (V2)": suggest the slug's longest word instead (case is ignored).
+  var words = decodeURIComponent(m[1]).toLowerCase().split(/[^a-z0-9']+/)
+    .filter(function (w) { return w.length > 2 && !/^v\d+$/.test(w); });
+  var q = words.sort(function (a, b) { return b.length - a.length; })[0];
+  if (!q) return;
+  if (q.length > 4) q = q.replace(/s$/, "");  // slug "hornets" vs name "Hornet's"
+  document.getElementById("suggest-q").textContent = q;
+  document.getElementById("suggest-link").href = "/?query=" + encodeURIComponent(q);
+  document.getElementById("suggest").hidden = false;
+})();
+</script>
+{% endif %}
+{% endblock %}

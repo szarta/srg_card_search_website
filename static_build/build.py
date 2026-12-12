@@ -497,6 +497,18 @@ def main() -> None:
             ),
         )
 
+    # httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
+    # Outside the SPA, so they work even when the app's assets don't.
+    error_tpl = env.get_template("error.html")
+    w.write("errdocs/404.html", error_tpl.render(
+        heading="Page not found", not_found=True,
+        message="There's no page at this address. Card pages are named after "
+                "the card, so a renamed card's old link ends up here."))
+    w.write("errdocs/err.html", error_tpl.render(
+        heading="$RESPONSE_CODE $HTTP_ERROR", not_found=False,
+        message="Something went wrong loading this page. Try again, or start "
+                "from the search page."))
+
     # Sitemap
     w.write(
         "sitemap.xml",

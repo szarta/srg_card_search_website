@@ -85,7 +85,76 @@ To run frontend:
     npm run dev
 
 
-# Production / Server Reload #
+# Static site and deploy (`invoke`) #
+
+get-diced.com is moving to a fully static build served by OpenBSD `httpd` on
+the host `get-diced-static` (172.239.53.61). The whole plan is in
+[`docs/static-migration-plan.md`](docs/static-migration-plan.md); the host's
+setup is in [`docs/get-diced-static-handoff.md`](docs/get-diced-static-handoff.md).
+Until DNS moves, the old box below still serves the public site.
+
+`cards.yaml` is the source of truth: no Postgres is needed to build or deploy.
+The build turns it into the card pages, the search SPA (searching client-side
+over a generated index), the legacy `/cards/<uuid>` JSON and the Android app's
+sync files (SQLite DB plus manifests).
+
+## Setup ##
+
+    python -m venv ~/data/srg_venv
+    ~/data/srg_venv/bin/pip install -r static_build/requirements.txt
+    cd frontend && npm ci          # or let `invoke spa` do it the first time
+
+Node as in Frontend Setup above. Deploying needs the ssh alias
+`get-diced-static-deploy` (the non-wheel `deploy` user, which owns
+`/var/www/htdocs/get-diced`).
+
+## Tasks ##
+
+Run from the repo root (`invoke --list`, `invoke --help <task>`):
+
+| Task | What it does |
+|---|---|
+| `invoke uuids` | Give new cards in `cards.yaml` a `db_uuid` and normalize the file in place. Commit the result. Replaces `create_db.py` + `load_cards_from_yaml.py` for minting UUIDs. |
+| `invoke images --src DIR` | Convert new scans to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
+| `invoke spa` | Build the Vite SPA into `frontend/dist`. |
+| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `static_build/build.py` into `static_build/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests for faster page iteration. |
+| `invoke check` | Check the output against the mobile sync contract: manifest fields, DB hash, frozen `cards` columns, every listed image present. |
+| `invoke deploy` | Dry run: prints every step. |
+| `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses if `cards.yaml` isn't committed (`--allow-dirty`) or if the host has a newer copy of an image (`--force-images`). |
+| `invoke contract` | Diff a deployment against production: manifests, every DB row, every image-manifest entry, sampled image bytes, shared-list redirects, legacy JSON, `/api/*` 404s. `--target URL` (default the new host by IP). Read-only against production. |
+
+## Typical update ##
+
+    # edit backend/app/cards.yaml, add scans
+    invoke images --src ~/scans/new
+    invoke uuids                    # if images didn't already run it
+    git commit backend/app/cards.yaml -m "Add new cards"  # deploy refuses it uncommitted
+    invoke deploy                   # dry run
+    invoke deploy --apply
+
+Rebuilds with no card changes produce byte-identical sync files, so the app
+doesn't re-download anything. Any card change gives a new DB hash and every app
+re-syncs it once.
+
+## Local preview ##
+
+`npm run dev` in `frontend/` serves card data from `static_build/out` and images
+from `backend/app/images`, so run `invoke build` first. Only shared lists and
+submissions still proxy to a local backend on port 8000.
+
+## Host notes ##
+
+- OpenBSD ships only `openrsync`: no `--link-dest`, no `--update`, and every
+  rsync needs `--rsync-path=openrsync` (`tasks.py` handles all of it).
+- `httpd` matches locations again after a `request rewrite`, and its
+  `location match` patterns are Lua patterns, which have no `(a|b)`
+  alternation. See plan §4.4 before changing routes.
+- Custom error pages come from `errdocs/` in the release
+  (`errdocs "/htdocs/get-diced/current/errdocs"`).
+- Root changes on the host go through its admin; the deploy user can only
+  write the docroot.
+
+# Production / Server Reload (old box, until cutover) #
 
 The site runs on `get-diced.com` (ssh `dondo@get-diced.com`), with the project
 at `/home/dondo/srg_card_search_website`. The backend runs as a systemd service

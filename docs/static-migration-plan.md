@@ -420,6 +420,10 @@ must not be retired before that, since it was the only duplicate-`db_uuid` check
 ### Phase 1: static build alongside the current site (no traffic change)
 
 1. Finish the generator: site styling on card and browse pages, robots.txt, 404 page.
+   **404 done 2026-12-12:** the build writes `errdocs/404.html` (suggests a
+   search for a mistyped or renamed card link) and `errdocs/err.html` (other
+   errors), served by httpd's `errdocs`; the SPA has a matching `*` route.
+   `robots.txt` ships from `frontend/public`. Card/browse page styling remains.
 2. Port the SPA data layer. **Done 2026-12-11:** `frontend/src/lib/cardIndex.js`
    implements `searchCards` (`GET /cards`), `cardsByUuids`, `cardsByNames`,
    `findCardByName` and `cardSlug`, returning the backend's JSON shapes; every
@@ -454,7 +458,7 @@ must not be retired before that, since it was the only duplicate-`db_uuid` check
    has no `ORDER BY`; the build keeps `cards.yaml` order). A plain
    `http.server` of `out/` lacks the rewrites, so test a real httpd.
 5. ~~Bring in `validate_cards.py`~~ (done 2026-12-11, wired into `invoke build`);
-   add the invoke tasks to the README.
+   ~~add the invoke tasks to the README~~ (done 2026-12-12).
 
 Exit: the SPA runs against the static build locally, and `contract_diff` is clean.
 
@@ -595,6 +599,7 @@ server "get-diced.com" {
     hsts max-age 31536000
     root "/htdocs/get-diced/current"
     gzip-static                          # serves foo.gz if present (7.1+)
+    errdocs "/htdocs/get-diced/current/errdocs"  # 404.html, err.html from the build
     connection max request body 1024     # static only: nothing accepts bodies
     errdocs "/htdocs/get-diced/current/errdocs"
 

@@ -144,6 +144,16 @@ def check(c):
           f"db {man['hash'][:12]}")
 
 
+@task(help={"target": "base URL of the deployment to test (default the new host by IP)",
+            "prod": "base URL of production (default https://get-diced.com)",
+            "sample": "images and cards to sample (default 25)"})
+def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sample=25):
+    """Diff the mobile/API contract of a deployment against production (plan §2.1).
+
+    Read-only against production; its one POST goes to the target, unfollowed."""
+    c.run(f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}")
+
+
 def _run(c, cmd, apply):
     print(("+ " if apply else "[dry-run] ") + cmd)
     if apply:

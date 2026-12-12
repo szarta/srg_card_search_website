@@ -440,10 +440,19 @@ must not be retired before that, since it was the only duplicate-`db_uuid` check
    (§5.4), so they exist there under those ids. The QR keeps the
    `create-list?shared=<id>` form, so the app scans it unchanged, and opening an
    article's share dialog no longer creates a new DB row every time.
-4. Write `scripts/contract_diff.py`: fetch every mobile URL from production and
-   from a local `httpd`/`python -m http.server` of the build, then diff the
-   manifest shapes, the DB `.dump`, the image-manifest entries and a sample of
-   shared lists.
+4. ~~Write `scripts/contract_diff.py`~~ **Done 2026-12-12** (`invoke contract`).
+   Against production and a deployment (default: the new host by IP) it diffs
+   the card manifest (shape, counts, served DB hash and size), the DB (tables,
+   column names/order/types, every row), the image manifest (every entry) plus
+   a sample of image bytes against their hashes, a sample of shared lists
+   (production serves them; the target 307s GET and POST to the decks node),
+   a sample of legacy `/cards/<uuid>` JSON, and 404s for unknown `/api/*`.
+   Read-only against production: its one POST goes to the target and the
+   redirect isn't followed. First run against `20261212-104604`: all pass.
+   The DB file hash differs from production's (expected, §2.3 #5) while every
+   row matches; legacy JSON `related_*` lists differ in order only (production
+   has no `ORDER BY`; the build keeps `cards.yaml` order). A plain
+   `http.server` of `out/` lacks the rewrites, so test a real httpd.
 5. ~~Bring in `validate_cards.py`~~ (done 2026-12-11, wired into `invoke build`);
    add the invoke tasks to the README.
 
@@ -514,7 +523,8 @@ Nothing public points at it yet.
    `docs/get-diced-static-handoff.md`.
 5. Test without DNS:
    - `curl --resolve get-diced.com:443:<new-ip> …` against every route in §2.1
-   - `contract_diff.py` against the new IP
+   - `contract_diff.py` against the new IP (passes over HTTP by IP, 2026-12-12;
+     rerun over HTTPS once the cert is in: `invoke contract --target https://…`)
    - an Android emulator with a hosts override (`-writable-system`) to run a
      real sync, a QR scan and a share
 

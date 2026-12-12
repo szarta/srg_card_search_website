@@ -605,9 +605,14 @@ server "get-diced.com" {
     location match "^/browse/([%w%-]+)$"     { request rewrite "/browse/%1.html" }   # added 2026-12-11: the header links here
 
     # SPA routes (query strings such as ?shared= must survive the rewrite: TEST).
-    location match "^/(table|decks|finish%-calculator|privacy|submit%-missing%-card|submit%-missing%-image)/?$" {
-        request rewrite "/index.html"
-    }
+    # Lua patterns have no (a|b) alternation, so each route needs its own line;
+    # a combined "^/(table|decks|...)" rule silently never matches (found 2026-12-12).
+    location match "^/table/?$"                { request rewrite "/index.html" }
+    location match "^/decks/?$"                { request rewrite "/index.html" }
+    location match "^/finish%-calculator/?$"   { request rewrite "/index.html" }
+    location match "^/privacy/?$"              { request rewrite "/index.html" }
+    location match "^/submit%-missing%-card/?$"  { request rewrite "/index.html" }
+    location match "^/submit%-missing%-image/?$" { request rewrite "/index.html" }
     location match "^/decks/[%w%-]+$" { request rewrite "/index.html" }
     location match "^/run%-it%-back" { request rewrite "/run-it-back.html" }
 }

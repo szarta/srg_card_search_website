@@ -520,8 +520,8 @@ Nothing public points at it yet.
 
 ### Phase 5: cutover
 
-1. T-48 h: lower the TTL on the `get-diced.com` A/AAAA records (and `www`, if
-   it exists, Q6) to 300 s.
+1. T-48 h: lower the TTL on the `get-diced.com` A record (no AAAA exists; `www`
+   is a CNAME to it, Q6) to 300 s.
 2. Cert handover (§4.5): the new box holds a valid production cert **before** DNS moves.
 3. Freeze: deploy the same release to both boxes. Shared lists need no copy:
    both boxes redirect to `decks.get-diced.com`, which is a separate DNS name and
@@ -553,13 +553,26 @@ types {
 }
 
 server "get-diced.com" {
+    alias "www.get-diced.com"
     listen on * port 80
     listen on :: port 80
     location "/.well-known/acme-challenge/*" {
         root "/acme"
         request strip 2
     }
-    location * { block return 301 "https://$HTTP_HOST$REQUEST_URI" }
+    # Same as the old nginx: every http request goes to the https apex.
+    location * { block return 301 "https://get-diced.com$REQUEST_URI" }
+}
+
+# www → apex, as the old nginx does (its `if ($host = www…)` block).
+server "www.get-diced.com" {
+    listen on * tls port 443
+    listen on :: tls port 443
+    tls {
+        certificate "/etc/ssl/get-diced.com.fullchain.pem"
+        key "/etc/ssl/private/get-diced.com.key"
+    }
+    location * { block return 301 "https://get-diced.com$REQUEST_URI" }
 }
 
 server "get-diced.com" {
@@ -638,7 +651,12 @@ Recommended: **forward ACME challenges from the old box before cutover.**
    `location /.well-known/acme-challenge/ { try_files $uri @newbox; }` and
    `location @newbox { proxy_pass http://<new-ip>; }`. The old box's own certbot
    still finds its local challenge files first, so its renewals keep working.
-2. On the new box, run `acme-client -v get-diced.com` against **staging** first,
+2. `/etc/acme-client.conf` names both hosts, like the current cert
+   (SAN `get-diced.com`, `www.get-diced.com`):
+   `domain get-diced.com { alternative names { www.get-diced.com } domain key "/etc/ssl/private/get-diced.com.key" domain full chain certificate "/etc/ssl/get-diced.com.fullchain.pem" sign with letsencrypt }`.
+   The old port-80 server already answers `www` too, so the forwarded
+   challenge works for both names.
+   On the new box, run `acme-client -v get-diced.com` against **staging** first,
    then production. Let's Encrypt follows DNS to the old box, which forwards the
    challenge to the new box. The new box ends up with its own key and a valid cert.
 3. Cron `acme-client get-diced.com && rcctl reload httpd` daily on the new box.
@@ -833,7 +851,15 @@ Result: **no application secrets on the public host.**
 5. **`/lists/<slug>.txt|json`:** do these exist on the server (`ls` the nginx
    root)? If so, they come into the repo. If not, the code path is dead.
 6. **Hostnames:** does `www.get-diced.com` (or any other name or AAAA record)
-   exist? It goes on the cert and in `httpd.conf`.
+   exist? It goes on the cert and in `httpd.conf`. **Partly answered
+   2026-12-12:** `get-diced.com` has an A record only, no AAAA, and the Cloud
+   Firewall blocks inbound IPv6, so cutover flips the A record alone. Don't add
+   an AAAA (the new host has a SLAAC address, but v6 is firewalled).
+   `www.get-diced.com` is a CNAME to the apex, so it follows the flip; it still
+   needs to be on the cert and in `httpd.conf`. **Old nginx (checked
+   2026-12-12):** http → `https://get-diced.com` for both names; https `www` →
+   301 to the apex; the live cert's SAN is `get-diced.com, www.get-diced.com`
+   (Let's Encrypt, expires 2027-01-30). §4.4 and §4.5 now do the same.
 7. **Slug collisions:** is "first card in `cards.yaml` keeps the bare slug" OK
    for the 7 duplicate names?
 8. **Public RIB replays** (`/api/games/public`): freeze them as static pages, or drop?

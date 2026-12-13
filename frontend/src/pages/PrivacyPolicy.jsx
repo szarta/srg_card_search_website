@@ -99,6 +99,10 @@ export default function PrivacyPolicy() {
         </p>
         <h3 className="text-lg text-text mt-4">Deleting your account</h3>
         <p>
+          We don't delete accounts for being unused: take a break from the game for years and your
+          decks and collection will still be here when you sign in again.
+        </p>
+        <p>
           Delete your account any time from the Your account page. Your account, sign-in links,
           decks, favorites and collection are removed from the site immediately. Copies remain only
           in encrypted backups until those expire: 14 days on the server, and up to 60 days in

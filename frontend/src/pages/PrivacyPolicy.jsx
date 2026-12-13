@@ -110,7 +110,8 @@ export default function PrivacyPolicy() {
         <p>
           Sharing a deck or list from the app or this site uploads its cards, plus the name and
           description you give it, and creates a link. Anyone with the link can open it. Shared lists
-          aren't tied to an account or to you. To have one removed, contact us with its link.
+          aren't tied to an account or to you. A list nobody opens for 6 months is deleted. To have
+          one removed sooner, contact us with its link.
         </p>
       </Section>
 

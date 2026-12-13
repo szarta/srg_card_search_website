@@ -321,6 +321,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -334,6 +335,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Lead Submission.
   tags:
     - Old School Wave 1
@@ -353,6 +355,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Finish Strike that doesn't have a Competitor logo.
   tags: []
   text_lines_count: 2
@@ -362,6 +365,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -375,6 +379,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Lead Strike.
   tags:
     - Old School Wave 1
@@ -394,6 +399,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -407,6 +413,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: Stop any Follow Up Grapple.
   tags:
     - Old School Wave 1
@@ -417,6 +424,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -430,6 +438,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission.
   tags:
     - Old School Wave 1
@@ -440,6 +449,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -453,6 +463,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: Stop any Follow Up Strike.
   tags:
     - Old School Wave 1
@@ -523,6 +534,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: +1 to Technique\n+1 to Agility\n+1 to Submission\nStop any Strike with "Kick" in the name that cannot be stopped.
   tags: []
   related_cards:
@@ -1655,6 +1667,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: +3 to Strike\n+1 to Grapple\nStop "Derailed"
   tags: []
   related_cards:
@@ -1821,6 +1834,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Power
 
     +1 to Agility
@@ -3149,6 +3163,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop any Finish Grapple without a Competitor logo.
 
     Your opponent cannot discard this card from play.'
@@ -3530,6 +3545,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -3583,6 +3599,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Each play discards the bottom card of their deck.
@@ -3633,6 +3650,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -3646,6 +3664,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Each player discards the bottom card of their deck.
@@ -3872,6 +3891,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple
 
     Each player discards the bottom card of their deck.
@@ -3965,6 +3985,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Finish Strike without a Competitor logo.
 
     Your opponent cannot discard this card from play.'
@@ -3999,6 +4020,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Each player draws 1 card.'
@@ -4222,6 +4244,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player shuffles their hand into their deck, then adds the top 4 cards of their deck to their hand.'
@@ -4821,6 +4844,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+2 to Power
 
     For the rest of the match, this match cannot end via disqualification.
@@ -5429,6 +5453,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Lead Grapple or Finish Grapple.  Bury up to 3 cards in your opponent's discard pile.
   tags: []
 - name: Over the Top Dance Off! (Strike)
@@ -5629,6 +5654,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.  Reveal the top card of your deck: if it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
   text_lines_count: 5
@@ -5641,6 +5667,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple.  The player with the fewest cards in hand draws 1 card.
   tags: []
   text_lines_count: 3
@@ -5663,6 +5690,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple. This card counts as 2 Lead Strikes in play.
   tags: []
   text_lines_count: 3
@@ -5689,6 +5717,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Grapple with "If Stopped" in the text: That card has blank text until the end of the turn.'
   tags: []
   text_lines_count: 4
@@ -5699,6 +5728,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -5723,6 +5753,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Grapple with "Double Team" in the text and end the current turn. "Making Waves" and "Unreal Teamwork" have blank text.
   tags: []
   text_lines_count: 4
@@ -5734,6 +5765,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Finish Grapple that cannot be stopped or any Grapple that is not the first card played this turn.
   tags: []
   text_lines_count: 4
@@ -5812,6 +5844,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple.  Each player reveals the top card of their deck and adds it to their hand.  If this is a Steel Cage or Liger's Den match, you may flip both cards instead.
   tags: []
   text_lines_count: 6
@@ -5832,6 +5865,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple. Randomly reveal 1 card in your hand: If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
   text_lines_count: 5
@@ -5854,6 +5888,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Grapple with a Skill Requirement.
   tags: []
   text_lines_count: 2
@@ -5877,6 +5912,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     Each player reveals 1 card in their hand.'
@@ -5889,6 +5925,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Grapple with "Disqualification" in the text.
   tags: []
   text_lines_count: 2
@@ -5922,6 +5959,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Grapple with "Over the Top" in the name.
   tags: []
   text_lines_count: 2
@@ -6090,6 +6128,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -6101,6 +6140,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple.
   tags:
     - Old School Wave 1
@@ -6165,6 +6205,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     Each player draws 1 card.'
@@ -6177,6 +6218,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Grapple with a Spotlight. You may bury 1 Spotlight in your opponent's discard pile.
   tags: []
   text_lines_count: 3
@@ -6251,6 +6293,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Lead Grapple or each player buries 1 card in their hand and if this a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -6295,6 +6338,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Finish Submission that cannot be stopped or any Submission that is not the first card played this turn.
   tags: []
   text_lines_count: 4
@@ -6305,6 +6349,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Each player draws 1 card.'
@@ -6341,6 +6386,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Lead Submission or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -6351,6 +6397,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Each player discards the bottom card of their deck.
@@ -6412,6 +6459,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Each player reveals 1 card in their hand.'
@@ -6481,6 +6529,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
@@ -6540,6 +6589,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Lead Submission or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -6598,6 +6648,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -6613,6 +6664,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Submission with "Disqualification" in the text.
   tags: []
   text_lines_count: 2
@@ -6635,6 +6687,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Submission with "Over the Top" in the name.
   tags: []
   text_lines_count: 2
@@ -6736,6 +6789,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Submission with a Skill Requireement.
   tags: []
   text_lines_count: 2
@@ -6757,6 +6811,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Lead Submission. Each player buries 1 card in their opponent's discard pile.
   tags: []
   text_lines_count: 3
@@ -6766,6 +6821,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Lead Submission. The player with fewest cards in hand draws 1 card.
   tags: []
   text_lines_count: 3
@@ -6776,6 +6832,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Submission with "Double Team" in the text and end the current turn.
 
     "Headlock Punch" and "Let it Ride, Baybay!" have blank text.'
@@ -6800,6 +6857,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Each player flips 1 card or Stop any Lead Submission.
   tags: []
   text_lines_count: 2
@@ -6900,6 +6958,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Lead Strike or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -6934,6 +6993,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     The player with the fewest cards in hand draws 1 card.'
@@ -6947,6 +7007,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Strike with "Disqualification" in the text.
   tags: []
   text_lines_count: 2
@@ -6957,6 +7018,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Strike with "Double Team" in the text and end the current turn.
 
     "Super Side Kick" and "Legendary Dive" have blank text.'
@@ -7058,6 +7120,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -7072,6 +7135,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Strike with a Skill Requirement.
   tags: []
   text_lines_count: 2
@@ -7203,6 +7267,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
@@ -7217,6 +7282,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Each player shuffles their deck or Stop any Lead Strike.
   tags: []
   text_lines_count: 2
@@ -7239,6 +7305,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Each player reveals 1 card in their hand.'
@@ -7287,6 +7354,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Strike with a Spotlight.  You may bury 1 Spotlight in your opponent's discard pile
   tags: []
   text_lines_count: 3
@@ -7319,6 +7387,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Lead Strike.  Each player draws 1 card.
   tags: []
   text_lines_count: 2
@@ -7348,6 +7417,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Strike with "Over the Top" in the name.
   tags: []
   wants_keywords:
@@ -7359,6 +7429,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Lead Strike or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -7369,6 +7440,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: Stop any Finish Strike that cannot be stopped or any Strike that is not the first card played this turn.
   tags: []
   text_lines_count: 4
@@ -7450,6 +7522,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Reveal the top card of your deck: if it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
@@ -7475,6 +7548,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: Stop any Follow Up Grapple. The player with fewest cards in hand draws 1 card.
   tags: []
   text_lines_count: 3
@@ -7485,6 +7559,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: Stop any Follow Up Grapple or each player shuffles 1 Strike from their discard pile into their deck.
   tags: []
   text_lines_count: 3
@@ -7495,6 +7570,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or "Rejected!".
 
     Your opponent reveals the top card of their deck, they may flip it.'
@@ -7507,6 +7583,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Discard all cards in play.'
@@ -7519,6 +7596,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Each player reveals 1 card in their hand.'
@@ -7565,6 +7643,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -7604,6 +7683,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Each player discards the bottom card of their deck.
@@ -7628,6 +7708,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Randomly reveal 1 card in your hand: If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
@@ -7781,6 +7862,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -7840,6 +7922,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: Stop any Follow Up Grapple or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -7863,6 +7946,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Flip cards until you flip a Submission, add that Submission to your hand.'
@@ -7986,6 +8070,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: Stop any Follow Up Grapple or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -8056,6 +8141,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
@@ -8104,6 +8190,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     The player with fewest cards in hand draws 1 card.'
@@ -8115,6 +8202,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Each player reveals 1 card in their hand.'
@@ -8154,6 +8242,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -8267,6 +8356,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Randomly reveal 1 card in your hand: if it has "Guitar" in the name, draw 1 card.'
@@ -8330,6 +8420,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or "Derailed".
 
     Your opponent reveals the top card of their deck, they may flip it.'
@@ -8392,6 +8483,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission.  Flip cards until you flip a Submission, add that Submission to your hand.
   tags: []
   requirements:
@@ -8477,6 +8569,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Each player randomly buries their discard pile.'
@@ -8490,6 +8583,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -8511,6 +8605,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission.  Each player buries 1 card in their opponent's discard pile.
   tags: []
   text_lines_count: 3
@@ -8531,6 +8626,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Each player draws 1 card.'
@@ -8607,6 +8703,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -8768,6 +8865,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player reveals 1 card in their hand.'
@@ -8780,6 +8878,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Stike or "Apocalypse".
 
     Your opponent reveals the top card of their deck, they may flip it.'
@@ -8795,6 +8894,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: Stop any Follow Up Strike or each player buries 1 card in their discard pile.
   tags: []
   text_lines_count: 3
@@ -8805,6 +8905,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: Stop any Follow Up Strike or each player buries 1 card in their hand.
   tags: []
   text_lines_count: 3
@@ -8851,6 +8952,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player discards the bottom card of their deck.
@@ -8897,6 +8999,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player draws 1 card.'
@@ -8920,6 +9023,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     The player with the fewest cards in hand draws 1 card.'
@@ -8955,6 +9059,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: Stop any Follow Up Strike or each player shuffles 1 Submission from their discard pile into their deck.
   tags: []
   text_lines_count: 3
@@ -9005,6 +9110,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
@@ -9067,6 +9173,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Flip cards until your flip a Submission, add that Submission to your hand.'
@@ -9132,6 +9239,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -9197,6 +9305,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -9231,6 +9340,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: Stop any Follow Up Strike or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
   text_lines_count: 4
@@ -12649,6 +12759,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 11
+  is_stop: true
   card_text: 'Stop "Strength in Numbers".
 
     Draw 1 card for each Lead you have in play.'
@@ -12840,6 +12951,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 11
+  is_stop: true
   card_text: 'Stop "Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug!".
 
     Your next turn roll is +2 for each Lead you have in play.'
@@ -13581,6 +13693,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 12
+  is_stop: true
   card_text: Stop "Rolling Forearm". Draw 1 card for each Lead you have in play.
   tags: []
   requirements:
@@ -13695,6 +13808,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 12
+  is_stop: true
   card_text: Stop "Drawin' Dimes". Your next turn roll is +2 for each Lead you have in play.
   tags: []
   requirements:
@@ -14091,6 +14205,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop "School Boy" or "Backslide".
 
     Shuffle 1 card from your discard pile into your deck.
@@ -14106,6 +14221,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop "School Boy" or "Backslide".
 
     Shuffle 1 card from your discard pile into your deck, draw 1 card.
@@ -14133,6 +14249,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop any Grapple with "via Disqualification" in the text.
 
     Shuffle 1 card from your discard pile into your deck. If played as a Stop, this card is also a Finish.'
@@ -14354,6 +14471,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop any Finish Grapple with a Spotlight.
 
     Bury 2 cards in your opponent''s discard pile.'
@@ -14501,6 +14619,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop any Finish Grapple that is also a Lead or Follow Up.
 
     If played as a Stop, this card is also a Finish.
@@ -14583,6 +14702,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'If your Strike skill is at least 3 greater than your opponent''s Strike skill, Stop any Grapple.
 
     Look at your opponent''s hand.'
@@ -14608,6 +14728,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'Stop any Grapple if it is not the first card played this turn.
 
     You may re-roll your next turn roll.'
@@ -14777,6 +14898,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Finish Submission that cannot be stopped.
 
     Your opponent''s maximum hand size is -1.'
@@ -14946,6 +15068,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Submission with "via disqualification" in the text.
 
     Shuffle 1 card from your discard pile into your deck. If played as a stop, this card is also a Finish.'
@@ -15092,6 +15215,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop "Sharpshooter".
 
     Shuffle 1 card from your discard pile into your deck.
@@ -15107,6 +15231,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop "Sharpshooter" or "The Plot Twist". Shuffle 1 card from your discard pile into your deck.
 
     Draw 1 card.
@@ -15181,6 +15306,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Finish Submission with a Spotlight.
 
     Bury 2 cards in your opponent''s discard pile.'
@@ -15342,6 +15468,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Submission if it is not the first card played this turn.
 
     You may re-roll your next turn roll.'
@@ -15520,6 +15647,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Finish Submission that is also a Lead or Follow Up.
 
     If played as a stop this card is also a Finish.
@@ -15580,6 +15708,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop "Top Rope Flying Headband Drop" or "Death by Elbow". Shuffle 1 card from your discard pile into your deck and draw 1 card.
 
     If played as a stop, the Crowd Meter is +2 and this card is also a Finish.'
@@ -15731,6 +15860,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Finish Strike that is also a Lead or a Follow Up.
 
     If played as a Stop, this card is also a Finish.
@@ -15768,6 +15898,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Strike with "Via Disqualification" in the text.
 
     Shuffle 1 card from your discard pile into your deck.  If played as a Stop, this card is also a Finish.'
@@ -15812,6 +15943,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Finish Strike that cannot be stopped.
 
     Your opponent''s maximum hand size is -1.'
@@ -16096,6 +16228,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Finish Strike with a Spotlight.
 
     Bury 2 cards in your opponent''s discard pile.'
@@ -16160,6 +16293,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Stop any Strike if it is not the first card played this turn.
 
     You may re-roll your next turn roll.'
@@ -16734,6 +16868,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
+  is_stop: true
   card_text: 'Stop any Grapple with "Double Team" in the text.
 
     If you have another Follow Up in play, your Tag Team partner draws the bottom card of their deck.'
@@ -16774,6 +16909,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
+  is_stop: true
   card_text: Stop "Press Slam". Bury 1 card in your hand for each Follow Up you have in play.
   tags: []
   related_cards:
@@ -16823,6 +16959,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
+  is_stop: true
   card_text: 'Stop "Press Slam".
 
     Draw 1 card for each Follow Up you have in play.'
@@ -17499,6 +17636,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
+  is_stop: true
   card_text: Stop "Full Nelson". Bury 1 card in your hand for each Follow Up you have in play.
   tags: []
   related_cards:
@@ -17803,6 +17941,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
+  is_stop: true
   card_text: 'Stop any Submission with "Double Team" in the text.
 
     If you have another Follow Up in play, your Tag Team partner draws the bottom card of their deck.'
@@ -17998,6 +18137,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
+  is_stop: true
   card_text: 'Stop "Full Nelson".
 
     Draw 1 card for each Follow Up you have in play.'
@@ -18636,6 +18776,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'Stop "The 718".
 
     Draw 1 card for each Follow Up you have in play.'
@@ -18736,6 +18877,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'Stop "The 718".
 
     Bury 1 card in your hand for each Follow Up you have in play.'
@@ -18809,6 +18951,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'Stop any Strike with "Double Team" in the text.
 
     If you have another Follow Up in play, your Tag Team partner draws the bottom card of their deck.'
@@ -24330,6 +24473,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -24341,6 +24485,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -24355,6 +24500,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     Bury 1 card in your discard pile.'
@@ -24378,6 +24524,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Shuffle 1 card from your discard pile into your deck.'
@@ -24389,6 +24536,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Add 1 card from your discard pile to your hand.'
@@ -24399,6 +24547,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
@@ -24412,6 +24561,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -24423,6 +24573,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Randomly reveal 1 card in your hand; If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
@@ -24471,6 +24622,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     When you stop your opponent''s card, the stopped card has blank text until the end of the turn.'
@@ -24482,6 +24634,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player discards the bottom card of their deck.
@@ -24495,6 +24648,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or any Finish Grapple.
 
     Your opponent buries 1 card in their hand.'
@@ -24506,6 +24660,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Look at your opponent''s hand.'
@@ -24517,6 +24672,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Shuffle 2 Submissions from your discard pile into your deck.'
@@ -24548,6 +24704,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Finish Grapple even if it cannot be stopped.
   tags: []
 - name: Dragon Kick
@@ -24575,6 +24732,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Grapple card.
   tags:
     - Old School Wave 1
@@ -24597,6 +24755,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     You may re-roll your next turn roll.'
@@ -24618,6 +24777,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     Draw 3 cards.'
@@ -24629,6 +24789,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Draw 1 card.
@@ -24642,6 +24803,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Your opponent''s next turn roll is -1.'
@@ -24653,6 +24815,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Your opponent''s maximum handsize is -1.'
@@ -24696,6 +24859,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Discard 2 cards your opponent has in play.'
@@ -24708,6 +24872,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Discard 1 card your opponent has in play.'
@@ -24719,6 +24884,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player''s maximum handsize is -1.'
@@ -24731,6 +24897,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     When this card is in play, the match has no disqualifications.
@@ -24744,6 +24911,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or any Finish Grapple.
 
     Draw 1 card.'
@@ -24764,6 +24932,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     Cards in your opponent''s discard pile have blank text.'
@@ -24775,6 +24944,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Your opponent randomly buries 2 cards in their hand.'
@@ -24788,6 +24958,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Put 1 Strike from your discard pile on top of your deck.'
@@ -24799,6 +24970,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Finish Grapple or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
 - name: Spinning Elbow
@@ -24808,6 +24980,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player draws 1 card.'
@@ -24819,6 +24992,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Shuffle 2 Strikes from your discard pile into your deck.'
@@ -24830,6 +25004,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player''s maximum handsize is +1.'
@@ -24843,6 +25018,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or any Finish Grapple.
 
     If you stopped a Finish, the Crowd Meter is +1.'
@@ -24854,6 +25030,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Your next turn roll is +1.'
@@ -24864,6 +25041,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Your next turn roll is +2.'
@@ -24874,6 +25052,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Your next turn roll is +2.'
@@ -24885,6 +25064,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Your Finish rolls are +1.'
@@ -24898,6 +25078,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     Search your deck for 1 Strike and put it on top of your shuffled deck.'
@@ -24920,6 +25101,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Grapple or each player buries 1 card in their discard pile.
   tags: []
 - name: Tope Con Hilo
@@ -24929,6 +25111,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Each player''s maximum handsize is +3.'
@@ -24942,6 +25125,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     You may force your opponent to re-roll their next turn roll.'
@@ -24955,6 +25139,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any printed Finish Grapple.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, this card is also a Finish.'
@@ -24965,6 +25150,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Finish Grapple.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, the Crowd Meter is +1 and this card is also a Finish.'
@@ -24976,6 +25162,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     Draw 1 card.'
@@ -24988,6 +25175,7 @@
   play_order: Lead
   deck_card_number: 26
   tags: []
+  is_stop: true
   rules_text: 'Stop any Submission.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -24998,6 +25186,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Search your deck for 1 Grapple and put it on top of your shuffled deck.'
@@ -25009,6 +25198,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Your Finish rolls are +1.'
@@ -25022,6 +25212,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or Finish Submission.
 
     Draw 1 card.'
@@ -25034,6 +25225,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player draws 1 card.'
@@ -25045,6 +25237,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Randomly reveal 1 card in your hand: if it has "Guitar" in the name, draw 1 card.'
@@ -25120,6 +25313,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Your opponent randomly buries 2 cards in their hand.'
@@ -25133,6 +25327,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Your opponent''s next turn roll is -1.'
@@ -25144,6 +25339,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Bury up to 3 cards in your opponent''s discard pile.'
@@ -25155,6 +25351,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     If you stopped a Finish, the Crowd Meter is +1.'
@@ -25166,6 +25363,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Draw 1 card.
@@ -25182,6 +25380,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or any Finish Submission.
 
     Your opponent buries 1 card in their hand.'
@@ -25193,6 +25392,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     The player with fewest cards in hand draws 1 card.'
@@ -25215,6 +25415,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     When this card is in play, the match has no disqualifications.
@@ -25228,6 +25429,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Add 1 card from your discard pile to your hand.'
@@ -25249,6 +25451,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Submission or each player buries 1 card in their discard pile.
   tags: []
 - name: Dodge
@@ -25258,6 +25461,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Shuffle 2 Strikes from your discard pile into your deck.'
@@ -25270,6 +25474,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or Finish Submission.
 
     Bury 1 card in your discard pile.'
@@ -25292,6 +25497,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player''s minimum handsize is +3.'
@@ -25304,6 +25510,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player''s maximum handsize is -1.'
@@ -25316,6 +25523,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or Finish Submission.
 
     Cards in your opponent''s discard pile have blank text.'
@@ -25365,6 +25573,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Submission or each player buries 1 card in their discard pile.
   tags: []
 - name: Ember's Chicken Wing
@@ -25374,6 +25583,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Look at your opponent''s hand.'
@@ -25385,6 +25595,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Submission card.
   tags:
     - Old School Wave 1
@@ -25395,6 +25606,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Finish Submission or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
 - name: Float Over DDT (V1)
@@ -25413,6 +25625,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Draw 3 cards.'
@@ -25424,6 +25637,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Put 1 Grapple from your discard pile on top of your deck.'
@@ -25435,6 +25649,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Shuffle 1 card from your discard pile into your deck.'
@@ -25455,6 +25670,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -25468,6 +25684,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Shuffle 2 Grapples from your discard pile into your deck.'
@@ -25479,6 +25696,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player''s maximum handsize is +1.'
@@ -25492,6 +25710,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Your opponent''s maximum handsize is -1.'
@@ -25538,6 +25757,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Finish Submission, even if it cannot be stopped.
   tags: []
 - name: Single Leg Slam
@@ -25547,6 +25767,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player discards the bottom card of their deck.
@@ -25573,6 +25794,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Draw 1 card.
@@ -25586,6 +25808,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Your next turn roll is +1.'
@@ -25597,6 +25820,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     Your next turn roll is +2.'
@@ -25607,6 +25831,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Your next turn roll is +2.'
@@ -25618,6 +25843,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     You may force your opponent to re-roll their next turn roll.'
@@ -25631,6 +25857,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     You may re-roll your next turn roll.'
@@ -25644,6 +25871,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Draw 1 card.'
@@ -25655,6 +25883,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Discard 2 cards your opponent has in play.'
@@ -25667,6 +25896,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Discard 1 card your opponent has in play.'
@@ -25678,6 +25908,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or Finish Submission.
 
     This card cannot be moved from in play by your opponent''s effects.'
@@ -25690,6 +25921,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any printed Finish Submission.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, this card is also a Finish.'
@@ -25700,6 +25932,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Finish Submission.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, the Crowd Meter is +1 and this card is also a Finish.'
@@ -25711,6 +25944,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     If you have "Set Up the Table" or "Table" in play, this card is also a Finish.'
@@ -25722,6 +25956,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Follow Up Submission or Finish Submission.
 
     When you stop your opponent''s card, the stopped card has blank text until the end of the turn.'
@@ -25743,6 +25978,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     Your opponent cannot increase your Breakout rolls or number of Breakout rolls.'
@@ -25754,6 +25990,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Shuffle 2 Submissions from your discard pile into your deck.'
@@ -25764,6 +26001,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
@@ -25775,6 +26013,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     When this card is in play the match has no disqualifications.
@@ -25788,6 +26027,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     The player with fewest cards in hand draws 1 card.'
@@ -25799,6 +26039,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
@@ -25867,6 +26108,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     You may re-roll your next turn roll.'
@@ -25880,6 +26122,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Finish Strike, your next turn roll is +1.
   tags: []
 - name: Chicken Wing (V2)
@@ -25889,6 +26132,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Finish Strike, your next turn roll is +2.
   tags: []
 - name: Chicken Wing (V3)
@@ -25897,6 +26141,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Your next turn roll is +2.'
@@ -25907,6 +26152,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Add 1 Follow Up Submission from your discard pile to your hand.'
@@ -25928,6 +26174,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Draw 3 cards.'
@@ -25962,6 +26209,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Strike card.
   tags:
     - Old School Wave 1
@@ -25983,6 +26231,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player draws 1 card.'
@@ -25994,6 +26243,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Bury up to 3 cards in your opponent''s discard pile.'
@@ -26065,6 +26315,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     If you stopped a Finish, the Crowd Meter is +1.'
@@ -26076,6 +26327,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Shuffle 2 Grapples from your discard pile into your deck.'
@@ -26087,6 +26339,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
@@ -26098,6 +26351,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Your opponent''s next turn roll is -1.'
@@ -26109,6 +26363,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Finish Strike, even if it cannot be stopped.
   tags: []
 - name: It's the Size of the Fight in the Dog
@@ -26119,6 +26374,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     Bury 1 card in your discard pile.'
@@ -26130,6 +26386,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Look at your opponent''s hand.'
@@ -26141,6 +26398,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Your opponent randomly buries 2 cards in their hand.'
@@ -26154,6 +26412,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Add 1 card from your discard pile to your hand.'
@@ -26165,6 +26424,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Draw 1 card.
@@ -26178,6 +26438,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Strike or each player buries 1 card in their discard pile.
   tags: []
 - name: Muta Lock
@@ -26187,6 +26448,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player''s maximum handsize is +1.'
@@ -26200,6 +26462,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or any Finish Strike.
 
     Draw 1 card.'
@@ -26211,6 +26474,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Discard 2 cards your opponent has in play.'
@@ -26224,6 +26488,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player''s minimum handsize is +3.'
@@ -26246,6 +26511,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Your opponent''s maximum handsize is -1.'
@@ -26257,6 +26523,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     Shuffle 1 card from your discard pile into your deck.'
@@ -26268,6 +26535,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -26281,6 +26549,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     Search your deck for 1 Submission and put it on top of your shuffled deck.'
@@ -26292,6 +26561,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     Your Finish rolls are +1.'
@@ -26305,6 +26575,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     Cards in your opponent''s discard pile have blank text.'
@@ -26316,6 +26587,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     You may force your opponent to re-roll their next turn roll.'
@@ -26329,6 +26601,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Finish Strike or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   tags: []
 - name: Tame and Constrain
@@ -26338,6 +26611,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player discards the bottom card of their deck.
@@ -26351,6 +26625,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     Put 1 Submission from your discard pile on top of your deck.'
@@ -26362,6 +26637,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any printed Finish Strike.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, this card is also a Finish.'
@@ -26373,6 +26649,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Finish Strike.
 
     If the stopped card did not have a Competitor Logo or Skill Requirement, the Crowd Meter is +1 and this card is also a Finish.'
@@ -26384,6 +26661,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any lead Strike or any Finish Strike.
 
     Your opponent buries 1 card in their hand.'
@@ -26395,6 +26673,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     Draw 1 card.'
@@ -29808,6 +30087,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+4 to Power
 
     +1 to Grapple
@@ -31818,6 +32098,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+2 to Submission
 
     If the Crowd Meter is 2 or greater: Stop any Strike with "Rolling" or "Kick" in the name or any Strike with "Via Disqualification" in the text.'
@@ -34961,6 +35242,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: 'Stop any Follow Up or Finish Submission with "Hold" or "Knot" in the name.
 
     Your opponent buries 1 card in their hand for each card you have in play with "Drop" in the name.'
@@ -36021,6 +36303,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: 'Stop any non-Lead Grapple with "Dog" or "Breaker" in the name.
 
     Your opponent buries 1 card in their hand for each card you have in play with "Chin" in the name.'
@@ -36551,6 +36834,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: 'Stop any Strike with "Flying" or "Splash" in the name.
 
     Your opponent buries 1 random card in their hand for each card you have in play with "Arm" in the name.'
@@ -37672,6 +37956,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+3 to Technique
 
     +2 to Strike
@@ -38192,6 +38477,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+3 to Power
 
     +3 to Strike
@@ -39660,6 +39946,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Power
 
     +2 to Grapple
@@ -39837,6 +40124,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+2 to Power
 
     +4 to Agility
@@ -40361,6 +40649,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+2 to Submission
 
     Stop any Strike with "Rope" in the name.
@@ -40945,6 +41234,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: "Stop any Follow Up Submission or \n+1 to Agility\n+1 to Submission"
   tags: []
   related_cards:
@@ -46217,6 +46507,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+2 to Power
 
     +3 to Submission
@@ -50011,6 +50302,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+2 to Submission
 
     When the Crowd Meter is 1 or greater and your Agility is greater than your opponent''s Agility, stop any Finish Submission.'
@@ -50238,6 +50530,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+3 to Agility
 
     Stop any Finish Grapple without a competitor logo, or that has "If stopped" in the text.'
@@ -50250,6 +50543,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+2 to Grapple
 
     Stop any Finish Submission that has a Spotlight or that cannot be stopped.'
@@ -50262,6 +50556,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+5 to Submission
 
     Stop any Finish Strike with "via disqualification" in the text, or any Strike if it is not the 1st card played this turn.'
@@ -50387,6 +50682,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Technique
 
     +3 to Submission
@@ -52590,6 +52886,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+3 to Power
 
     +1 to Strike
@@ -54144,6 +54441,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+3 to Agility
 
     +3 to Strike
@@ -54263,6 +54561,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+2 to Power
 
     +3 to Strike
@@ -56982,6 +57281,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Power
 
     If your Submission skill is greater than your opponent''s Submission skill: Stop any Finish Strike.'
@@ -60148,6 +60448,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Power
 
     If your Submission skill is greater than your opponent''s Submission skill: Stop any Finish strike.'
@@ -62553,6 +62854,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Lead Submission or Finish Submission.
 
     Add 1 Follow Up Grapple from your discard pile to your hand.'
@@ -64360,6 +64662,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Agility for each Grapple you have in play (Max 5).
 
     Stop any Finish Strike with "Disqualification" in the text.'
@@ -64832,6 +65135,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Technique
 
     +4 to Submission
@@ -65460,6 +65764,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
+  is_stop: true
   card_text: '+2 to Power
 
     +2 to Technique
@@ -66044,6 +66349,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Technique
 
     +1 to Submission
@@ -69669,6 +69975,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+1 to Technique
 
     +1 to Grapple
@@ -70730,6 +71037,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+3 to Agility
 
     +1 to Strike
@@ -81309,6 +81617,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+6 to Power
 
     +4 to Agility
@@ -83005,6 +83314,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     This card counts as 2 Lead Strikes in play.'
@@ -83258,6 +83568,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
@@ -83294,6 +83605,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Submission with "If Stopped" in the text: That card has blank text until the end of the turn.'
   tags: []
   text_lines_count: 4
@@ -83305,6 +83617,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     This card counts as 2 Lead Grapples in play.'
@@ -83331,6 +83644,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     This card counts as 2 Lead Submissions in play.'
@@ -83343,6 +83657,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -83356,6 +83671,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Strike with "If Stopped" in the text: that card has blank text until the end of the turn.'
   tags: []
   text_lines_count: 4
@@ -83428,6 +83744,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     This card counts as 2 Lead Strikes in play.'
@@ -83452,6 +83769,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Draw 1 card.
@@ -83490,6 +83808,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Flip cards until you flip a Strike, add that Strike to your hand.'
@@ -83504,6 +83823,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: Stop any Follow Up Submission or each player shuffles 1 Grapple from their discard  pile into their deck.
   tags: []
   text_lines_count: 3
@@ -83548,6 +83868,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     Draw 1 card.
@@ -83597,6 +83918,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     This card counts as 2 Lead Submissions in play.'
@@ -83622,6 +83944,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Draw 1 card.
@@ -83850,6 +84173,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 10
+  is_stop: true
   card_text: 'Stop "Sweet & Salty Impact Drop".
 
     Your next turn roll is +2 for each Lead you have in play.'
@@ -84085,6 +84409,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'Stop any Finish Submission without a Competitor logo.
 
     Your opponent cannot discard this card from play.'
@@ -84304,6 +84629,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
+  is_stop: true
   card_text: 'If you have another Follow Up in play, draw 1 card.
 
     Stop "Rejected!". "Rejected" has blank text.'
@@ -84329,6 +84655,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
+  is_stop: true
   card_text: 'Your opponent randomly discards 1 card from their hand for each other Follow Up Strike you have in play.
 
     Stop any Finish Grapple that cannot be stopped.'
@@ -84409,6 +84736,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
+  is_stop: true
   card_text: 'Your opponent randomly discards 1 card from their hand for each other Follow  Up Grapple you have in play.
 
     Stop any Finish Submission that cannot be stopped.'
@@ -84458,6 +84786,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'If you have another Follow Up in play, draw 1 card.
 
     Stop "Apocalypse".
@@ -84495,6 +84824,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'Your opponent randomly discards 1 card from their hand for each other Follow Up Submission you have in play.
 
     Stop any Finish Strike that cannot be stopped.'
@@ -85247,6 +85577,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     This card cannot be moved from in play by your opponent''s effects.'
@@ -85259,6 +85590,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     If you have "Set Up the Ladder" or "Ladder" in play, this card is also a Finish.'
@@ -85270,6 +85602,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     The player with the fewest cards in hand draws 1 card.'
@@ -85281,6 +85614,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: Stop any Grapple or each player shuffles 1 Strike from their discard pile into their deck.
   tags: []
 - name: Sneak Attack
@@ -85312,6 +85646,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
@@ -85323,6 +85658,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -85334,6 +85670,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: Stop any Submission or each player shuffles 1 Grapple from their discard pile into their deck.
   tags: []
 - name: Steel Chain Pain
@@ -85355,6 +85692,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     The Crowd Meter is considered -1 for all Stop text.'
@@ -85376,6 +85714,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Lead Strike or Finish Strike.
 
     Discard 1 card your opponent has in play.'
@@ -85387,6 +85726,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike or Finish Strike.
 
     This card cannot be moved from in play by your opponent''s effects.'
@@ -85398,6 +85738,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player''s maximum handsize is -1.'
@@ -85422,6 +85763,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     If you have "Set Up the Steel Chain" or "Steel Chain" in play, this card is also a Finish.'
@@ -85432,6 +85774,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     The Crowd Meter is considered -1 for all Stop text.'
@@ -85443,6 +85786,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -85454,6 +85798,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Stop any Strike or each player shuffles 1 Submission from their dsicard pile into their deck.
   tags: []
 - name: Memic
@@ -85830,6 +86175,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
+  is_stop: true
   card_text: 'Stop any Lead Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -85844,6 +86190,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'Stop any Follow Up Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -85950,6 +86297,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -87182,6 +87530,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     This card counts as 2 Lead Grapples in play.'
@@ -87523,6 +87872,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     This card counts as 2 Lead Grapples in play.'
@@ -87543,6 +87893,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Stop any Strike.
 
     This card counts as 2 Lead Submissions in play.'
@@ -88171,6 +88522,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: 'Stop "Double Death Drop."
 
     +1 to your 2 lowest skills.'
@@ -88555,7 +88907,7 @@
 
     +1 to Strike
 
-    If your opponent has not Stops in play, double these bonuses.
+    If your opponent has no Stops in play, double these bonuses.
 
     If stopped, you lose the match via disqualification.'
   tags:
@@ -88886,6 +89238,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Add 1 Follow Up Strike from your discard pile to your hand.'
@@ -88897,6 +89250,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     The Crowd Meter is considered -1 for all Stop text.'
@@ -89820,6 +90174,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
+  is_stop: true
   card_text: 'If you have another Follow Up in play, draw 1 card.
 
     Stop "Derailed".
@@ -90614,6 +90969,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -90625,6 +90981,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Stop any Lead Grapple.
 
     Reveal the bottom card of your deck:
@@ -90640,6 +90997,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Stop any Finish Grapple that doesn't have a competitor logo.
   tags: []
   text_lines_count: 2
@@ -90649,6 +91007,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'Stop any Follow Up Grapple.
 
     Reveal the bottom card of your deck:
@@ -90677,6 +91036,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
+  is_stop: true
   card_text: 'Stop any Grapple.
 
     Reveal the bottom card of your deck:
@@ -91307,6 +91667,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+2 to Agility
 
     +2 to Strike
@@ -91872,6 +92233,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     The player with the most cards in their hand discards 1 card from their hand.'
@@ -91883,6 +92245,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: Stop any Finish Submission that doesn't have a Competitor logo.
   tags: []
   text_lines_count: 2
@@ -92998,6 +93361,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
+  is_stop: true
   card_text: 'Stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
@@ -93120,6 +93484,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'Stop any Follow Up Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
@@ -93134,6 +93499,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
+  is_stop: true
   card_text: 'Stop any Lead Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
@@ -93820,6 +94186,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
+  is_stop: true
   card_text: '+1 to Strike
 
     Stop any Finish Grapple with "If Stopped" in the text.

@@ -7844,11 +7844,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
-  is_stop: true
   card_text: If your opponent does not have a Follow Up Grapple in play, stop any Follow Up Grapple. Draw 1 card, then bury 1 card in your hand.
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
 - name: Kick (Strike)
   db_uuid: aeda5fdd8c814f599ea38889c81ef3b1
@@ -7903,11 +7903,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater, stop any Follow Up Grapple.
 
     Shuffle 1 card with "Table" in the name from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -8012,11 +8012,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
-  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.
 
     Put 1 card with "Trash Can" in the name from your discard pile on top of your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
   wants_keywords:
     - Trash Can
@@ -8309,11 +8309,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater, stop any Follow Up Submission.
 
     Shuffle 1 card with "Steel Chain" in the name from your discard pile into your deck.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Steel Chain
 - name: Double Underhook DDT
@@ -8402,11 +8402,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Submission.
 
     Draw 1 card or shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Going Over The Steel Chair (V2)
   db_uuid: 6bf9ea0644ba4b2da691cddb8c6aee94
@@ -8414,11 +8414,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow up Submission.
 
     Draw 1 card, shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Going Over The Table
   db_uuid: 9997bb6bbe5b44e1880af04476f66a60
@@ -8427,11 +8427,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Submission.
 
     Draw 1 card and shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Going Over The Trash Can
   db_uuid: 2cb560b951bb4965ac8008004c934ece
@@ -8440,11 +8440,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  is_stop: true
   card_text: 'If you have a card in play with "Trash Can" in the name, stop any Follow Up Submission.
 
     Draw 1 card. Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
   wants_keywords:
     - Trash Can
@@ -9160,11 +9160,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Strike.
 
     Draw 1 card or your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Going Over The Sledgehammer
   db_uuid: af2524259cc141ab84d459099f10e925
@@ -9188,11 +9188,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
-  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Strike.
 
     Draw 1 card, your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
   text_lines_count: 4
 - name: Grab Hold
   db_uuid: fe23f43b45e04ae18ef7986c664a5138

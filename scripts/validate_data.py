@@ -8,8 +8,9 @@ Markdown.
 
 Checks
   images     cards with no fullsize, thumbnail or mobile image
-  articles   names in deck articles that match no card (shown as "image
-             unavailable" or plain text on the site)
+  capitals   card names with a word that doesn't start with a capital (the app
+             sorts by exact name, so "the" and "The" sort apart); exceptions
+             in NAME_CASE_OK
   relations  related_cards / related_finishes pointing at uuids not in the data
   finishes   single competitors missing a #28 Strike, #29 Grapple or
              #30 Submission finish, or with a finish of the wrong number/type
@@ -68,44 +69,31 @@ def check_images(cards, images: Path):
     return out
 
 
-def check_articles(cards, slugs, articles: Path):
-    by_norm = defaultdict(list)
-    by_lower = {}
-    by_slug = {}
-    for c in cards:
-        by_norm[norm(c["name"])].append(c)
-        by_lower.setdefault(c["name"].lower(), c)
-        by_slug[slugs[c["db_uuid"]]] = c
-    names = sorted({c["name"] for c in cards})
-    lower = {n.lower(): n for n in names}
+# Names that keep a lower-case word on purpose (exact card names).
+NAME_CASE_OK: set[str] = set()
 
-    def hint(name):
-        # Closest card names, e.g. a renamed card or its (V2)
-        starts = [n for n in names if n.lower().startswith(name.lower() + " (")]
-        close = difflib.get_close_matches(name.lower(), list(lower), n=3, cutoff=0.75)
-        got = list(dict.fromkeys(starts + [lower[c] for c in close]))[:3]
-        return f"; closest: {', '.join(got)}" if got else ""
 
+def _cap_word(w: str) -> str:
+    """Capitalise a word that starts with a lower-case letter, after any
+    opening bracket or quote ("(power)" -> "(Power)", "of" -> "Of"). Words
+    starting with a digit or symbol ("7th", "$tretch") are left alone."""
+    i = len(w) - len(w.lstrip("(\"'\u201c\u2018\u00a1\u00bf"))
+    if i < len(w) and w[i].islower():
+        return w[:i] + w[i].upper() + w[i + 1:]
+    return w
+
+
+def check_capitals(cards):
     out = []
-    for md in sorted(articles.glob("*.md")):
-        text = md.read_text()
-        # [[[Name]]] images and [[Name]] links: slug, then exact name
-        for m in re.finditer(r"\[\[\[([^\]]+)\]\]\]|\[\[([^\]]+)\]\]", text):
-            name = (m.group(1) or m.group(2)).strip()
-            if not (by_slug.get(slug_of(name)) or by_lower.get(name.lower())):
-                kind = "image" if m.group(1) else "link"
-                out.append((md.name, name, f"[[{kind}]] matches no card{hint(name)}"))
-        # ```deck fences: one name per line, normalized match
-        for fence in re.finditer(r"```deck\s*\n(.*?)(?:```|\Z)", text, re.S):
-            lines = [ln.strip() for ln in fence.group(1).splitlines()]
-            lines = [re.sub(r"^[-*]\s+", "", ln) for ln in lines if ln]
-            if lines and re.match(r"^title\s*:", lines[0], re.I):
-                lines = lines[1:]
-            for name in lines:
-                if name.startswith("#"):
-                    continue
-                if not by_norm.get(norm(name)):
-                    out.append((md.name, name, f"deck list name matches no card{hint(name)}"))
+    for c in cards:
+        name = c["name"]
+        if name in NAME_CASE_OK:
+            continue
+        words = name.split(" ")
+        fixed = [_cap_word(w) for w in words]
+        if fixed != words:
+            low = [w for w, f in zip(words, fixed) if w != f]
+            out.append((c, f"lower-case {', '.join(repr(w) for w in low)} → \"{' '.join(fixed)}\""))
     return out
 
 
@@ -189,7 +177,6 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--cards", type=Path, default=ROOT / "backend/app/cards.yaml")
     ap.add_argument("--images", type=Path, default=ROOT / "backend/app/images")
-    ap.add_argument("--articles", type=Path, default=ROOT / "frontend/public/articles")
     ap.add_argument("--only", help="comma-separated checks to run (default: all)")
     ap.add_argument("--out", type=Path, help="also write the report here (Markdown)")
     args = ap.parse_args()
@@ -209,10 +196,10 @@ def main() -> int:
         found = check_images(cards, args.images)
         sections.append(("Missing images", "Scan or convert these (fullsize, thumbnail and mobile are made together by helpers/convert_images.py).",
                          [card_line(c, slugs, w) for c, w in found]))
-    if want("articles"):
-        found = check_articles(cards, slugs, args.articles)
-        sections.append(("Article names that match no card", "Fix the spelling in the article, or the card was renamed/removed.",
-                         [f"- `{f}`: **{n}** — {w}" for f, n, w in found]))
+    if want("capitals"):
+        found = check_capitals(cards)
+        sections.append(("Card name capitals", "Capitalise each word (Brandon, 2026-12-13); add real exceptions to NAME_CASE_OK in this script.",
+                         [card_line(c, slugs, w) for c, w in found]))
     if want("relations"):
         found = check_relations(cards, by_uuid)
         sections.append(("Broken related cards", "Relations to cards that are no longer in cards.yaml.",

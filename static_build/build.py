@@ -47,6 +47,8 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+import skill_cards as sk  # noqa: E402  (static_build/ is on sys.path)
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://get-diced.com"
 
@@ -397,6 +399,35 @@ def main() -> None:
               f"with missing cards: {len(problems)}")
     t_load = time.perf_counter()
 
+    # Skill cards: kinds, and which competitors can run them (skill_cards.py)
+    skill_info = {c["db_uuid"]: sk.classify(c) for c in cards if c.get("requirements")}
+    competitors = sorted((c for c in cards if c["card_type"] in COMPETITOR_TYPES),
+                         key=lambda c: c["name"].lower())
+    link = lambda c: {"name": c["name"], "slug": slugs[c["db_uuid"]]}  # noqa: E731
+
+    def skill_context(c):
+        """Template data for the 'Skill cards' section, or None."""
+        info = skill_info.get(c["db_uuid"])
+        if info:  # a skill card: its requirement and who can run it
+            runs = [x for x in competitors if sk.can_run(x, info)]
+            ctx = {"card": info, "label": sk.label, "count": len(runs)}
+            if info["kind"] in ("iku_zo", "equal8"):
+                ctx["competitors"] = [link(x) for x in runs]
+            if info["key_stop"]:
+                ctx["key_ok"] = sum(sk.key_stop_ok(x, info) for x in runs)
+            return ctx
+        if c["card_type"] in COMPETITOR_TYPES:  # what this competitor can run
+            ok = [(u, i) for u, i in skill_info.items() if sk.can_run(c, i)]
+            pick = lambda kind: sorted(  # noqa: E731
+                (link(by_uuid[u]) for u, i in ok if i["kind"] == kind), key=lambda x: x["name"])
+            stops = sorted(({**link(by_uuid[u]), "stat": i["key_stop"], "ok": sk.key_stop_ok(c, i)}
+                            for u, i in ok if i["key_stop"]), key=lambda x: x["name"])
+            ctx = {"label": sk.label, "scale": sk.scale_of(c), "archetype": sk.archetype(c),
+                   "iku_zo": pick("iku_zo"), "equal8": pick("equal8"), "stops": stops,
+                   "others": sum(1 for _, i in ok if i["kind"] == "skill" and not i["key_stop"])}
+            return ctx
+        return None
+
     # Per-card pages + compat JSON
     card_tpl = env.get_template("card.html")
     redirect_tpl = env.get_template("redirect.html")
@@ -452,6 +483,8 @@ def main() -> None:
             stats=STATS,
             related_cards=related("related_cards"),
             related_finishes=related("related_finishes"),
+            skill=skill_context(c),
+            key_stop_min=sk.KEY_STOP_MIN,
             active="Browse",
         )
         w.write(f"card/{slug}.html", html)

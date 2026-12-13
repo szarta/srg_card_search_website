@@ -30,6 +30,8 @@
       {% if c.get('atk_type') %}<li class="chip">{{ c.atk_type }}</li>{% endif %}
       {% if c.get('play_order') %}<li class="chip">{{ c.play_order }}</li>{% endif %}
       {% if c.get('is_banned') %}<li class="chip chip--warn">Banned</li>{% endif %}
+      {% if skill and skill.card %}{% set k = skill.card.kind %}<li class="chip chip--gold">{{ {"iku_zo": "Iku Zo", "equal8": "Equal 8"}.get(k, "Skill card") }}</li>{% if skill.card.key_stop %}<li class="chip chip--gold">Key stop</li>{% endif %}{% endif %}
+      {% if skill and skill.archetype %}<li class="chip chip--gold">{{ skill.archetype[0] }}</li>{% endif %}
     </ul>
     {% if is_competitor %}
     <ul class="stat-grid" aria-label="Stats">{% for s in stats %}
@@ -37,6 +39,30 @@
     </ul>
     {% endif %}
     {% if c.get('card_text') %}<section class="card-section"><h2>Rules</h2><p class="rules">{{ c.card_text }}</p></section>{% endif %}
+    {% if skill and skill.card %}{% set i = skill.card %}{% set L = skill.label %}
+    <section class="card-section"><h2>Skill requirement</h2>
+      <ul class="req-list">{% for st, v in i.reqs %}
+        <li><span class="req-stat">{{ L(st) }}</span> <span class="req-val">{{ v }}</span>{% if i.kind == "equal8" %}{% elif v <= 10 %} <span class="req-scaled">Tornado {{ v * 2 }} · Trios {{ v * 3 }}</span>{% else %} <span class="req-scaled">Tornado/Trios</span>{% endif %}</li>{% endfor %}
+      </ul>
+      {% if i.kind == "iku_zo" %}<p><strong>Iku Zo</strong>{% if i.archetype %} for <strong>{{ i.archetype }}</strong> competitors{% endif %}: {{ L(i.reqs[0][0]) }} 10 and {{ L(i.reqs[1][0]) }} 9 (Tornado and Trio competitors at 2× and 3×).</p>
+      {% elif i.kind == "equal8" %}<p><strong>Equal 8</strong>: needs {{ L(i.reqs[0][0]) }} of exactly 8 and {{ L(i.high) }} higher (9 or 10). Singles only: not legal in Tornado or Trios.</p>{% endif %}
+      {% if i.key_stop %}<p><strong>Key stop</strong>, one of the strongest stops. Best with {{ L(i.key_stop) }} {{ key_stop_min }} or more, since the stop compares your {{ L(i.key_stop) }} with your opponent's: {{ skill.key_ok }} of the {{ skill.count }} competitors who can run it have that.</p>{% endif %}
+      {% if skill.competitors is defined %}
+      <details class="more"><summary>{{ skill.count }} competitor{{ "s" if skill.count != 1 }} can run it</summary>
+        <ul class="link-list link-list--cols">{% for r in skill.competitors %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>
+      </details>
+      {% elif not i.key_stop %}<p class="text-muted">{{ skill.count }} competitors meet this requirement.</p>{% endif %}
+      <p class="note">A deck can run at most 2 skill-requirement cards in total.</p>
+    </section>{% endif %}
+    {% if skill and skill.archetype is defined %}{% set L = skill.label %}
+    <section class="card-section"><h2>Skill cards</h2>
+      {% if skill.archetype %}{% set a = skill.archetype %}<p><strong>{{ a[0] }}</strong>: {{ L(a[1]) }} {{ 10 * skill.scale }} and {{ L(a[2]) }} {{ 9 * skill.scale }}, so this competitor can run {{ a[0] }} Iku Zo cards, some of the most powerful in deckbuilding.</p>{% endif %}
+      {% if skill.iku_zo %}<h3>Iku Zo</h3><ul class="link-list">{% for r in skill.iku_zo %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
+      {% if skill.equal8 %}<h3>Equal 8</h3><ul class="link-list">{% for r in skill.equal8 %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
+      {% if skill.stops %}<h3>Key stops</h3><ul class="link-list">{% for r in skill.stops %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a> <span class="req-scaled">{% if r.ok %}✓ {{ L(r.stat) }} {{ key_stop_min * skill.scale }}+{% else %}{{ L(r.stat) }} below {{ key_stop_min * skill.scale }}: weaker stop{% endif %}</span></li>{% endfor %}</ul>{% endif %}
+      <p>{% if skill.iku_zo or skill.equal8 or skill.stops %}Plus {% endif %}{{ skill.others }} other skill card{{ "s" if skill.others != 1 }} whose requirements it meets.</p>
+      <p class="note">A deck can run at most 2 skill-requirement cards in total.</p>
+    </section>{% endif %}
     {% if c.get('errata_text') %}<section class="card-section"><h2>Errata</h2><p class="rules">{{ c.errata_text }}</p></section>{% endif %}
     {% if c.get('comments') %}<p class="rules"><em>{{ c.comments }}</em></p>{% endif %}
     {% if c.get('tags') %}<section class="card-section"><h2>Tags</h2><ul class="chips">{% for t in c.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul></section>{% endif %}

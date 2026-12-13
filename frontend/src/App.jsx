@@ -1,9 +1,7 @@
-import { RouterProvider, createBrowserRouter, Outlet, useLocation } from "react-router-dom";
+import { RouterProvider, createBrowserRouter, Outlet, useLocation, useParams } from "react-router-dom";
 import { useEffect } from "react";
 import Home from "./pages/Home";
 import CardDetail from "./pages/CardDetail";
-import DeckList from "./pages/DeckList";
-import ArticlePage from "./pages/ArticlePage";
 import TableView from "./pages/TableView";
 
 import CreateList from "./pages/CreateList";
@@ -57,6 +55,11 @@ function GoTo({ href }) {
   return null;
 }
 
+function ArticleMoved() {
+  const { slug } = useParams();
+  return <GoTo href={`https://decks.get-diced.com/deck/?article=${encodeURIComponent(slug)}`} />;
+}
+
 // Create the router using React Router v7 API
 const router = createBrowserRouter([
   {
@@ -65,8 +68,9 @@ const router = createBrowserRouter([
       { path: "/", element: <Home /> },
       { path: "/card/:idOrSlug", element: <CardDetail /> },
       { path: "/table", element: <TableView /> },
-      { path: "/decks", element: <DeckList /> },
-      { path: "/decks/:slug", element: <ArticlePage /> },
+      // Deck articles moved to decks.get-diced.com as public decks
+      { path: "/decks", element: <GoTo href="https://decks.get-diced.com/browse/" /> },
+      { path: "/decks/:slug", element: <ArticleMoved /> },
       { path: "/create-list", element: <CreateList /> },
       // The Finish Calculator moved into decks (each deck's finish odds)
       { path: "/finish-calculator", element: <GoTo href="https://decks.get-diced.com/" /> },

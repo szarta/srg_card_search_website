@@ -105,8 +105,8 @@ export default function PrivacyPolicy() {
         <p>
           Delete your account any time from the Your account page. Your account, sign-in links,
           decks, favorites and collection are removed from the site immediately. Copies remain only
-          in encrypted backups until those expire: 14 days on the server, and up to 60 days in
-          off-site daily copies, with monthly copies kept longer.
+          in encrypted backups until those expire: 14 days on the server, 60 days in off-site daily
+          copies, and 12 months in off-site monthly copies.
         </p>
       </Section>
 

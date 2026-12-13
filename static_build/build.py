@@ -406,26 +406,31 @@ def main() -> None:
     link = lambda c: {"name": c["name"], "slug": slugs[c["db_uuid"]]}  # noqa: E731
 
     def skill_context(c):
-        """Template data for the 'Skill cards' section, or None."""
+        """Template data for the skill / stop sections, or None."""
         info = skill_info.get(c["db_uuid"])
+        cs = sk.compare_stop(c)
         if info:  # a skill card: its requirement and who can run it
             runs = [x for x in competitors if sk.can_run(x, info)]
             ctx = {"card": info, "label": sk.label, "count": len(runs)}
             if info["kind"] in ("iku_zo", "equal8"):
                 ctx["competitors"] = [link(x) for x in runs]
-            if info["key_stop"]:
-                ctx["key_ok"] = sum(sk.key_stop_ok(x, info) for x in runs)
+            if info["compares"]:
+                ctx["compare_ok"] = sum(sk.compare_ok(x, info["compares"]) for x in runs)
             return ctx
+        if cs:  # a compare stop without requirements
+            return {"stop": cs, "label": sk.label,
+                    "compare_ok": sum(sk.compare_ok(x, cs[0]) for x in competitors),
+                    "count": len(competitors)}
         if c["card_type"] in COMPETITOR_TYPES:  # what this competitor can run
-            ok = [(u, i) for u, i in skill_info.items() if sk.can_run(c, i)]
+            ok = [(u, i) for u, i in skill_info.items() if sk.worth_running(c, i)]
             pick = lambda kind: sorted(  # noqa: E731
                 (link(by_uuid[u]) for u, i in ok if i["kind"] == kind), key=lambda x: x["name"])
-            stops = sorted(({**link(by_uuid[u]), "stat": i["key_stop"], "ok": sk.key_stop_ok(c, i)}
+            stops = sorted(({**link(by_uuid[u]), "stat": i["key_stop"]}
                             for u, i in ok if i["key_stop"]), key=lambda x: x["name"])
-            ctx = {"label": sk.label, "scale": sk.scale_of(c), "archetype": sk.archetype(c),
-                   "iku_zo": pick("iku_zo"), "equal8": pick("equal8"), "stops": stops,
-                   "others": sum(1 for _, i in ok if i["kind"] == "skill" and not i["key_stop"])}
-            return ctx
+            return {"label": sk.label, "scale": sk.scale_of(c), "archetype": sk.archetype(c),
+                    "iku_zo": pick("iku_zo"), "equal8": pick("equal8"), "stops": stops,
+                    "others": sum(1 for _, i in ok if i["kind"] == "skill" and not i["key_stop"]),
+                    "lines": sk.stop_lines(c)}
         return None
 
     # Per-card pages + compat JSON
@@ -484,7 +489,7 @@ def main() -> None:
             related_cards=related("related_cards"),
             related_finishes=related("related_finishes"),
             skill=skill_context(c),
-            key_stop_min=sk.KEY_STOP_MIN,
+            compare_min=sk.COMPARE_MIN,
             active="Browse",
         )
         w.write(f"card/{slug}.html", html)

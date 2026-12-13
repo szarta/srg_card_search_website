@@ -46,20 +46,36 @@
       </ul>
       {% if i.kind == "iku_zo" %}<p><strong>Iku Zo</strong>{% if i.archetype %} for <strong>{{ i.archetype }}</strong> competitors{% endif %}: {{ L(i.reqs[0][0]) }} 10 and {{ L(i.reqs[1][0]) }} 9 (Tornado and Trio competitors at 2× and 3×).</p>
       {% elif i.kind == "equal8" %}<p><strong>Equal 8</strong>: needs {{ L(i.reqs[0][0]) }} of exactly 8 and {{ L(i.high) }} higher (9 or 10). Singles only: not legal in Tornado or Trios.</p>{% endif %}
-      {% if i.key_stop %}<p><strong>Key stop</strong>, one of the strongest stops. Best with {{ L(i.key_stop) }} {{ key_stop_min }} or more, since the stop compares your {{ L(i.key_stop) }} with your opponent's: {{ skill.key_ok }} of the {{ skill.count }} competitors who can run it have that.</p>{% endif %}
+      {% if i.compares %}<p>{% if i.key_stop %}<strong>Key stop</strong>, one of the strongest stops. {% endif %}Its stop compares your {{ L(i.compares) }} with your opponent's, so it's only realistic with {{ L(i.compares) }} {{ compare_min }} or more (Tornado {{ compare_min * 2 }}, Trios {{ compare_min * 3 }}): {{ skill.compare_ok }} of the {{ skill.count }} competitors who can run it have that.</p>{% endif %}
       {% if skill.competitors is defined %}
       <details class="more"><summary>{{ skill.count }} competitor{{ "s" if skill.count != 1 }} can run it</summary>
         <ul class="link-list link-list--cols">{% for r in skill.competitors %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>
       </details>
-      {% elif not i.key_stop %}<p class="text-muted">{{ skill.count }} competitors meet this requirement.</p>{% endif %}
+      {% elif not i.compares %}<p class="text-muted">{{ skill.count }} competitors meet this requirement.</p>{% endif %}
       <p class="note">A deck can run at most 2 skill-requirement cards in total.</p>
+    </section>{% endif %}
+    {% if skill and skill.stop %}{% set L = skill.label %}
+    <section class="card-section"><h2>Stop</h2>
+      <p>Compares your {{ L(skill.stop[0]) }} with your opponent's to stop any {{ L(skill.stop[1]) }}, so it's only realistic with {{ L(skill.stop[0]) }} {{ compare_min }} or more (Tornado {{ compare_min * 2 }}, Trios {{ compare_min * 3 }}): {{ skill.compare_ok }} of {{ skill.count }} competitors have that. Without it, a stronger non-stop card usually fits this number better.</p>
+    </section>{% endif %}
+    {% if skill and skill.lines %}{% set L = skill.label %}
+    <section class="card-section"><h2>Stop lines</h2>
+      <ul class="stop-lines">{% for ln in skill.lines %}
+        <li class="stop-line stop-line--{{ ln.level }}">
+          <span class="stop-line__num">#{{ ln.num }}</span>
+          <span class="stop-line__what">stops {{ L(ln.stops) }}<br><span class="req-scaled">{% for st, v in ln.stats %}{{ L(st) }} {{ v }}{{ " · " if not loop.last }}{% endfor %}</span></span>
+          <span class="stop-line__level">{{ {"strong": "Strong", "usable": "Usable", "weak": "Weak"}[ln.level] }}</span>
+          <span class="stop-line__say">{% if ln.level == "weak" %}No reliable #{{ ln.num }} stop: weak to {{ L(ln.stops) }}, so opponents will push it. Run a stronger non-stop #{{ ln.num }}.{% elif ln.level == "strong" %}Wins most #{{ ln.num }} compares, and opponents' #{{ ln.num }}s will struggle to stop this competitor's {{ L(ln.stops) }}s.{% else %}Wins the #{{ ln.num }} compare against opponents lower on this line.{% endif %}</span>
+        </li>{% endfor %}
+      </ul>
+      <p class="note">#1–3 stop Leads, #4–6 stop Follow Ups, #13–15 and #25–27 stop any, #19–21 stop any when the opponent has a card of that type in play. In a booked match, choose each #13–15 against the opponent's stat line, and push the attack type they can't stop. The <a href="/finish-calculator">Finish Calculator</a> shows which finish hits hardest.</p>
     </section>{% endif %}
     {% if skill and skill.archetype is defined %}{% set L = skill.label %}
     <section class="card-section"><h2>Skill cards</h2>
       {% if skill.archetype %}{% set a = skill.archetype %}<p><strong>{{ a[0] }}</strong>: {{ L(a[1]) }} {{ 10 * skill.scale }} and {{ L(a[2]) }} {{ 9 * skill.scale }}, so this competitor can run {{ a[0] }} Iku Zo cards, some of the most powerful in deckbuilding.</p>{% endif %}
       {% if skill.iku_zo %}<h3>Iku Zo</h3><ul class="link-list">{% for r in skill.iku_zo %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
       {% if skill.equal8 %}<h3>Equal 8</h3><ul class="link-list">{% for r in skill.equal8 %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
-      {% if skill.stops %}<h3>Key stops</h3><ul class="link-list">{% for r in skill.stops %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a> <span class="req-scaled">{% if r.ok %}✓ {{ L(r.stat) }} {{ key_stop_min * skill.scale }}+{% else %}{{ L(r.stat) }} below {{ key_stop_min * skill.scale }}: weaker stop{% endif %}</span></li>{% endfor %}</ul>{% endif %}
+      {% if skill.stops %}<h3>Key stops</h3><ul class="link-list">{% for r in skill.stops %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a> <span class="req-scaled">{{ L(r.stat) }} {{ compare_min * skill.scale }}+</span></li>{% endfor %}</ul>{% endif %}
       <p>{% if skill.iku_zo or skill.equal8 or skill.stops %}Plus {% endif %}{{ skill.others }} other skill card{{ "s" if skill.others != 1 }} whose requirements it meets.</p>
       <p class="note">A deck can run at most 2 skill-requirement cards in total.</p>
     </section>{% endif %}

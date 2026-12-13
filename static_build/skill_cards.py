@@ -15,6 +15,15 @@ Facts (from Brandon):
 - **Key stops**: The Seven Seals, Al13n Invasion and Beg for Mercy, some of the
   strongest stops; each also wants a second stat at 8+ (its stop compares that
   stat with the opponent's).
+- **Stop lines** (#13-15 "If your X is greater than your opponent's X, stop
+  any Y"): #13 compares Strike or Agility and stops Grapple, #14 Power or
+  Grapple stops Submission, #15 Technique or Submission stops Strike. A
+  compare stop is only realistic with that stat at 8+; with both line stats
+  under 8 there's no reliable stop there, the competitor is weak to that
+  attack type, and a stronger non-stop card goes in that number instead. High
+  line stats (10/9) also make the competitor's own attacks of that type hard
+  for opponents to stop. Other stop numbers: #1-3 stop Leads, #4-6 Follow Ups,
+  #19-21 stop any when the opponent has that type in play, #25-27 stop any.
 - Requirements above 10 (e.g. Strike 16) are Tornado/Trio-only cards
   (confirmed), compared with the unscaled stat.
 """
@@ -40,11 +49,49 @@ KEY_STOPS = {
     "al13n invasion": "agility",
     "beg for mercy": "technique",
 }
-KEY_STOP_MIN = 8
 
 _STAT = r"(power|agility|strike|submission|grapple|technique)"
 _OWN_COMPARE = re.compile(
     rf"\byour {_STAT}(?: skill)? is (?:greater|higher) than your {_STAT}(?: skill)?\b(?! of)", re.I)
+
+
+_COMPARE_STOP = re.compile(
+    rf"\bif your {_STAT}(?: skill)? is greater than your opponent'?s \w+(?: skill)?, "
+    r"stop any (strike|grapple|submission)", re.I)
+COMPARE_MIN = 8
+
+# number -> (stats compared, attack type it stops)
+STOP_LINES = (
+    (13, ("strike", "agility"), "grapple"),
+    (14, ("power", "grapple"), "submission"),
+    (15, ("technique", "submission"), "strike"),
+)
+
+
+def compare_stop(card) -> tuple[str, str] | None:
+    """(stat compared, attack type stopped) for a compare stop card."""
+    m = _COMPARE_STOP.search(card.get("card_text") or "")
+    return (m.group(1).lower(), m.group(2).lower()) if m else None
+
+
+def compare_ok(comp, stat: str) -> bool:
+    """A compare stop on `stat` is realistic for this competitor."""
+    return (comp.get(stat) or 0) >= COMPARE_MIN * scale_of(comp)
+
+
+def stop_lines(comp) -> list[dict]:
+    """#13-15 for a competitor: level 'strong' (both stats 9+), 'usable'
+    (one at 8+) or 'weak' (both under 8), scaled for Tornado/Trios."""
+    s = scale_of(comp)
+    out = []
+    for num, stats, stops in STOP_LINES:
+        vals = [(st, comp.get(st)) for st in stats]
+        if any(v is None for _, v in vals):
+            continue
+        n = sorted((v / s for _, v in vals), reverse=True)
+        level = "strong" if n[1] >= 9 else "usable" if n[0] >= COMPARE_MIN else "weak"
+        out.append({"num": num, "stats": vals, "stops": stops, "level": level})
+    return out
 
 
 def label(stat: str) -> str:
@@ -75,7 +122,9 @@ def classify(card) -> dict | None:
     reqs = requirements(card)
     if not reqs:
         return None
-    info = {"reqs": reqs, "kind": "skill", "key_stop": key_stop_stat(card)}
+    cs = compare_stop(card)
+    info = {"reqs": reqs, "kind": "skill", "key_stop": key_stop_stat(card),
+            "compares": cs[0] if cs else None}
     vals = sorted(v for _, v in reqs)
     if vals == [9, 10]:
         info["kind"] = "iku_zo"
@@ -126,4 +175,10 @@ def can_run(comp, info) -> bool:
 
 def key_stop_ok(comp, info) -> bool:
     st = info.get("key_stop")
-    return bool(st) and (comp.get(st) or 0) >= KEY_STOP_MIN * scale_of(comp)
+    return bool(st) and compare_ok(comp, st)
+
+
+def worth_running(comp, info) -> bool:
+    """can_run, and a compare stop's stat is realistic (Al13n Invasion with
+    Agility 5 is never online)."""
+    return can_run(comp, info) and (not info.get("compares") or compare_ok(comp, info["compares"]))

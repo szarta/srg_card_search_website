@@ -1,12 +1,12 @@
 export default function PrivacyPolicy() {
   return (
     <div className="max-w-3xl mx-auto">
-      <h1 className="text-3xl font-bold text-white mb-6">Privacy Policy</h1>
-      <p className="text-gray-400 text-sm mb-8">Last updated: November 20, 2025</p>
+      <h1 className="mb-2">Privacy Policy</h1>
+      <p className="text-subtle text-sm mb-8">Last updated: November 20, 2025</p>
 
-      <div className="space-y-6 text-gray-300">
+      <div className="space-y-6 text-muted">
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Overview</h2>
+          <h2 className="text-xl font-semibold mb-3">Overview</h2>
           <p>
             This privacy policy applies to the SRG Collection Manager mobile app ("App") and the
             get-diced.com website ("Website"). We are committed to protecting your privacy and
@@ -15,9 +15,9 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Information We Collect</h2>
+          <h2 className="text-xl font-semibold mb-3">Information We Collect</h2>
 
-          <h3 className="text-lg font-medium text-white mt-4 mb-2">Mobile App</h3>
+          <h3 className="text-lg font-medium mt-4 mb-2">Mobile App</h3>
           <p>The SRG Collection Manager app:</p>
           <ul className="list-disc list-inside mt-2 space-y-1 ml-4">
             <li>Does NOT collect any personal information</li>
@@ -27,7 +27,7 @@ export default function PrivacyPolicy() {
             <li>Stores all your collection and deck data locally on your device only</li>
           </ul>
 
-          <h3 className="text-lg font-medium text-white mt-4 mb-2">Website</h3>
+          <h3 className="text-lg font-medium mt-4 mb-2">Website</h3>
           <p>The get-diced.com website:</p>
           <ul className="list-disc list-inside mt-2 space-y-1 ml-4">
             <li>Does NOT require account creation</li>
@@ -37,7 +37,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Data Storage</h2>
+          <h2 className="text-xl font-semibold mb-3">Data Storage</h2>
           <p>
             All card collection and deck data in the mobile app is stored locally on your device.
             We do not have access to your collection data. If you uninstall the app, your data
@@ -46,7 +46,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Shared Lists</h2>
+          <h2 className="text-xl font-semibold mb-3">Shared Lists</h2>
           <p>
             When you share a deck list using the "Share" feature, the deck data is uploaded to
             our server and assigned a unique URL. This shared data contains only card names and
@@ -56,7 +56,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Third-Party Services</h2>
+          <h2 className="text-xl font-semibold mb-3">Third-Party Services</h2>
           <p>
             The app downloads card data and images from get-diced.com servers. No personal
             information is transmitted during these downloads.
@@ -64,7 +64,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Children's Privacy</h2>
+          <h2 className="text-xl font-semibold mb-3">Children's Privacy</h2>
           <p>
             Our services do not collect personal information from anyone, including children
             under 13 years of age.
@@ -72,7 +72,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Changes to This Policy</h2>
+          <h2 className="text-xl font-semibold mb-3">Changes to This Policy</h2>
           <p>
             We may update this privacy policy from time to time. We will notify you of any
             changes by posting the new policy on this page and updating the "Last updated" date.
@@ -80,7 +80,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-white mb-3">Contact</h2>
+          <h2 className="text-xl font-semibold mb-3">Contact</h2>
           <p>
             If you have questions about this privacy policy, please open an issue on our{" "}
             <a

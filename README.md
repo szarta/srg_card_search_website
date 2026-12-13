@@ -139,8 +139,10 @@ re-syncs it once.
 ## Local preview ##
 
 `npm run dev` in `frontend/` serves card data from `static_build/out` and images
-from `backend/app/images`, so run `invoke build` first. Only shared lists and
-submissions still proxy to a local backend on port 8000.
+from `backend/app/images`, so run `invoke build` first. Shared lists go to
+decks.get-diced.com (`VITE_DECKS_API` overrides it). The card and browse pages
+are static (`static_build/templates`) and share `frontend/src/styles/site.css`
+with the app, so check those in `static_build/out` after a build.
 
 ## Host notes ##
 

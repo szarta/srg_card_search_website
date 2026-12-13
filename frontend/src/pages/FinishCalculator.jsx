@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, Fragment } from "react";
 import { useSearchParams } from "react-router-dom";
 
 const STATS = ["power", "technique", "agility", "strike", "submission", "grapple"];
@@ -228,48 +228,48 @@ function buildParams(state) {
   return params;
 }
 
-function successColor(success) {
-  if (success >= 0.99) return "text-green-400";
-  if (success >= 0.75) return "text-green-300";
-  if (success >= 0.5) return "text-yellow-300";
-  if (success >= 0.25) return "text-orange-300";
-  return "text-red-300";
+// Success level as a word, so the result never depends on colour.
+function successLevel(success) {
+  if (success >= 0.99) return "Certain";
+  if (success >= 0.75) return "Strong";
+  if (success >= 0.5) return "Moderate";
+  if (success >= 0.25) return "Weak";
+  return "Low";
 }
 
 /* ----- Presentational components ----- */
 
-// A competitor's six stat rows, each with a value and a secondary (bonus/modifier) input.
-function StatInputGroup({ values, secondary, secondaryLabel, onValueChange, onSecondaryChange }) {
+// A competitor's six stat rows: name, value, and a secondary (bonus/modifier) input.
+function StatInputGroup({ idPrefix, values, secondary, secondaryLabel, onValueChange, onSecondaryChange }) {
   return (
-    <div className="space-y-3 sm:space-y-4">
+    <div className="grid grid-cols-[minmax(6.5rem,1fr)_minmax(0,1fr)_minmax(0,1fr)] gap-x-2 gap-y-2 items-center">
+      <span />
+      <span className="eyebrow">Value</span>
+      <span className="eyebrow">{secondaryLabel}</span>
       {STATS.map((stat) => (
-        <div key={stat}>
-          <label className={`font-semibold text-sm sm:text-base block mb-1 ${STAT_COLORS[stat]}`}>
+        <Fragment key={stat}>
+          <label htmlFor={`${idPrefix}-${stat}`} className={`font-semibold ${STAT_COLORS[stat]}`}>
             {STAT_LABELS[stat]}
           </label>
-          <div className="grid grid-cols-2 gap-2 sm:gap-3">
-            <div>
-              <span className="text-gray-400 text-xs block mb-1">Value</span>
-              <input
-                type="number"
-                min="1"
-                max="30"
-                value={values[stat]}
-                onChange={(e) => onValueChange(stat, e.target.value)}
-                className="bg-gray-700 border border-gray-600 rounded px-3 py-2 text-white w-full text-sm sm:text-base"
-              />
-            </div>
-            <div>
-              <span className="text-gray-400 text-xs block mb-1">{secondaryLabel}</span>
-              <input
-                type="number"
-                value={secondary[stat]}
-                onChange={(e) => onSecondaryChange(stat, e.target.value)}
-                className="bg-gray-700 border border-gray-600 rounded px-3 py-2 text-white w-full text-sm sm:text-base"
-              />
-            </div>
-          </div>
-        </div>
+          <input
+            id={`${idPrefix}-${stat}`}
+            type="number"
+            inputMode="numeric"
+            min="1"
+            max="30"
+            value={values[stat]}
+            onChange={(e) => onValueChange(stat, e.target.value)}
+            className="field w-full min-w-0"
+          />
+          <input
+            type="number"
+            inputMode="numeric"
+            aria-label={`${STAT_LABELS[stat]} ${secondaryLabel.toLowerCase()}`}
+            value={secondary[stat]}
+            onChange={(e) => onSecondaryChange(stat, e.target.value)}
+            className="field w-full min-w-0"
+          />
+        </Fragment>
       ))}
     </div>
   );
@@ -277,64 +277,57 @@ function StatInputGroup({ values, secondary, secondaryLabel, onValueChange, onSe
 
 function ResultsTable({ results, resultName }) {
   return (
-    <div className="mt-6 sm:mt-8 bg-gray-800 rounded-lg p-3 sm:p-6">
-      <h2 className="text-xl sm:text-2xl font-bold mb-2 text-center">
-        {resultName ? resultName : "Results"}
+    <section className="panel mt-8 p-4 sm:p-6" aria-labelledby="results-title">
+      <p className="eyebrow">Results</p>
+      <h2 id="results-title" className="mb-4">
+        {resultName || "Finish odds by crowd meter"}
       </h2>
-      {resultName && <p className="text-center text-gray-400 mb-3 sm:mb-4 text-sm">Results</p>}
 
-      <div className="overflow-x-auto -mx-3 sm:mx-0">
-        <table className="w-full text-center min-w-[600px]">
-          <thead>
-            <tr className="border-b border-gray-600">
-              <th className="py-2 sm:py-3 px-2 sm:px-4 text-xs sm:text-sm">Crowd Meter</th>
-              {results.map((r) => (
-                <th key={r.cm} className="py-2 sm:py-3 px-2 sm:px-4 text-xs sm:text-sm">
-                  CM {r.cm}
+      <table className="w-full border-collapse text-left">
+        <thead>
+          <tr className="border-b border-line text-sm text-subtle">
+            <th scope="col" className="py-2 pr-3 font-semibold w-[5.5rem]">
+              Crowd meter
+            </th>
+            <th scope="col" className="py-2 pr-3 font-semibold">
+              Success
+            </th>
+            <th scope="col" className="py-2 font-semibold text-right w-[6rem]">
+              Breakout
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {results.map((r) => {
+            const pct = r.success * 100;
+            return (
+              <tr key={r.cm} className="border-b border-line last:border-0">
+                <th scope="row" className="py-3 pr-3 font-heading text-xl">
+                  {r.cm}
                 </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            <tr className="border-b border-gray-700">
-              <td className="py-2 sm:py-3 px-2 sm:px-4 font-semibold text-xs sm:text-sm">Success Rate</td>
-              {results.map((r) => (
-                <td
-                  key={r.cm}
-                  className={`py-2 sm:py-3 px-2 sm:px-4 font-bold text-xs sm:text-sm ${successColor(r.success)}`}
-                >
-                  {(r.success * 100).toFixed(1)}%
-                  {r.success >= 0.99 && " ✓"}
+                <td className="py-3 pr-3">
+                  <div className="flex items-baseline justify-between gap-2 mb-1">
+                    <span className="text-lg font-bold tabular-nums">{pct.toFixed(1)}%</span>
+                    <span className="text-sm text-muted">{successLevel(r.success)}</span>
+                  </div>
+                  {/* length carries the value; one colour throughout */}
+                  <div className="h-2 rounded-full bg-surface-2 overflow-hidden" aria-hidden="true">
+                    <div className="h-full rounded-full bg-gold" style={{ width: `${Math.min(pct, 100)}%` }} />
+                  </div>
                 </td>
-              ))}
-            </tr>
-            <tr>
-              <td className="py-2 sm:py-3 px-2 sm:px-4 font-semibold text-gray-400 text-xs sm:text-sm">Breakout %</td>
-              {results.map((r) => (
-                <td key={r.cm} className="py-2 sm:py-3 px-2 sm:px-4 text-gray-400 text-xs sm:text-sm">
-                  {(r.breakout * 100).toFixed(1)}%
-                </td>
-              ))}
-            </tr>
-          </tbody>
-        </table>
-      </div>
+                <td className="py-3 text-right tabular-nums text-muted">{(r.breakout * 100).toFixed(1)}%</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
 
-      <div className="mt-4 sm:mt-6 text-xs sm:text-sm text-gray-400">
-        <p><strong>Note:</strong> Success rate shows probability of successfully completing the finish.</p>
-        <p className="mt-2">
-          <span className="text-green-400">Green</span>: Strong |
-          <span className="text-yellow-300 ml-1 sm:ml-2">Yellow</span>: Moderate |
-          <span className="text-red-300 ml-1 sm:ml-2">Red</span>: Low
-        </p>
-        <div className="mt-3 sm:mt-4 p-2 sm:p-3 bg-gray-700 rounded border border-gray-600">
-          <p className="text-xs sm:text-sm text-gray-300">
-            <strong>💡 Share:</strong> The URL has been updated with all your inputs.
-            Copy and share the link!
-          </p>
-        </div>
-      </div>
-    </div>
+      <p className="mt-4 text-sm text-subtle">
+        Success is the chance the finish works at that crowd meter; breakout is the chance your
+        opponent breaks out. The page address now holds all your inputs, so you can copy it to
+        share this result.
+      </p>
+    </section>
   );
 }
 
@@ -363,6 +356,23 @@ export default function FinishCalculator() {
     if (s.breakoutAttempts !== null) {
       setBreakoutAttempts(s.breakoutAttempts);
       setBreakoutPenalties(s.breakoutPenalties);
+    }
+    // A shared link shows its result straight away
+    if ([...searchParams.keys()].length > 0) {
+      const rerolls = s.numRerolls ?? numRerolls;
+      const attempts = s.breakoutAttempts ?? breakoutAttempts;
+      const penalties = s.breakoutAttempts !== null ? s.breakoutPenalties : breakoutPenalties;
+      setResults(
+        computeCmResults(
+          s.playerStats,
+          s.opponentStats,
+          s.opponentModifiers,
+          s.finishBonuses,
+          rerolls > 0,
+          attempts,
+          penalties
+        )
+      );
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -432,30 +442,35 @@ export default function FinishCalculator() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-2 sm:px-4">
-      <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-center mb-4 sm:mb-8">Finish Calculator</h1>
+    <div>
+      <p className="eyebrow">Tools</p>
+      <h1 className="mb-2">Finish Calculator</h1>
+      <p className="text-muted mb-6 max-w-2xl">
+        The chance your finish works at each crowd meter, from both competitors' stats, your
+        re-rolls and the opponent's breakout attempts.
+      </p>
 
-      {/* Result Name */}
-      <div className="mb-4 sm:mb-6">
-        <label className="block font-semibold mb-2 text-sm sm:text-base">Result Name (optional)</label>
+      <div className="mb-6 grid gap-1 max-w-xl">
+        <label htmlFor="result-name" className="eyebrow">
+          Result name
+        </label>
         <input
+          id="result-name"
           type="text"
           value={resultName}
           onChange={(e) => setResultName(e.target.value)}
-          placeholder="e.g., Mr. Soleil - Sicilian Sun"
-          className="bg-gray-800 border border-gray-600 rounded px-3 sm:px-4 py-2 sm:py-3 text-white w-full text-sm sm:text-base"
+          placeholder="Optional, e.g. Mr. Soleil – Sicilian Sun"
+          className="field w-full"
         />
-        <p className="text-xs sm:text-sm text-gray-400 mt-1">
-          Give this calculation a name to identify it when sharing
-        </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
         {/* Player Stats */}
-        <div className="bg-gray-800 rounded-lg p-3 sm:p-6">
-          <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Your Competitor</h2>
+        <section className="panel p-4 sm:p-6">
+          <h2 className="text-text mb-4">Your competitor</h2>
 
           <StatInputGroup
+            idPrefix="you"
             values={playerStats}
             secondary={finishBonuses}
             secondaryLabel="Bonus"
@@ -463,27 +478,29 @@ export default function FinishCalculator() {
             onSecondaryChange={handleFinishBonusChange}
           />
 
-          <div className="mt-4 sm:mt-6">
-            <label className="block font-semibold mb-2 text-sm sm:text-base">Finish Re-rolls</label>
+          <div className="mt-5">
+            <label htmlFor="rerolls" className="eyebrow block mb-1">Finish re-rolls</label>
             <input
               type="number"
               min="0"
               max="5"
+              id="rerolls"
               value={numRerolls}
               onChange={(e) => setNumRerolls(Math.max(0, parseInt(e.target.value) || 0))}
-              className="bg-gray-700 border border-gray-600 rounded px-3 py-2 text-white w-full text-sm sm:text-base"
+              className="field w-full min-w-0"
             />
-            <p className="text-xs sm:text-sm text-gray-400 mt-1">
+            <p className="text-sm text-subtle mt-1">
               Number of times you can re-roll the finish roll
             </p>
           </div>
-        </div>
+        </section>
 
         {/* Opponent Stats */}
-        <div className="bg-gray-800 rounded-lg p-3 sm:p-6">
-          <h2 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Opponent</h2>
+        <section className="panel p-4 sm:p-6">
+          <h2 className="text-text mb-4">Opponent</h2>
 
           <StatInputGroup
+            idPrefix="opp"
             values={opponentStats}
             secondary={opponentModifiers}
             secondaryLabel="Modifier"
@@ -491,48 +508,47 @@ export default function FinishCalculator() {
             onSecondaryChange={handleOpponentModifierChange}
           />
 
-          <div className="mt-4 sm:mt-6">
-            <label className="block font-semibold mb-2 text-sm sm:text-base">Breakout Attempts</label>
+          <div className="mt-5">
+            <label htmlFor="breakouts" className="eyebrow block mb-1">Breakout attempts</label>
             <input
               type="number"
               min="1"
               max="10"
+              id="breakouts"
               value={breakoutAttempts}
               onChange={(e) => handleBreakoutAttemptsChange(e.target.value)}
-              className="bg-gray-700 border border-gray-600 rounded px-3 py-2 text-white w-full text-sm sm:text-base"
+              className="field w-full min-w-0"
             />
           </div>
 
-          <div className="mt-3 sm:mt-4">
-            <label className="block font-semibold mb-2 text-sm sm:text-base">Breakout Penalties</label>
+          <div className="mt-4">
+            <p className="eyebrow mb-1">Breakout penalties</p>
             <div className="space-y-2">
               {breakoutPenalties.map((penalty, idx) => (
                 <div key={idx} className="grid grid-cols-2 gap-2 items-center">
-                  <span className="text-gray-400 text-xs sm:text-sm">
-                    Attempt {idx + 1}:
-                  </span>
+                  <label htmlFor={`penalty-${idx}`} className="text-sm text-muted">
+                    Attempt {idx + 1}
+                  </label>
                   <input
+                    id={`penalty-${idx}`}
                     type="number"
                     value={penalty}
                     onChange={(e) => handleBreakoutPenaltyChange(idx, e.target.value)}
-                    className="bg-gray-700 border border-gray-600 rounded px-3 py-2 text-white w-full text-sm sm:text-base"
+                    className="field w-full min-w-0"
                   />
                 </div>
               ))}
             </div>
-            <p className="text-xs sm:text-sm text-gray-400 mt-2">
+            <p className="text-sm text-subtle mt-2">
               Penalty to opponent stats for each breakout attempt
             </p>
           </div>
-        </div>
+        </section>
       </div>
 
       {/* Calculate Button */}
-      <div className="mt-6 sm:mt-8 text-center">
-        <button
-          onClick={calculateResults}
-          className="bg-purple-600 hover:bg-purple-700 active:bg-purple-800 text-white font-bold py-3 px-6 sm:px-8 rounded-lg text-base sm:text-lg transition-colors w-full sm:w-auto"
-        >
+      <div className="mt-6 flex justify-center">
+        <button onClick={calculateResults} className="btn btn-primary w-full sm:w-auto px-10 text-base">
           Calculate
         </button>
       </div>

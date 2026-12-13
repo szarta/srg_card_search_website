@@ -121,45 +121,60 @@ async function createSharedDeck(names, title, articleTitle) {
 // close over share state.
 function buildMarkdownComponents(CodeBlock) {
   return {
-    h1: (props) => <h1 className="text-4xl font-bold mt-8 mb-4" {...props} />,
-    h2: (props) => <h2 className="text-3xl mt-6 mb-3" {...props} />,
-    h3: (props) => <h3 className="text-2xl mt-5 mb-2" {...props} />,
-    a: (props) => (
-      <a
-        className="text-cyan-300 hover:text-cyan-200 underline-offset-2 hover:underline"
-        {...props}
-      />
-    ),
-    ul: (props) => <ul className="list-disc list-outside ml-6 my-4 space-y-2" {...props} />,
-    ol: (props) => <ol className="list-decimal list-outside ml-6 my-4 space-y-2" {...props} />,
-    li: ({ node, children, ...props }) => (
-      <li className="text-white" {...props}>
+    h1: (props) => <h1 className="mt-10 mb-4" {...props} />,
+    h2: (props) => <h2 className="mt-10 mb-3" {...props} />,
+    h3: (props) => <h3 className="mt-6 mb-2" {...props} />,
+    a: (props) => <a className="text-link underline underline-offset-2 hover:text-text" {...props} />,
+    ul: (props) => <ul className="list-disc list-outside ml-6 my-4 space-y-2 max-w-[70ch]" {...props} />,
+    ol: (props) => <ol className="list-decimal list-outside ml-6 my-4 space-y-2 max-w-[70ch]" {...props} />,
+    li: ({ node: _node, children, ...props }) => (
+      <li {...props}>
         {renderChildrenWithBrackets(children, "li")}
       </li>
     ),
-    p: ({ node, children, ...props }) => (
-      <p {...props}>{renderChildrenWithBrackets(children, "p")}</p>
+    p: ({ node: _node, children, ...props }) => (
+      <p className="my-4 max-w-[70ch] text-[1.05rem] leading-relaxed" {...props}>
+        {renderChildrenWithBrackets(children, "p")}
+      </p>
     ),
-    td: ({ node, children, ...props }) => (
+    td: ({ node: _node, children, ...props }) => (
       <td {...props}>{renderChildrenWithBrackets(children, "td")}</td>
     ),
+    // CodeBlock adds its own <pre> for ordinary code; a deck fence renders as
+    // a grid, which must not sit inside <pre> (monospace, preserved spaces).
+    pre: ({ children }) => <>{children}</>,
     code: CodeBlock,
   };
+}
+
+// Front matter dates arrive as Date objects (YAML) or strings; show the
+// calendar date as written, whatever the reader's time zone.
+function formatArticleDate(d) {
+  const iso = d instanceof Date ? d.toISOString().slice(0, 10) : String(d).slice(0, 10);
+  const date = new Date(`${iso}T12:00:00`);
+  return Number.isNaN(date.getTime())
+    ? String(d)
+    : date.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
 }
 
 function ArticleHeader({ meta }) {
   return (
     <header className="mb-8">
-      <h1 className="text-4xl font-bold">{meta.title}</h1>
+      <p className="eyebrow">
+        <a href="/decks" className="text-subtle no-underline hover:text-text">
+          ← Deck articles
+        </a>
+      </p>
+      <h1 className="mb-2">{meta.title}</h1>
       {(meta.author || meta.date) && (
-        <p className="text-sm text-gray-300">
+        <p className="text-muted m-0">
           {meta.author && (
             <>
               by{" "}
               {meta.author_email ? (
                 <a
                   href={`mailto:${meta.author_email}`}
-                  className="text-cyan-300 hover:text-cyan-200 underline-offset-2 hover:underline"
+                  className="text-link underline underline-offset-2 hover:text-text"
                 >
                   {meta.author}
                 </a>
@@ -168,7 +183,7 @@ function ArticleHeader({ meta }) {
               )}
             </>
           )}
-          {meta.date && <>{" – "}{new Date(meta.date).toLocaleDateString()}</>}
+          {meta.date && <>{" · "}{formatArticleDate(meta.date)}</>}
         </p>
       )}
       {meta.video && (
@@ -211,7 +226,7 @@ export default function ArticlePage() {
   }, [slug]);
 
   if (!content) {
-    return <div className="p-6 text-white">Loading…</div>;
+    return <p className="text-subtle">Loading…</p>;
   }
 
   // Share handler for decks
@@ -232,7 +247,9 @@ export default function ArticlePage() {
   };
 
   // Recognize ```deck code fences and render the grid with exports
-  const CodeBlock = ({ inline, className, children, ...props }) => {
+  const CodeBlock = ({ className, children, ...props }) => {
+    // react-markdown 10 has no `inline` flag: inline code has no language and no newline
+    const inline = !className && !String(children ?? "").includes("\n");
     if (inline) {
       return (
         <code className={className} {...props}>
@@ -244,8 +261,10 @@ export default function ArticlePage() {
     const deck = parseDeckFence(className, children);
     if (!deck) {
       return (
-        <pre className={className} {...props}>
-          <code>{children}</code>
+        <pre className="panel p-4 overflow-x-auto text-sm">
+          <code className={className} {...props}>
+            {children}
+          </code>
         </pre>
       );
     }
@@ -263,9 +282,8 @@ export default function ArticlePage() {
   };
 
   return (
-    // Full-width page wrapper paints background and clips any horizontal overflow
-    <div className="min-h-screen w-[100dvw] bg-purple-800 overflow-x-clip">
-      <article className="prose prose-invert max-w-none w-full mx-auto px-4 sm:px-6 py-6 text-white">
+    <div>
+      <article className="w-full">
         <ArticleHeader meta={meta} />
 
         {/* Markdown Body */}

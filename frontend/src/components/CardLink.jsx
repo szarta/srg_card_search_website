@@ -30,10 +30,7 @@ export default function CardLink({ name }) {
   if (!card) return <span className="italic">{name}</span>;
 
   return (
-    <Link
-      to={`/card/${card.slug}`}
-      className="text-cyan-300 hover:text-cyan-200 underline underline-offset-2"
-    >
+    <Link to={`/card/${card.slug}`} reloadDocument className="text-link underline underline-offset-2 hover:text-text">
       {card.name}
     </Link>
   );

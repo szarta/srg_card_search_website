@@ -106,9 +106,9 @@ function ErrorBanner({ errors }) {
   const label =
     errors.length === 1 && errors[0].includes("Unmatched") ? "Unmatched names:" : "Errors:";
   return (
-    <div className="mb-4 p-3 bg-red-50 border border-red-200 rounded-xl">
-      <span className="font-semibold text-red-800">{label}</span>
-      <span className="text-red-700 ml-1">{errors.join(", ")}</span>
+    <div className="panel mb-4 p-3 border-danger" role="alert">
+      <span className="font-semibold text-danger">{label}</span>
+      <span className="text-text ml-1">{errors.join(", ")}</span>
     </div>
   );
 }
@@ -223,55 +223,51 @@ export default function CreateList() {
   const exportFileName = computeExportFileName(query);
 
   return (
-    <div className="max-w-5xl mx-auto p-4">
-      <h1 className="text-2xl font-bold mb-3">
-        Create List
-        {loadedFromShare && listName && (
-          <span className="text-lg font-normal text-gray-600 ml-2">- {listName}</span>
-        )}
-      </h1>
-      <p className="text-sm opacity-80 mb-4">
-        Paste one card name per line. Lines starting with <code>#</code> are ignored.
-        {loadedFromShare && (
-          <span className="block text-blue-600 mt-1">
-            ✓ Loaded from shared link
-          </span>
-        )}
+    <div>
+      <p className="eyebrow">
+        {loadedFromShare ? "Shared list" : "Card lists"}
+      </p>
+      <h1 className="mb-2">{loadedFromShare && listName ? listName : "Create List"}</h1>
+      <p className="text-muted mb-5 max-w-2xl">
+        {loadedFromShare
+          ? "Loaded from a shared link. Edit the names below and build again, or share it as a new list."
+          : "Paste one card name per line to see the cards, export them, or share the list. Lines starting with # are ignored."}
       </p>
 
-      <div className="grid gap-3 mb-4">
-        <input
-          type="text"
-          className="w-full rounded-xl border p-3 bg-white text-black border-slate-300
-                     placeholder-slate-500 focus:outline-none focus:ring"
-          placeholder="List name (optional)"
-          value={listName}
-          onChange={(e) => setListName(e.target.value)}
-        />
+      <div className="panel p-4 grid gap-3 mb-4">
+        <div className="grid gap-1">
+          <label htmlFor="list-name" className="eyebrow">
+            List name
+          </label>
+          <input
+            id="list-name"
+            type="text"
+            className="field w-full"
+            placeholder="Optional"
+            value={listName}
+            onChange={(e) => setListName(e.target.value)}
+          />
+        </div>
 
-        <textarea
-          ref={textareaRef}
-          className="w-full min-h-[200px] rounded-xl border p-3 font-mono
-                     bg-white text-black border-slate-300 placeholder-slate-500
-                     focus:outline-none focus:ring"
-          placeholder={`Example:\n"3/4 Wrist Lock"\n4 Starts the Party\nAlana Antoinnette`}
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-        />
+        <div className="grid gap-1">
+          <label htmlFor="list-names" className="eyebrow">
+            Card names
+          </label>
+          <textarea
+            id="list-names"
+            ref={textareaRef}
+            className="field w-full min-h-[220px] font-[family-name:var(--font-mono)] text-sm leading-relaxed"
+            placeholder={`Example:\n"3/4 Wrist Lock"\n4 Starts the Party\nAlana Antoinnette`}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+          />
+        </div>
 
         <div className="flex gap-2 flex-wrap">
-          <button
-            className="px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white"
-            onClick={handleBuild}
-            disabled={loading}
-          >
-            {loading ? "Building…" : "Build Grid"}
+          <button className="btn btn-primary" onClick={handleBuild} disabled={loading}>
+            {loading ? "Building…" : "Build grid"}
           </button>
-
-          <button
-            className="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-black"
-            onClick={handleClear}
-          >
+          <button className="btn" onClick={handleClear}>
             Clear
           </button>
         </div>

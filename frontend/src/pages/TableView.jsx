@@ -43,33 +43,41 @@ function buildQuery(filters, limit, offset) {
   return q;
 }
 
+// Wide free-text columns get room to wrap; the rest stay on one line.
+const WIDE = new Set(["card_text", "errata_text", "comments"]);
+const CELL = "px-3 py-2 border-b border-line align-top";
+
+const prettyHeader = (c) => (c === "db_uuid" ? "ID" : c.replace(/_/g, " "));
+
 function renderCell(r, c) {
   let v = r?.[c];
   if (v === null || v === undefined) v = "";
 
-  // Name links to card detail
+  // Name links to the card page
   if (c === "name" && r?.db_uuid) {
     return (
-      <td key={c} className="px-3 py-2 border-b border-gray-800 break-all">
-        <Link className="text-srgPurple hover:underline" to={`/card/${r.db_uuid}`}>
+      <td key={c} className={`${CELL} min-w-48 font-semibold`}>
+        <Link className="text-link hover:text-text" to={`/card/${r.db_uuid}`} reloadDocument>
           {String(v)}
         </Link>
       </td>
     );
   }
 
-  // Make srg_url clickable
-  if (c === "srg_url" && typeof v === "string" && v) {
+  // Links: short label, full address on hover
+  if ((c === "srg_url" || c === "srgpc_url") && typeof v === "string" && v) {
     return (
-      <td key={c} className="px-3 py-2 border-b border-gray-800 break-all">
-        <a href={v} target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline">
-          {v}
+      <td key={c} className={`${CELL} whitespace-nowrap`}>
+        <a href={v} target="_blank" rel="noopener noreferrer" title={v} className="text-link hover:text-text">
+          Open ↗
         </a>
       </td>
     );
   }
 
-  if (Array.isArray(v) || typeof v === "object") {
+  if (Array.isArray(v)) {
+    v = v.join(", ");
+  } else if (typeof v === "object") {
     try {
       v = JSON.stringify(v);
     } catch {
@@ -78,7 +86,12 @@ function renderCell(r, c) {
   }
 
   return (
-    <td key={c} className="px-3 py-2 border-b border-gray-800 break-all">
+    <td
+      key={c}
+      className={`${CELL} ${WIDE.has(c) ? "min-w-[26rem] whitespace-pre-line" : "whitespace-nowrap"} ${
+        c === "db_uuid" ? "font-[family-name:var(--font-mono)] text-xs text-subtle" : ""
+      }`}
+    >
       {String(v)}
     </td>
   );
@@ -120,30 +133,26 @@ function ResultsTable({ rows, columns, totalCount, hasOverride }) {
 
   return (
     <>
-      <p className="text-gray-300 mb-2">{summary}</p>
+      <p className="text-sm text-subtle mb-2">{summary}</p>
 
-      <div className="overflow-x-auto overflow-y-auto max-h-[75vh] border border-gray-700 rounded">
-        <table className="w-full">
-          <thead className="bg-gray-900 sticky top-0 z-10 shadow">
+      <div className="overflow-auto max-h-[75vh] panel">
+        <table className="w-max min-w-full border-collapse text-sm">
+          <thead className="bg-surface-2 sticky top-0 z-10">
             <tr>
               {columns.map((c) => (
                 <th
                   key={c}
-                  className={`text-left px-3 py-2 border-b border-gray-700 ${
-                    c === "name" ? "min-w-64" : ""
-                  }`}
+                  scope="col"
+                  className="text-left px-3 py-2 border-b border-line-strong whitespace-nowrap capitalize font-semibold"
                 >
-                  {c}
+                  {prettyHeader(c)}
                 </th>
               ))}
             </tr>
           </thead>
           <tbody>
             {rows.map((r, idx) => (
-              <tr
-                key={r?.db_uuid || `${idx}`}
-                className={idx % 2 ? "bg-gray-900" : "bg-gray-950"}
-              >
+              <tr key={r?.db_uuid || `${idx}`} className={idx % 2 ? "bg-surface" : "bg-bg"}>
                 {columns.map((c) => renderCell(r, c))}
               </tr>
             ))}
@@ -222,52 +231,48 @@ export default function TableView(props) {
   const hasOverride = Array.isArray(rowsOverride);
 
   return (
-    <div className="min-h-screen flex flex-col text-white">
-      <div className="w-full px-4 py-8">
-        <div className="flex items-center justify-between mb-4">
-          <h1 className="text-3xl font-bold">Results Table</h1>
-          <div className="flex items-center gap-2">
-            {enableExport && (
+    <div>
+      <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
+        <div>
+          <p className="eyebrow">Search results</p>
+          <h1 className="mb-0">Table view</h1>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <Link to={`/?${searchParams.toString()}`} className="btn">
+            ← Back to cards
+          </Link>
+          {enableExport && (
             <>
-                <button
+              <button
                 onClick={handleDownloadCSV}
-                className="px-3 py-2 bg-emerald-700 rounded hover:bg-emerald-600"
+                className="btn"
                 disabled={loading || rows.length === 0}
                 title="Download all rows as CSV"
-                >
+              >
                 Download CSV
-                </button>
-                <button
+              </button>
+              <button
                 onClick={handleDownloadHTML}
-                className="px-3 py-2 bg-indigo-700 rounded hover:bg-indigo-600"
+                className="btn"
                 disabled={loading || rows.length === 0}
-                >
-                Download HTML (no CSS)
-                </button>
+                title="Download all rows as a plain HTML table"
+              >
+                Download HTML
+              </button>
             </>
-            )}
-            <Link
-              to={`/?${searchParams.toString()}`}
-              className="px-3 py-2 bg-gray-800 rounded hover:bg-gray-700"
-            >
-              ← Back to Grid
-            </Link>
-          </div>
+          )}
         </div>
-
-        {loading ? (
-          <p className="text-gray-400">Loading full result set…</p>
-        ) : error ? (
-          <p className="text-red-400">{error}</p>
-        ) : (
-          <ResultsTable
-            rows={rows}
-            columns={columns}
-            totalCount={totalCount}
-            hasOverride={hasOverride}
-          />
-        )}
       </div>
+
+      {loading ? (
+        <p className="text-subtle">Loading all matching cards…</p>
+      ) : error ? (
+        <p className="text-danger" role="alert">
+          {error}
+        </p>
+      ) : (
+        <ResultsTable rows={rows} columns={columns} totalCount={totalCount} hasOverride={hasOverride} />
+      )}
     </div>
   );
 }

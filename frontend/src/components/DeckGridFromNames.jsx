@@ -66,12 +66,12 @@ function DeckToolbar({ onShare, sharing, hasRows, enableExport, loading, onExpor
       {/* Share button - positioned with export buttons */}
       {onShare && hasRows && (
         <button
-          className="px-3 py-2 rounded-xl bg-green-600 hover:bg-green-500 text-white"
+          className="btn btn-primary"
           onClick={onShare}
           disabled={sharing}
           title="Create shareable link for this list"
         >
-          {sharing ? "Creating..." : "Copy Shareable Link"}
+          {sharing ? "Creating link…" : "Copy shareable link"}
         </button>
       )}
 
@@ -79,7 +79,7 @@ function DeckToolbar({ onShare, sharing, hasRows, enableExport, loading, onExpor
       {enableExport && (
         <>
           <button
-            className="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-black"
+            className="btn"
             onClick={onExportCsv}
             disabled={loading || !hasRows}
             title="Download visible deck as CSV"
@@ -87,12 +87,12 @@ function DeckToolbar({ onShare, sharing, hasRows, enableExport, loading, onExpor
             Download CSV
           </button>
           <button
-            className="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-black"
+            className="btn"
             onClick={onExportHtml}
             disabled={loading || !hasRows}
             title="Download visible deck as HTML (no CSS)"
           >
-            Download HTML (no CSS)
+            Download HTML
           </button>
         </>
       )}
@@ -104,35 +104,32 @@ function DeckToolbar({ onShare, sharing, hasRows, enableExport, loading, onExpor
 function SharePanel({ shareUrl }) {
   if (!shareUrl) return null;
   return (
-    <div className="mt-3 p-4 bg-green-50 border border-green-200 rounded-xl">
-      <p className="text-sm font-semibold text-green-800 mb-3">
-        Shareable link created and copied to clipboard!
-      </p>
-      <div className="flex gap-4 items-start">
-        {/* QR Code */}
-        <div className="flex-shrink-0 bg-white p-3 rounded-lg border border-green-300">
+    <div className="panel mt-4 p-4 border-ok" role="status">
+      <p className="text-sm font-semibold text-ok mb-3">✓ Link created and copied to the clipboard</p>
+      <div className="flex flex-wrap gap-4 items-start">
+        {/* QR code: dark on white, so phones can scan it */}
+        <div className="flex-shrink-0 bg-white p-3 rounded-lg">
           <QRCodeSVG value={shareUrl} size={160} level="M" includeMargin={false} />
-          <p className="text-xs text-center text-gray-600 mt-2">Scan to import</p>
+          <p className="text-xs text-center text-gray-700 mt-2 mb-0">Scan to import</p>
         </div>
 
         {/* URL and Copy button */}
         <div className="flex-1 min-w-0">
-          <label className="text-xs font-medium text-green-800 mb-1 block">Share URL:</label>
+          <label htmlFor="share-url" className="eyebrow mb-1 block">Share link</label>
           <div className="flex gap-2">
             <input
+              id="share-url"
               type="text"
               readOnly
               value={shareUrl}
-              className="flex-1 p-2 text-sm border rounded bg-white text-gray-800"
+              onFocus={(e) => e.currentTarget.select()}
+              className="field flex-1 min-w-0 text-sm"
             />
-            <button
-              onClick={() => navigator.clipboard.writeText(shareUrl)}
-              className="px-3 py-2 text-sm bg-green-600 hover:bg-green-500 text-white rounded whitespace-nowrap"
-            >
+            <button onClick={() => navigator.clipboard.writeText(shareUrl)} className="btn whitespace-nowrap">
               Copy
             </button>
           </div>
-          <p className="text-xs text-gray-600 mt-2">
+          <p className="text-xs text-subtle mt-2">
             Share this link or scan the QR code to import this deck
           </p>
         </div>
@@ -228,11 +225,11 @@ export default function DeckGridFromNames({
   };
 
   return (
-    <section className="my-8">
+    <section className="my-8 [&_.tile-grid]:mt-4">
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <div>
-          <h3 className="text-2xl font-semibold">{title}</h3>
-          <p className="text-sm text-gray-400">
+          <h3 className="text-2xl text-text mb-0">{title}</h3>
+          <p className="text-sm text-subtle m-0">
             {baseCount.toLocaleString()} item{baseCount === 1 ? "" : "s"}
           </p>
         </div>
@@ -252,15 +249,15 @@ export default function DeckGridFromNames({
       <SharePanel shareUrl={shareUrl} />
 
       {loading ? (
-        <p className="text-gray-400 mt-4">Loading...</p>
+        <p className="text-subtle mt-4">Loading…</p>
       ) : effectiveRows.length === 0 ? (
-        <p className="text-gray-400 mt-4">No cards found.</p>
+        <p className="text-subtle mt-4">No cards found.</p>
       ) : (
         <CardGrid cards={pageSlice} />
       )}
 
       {notFound.length > 0 && !rowsOverride && (
-        <p className="mt-3 text-xs text-amber-300">
+        <p className="mt-3 text-sm text-danger">
           Couldn't find: {notFound.join(", ")}
         </p>
       )}

@@ -32,18 +32,18 @@ export default function CardImage({ name }) {
       <img
         src={FALLBACK_FULL}
         alt={name}
-        className="my-4 block mx-auto max-w-xs rounded shadow-lg"
+        className="my-4 block mx-auto w-full max-w-xs rounded-xl shadow-[0_12px_32px_rgb(0_0_0/0.5)]"
       />
     );
   }
 
-  if (!card) return <div>Loading {name}…</div>;
+  if (!card) return <div className="my-4 mx-auto max-w-xs aspect-[5/7] rounded-xl bg-surface" aria-label={`Loading ${name}`} />;
 
   return (
     <img
       src={`/images/fullsize/${card.db_uuid.slice(0, 2)}/${card.db_uuid}.webp`}
       alt={name}
-      className="my-4 block mx-auto max-w-xs rounded shadow-lg"
+      className="my-4 block mx-auto w-full max-w-xs rounded-xl shadow-[0_12px_32px_rgb(0_0_0/0.5)]"
       onError={(e) => {
         e.currentTarget.onerror = null;
         e.currentTarget.src = FALLBACK_FULL;

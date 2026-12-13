@@ -12,7 +12,8 @@
 </head>
 <body>
 {# Keep in step with the React header/footer in frontend/src/components/SiteChrome.jsx #}
-{% set nav = [("/", "Search"), ("/browse/main-deck", "Browse"), ("/decks", "Decks"),
+{% set nav = [("/", "Search"), ("/browse/main-deck", "Browse"), ("/decks", "Public Decks"),
+              ("https://decks.get-diced.com/decks/", "Manage Decks"),
               ("/create-list", "Create List"), ("/finish-calculator", "Finish Calculator")] %}
 <header class="site-header">
   <div class="site-header__inner">

@@ -6,6 +6,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or stop any lead Grapple.
   comments: ''
   release_set: Unknown
@@ -17,6 +18,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     The player with fewest cards in hand draws 1 card.'
@@ -3750,6 +3752,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The Crowd Meter is considered -1 for all Stop text.'
@@ -3762,6 +3765,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player discards the bottom card of their deck.
@@ -3977,6 +3981,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Ladder" in the name, stop any Strike.
   tags: []
 - name: Cut You Off
@@ -4127,6 +4132,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     When Strikes are stopped, they have blank text until the end of the turn.'
@@ -5785,6 +5791,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.
 
     Discard 1 Lead your opponent has in play.'
@@ -5811,6 +5818,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Each player flips 1 card or stop any Lead Grapple.
   tags: []
   text_lines_count: 2
@@ -5821,6 +5829,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.  Look at the top card of your opponent's deck, you may flip it.
   tags:
     - Old School Wave 1
@@ -5947,6 +5956,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: 'Your next turn roll is +1.
 
     If the Crowd Meter is 2 or greater stop any Lead Grapple.'
@@ -6059,6 +6069,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.  Flip 1 card.
   tags:
     - Old School Wave 3
@@ -6104,6 +6115,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple. Draw 1 card, then bury 1 card in your hand.
   tags:
     - Old School Wave 2
@@ -6161,6 +6173,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
+  is_stop: true
   card_text: Each player shuffles their deck or stop any Lead Grapple.
   tags: []
   text_lines_count: 2
@@ -14057,6 +14070,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'If your Agility skill is greater than your opponent''s Agility skill, stop any Grapple.
 
     Each player draws 1 card.'
@@ -14270,6 +14284,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
+  is_stop: true
   card_text: 'If your Strike skill is greater than your opponent''s Strike skill stop any Grapple.
 
     Each player draws 1 card.'
@@ -14807,6 +14822,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     Each player draws 1 card.'
@@ -15266,6 +15282,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
+  is_stop: true
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     Each player draws 1 card.'
@@ -15720,6 +15737,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Shuffle 2 cards from your discard pile into your deck.'
@@ -15733,6 +15751,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player draws 1 card.'
@@ -15790,6 +15809,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Draw 2 cards.'
@@ -15836,6 +15856,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique is greater than your opponent''s Technique, stop any Strike.
 
     Put 1 card from your discard pile on top of your deck.'
@@ -15849,6 +15870,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is at least 3 greater than your opponent''s Technique skill, stop any Strike.
 
     Look at your opponent''s hand.'
@@ -15874,6 +15896,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Your opponent discard 1 random card from their hand.'
@@ -15910,6 +15933,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: If your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags:
     - Old School Wave 1
@@ -15930,6 +15954,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your Technique skill, stop any Strike.
 
     Your opponent''s next turn roll is -2.'
@@ -15973,6 +15998,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player draws 1 card.'
@@ -16060,6 +16086,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is at least 3 greater than your opponent''s Submission skill, stop any Strike.
 
     Look at your opponent''s hand.'
@@ -16080,6 +16107,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: Each player flips 1 card or if your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags: []
 - name: Hurricane Hold
@@ -16109,6 +16137,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player reveals 1 card in their hand.'
@@ -16159,6 +16188,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is at least 2 greater than your opponent''s Submission skill, stop any Strike.
 
     Your next turn roll is +1.'
@@ -16170,6 +16200,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your Submission skill, stop any Strike.
 
     Your next turn roll is +2.'
@@ -16195,6 +16226,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
@@ -16208,6 +16240,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player reveals 1 card in their hand.'
@@ -16260,6 +16293,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: Draw 1 card or if the Crowd Meter is 1 or greater and your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags:
     - Old School Wave 1
@@ -16305,6 +16339,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Strike.
   tags:
     - Old School Wave 1
@@ -16345,6 +16380,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Choose 1 card your opponent has in play and discard it.'
@@ -16358,6 +16394,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -16400,6 +16437,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Draw 1 card.
 
     If the Crowd Meter is 1 or greater and your Technique sklil is greater than your opponent''s Technique skill, stop any Strike.'
@@ -16482,6 +16520,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'Your next turn roll is +1.
 
     If your Technique skill is at least 2 greater than your opponent''s Technique skill, stop any Strike.'
@@ -16518,6 +16557,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.  Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
   wants_keywords:
@@ -16529,6 +16569,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: Each player flips 1 card or if your Technique skill is greater than your opponent's Technique skill, stop any Strike.
   tags: []
 - name: Wall of Fire
@@ -16551,6 +16592,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: Each player flips 1 card or if your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags: []
 - name: Wrap in the Steel Chains
@@ -19096,6 +19138,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
+  is_stop: true
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Each player draws 1 card.'
@@ -20344,6 +20387,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
+  is_stop: true
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     Each player draws 1 card.'
@@ -20703,6 +20747,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Your opponent and your tag team partner draw 1 card.
@@ -20715,6 +20760,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike or each player chooses 1 card their opponent has in play and discards it.
   tags: []
 - name: Chicken Wing of Crunchiness!
@@ -20744,6 +20790,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player reveals the top card of their deck and adds it to their hand.
@@ -20784,6 +20831,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player draws 1 card.'
@@ -20795,6 +20843,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Technique.'
@@ -20808,6 +20857,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: Each player flips 1 card or if your opponent has another Strike in play, stop any Strike.
   tags: []
 - name: Big-Brain Plays
@@ -20817,6 +20867,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: Each player shuffles 1 Submission from their discard pile into their deck or if your opponent has another Strike in play, stop any Strike.
   tags: []
 - name: Big Flex
@@ -20844,6 +20895,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Submission.'
@@ -20886,6 +20938,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player buries 1 card in their hand.'
@@ -20914,6 +20967,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The Crowd Meter is considered +1 for all Stop text.'
@@ -20945,6 +20999,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater and your opponent has another Strike in play, stop any Strike.
 
     Your next turn roll is +1.'
@@ -20966,6 +21021,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent cannot increase their turn rolls.'
@@ -21013,6 +21069,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater and your opponent has another Strike in play, stop any Strike.
 
     Draw 1 card.'
@@ -21026,6 +21083,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +1 to your next turn roll.'
@@ -21036,6 +21094,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to your next turn roll.'
@@ -21077,6 +21136,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If you have a card with "Ring Step" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
   wants_keywords:
@@ -21088,6 +21148,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If you have a card in play with "Sledgehammer" in the name and your opponent has another Strike in play, stop any Strike.
 
     Your opponent randomly buries 1 card in their hand.'
@@ -21101,6 +21162,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If you have a card with "Chain" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
   wants_keywords:
@@ -21188,6 +21250,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If your opponent has another Strike card in play, stop any Strike.
   tags:
     - Old School Wave 1
@@ -21198,6 +21261,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Draw 2 cards.'
@@ -21218,6 +21282,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent randomly discards 1 card from their hand.'
@@ -21229,6 +21294,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
@@ -21242,6 +21308,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player reveals 2 cards in their hand.'
@@ -21288,6 +21355,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Shuffle 2 cards from your discard pile into your deck.'
@@ -21310,6 +21378,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent randomly discards 1 card from their hand.'
@@ -21330,6 +21399,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or if your opponent has another Strike in play, stop any Strike.
   tags: []
 - name: Roar to the Crowd
@@ -21350,6 +21420,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Submission.'
@@ -21376,6 +21447,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike or each player buries 1 card in their discard pile.
   tags: []
 - name: Shoulder Claw
@@ -21395,6 +21467,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent cannot force you to move cards from your hand to any other location.'
@@ -21466,6 +21539,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Copy the text of a Strike your opponent has in play until the end of the turn.'
@@ -21514,6 +21588,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike. Each player buries 1 card in their opponent's discard pile.
   tags: []
 - name: American Sledgehammer Shot
@@ -26085,6 +26160,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'If you have a card in play with "Sledgehammer" in the name, stop any Strike.
 
     Draw 2 cards, your opponent randomly buries 1 card in their hand.'
@@ -26198,6 +26274,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'If this is a Tag Team match, stop any Strike.
 
     Your Tag partner draws 1 card.'
@@ -26220,6 +26297,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: 'Draw 1 card.
 
     If you are a Tag Team or a Trio, stop any Strike.'
@@ -26255,6 +26333,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Each player flips 1 card or stop any Strike.
   tags: []
 - name: Dragon Arm Lock
@@ -26502,6 +26581,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
+  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or stop any Strike.
   tags: []
 - name: Shoulder Lock
@@ -38038,6 +38118,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
+  is_stop: true
   card_text: '+3 to Technique
 
     +2 to Submission
@@ -83501,6 +83582,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player flips 1 card.'
@@ -83512,6 +83594,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'
@@ -84548,6 +84631,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Table" in the name, stop any Strike.
   tags: []
   wants_keywords:
@@ -84570,6 +84654,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
@@ -84991,6 +85076,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player randomly discards 1 card from their hand.'
@@ -85002,6 +85088,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The player with the fewest cards in hand draws 1 card.'
@@ -86232,6 +86319,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission is greater than your opponents Submission skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -86245,6 +86333,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponents Technique skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -86258,6 +86347,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponents Technique skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -86271,6 +86361,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
+  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
@@ -87440,6 +87531,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
+  is_stop: true
   card_text: 'If you have another Follow Up in play, discard 1 card you opponent has in play.
 
     If your opponent hit a Strike this turn, stop any Strike.'
@@ -90930,6 +91022,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'
@@ -90940,6 +91033,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
+  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'

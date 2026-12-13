@@ -257,7 +257,7 @@ export default function CreateList() {
             id="list-names"
             ref={textareaRef}
             className="field w-full min-h-[220px] font-[family-name:var(--font-mono)] text-sm leading-relaxed"
-            placeholder={`Example:\n"3/4 Wrist Lock"\n4 Starts the Party\nAlana Antoinnette`}
+            placeholder={`Example:\n"3/4 Wrist Lock"\n4 Starts The Party\nAlana Antoinnette`}
             value={text}
             onChange={(e) => setText(e.target.value)}
           />

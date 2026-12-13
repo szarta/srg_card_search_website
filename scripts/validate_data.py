@@ -10,7 +10,7 @@ Checks
   images     cards with no fullsize, thumbnail or mobile image
   capitals   card names with a word that doesn't start with a capital (the app
              sorts by exact name, so "the" and "The" sort apart); exceptions
-             in NAME_CASE_OK
+             in NAME_CASE_OK / WORD_CASE_OK
   relations  related_cards / related_finishes pointing at uuids not in the data
   finishes   single competitors missing a #28 Strike, #29 Grapple or
              #30 Submission finish, or with a finish of the wrong number/type
@@ -69,8 +69,11 @@ def check_images(cards, images: Path):
     return out
 
 
-# Names that keep a lower-case word on purpose (exact card names).
-NAME_CASE_OK: set[str] = set()
+# Kept lower-case on purpose (Brandon, 2026-12-13): styled names, and in any
+# name foreign-language small words and shortened words.
+NAME_CASE_OK = {"xROYCE (V1)", "xROYCE (V2)", "xHidden Threatx", "ō-Yoroi", "Anika al'Namira"}
+WORD_CASE_OK = {"de", "del", "los", "las", "la", "y", "por", "más", "du", "di", "von", "no", "ni",
+                "'em", "em'", "'n", "n"}
 
 
 def _cap_word(w: str) -> str:
@@ -90,7 +93,7 @@ def check_capitals(cards):
         if name in NAME_CASE_OK:
             continue
         words = name.split(" ")
-        fixed = [_cap_word(w) for w in words]
+        fixed = [w if w in WORD_CASE_OK else _cap_word(w) for w in words]
         if fixed != words:
             low = [w for w, f in zip(words, fixed) if w != f]
             out.append((c, f"lower-case {', '.join(repr(w) for w in low)} → \"{' '.join(fixed)}\""))
@@ -198,7 +201,7 @@ def main() -> int:
                          [card_line(c, slugs, w) for c, w in found]))
     if want("capitals"):
         found = check_capitals(cards)
-        sections.append(("Card name capitals", "Capitalise each word (Brandon, 2026-12-13); add real exceptions to NAME_CASE_OK in this script.",
+        sections.append(("Card name capitals", "Capitalise each word (Brandon, 2026-12-13); exceptions are NAME_CASE_OK / WORD_CASE_OK in this script.",
                          [card_line(c, slugs, w) for c, w in found]))
     if want("relations"):
         found = check_relations(cards, by_uuid)

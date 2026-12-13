@@ -6453,8 +6453,9 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
-- name: Drop Onto the Top Rope
+- name: Drop Onto The Top Rope
   db_uuid: 9b9c64d9caa84f4ea4976b2b34dc7366
   card_type: MainDeckCard
   atk_type: Grapple
@@ -6464,6 +6465,7 @@
 
     Flip 1 card.'
   tags: []
+  is_stop: true
   text_lines_count: 4
 - name: Close Combat
   db_uuid: 52f8867bea8e4a89ab6b5abf43fdbe34
@@ -6887,6 +6889,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
   text_lines_count: 4
 - name: Toss From The Turnbuckle
   db_uuid: 2c230f5b46df476cacf45605d3c893ab
@@ -6997,6 +7000,7 @@
 
     Discard 1 Lead your opponent has in play.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Bob & Weave
   db_uuid: 9c89a299c9f9413fbe3329704698f977
@@ -7114,6 +7118,7 @@
     Flip 1 card.'
   tags:
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
 - name: Face Twist
   db_uuid: 053684b6253a42868b0a21014188206e
@@ -7235,6 +7240,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
   text_lines_count: 4
 - name: Knee to the Back
   db_uuid: 67431b96dc0744689bea566532fbafb3
@@ -7261,6 +7267,7 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
 - name: Lockjaw
   db_uuid: 30249467b3ff48dcb6b971e9b5d7182f
@@ -7527,6 +7534,7 @@
     Bury 1 Strike in either player''s discard pile.'
   tags:
     - Super Lucha
+  is_stop: true
   text_lines_count: 4
 - name: Going Over the Baseball Bat
   db_uuid: 395b41d64e274618824156cd67b8bfcd
@@ -7553,6 +7561,7 @@
 
     Look at the top card of your opponent''s deck, you may flip it.'
   tags: []
+  is_stop: true
   text_lines_count: 6
 - name: Taking You To School
   db_uuid: c9587149b6cb43a8ac36ac3c7228e345
@@ -7688,6 +7697,7 @@
 
     This match has no disqualifications.'
   tags: []
+  is_stop: true
   text_lines_count: 3
 - name: Flash Kick
   db_uuid: 0b1ac44c246648778c12b325702c50d5
@@ -7714,7 +7724,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Follow Up Grapple.
   tags: []
   text_lines_count: 3
-- name: Going Over the Drumstick
+- name: Going Over The Drumstick
   db_uuid: 0f7e1e633d4d41ac8c6d5d3e5fd646b1
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-drumstick/
   card_type: MainDeckCard
@@ -7729,7 +7739,7 @@
   text_lines_count: 5
   wants_keywords:
     - Drumstick
-- name: Going Over the Kendo Stick (V1)
+- name: Going Over The Kendo Stick (V1)
   db_uuid: 60fb564aae5148d9818222d749c32576
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-kendo-stick-v2/
   card_type: MainDeckCard
@@ -7740,8 +7750,9 @@
 
     Draw 1 card or choose 1 card your opponent has in play and discard it.'
   tags: []
+  is_stop: true
   text_lines_count: 4
-- name: Going Over the Kendo Stick (V2)
+- name: Going Over The Kendo Stick (V2)
   db_uuid: 06b6f96c375f47a9a60042da2cfccf51
   card_type: MainDeckCard
   atk_type: Strike
@@ -7751,8 +7762,9 @@
 
     Draw 1 card, discard 1 card your opponent has in play.'
   tags: []
+  is_stop: true
   text_lines_count: 4
-- name: Going Over the Ladder
+- name: Going Over The Ladder
   db_uuid: a75811e7ff374a4db6aaac1548b7fe37
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-ladder
   card_type: MainDeckCard
@@ -7763,8 +7775,9 @@
 
     Draw 1 card, choose 1 card your opponent has in play and discard it.'
   tags: []
+  is_stop: true
   text_lines_count: 4
-- name: Going Over the Pineapple
+- name: Going Over The Pineapple
   db_uuid: 9176cbad938743ccbe40826618d523ed
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-pineapple/
   card_type: MainDeckCard
@@ -7775,6 +7788,7 @@
 
     Draw 1 card. Discard 1 card your opponent has in play.'
   tags: []
+  is_stop: true
   text_lines_count: 5
   wants_keywords:
     - Pineapple
@@ -7830,6 +7844,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: If your opponent does not have a Follow Up Grapple in play, stop any Follow Up Grapple. Draw 1 card, then bury 1 card in your hand.
   tags:
     - Old School Wave 2
@@ -7888,6 +7903,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater, stop any Follow Up Grapple.
 
     Shuffle 1 card with "Table" in the name from your discard pile into your deck.'
@@ -7989,13 +8005,14 @@
     If your Strike skill is greater than your opponent''s Strike skill, the card is randomly buried.'
   tags: []
   text_lines_count: 4
-- name: Slash Into a Trash Can
+- name: Slash Into A Trash Can
   db_uuid: 4e1fb95d2d7d4d34b1082ff7de75234e
   srgpc_url: https://www.srgpc.net/cards/4/slash-into-a-trash-can/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 4
+  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.
 
     Put 1 card with "Trash Can" in the name from your discard pile on top of your deck.'
@@ -8292,6 +8309,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater, stop any Follow Up Submission.
 
     Shuffle 1 card with "Steel Chain" in the name from your discard pile into your deck.'
@@ -8362,7 +8380,7 @@
   card_text: Reveal cards from the top of your deck until you reveal a Finish. Add that card to your hand and randomly bury the others.
   tags: []
   text_lines_count: 4
-- name: Going Over the Guitar
+- name: Going Over The Guitar
   db_uuid: 7903c9f80d5941459fb8ad4a155b4928
   srgpc_url: https://www.srgpc.net/cards/5/going-over-the-guitar/
   card_type: MainDeckCard
@@ -8377,48 +8395,52 @@
   text_lines_count: 4
   wants_keywords:
     - Guitar
-- name: Going Over the Steel Chair (V1)
+- name: Going Over The Steel Chair (V1)
   db_uuid: 302ff41064c24ed88daf585cbe60cabe
   srgpc_url: https://www.srgpc.net/cards/5/going-over-the-steel-chair-v2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Submission.
 
     Draw 1 card or shuffle 1 card from your discard pile into your deck.'
   tags: []
   text_lines_count: 5
-- name: Going Over the Steel Chair (V2)
+- name: Going Over The Steel Chair (V2)
   db_uuid: 6bf9ea0644ba4b2da691cddb8c6aee94
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow up Submission.
 
     Draw 1 card, shuffle 1 card from your discard pile into your deck.'
   tags: []
   text_lines_count: 5
-- name: Going Over the Table
+- name: Going Over The Table
   db_uuid: 9997bb6bbe5b44e1880af04476f66a60
   srgpc_url: https://www.srgpc.net/cards/5/going-over-the-table-v2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Submission.
 
     Draw 1 card and shuffle 1 card from your discard pile into your deck.'
   tags: []
   text_lines_count: 5
-- name: Going Over the Trash Can
+- name: Going Over The Trash Can
   db_uuid: 2cb560b951bb4965ac8008004c934ece
   srgpc_url: https://www.srgpc.net/cards/5/going-over-the-trash-can/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
+  is_stop: true
   card_text: 'If you have a card in play with "Trash Can" in the name, stop any Follow Up Submission.
 
     Draw 1 card. Shuffle 1 card from your discard pile into your deck.'
@@ -9116,7 +9138,7 @@
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 5
-- name: Going Over the Microphone
+- name: Going Over The Microphone
   db_uuid: a6b9d090256a4c5095fadee8fe99084f
   srgpc_url: https://www.srgpc.net/cards/6/going-over-the-microphone/
   card_type: MainDeckCard
@@ -9131,19 +9153,20 @@
   text_lines_count: 5
   wants_keywords:
     - Microphone
-- name: Going Over the Ring Steps
+- name: Going Over The Ring Steps
   db_uuid: 716d1055d99c4a1888764642aa7d6109
   srgpc_url: https://www.srgpc.net/cards/6/going-over-the-ring-steps-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Strike.
 
     Draw 1 card or your opponent randomly buries 1 card in their hand.'
   tags: []
   text_lines_count: 5
-- name: Going Over the Sledgehammer
+- name: Going Over The Sledgehammer
   db_uuid: af2524259cc141ab84d459099f10e925
   srgpc_url: https://www.srgpc.net/cards/6/going-over-the-sledgehammer/
   card_type: MainDeckCard
@@ -9155,15 +9178,17 @@
     Draw 1 card. Your opponent randomly buries 1 card in their hand.'
   tags: []
   text_lines_count: 6
+  is_stop: true
   wants_keywords:
     - Sledgehammer
-- name: Going Over the Steel Chain
+- name: Going Over The Steel Chain
   db_uuid: 957862a452f74b7ea02ff75562ef6461
   srgpc_url: https://www.srgpc.net/cards/6/going-over-the-steel-chain/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
+  is_stop: true
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Strike.
 
     Draw 1 card, your opponent randomly buries 1 card in their hand.'
@@ -83679,6 +83704,7 @@
     Discard 1 Lead your opponent has in play.'
   tags:
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 5
 - name: Try Again
   db_uuid: de4db64048ee467a8bae18686d674646
@@ -83794,6 +83820,7 @@
     Discard 1 Follow Up your opponent has in play.'
   tags:
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 5
 - name: Chop The Back Of The Head
   db_uuid: b5eae2db374c4b898d10241588b42307
@@ -83819,6 +83846,7 @@
 
     Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
   text_lines_count: 5
 - name: Double Chin Music
   db_uuid: 7b3784e7a56f4297b608a61b4eb89bcc
@@ -84061,7 +84089,7 @@
   requirements:
     - min_submission: 8
   text_lines_count: 1
-- name: Dive to the Outside (#7)
+- name: Dive To The Outside (#7)
   db_uuid: 61519722e45b4a3f97b194c075735893
   card_type: MainDeckCard
   atk_type: Strike
@@ -86270,7 +86298,7 @@
   text_lines_count: 5
   wants_keywords:
     - Barbed Wire
-- name: Going Over the Barbed Wire
+- name: Going Over The Barbed Wire
   db_uuid: fe6b8282199d4e22a973819332299506
   srg_url: https://supershowthegame.com/product/06-going-over-the-barbed-wire/
   card_type: MainDeckCard

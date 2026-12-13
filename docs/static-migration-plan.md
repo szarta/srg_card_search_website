@@ -639,8 +639,7 @@ server "get-diced.com" {
     location match "^/decks/?$"                { request rewrite "/index.html" }
     location match "^/finish%-calculator/?$"   { request rewrite "/index.html" }
     location match "^/privacy/?$"              { request rewrite "/index.html" }
-    location match "^/submit%-missing%-card/?$"  { request rewrite "/index.html" }
-    location match "^/submit%-missing%-image/?$" { request rewrite "/index.html" }
+    # (submit-missing-card/-image removed 2026-12-12 with the forms: they 404.)
     location match "^/decks/[%w%-]+$" { request rewrite "/index.html" }
     location match "^/run%-it%-back" { request rewrite "/run-it-back.html" }
 }

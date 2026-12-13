@@ -57,8 +57,7 @@ export default function PrivacyPolicy() {
 
       <Section title="Accounts on decks.get-diced.com">
         <p>
-          You don't need an account to search cards, use the Finish Calculator or open a shared
-          list. An account lets you keep your collection and decks, save favorite decks, and
+          You don't need an account to search cards or open a shared list. An account lets you keep your collection and decks, save favorite decks, and
           publish decks if you choose.
         </p>
         <h3 className="text-lg text-text mt-4">What we store</h3>

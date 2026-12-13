@@ -10,7 +10,6 @@ const NAV = [
   // decks.get-diced.com: sign in to build and keep decks
   { href: "https://decks.get-diced.com/decks/", label: "Manage Decks" },
   { href: "/create-list", label: "Create List" },
-  { href: "/finish-calculator", label: "Finish Calculator" },
 ];
 
 function isActive(href, pathname) {

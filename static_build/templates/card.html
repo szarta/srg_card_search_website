@@ -71,7 +71,7 @@
           <span class="stop-line__say">{% if ln.level == "weak" %}No reliable #{{ ln.num }} stop: weak to {{ L(ln.stops) }}, so opponents will push it. Run a stronger non-stop #{{ ln.num }}.{% elif ln.level == "strong" %}Wins most #{{ ln.num }} compares, and opponents' #{{ ln.num }}s will struggle to stop this competitor's {{ L(ln.stops) }}s.{% else %}Wins the #{{ ln.num }} compare against opponents lower on this line.{% endif %}</span>
         </li>{% endfor %}
       </ul>
-      <p class="note">#1–3 stop Leads, #4–6 stop Follow Ups, #13–15 and #25–27 stop any, #19–21 stop any when the opponent has a card of that type in play. In a booked match, choose each #13–15 against the opponent's stat line, and push the attack type they can't stop. The <a href="/finish-calculator">Finish Calculator</a> shows which finish hits hardest.</p>
+      <p class="note">#1–3 stop Leads, #4–6 stop Follow Ups, #13–15 and #25–27 stop any, #19–21 stop any when the opponent has a card of that type in play. In a booked match, choose each #13–15 against the opponent's stat line, and push the attack type they can't stop. Deck pages on <a href="https://decks.get-diced.com/">decks.get-diced.com</a> show each finish's odds.</p>
     </section>{% endif %}
     {% if skill and skill.archetype is defined %}{% set L = skill.label %}
     <section class="card-section"><h2>Skill cards</h2>

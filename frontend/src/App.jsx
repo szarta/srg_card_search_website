@@ -8,7 +8,6 @@ import TableView from "./pages/TableView";
 
 import CreateList from "./pages/CreateList";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
-import FinishCalculator from "./pages/FinishCalculator";
 import NotFound from "./pages/NotFound";
 import { SiteHeader, SiteFooter } from "./components/SiteChrome";
 import { AuthProvider } from "./auth/AuthContext";
@@ -52,6 +51,12 @@ function Layout() {
   );
 }
 
+// Leave for another site (old links to pages that moved).
+function GoTo({ href }) {
+  window.location.replace(href);
+  return null;
+}
+
 // Create the router using React Router v7 API
 const router = createBrowserRouter([
   {
@@ -63,7 +68,8 @@ const router = createBrowserRouter([
       { path: "/decks", element: <DeckList /> },
       { path: "/decks/:slug", element: <ArticlePage /> },
       { path: "/create-list", element: <CreateList /> },
-      { path: "/finish-calculator", element: <FinishCalculator /> },
+      // The Finish Calculator moved into decks (each deck's finish odds)
+      { path: "/finish-calculator", element: <GoTo href="https://decks.get-diced.com/" /> },
       { path: "/privacy", element: <PrivacyPolicy /> },
       { path: "*", element: <NotFound /> },
 

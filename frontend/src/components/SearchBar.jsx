@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import { PAGE_SIZES, DEFAULT_PAGE_SIZE } from "../lib/pageSizes";
 
 const COMPETITOR_TYPES = [
   "SingleCompetitorCard",
@@ -10,8 +9,8 @@ const COMPETITOR_TYPES = [
 
 const SELECT_CLASS = "field w-full";
 
-// Card types that have skill requirements (All types shows the filter too).
-const SKILL_REQ_TYPES = ["", "MainDeckCard", "EntranceCard"];
+// Only Main Deck and Entrance cards have skill requirements.
+const SKILL_REQ_TYPES = ["MainDeckCard", "EntranceCard"];
 
 // A labelled filter control (label above, full width of its grid cell)
 function Labeled({ label, htmlFor, className = "", children }) {
@@ -90,7 +89,6 @@ function normalizeDefaults(d) {
     grapple: d.grapple ?? "",
     technique: d.technique ?? "",
     statOps,
-    pageSize: parseInt(d.limit ?? DEFAULT_PAGE_SIZE, 10) || DEFAULT_PAGE_SIZE,
     division: d.division ?? "",
     skillReq: d.skillReq ?? "",
   };
@@ -318,8 +316,6 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
   const setStatOp = (name, op) =>
     setStatOps((prev) => ({ ...prev, [name]: op }));
 
-  // Page size (lives in URL via Home; controlled here for UI)
-  const [pageSize, setPageSize] = useState(DEFAULT_PAGE_SIZE);
   // Phone: filters fold away behind a button
   const [filtersOpen, setFiltersOpen] = useState(false);
 
@@ -339,7 +335,6 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     setGrapple(v.grapple);
     setTechnique(v.technique);
     setStatOps(v.statOps);
-    setPageSize(v.pageSize);
     setDivisions(parseDivisions(v.division));
     setSkillReq(v.skillReq);
   }, [defaultValues]);
@@ -370,7 +365,6 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
       ...statOpParams(),
       division: divisions.join(","),
       skillReq,
-      limit: pageSize,
       ...extra, // allow overrides
     });
   };
@@ -424,19 +418,9 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     Object.entries(statOpParams()).forEach(([k, v]) => add(k, v));
     add("division", divisions.join(","));
     add("skillReq", skillReq);
-    // Keep current page size as a courtesy; TableView ignores pagination but might want to reflect "limit" in URL.
-    add("limit", pageSize);
     navigate(`/table?${sp.toString()}`);
   };
 
-  const handlePageSizeChange = (e) => {
-    const newSize = parseInt(e.target.value, 10);
-    if (!Number.isNaN(newSize) && newSize > 0) {
-      setPageSize(newSize);
-      // Trigger a new search immediately, reset to page 1 (handled in Home)
-      submitWith({ limit: newSize });
-    }
-  };
 
   const isMainDeck = cardType === "MainDeckCard";
   const isCompetitor = COMPETITOR_TYPES.includes(cardType);
@@ -462,7 +446,6 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     technique,
     divisions.length ? "d" : "",
   ].filter(Boolean).length;
-  const sizes = PAGE_SIZES.includes(pageSize) ? PAGE_SIZES : [...PAGE_SIZES, pageSize].sort((a, b) => a - b);
 
   return (
     <form onSubmit={handleSubmit} className="panel p-3 sm:p-4" role="search">
@@ -542,15 +525,6 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
         />
         )}
 
-        <Labeled label="Per page" htmlFor="pageSize">
-          <select id="pageSize" value={pageSize} onChange={handlePageSizeChange} className={SELECT_CLASS}>
-            {sizes.map((n) => (
-              <option key={n} value={n}>
-                {n}
-              </option>
-            ))}
-          </select>
-        </Labeled>
 
         <CompetitorFilters
           isCompetitor={isCompetitor}

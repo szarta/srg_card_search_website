@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
-
-const thumb = (uuid) => `/images/thumbnails/${uuid.slice(0, 2)}/${uuid}.webp`;
-const FALLBACK_THUMB = "/images/thumbnails/im/image_unavailable.webp";
+import { cardSrcSet, thumbUrl, FALLBACK_THUMB, showFallbackImage } from "../lib/cardImages";
 
 // Card thumbnails with names (styles: .tile-grid/.tile in styles/site.css,
 // shared with the static browse pages).
@@ -26,18 +24,16 @@ export default function CardGrid({ cards }) {
         return (
           <Link to={`/card/${card.db_uuid}`} reloadDocument key={card.db_uuid} className="tile">
             <img
-              src={thumb(card.db_uuid)}
+              src={thumbUrl(card.db_uuid)}
+              srcSet={cardSrcSet(card.db_uuid)}
+              sizes="(max-width: 520px) 46vw, 170px"
               alt=""
               width="150"
               height="210"
               className="tile__img"
               loading="lazy"
               decoding="async"
-              onError={(e) => {
-                const img = e.currentTarget;
-                img.onerror = null;
-                img.src = FALLBACK_THUMB;
-              }}
+              onError={showFallbackImage}
             />
             <span className="tile__name">{card.name}</span>
           </Link>

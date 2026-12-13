@@ -20,7 +20,7 @@ function buildQuery(filters, limit, offset) {
   if (filters.cardType) q.append("card_type", filters.cardType);
   if (filters.division) q.append("division", filters.division);
   // Only Main Deck and Entrance cards have skill requirements
-  if (filters.skillReq && ["", "MainDeckCard", "EntranceCard"].includes(filters.cardType || ""))
+  if (filters.skillReq && ["MainDeckCard", "EntranceCard"].includes(filters.cardType))
     q.append("has_requirements", filters.skillReq);
 
   // Attack type, play order and deck number exist only on Main Deck cards

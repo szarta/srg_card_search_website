@@ -1,10 +1,19 @@
 import React, { useState, useEffect } from "react";
+import BinderGrid from "../components/BinderGrid";
+import useMediaQuery from "../lib/useMediaQuery";
 import { useSearchParams } from "react-router-dom";
 import SearchBar from "../components/SearchBar";
 import CardGrid from "../components/CardGrid";
 import { appendInt } from "../lib/cardExport";
 import { searchCards } from "../lib/cardIndex";
-import { DEFAULT_PAGE_SIZE, MAX_PAGE_SIZE } from "../lib/pageSizes";
+import {
+  LAYOUTS,
+  LAYOUT_KEYS,
+  DEFAULT_LAYOUT,
+  pickLayout,
+  rememberLayout,
+  pageSizeFor,
+} from "../lib/pageSizes";
 
 const STAT_KEYS = ["power", "agility", "strike", "submission", "grapple", "technique"];
 const STAT_OP_KEYS = STAT_KEYS.map((k) => `${k}_op`);
@@ -22,13 +31,6 @@ const FILTER_KEYS = [
   "skillReq", // skill-requirement filter ("any" or a stat name)
 ];
 
-const DEFAULT_LIMIT = DEFAULT_PAGE_SIZE;
-const MAX_LIMIT = MAX_PAGE_SIZE;
-
-// Old links may carry limit=20/50/100: keep any size from 1 to the max.
-const clampLimit = (n) =>
-  Number.isNaN(n) || n < 1 ? DEFAULT_LIMIT : Math.min(n, MAX_LIMIT);
-
 // Read filters + pagination out of the URL search params.
 function readFromURL(searchParams) {
   const obj = Object.fromEntries(searchParams.entries());
@@ -39,12 +41,13 @@ function readFromURL(searchParams) {
     if (obj[k] !== undefined) f[k] = obj[k];
   });
   const p = parseInt(obj.page || "1", 10);
-  const l = parseInt(obj.limit || String(DEFAULT_LIMIT), 10);
-  return { f, p: Number.isNaN(p) || p < 1 ? 1 : p, l: clampLimit(l) };
+  const layout = pickLayout(obj.layout);
+  const l = pageSizeFor(layout, parseInt(obj.limit ?? "", 10));
+  return { f, p: Number.isNaN(p) || p < 1 ? 1 : p, l, layout };
 }
 
 // Serialize filters + pagination into URLSearchParams (omitting defaults/blanks).
-function filtersToSearchParams(f, pageVal, limitVal) {
+function filtersToSearchParams(f, pageVal, limitVal, layout) {
   const sp = new URLSearchParams();
   FILTER_KEYS.forEach((k) => {
     const v = f[k];
@@ -53,7 +56,8 @@ function filtersToSearchParams(f, pageVal, limitVal) {
     }
   });
   if (pageVal && pageVal !== 1) sp.set("page", String(pageVal));
-  if (limitVal && limitVal !== DEFAULT_LIMIT) sp.set("limit", String(limitVal));
+  if (layout && layout !== DEFAULT_LAYOUT) sp.set("layout", layout);
+  if (limitVal && limitVal !== LAYOUTS[layout || DEFAULT_LAYOUT].def) sp.set("limit", String(limitVal));
   return sp;
 }
 
@@ -86,7 +90,7 @@ function buildFetchParams(f, pNum, lNum) {
 
   // Forward skill-requirement filter ("any" or a specific stat name)
   // Only Main Deck and Entrance cards have skill requirements
-  if (f.skillReq && ["", "MainDeckCard", "EntranceCard"].includes(f.cardType || ""))
+  if (f.skillReq && ["MainDeckCard", "EntranceCard"].includes(f.cardType))
     params.append("has_requirements", f.skillReq);
 
   params.append("limit", String(lNum));
@@ -125,12 +129,15 @@ export default function Home() {
   });
 
   const [page, setPage] = useState(1);
-  const [limit, setLimit] = useState(DEFAULT_LIMIT);
+  const [layout, setLayout] = useState(() => pickLayout(searchParams.get("layout")));
+  const [limit, setLimit] = useState(() => LAYOUTS[layout].def);
+  // Binder sheets need desktop width; phones get two across
+  const wide = useMediaQuery("(min-width: 768px)");
   const [totalCount, setTotalCount] = useState(0);
   const [loading, setLoading] = useState(false);
 
-  const writeToURL = (f, p, l) => {
-    setSearchParams(filtersToSearchParams(f ?? filters, p ?? page, l ?? limit), {
+  const writeToURL = (f, p, l, lay = layout) => {
+    setSearchParams(filtersToSearchParams(f ?? filters, p ?? page, l ?? limit, lay), {
       replace: false,
     });
   };
@@ -156,18 +163,28 @@ export default function Home() {
 
   // Hydrate from URL & refetch on Back/Forward
   useEffect(() => {
-    const { f, p, l } = readFromURL(searchParams);
+    const { f, p, l, layout: lay } = readFromURL(searchParams);
     setFilters(f);
     setPage(p);
     setLimit(l);
+    setLayout(lay);
     fetchCards(f, p, l);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchParams]);
 
-  // Accept limit coming from SearchBar
+  // A new search starts at page 1 and keeps the layout and page size
   const handleSearch = (nextFilters) => {
-    const newLimit = parseInt(nextFilters?.limit ?? limit, 10);
-    writeToURL(nextFilters, 1, Number.isNaN(newLimit) ? limit : clampLimit(newLimit));
+    writeToURL(nextFilters, 1, limit);
+  };
+
+  const handleLayout = (lay) => {
+    if (lay === layout) return;
+    rememberLayout(lay);
+    writeToURL(filters, 1, LAYOUTS[lay].def, lay);
+  };
+
+  const handleLimit = (e) => {
+    writeToURL(filters, 1, pageSizeFor(layout, parseInt(e.target.value, 10)));
   };
 
   const handlePrev = () => {
@@ -187,19 +204,53 @@ export default function Home() {
     <div>
       <h1 className="sr-only">SRG Supershow card search</h1>
 
-      {/* pass limit via defaultValues so the SearchBar selector initializes correctly */}
-      <SearchBar onSearch={handleSearch} defaultValues={{ ...filters, limit }} />
+      <SearchBar onSearch={handleSearch} defaultValues={filters} />
 
-      <p className="mt-5 mb-3 text-sm text-subtle" aria-live="polite">
-        {loading
-          ? "Searching…"
-          : totalCount === 0
-            ? ""
-            : `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${totalCount.toLocaleString()} cards`}
-      </p>
+      {/* Results bar: count, layout, page size */}
+      <div className="mt-5 mb-4 flex flex-wrap items-center justify-between gap-3">
+        <p className="m-0 text-sm text-subtle" aria-live="polite">
+          {loading
+            ? "Searching…"
+            : totalCount === 0
+              ? ""
+              : `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${totalCount.toLocaleString()} cards`}
+        </p>
+        <div className="flex flex-wrap items-center gap-3">
+          {wide && (
+            <div className="segmented" role="group" aria-label="Layout">
+              {LAYOUT_KEYS.map((k) => (
+                <button
+                  key={k}
+                  type="button"
+                  aria-pressed={layout === k}
+                  title={LAYOUTS[k].title}
+                  onClick={() => handleLayout(k)}
+                >
+                  {LAYOUTS[k].label}
+                </button>
+              ))}
+            </div>
+          )}
+          <label className="flex items-center gap-2 text-sm text-muted">
+            Per page
+            <select value={limit} onChange={handleLimit} className="field py-1 min-h-[38px]">
+              {(LAYOUTS[layout].sizes.includes(limit)
+                ? LAYOUTS[layout].sizes
+                : [...LAYOUTS[layout].sizes, limit].sort((a, b) => a - b)
+              ).map((n) => (
+                <option key={n} value={n}>
+                  {n}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </div>
 
       {loading ? null : cards.length === 0 ? (
         <p className="py-12 text-center text-muted">No cards match these filters.</p>
+      ) : wide && LAYOUTS[layout].cols ? (
+        <BinderGrid cards={cards} cols={LAYOUTS[layout].cols} rows={LAYOUTS[layout].rows} />
       ) : (
         <CardGrid cards={cards} />
       )}

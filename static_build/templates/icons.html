@@ -1,0 +1,12 @@
+{# Card-mechanic icons. Each comes with its word: visible in chips, or
+   screen-reader text beside names; never colour alone. #}
+{% macro stop_icon() -%}
+<svg class="icon icon--stop" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="7,1 17,1 23,7 23,17 17,23 7,23 1,17 1,7" fill="#c62828" stroke="#fff" stroke-width="1.5"/><text x="12" y="14.6" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="7" fill="#fff">STOP</text></svg>
+{%- endmacro %}
+{% macro spotlight_icon() -%}
+<svg class="icon icon--spotlight" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="9" height="6" rx="1.5" transform="rotate(25 7 8)"/><path d="M7 12.5V20M4 20.5h6M14 6.5l6.5-3M14.5 10.5h7M13.5 14l6 3.5"/></svg>
+{%- endmacro %}
+{% macro marks(r) -%}
+{% if r.stop %}<span class="mark" title="Stop">{{ stop_icon() }}<span class="sr-only">Stop</span></span>{% endif %}
+{%- if r.spotlight %}<span class="mark mark--spotlight" title="Spotlight">{{ spotlight_icon() }}<span class="sr-only">Spotlight</span></span>{% endif %}
+{%- endmacro %}

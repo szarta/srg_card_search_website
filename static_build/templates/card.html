@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "icons.html" import stop_icon, spotlight_icon, marks %}
 {% block title %}{{ c.name }} | SRG Supershow Card Search{% endblock %}
 {% block head %}
 <meta name="description" content="{{ description }}">
@@ -29,6 +30,8 @@
       {% if dnum is not none %}<li class="chip">Deck #{{ dnum }}</li>{% endif %}
       {% if c.get('atk_type') %}<li class="chip">{{ c.atk_type }}</li>{% endif %}
       {% if c.get('play_order') %}<li class="chip">{{ c.play_order }}</li>{% endif %}
+      {% if c.get('is_stop') %}<li class="chip chip--icon">{{ stop_icon() }}Stop</li>{% endif %}
+      {% if c.get('spotlight') %}<li class="chip chip--icon">{{ spotlight_icon() }}Spotlight</li>{% endif %}
       {% if c.get('is_banned') %}<li class="chip chip--warn">Banned</li>{% endif %}
       {% if skill and skill.card %}{% set k = skill.card.kind %}<li class="chip chip--gold">{{ {"iku_zo": "Iku Zo", "equal8": "Equal 8"}.get(k, "Skill card") }}</li>{% if skill.card.key_stop %}<li class="chip chip--gold">Key stop</li>{% endif %}{% endif %}
       {% if skill and skill.archetype %}<li class="chip chip--gold">{{ skill.archetype[0] }}</li>{% endif %}
@@ -84,9 +87,9 @@
     {% if c.get('tags') %}<section class="card-section"><h2>Tags</h2><ul class="chips">{% for t in c.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul></section>{% endif %}
     {% if related_finishes %}<section class="card-section"><h2>Finishes</h2>
       <ul class="finish-list">{% for r in related_finishes %}
-        <li><a href="/card/{{ r.slug }}"><span class="finish-tag">{% if r.num is not none %}#{{ r.num }}{% endif %}{% if r.atk %} {{ r.atk }}{% endif %}</span><span class="finish-name">{{ r.name }}</span></a></li>{% endfor %}
+        <li><a href="/card/{{ r.slug }}"><span class="finish-tag">{% if r.num is not none %}#{{ r.num }}{% endif %}{% if r.atk %} {{ r.atk }}{% endif %}</span><span class="finish-name">{{ r.name }}</span>{{ marks(r) }}</a></li>{% endfor %}
       </ul></section>{% endif %}
-    {% if related_cards %}<section class="card-section"><h2>Related cards</h2><ul class="link-list">{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if related_cards %}<section class="card-section"><h2>Related cards</h2><ul class="link-list">{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}{{ marks(r) }}</a></li>{% endfor %}</ul></section>{% endif %}
     {% if c.get('srg_url') or c.get('srgpc_url') %}
     <p class="external">
       {% if c.get('srg_url') %}<a class="btn" href="{{ c.srg_url }}" rel="noopener">Official page ↗</a>{% endif %}

@@ -470,7 +470,9 @@ def main() -> None:
         related = lambda key: sorted(  # noqa: E731
             ({"name": by_uuid[r]["name"], "slug": slugs[r], "uuid": r,
               "num": by_uuid[r].get("deck_card_number"),
-              "atk": by_uuid[r].get("atk_type")}
+              "atk": by_uuid[r].get("atk_type"),
+              "stop": bool(by_uuid[r].get("is_stop")),
+              "spotlight": bool(by_uuid[r].get("spotlight"))}
              for r in (c.get(key) or [])
              if r in by_uuid),
             # finishes in deck order (#28 Strike, #29 Grapple, #30 Submission)

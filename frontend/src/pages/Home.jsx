@@ -2,9 +2,9 @@ import React, { useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import SearchBar from "../components/SearchBar";
 import CardGrid from "../components/CardGrid";
-import Footer from "../components/Footer";
 import { appendInt } from "../lib/cardExport";
 import { searchCards } from "../lib/cardIndex";
+import { DEFAULT_PAGE_SIZE, MAX_PAGE_SIZE } from "../lib/pageSizes";
 
 const STAT_KEYS = ["power", "agility", "strike", "submission", "grapple", "technique"];
 const STAT_OP_KEYS = STAT_KEYS.map((k) => `${k}_op`);
@@ -22,7 +22,12 @@ const FILTER_KEYS = [
   "skillReq", // skill-requirement filter ("any" or a stat name)
 ];
 
-const DEFAULT_LIMIT = 20;
+const DEFAULT_LIMIT = DEFAULT_PAGE_SIZE;
+const MAX_LIMIT = MAX_PAGE_SIZE;
+
+// Old links may carry limit=20/50/100: keep any size from 1 to the max.
+const clampLimit = (n) =>
+  Number.isNaN(n) || n < 1 ? DEFAULT_LIMIT : Math.min(n, MAX_LIMIT);
 
 // Read filters + pagination out of the URL search params.
 function readFromURL(searchParams) {
@@ -35,7 +40,7 @@ function readFromURL(searchParams) {
   });
   const p = parseInt(obj.page || "1", 10);
   const l = parseInt(obj.limit || String(DEFAULT_LIMIT), 10);
-  return { f, p: Number.isNaN(p) ? 1 : p, l: Number.isNaN(l) ? DEFAULT_LIMIT : l };
+  return { f, p: Number.isNaN(p) || p < 1 ? 1 : p, l: clampLimit(l) };
 }
 
 // Serialize filters + pagination into URLSearchParams (omitting defaults/blanks).
@@ -157,7 +162,7 @@ export default function Home() {
   // Accept limit coming from SearchBar
   const handleSearch = (nextFilters) => {
     const newLimit = parseInt(nextFilters?.limit ?? limit, 10);
-    writeToURL(nextFilters, 1, Number.isNaN(newLimit) ? limit : newLimit);
+    writeToURL(nextFilters, 1, Number.isNaN(newLimit) ? limit : clampLimit(newLimit));
   };
 
   const handlePrev = () => {
@@ -170,48 +175,47 @@ export default function Home() {
 
   const totalPages = Math.max(1, Math.ceil(totalCount / limit));
 
+  const first = totalCount === 0 ? 0 : (page - 1) * limit + 1;
+  const last = Math.min(page * limit, totalCount);
+
   return (
-    <div className="min-h-screen flex flex-col text-white">
-      <div className="w-full px-4 py-8">
-        <h1 className="text-4xl font-bold text-center mb-6">SRG Card Search</h1>
+    <div>
+      <h1 className="sr-only">SRG Supershow card search</h1>
 
-        {/* pass limit via defaultValues so the SearchBar selector initializes correctly */}
-        <SearchBar onSearch={handleSearch} defaultValues={{ ...filters, limit }} />
+      {/* pass limit via defaultValues so the SearchBar selector initializes correctly */}
+      <SearchBar onSearch={handleSearch} defaultValues={{ ...filters, limit }} />
 
-        {/* Results */}
-        <div className="mt-6">
-          {loading ? (
-            <p className="text-center text-gray-400">Loading…</p>
-          ) : cards.length === 0 ? (
-            <p className="text-center text-gray-400">No cards found.</p>
-          ) : (
-            <CardGrid cards={cards} />
-          )}
-        </div>
+      <p className="mt-5 mb-3 text-sm text-subtle" aria-live="polite">
+        {loading
+          ? "Searching…"
+          : totalCount === 0
+            ? ""
+            : `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${totalCount.toLocaleString()} cards`}
+      </p>
 
-        {/* Pagination */}
-        <div className="flex items-center justify-center gap-4 mt-6">
-          <button
-            onClick={handlePrev}
-            disabled={loading || page === 1}
-            className="px-4 py-2 bg-gray-800 rounded disabled:opacity-50"
-          >
-            Previous
+      {loading ? null : cards.length === 0 ? (
+        <p className="py-12 text-center text-muted">No cards match these filters.</p>
+      ) : (
+        <CardGrid cards={cards} />
+      )}
+
+      {totalPages > 1 && (
+        <nav className="flex items-center justify-center gap-3 mt-8" aria-label="Pages">
+          <button onClick={handlePrev} disabled={loading || page === 1} className="btn">
+            ← Previous
           </button>
-          <span>
+          <span className="text-muted tabular-nums">
             Page {page} of {totalPages}
           </span>
           <button
             onClick={handleNext}
             disabled={loading || page * limit >= totalCount}
-            className="px-4 py-2 bg-gray-800 rounded disabled:opacity-50"
+            className="btn"
           >
-            Next
+            Next →
           </button>
-        </div>
-
-        <Footer />
-      </div>
+        </nav>
+      )}
     </div>
   );
 }

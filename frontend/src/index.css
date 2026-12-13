@@ -1,64 +1,35 @@
 @import "tailwindcss";
+/* Shared with the static card/browse pages. In the base layer so Tailwind
+   utilities on a component still win over its element defaults. */
+@import "./styles/site.css" layer(base);
 
 /* Tailwind CSS v4 requires this to enable dark: variant */
 @custom-variant dark (&:where(.dark, .dark *));
 
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Site tokens as Tailwind colours/fonts: bg-surface, text-muted, border-line,
+   text-gold, font-heading, ... (values live in styles/site.css). */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-link: var(--link);
+  --color-gold: var(--gold);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
 }
 
-a { font-weight: 500; text-decoration: inherit; }
-a:hover { color: #535bf2; }
-
-/* Page background & sizing */
-body {
-  @apply min-h-screen bg-gradient-to-b from-purple-900 via-purple-800 to-black;
-  margin: 0;
-  /* IMPORTANT: do not center the whole app with flex — this can cause odd overflow */
-  display: block;
-  min-width: 320px;
-  min-height: 100vh;
-}
-
-/* Clamp horizontal overflow globally (kills the 1–2px white gutter on some mobiles) */
-@supports (overflow-x: clip) {
-  html, body, #root { overflow-x: clip; }
-}
-@supports not (overflow-x: clip) {
-  html, body, #root { overflow-x: hidden; }
-}
-
-/* Optional: make sure all elements size within the viewport box */
-*, *::before, *::after { box-sizing: border-box; }
-
-/* Markdown / article tweaks */
-h1 { font-size: 3.2em; line-height: 1.1; }
-
-@media (prefers-color-scheme: light) {
-  :root { color: #213547; background-color: #ffffff; }
-  a:hover { color: #747bff; }
-}
-
-article h1       { border-bottom: 2px solid #444; padding-bottom: .5em; }
-article h2       { color: #FFD700; }
+/* Markdown articles */
+article h1       { border-bottom: 1px solid var(--line); padding-bottom: .4em; }
 article ul, ol   { margin-left: 1.5em; }
 article table    { width: 100%; border-collapse: collapse; }
 article table th,
-article table td { border: 1px solid #555; padding: .5em; }
-.article-blockquote { /* reserved for callouts */ }
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
+article table td { border: 1px solid var(--line); padding: .5em; }

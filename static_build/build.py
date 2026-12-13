@@ -379,6 +379,13 @@ def main() -> None:
     )
     env.filters["tojson_compact"] = compact_json
 
+    # Shared site stylesheet (also imported by the React app), content-hashed
+    # under assets/ so it can be cached like the SPA's own bundles.
+    site_css = (ROOT / "frontend/src/styles/site.css").read_bytes()
+    css_name = f"assets/site.{hashlib.sha256(site_css).hexdigest()[:12]}.css"
+    w.write(css_name, site_css)
+    env.globals["site_css"] = "/" + css_name
+
     cards = load_cards(args.cards)
     by_uuid = {c["db_uuid"]: c for c in cards}
     slugs = assign_slugs(cards)
@@ -441,6 +448,7 @@ def main() -> None:
             stats=STATS,
             related_cards=related("related_cards"),
             related_finishes=related("related_finishes"),
+            active="Browse",
         )
         w.write(f"card/{slug}.html", html)
         # /card/<uuid> keeps working: a tiny stub pointing at the canonical URL
@@ -486,15 +494,30 @@ def main() -> None:
     for c in cards:
         by_type[c["card_type"]].append(c)
     browse_tpl = env.get_template("browse.html")
+    types = [{"label": label, "slug": slugify(label)}
+             for ctype, label in TYPE_LABELS.items() if ctype in by_type]
+    tile = lambda c: {"name": c["name"], "slug": slugs[c["db_uuid"]],  # noqa: E731
+                      "uuid": c["db_uuid"]}
     for ctype, group in by_type.items():
         group.sort(key=lambda c: (c.get("deck_card_number") or 0, c["name"].lower()))
+        if ctype == "MainDeckCard":
+            # One section per deck card number, with a jump bar
+            by_num = defaultdict(list)
+            for c in group:
+                by_num[c.get("deck_card_number")].append(tile(c))
+            groups = [{"label": f"Deck #{n}" if n is not None else "No number",
+                       "short": str(n) if n is not None else "–",
+                       "anchor": f"n{n}" if n is not None else "none",
+                       "cards": by_num[n]}
+                      for n in sorted(by_num, key=lambda n: (n is None, n or 0))]
+        else:
+            groups = [{"label": "", "short": "", "anchor": "cards",
+                       "cards": [tile(c) for c in group]}]
+        label = TYPE_LABELS.get(ctype, ctype)
         w.write(
-            f"browse/{slugify(TYPE_LABELS.get(ctype, ctype))}.html",
-            browse_tpl.render(
-                title=TYPE_LABELS.get(ctype, ctype),
-                cards=[{"name": c["name"], "slug": slugs[c["db_uuid"]],
-                        "uuid": c["db_uuid"]} for c in group],
-            ),
+            f"browse/{slugify(label)}.html",
+            browse_tpl.render(title=label, slug=slugify(label), count=len(group),
+                              types=types, groups=groups, active="Browse"),
         )
 
     # httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
@@ -550,7 +573,8 @@ def main() -> None:
     # the client accepts gzip). Only the big text assets the SPA loads on every
     # visit; mtime=0 keeps the bytes identical across rebuilds.
     for rel in sorted(w.paths):
-        if re.fullmatch(r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)", rel):
+        if re.fullmatch(r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)"
+                        r"|browse/.+\.html", rel):
             w.write(rel + ".gz", gzip.compress((args.out / rel).read_bytes(), 9, mtime=0))
 
     if args.skip_mobile:

@@ -16,26 +16,38 @@
 <script type="application/ld+json">{{ jsonld | tojson_compact | replace("</", "<\\/") | safe }}</script>
 {% endblock %}
 {% block body %}
-<article class="card">
-  <img src="/images/fullsize/{{ c.db_uuid[:2] }}/{{ c.db_uuid }}.webp" alt="{{ c.name }}"
-       width="360" height="504" onerror="this.src='/images/fullsize/im/image_unavailable.webp'">
+<p class="crumbs"><a href="/browse/{{ type_label|lower|replace(' ', '-') }}">{{ type_label }}</a> › {{ c.name }}</p>
+<article class="card-page">
+  <img class="card-page__img" src="/images/fullsize/{{ c.db_uuid[:2] }}/{{ c.db_uuid }}.webp" alt="{{ c.name }}"
+       width="400" height="560" onerror="this.onerror=null;this.src='/images/fullsize/im/image_unavailable.webp'">
   <div>
     <h1>{{ c.name }}</h1>
-    <p>{{ type_label }}{% if c.division %} · {{ c.division }}{% endif %}
-       {% if c.deck_card_number is not none %} · Deck #{{ c.deck_card_number }}{% endif %}
-       {% if c.atk_type %} · {{ c.atk_type }}{% endif %}{% if c.play_order %} · {{ c.play_order }}{% endif %}
-       {% if c.is_banned %} · <strong>BANNED</strong>{% endif %}</p>
+    {% set dnum = c.get('deck_card_number') %}
+    <ul class="chips">
+      <li class="chip">{{ type_label }}</li>
+      {% if c.get('division') %}<li class="chip">{{ c.division }}</li>{% endif %}
+      {% if dnum is not none %}<li class="chip">Deck #{{ dnum }}</li>{% endif %}
+      {% if c.get('atk_type') %}<li class="chip">{{ c.atk_type }}</li>{% endif %}
+      {% if c.get('play_order') %}<li class="chip">{{ c.play_order }}</li>{% endif %}
+      {% if c.get('is_banned') %}<li class="chip chip--warn">Banned</li>{% endif %}
+    </ul>
     {% if is_competitor %}
-    <ul class="stats">{% for s in stats %}<li>{{ s|capitalize }}<br><strong>{{ c[s] if c[s] is not none else "–" }}</strong></li>{% endfor %}</ul>
+    <ul class="stat-grid" aria-label="Stats">{% for s in stats %}
+      <li><span class="stat-label">{{ s }}</span><span class="stat-value">{{ c[s] if c.get(s) is not none else "–" }}</span></li>{% endfor %}
+    </ul>
     {% endif %}
-    {% if c.card_text %}<h2>Rules</h2><p class="text">{{ c.card_text }}</p>{% endif %}
-    {% if c.errata_text %}<h2>Errata</h2><p class="text">{{ c.errata_text }}</p>{% endif %}
-    {% if c.comments %}<p class="text"><em>{{ c.comments }}</em></p>{% endif %}
-    {% if c.tags %}<p class="tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
-    {% if related_finishes %}<h2>Finishes</h2><ul>{% for r in related_finishes %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
-    {% if related_cards %}<h2>Related cards</h2><ul>{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul>{% endif %}
-    <p>{% if c.srg_url %}<a href="{{ c.srg_url }}" rel="noopener">Official page</a> · {% endif %}
-       {% if c.srgpc_url %}<a href="{{ c.srgpc_url }}" rel="noopener">SRGPC</a>{% endif %}</p>
+    {% if c.get('card_text') %}<section class="card-section"><h2>Rules</h2><p class="rules">{{ c.card_text }}</p></section>{% endif %}
+    {% if c.get('errata_text') %}<section class="card-section"><h2>Errata</h2><p class="rules">{{ c.errata_text }}</p></section>{% endif %}
+    {% if c.get('comments') %}<p class="rules"><em>{{ c.comments }}</em></p>{% endif %}
+    {% if c.get('tags') %}<section class="card-section"><h2>Tags</h2><ul class="chips">{% for t in c.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul></section>{% endif %}
+    {% if related_finishes %}<section class="card-section"><h2>Finishes</h2><ul class="link-list">{% for r in related_finishes %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if related_cards %}<section class="card-section"><h2>Related cards</h2><ul class="link-list">{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if c.get('srg_url') or c.get('srgpc_url') %}
+    <p class="external">
+      {% if c.get('srg_url') %}<a class="btn" href="{{ c.srg_url }}" rel="noopener">Official page ↗</a>{% endif %}
+      {% if c.get('srgpc_url') %}<a class="btn" href="{{ c.srgpc_url }}" rel="noopener">SRGPC ↗</a>{% endif %}
+    </p>
+    {% endif %}
   </div>
 </article>
 {% endblock %}

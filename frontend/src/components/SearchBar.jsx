@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
+import { PAGE_SIZES, DEFAULT_PAGE_SIZE } from "../lib/pageSizes";
 
 const COMPETITOR_TYPES = [
   "SingleCompetitorCard",
@@ -7,7 +8,19 @@ const COMPETITOR_TYPES = [
   "TrioCompetitorCard",
 ];
 
-const SELECT_CLASS = "bg-gray-900 text-white border border-gray-700 rounded p-2";
+const SELECT_CLASS = "field w-full";
+
+// A labelled filter control (label above, full width of its grid cell)
+function Labeled({ label, htmlFor, className = "", children }) {
+  return (
+    <div className={`flex flex-col gap-1 min-w-0 ${className}`}>
+      <label htmlFor={htmlFor} className="eyebrow">
+        {label}
+      </label>
+      {children}
+    </div>
+  );
+}
 
 const STAT_NAMES = ["power", "agility", "strike", "submission", "grapple", "technique"];
 
@@ -74,7 +87,7 @@ function normalizeDefaults(d) {
     grapple: d.grapple ?? "",
     technique: d.technique ?? "",
     statOps,
-    pageSize: parseInt(d.limit ?? 20, 10) || 20,
+    pageSize: parseInt(d.limit ?? DEFAULT_PAGE_SIZE, 10) || DEFAULT_PAGE_SIZE,
     division: d.division ?? "",
     skillReq: d.skillReq ?? "",
   };
@@ -92,90 +105,106 @@ function MainDeckFilters({
   deckCardNumberMax,
   setDeckCardNumberMax,
 }) {
-  const dim = isMainDeck ? "" : "opacity-50";
+  const title = isMainDeck ? undefined : "Choose the Main Deck type to use this filter";
   return (
     <>
-      {/* Attack Type — only relevant to Main Deck */}
-      <select
-        value={atkType}
-        onChange={(e) => setAtkType(e.target.value)}
-        className={`${SELECT_CLASS} ${dim}`}
-        disabled={!isMainDeck}
-      >
-        <option value="">All Attack Types</option>
-        <option value="Strike">Strike</option>
-        <option value="Grapple">Grapple</option>
-        <option value="Submission">Submission</option>
-      </select>
-
-      {/* Play Order — only relevant to Main Deck */}
-      <select
-        value={playOrder}
-        onChange={(e) => setPlayOrder(e.target.value)}
-        className={`${SELECT_CLASS} ${dim}`}
-        disabled={!isMainDeck}
-      >
-        <option value="">Any Play Order</option>
-        <option value="Lead">Lead</option>
-        <option value="Followup">Follow Up</option>
-        <option value="Finish">Finish</option>
-      </select>
-
-      {/* Deck Card Number Range — only relevant to Main Deck */}
-      <div className={`flex items-center gap-2 ${dim}`}>
-        <input
-          type="number"
-          inputMode="numeric"
-          placeholder="Min"
-          value={deckCardNumberMin}
-          onChange={(e) => setDeckCardNumberMin(e.target.value)}
+      <Labeled label="Attack type" htmlFor="f-atk">
+        <select
+          id="f-atk"
+          value={atkType}
+          onChange={(e) => setAtkType(e.target.value)}
+          className={SELECT_CLASS}
           disabled={!isMainDeck}
-          min="1"
-          max="30"
-          className="w-20 bg-gray-900 text-white border border-gray-700 rounded p-2"
-        />
-        <span className="text-gray-400">-</span>
-        <input
-          type="number"
-          inputMode="numeric"
-          placeholder="Max"
-          value={deckCardNumberMax}
-          onChange={(e) => setDeckCardNumberMax(e.target.value)}
+          title={title}
+        >
+          <option value="">Any</option>
+          <option value="Strike">Strike</option>
+          <option value="Grapple">Grapple</option>
+          <option value="Submission">Submission</option>
+        </select>
+      </Labeled>
+
+      <Labeled label="Play order" htmlFor="f-order">
+        <select
+          id="f-order"
+          value={playOrder}
+          onChange={(e) => setPlayOrder(e.target.value)}
+          className={SELECT_CLASS}
           disabled={!isMainDeck}
-          min="1"
-          max="30"
-          className="w-20 bg-gray-900 text-white border border-gray-700 rounded p-2"
-        />
-      </div>
+          title={title}
+        >
+          <option value="">Any</option>
+          <option value="Lead">Lead</option>
+          <option value="Followup">Follow Up</option>
+          <option value="Finish">Finish</option>
+        </select>
+      </Labeled>
+
+      <Labeled label="Deck # range" htmlFor="f-dmin">
+        <div className="flex items-center gap-2">
+          <input
+            id="f-dmin"
+            type="number"
+            inputMode="numeric"
+            aria-label="Lowest deck number"
+            placeholder="1"
+            value={deckCardNumberMin}
+            onChange={(e) => setDeckCardNumberMin(e.target.value)}
+            disabled={!isMainDeck}
+            title={title}
+            min="1"
+            max="30"
+            className="field w-full min-w-0"
+          />
+          <span className="text-subtle">to</span>
+          <input
+            type="number"
+            inputMode="numeric"
+            aria-label="Highest deck number"
+            placeholder="27"
+            value={deckCardNumberMax}
+            onChange={(e) => setDeckCardNumberMax(e.target.value)}
+            disabled={!isMainDeck}
+            title={title}
+            min="1"
+            max="30"
+            className="field w-full min-w-0"
+          />
+        </div>
+      </Labeled>
     </>
   );
 }
 
 // A single stat filter: comparison operator + numeric value.
 function StatFilter({ name, value, setValue, op, setOp }) {
+  const label = name.charAt(0).toUpperCase() + name.slice(1);
   return (
-    <div className="flex items-center">
-      <select
-        aria-label={`${name} comparison`}
-        value={op}
-        onChange={(e) => setOp(name, e.target.value)}
-        className="bg-gray-900 text-white border border-gray-700 rounded-l p-2 border-r-0"
-      >
-        {STAT_OPS.map((o) => (
-          <option key={o.value} value={o.value}>
-            {o.label}
-          </option>
-        ))}
-      </select>
-      <input
-        type="number"
-        inputMode="numeric"
-        placeholder={name}
-        value={value}
-        onChange={(e) => setValue(e.target.value)}
-        className="w-24 bg-gray-900 text-white border border-gray-700 rounded-r p-2"
-      />
-    </div>
+    <Labeled label={label} htmlFor={`f-${name}`}>
+      <div className="flex">
+        <select
+          aria-label={`${label} comparison`}
+          value={op}
+          onChange={(e) => setOp(name, e.target.value)}
+          className="field rounded-r-none border-r-0 px-2"
+        >
+          {STAT_OPS.map((o) => (
+            <option key={o.value} value={o.value}>
+              {o.label}
+            </option>
+          ))}
+        </select>
+        <input
+          id={`f-${name}`}
+          type="number"
+          inputMode="numeric"
+          placeholder="any"
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          className="field rounded-l-none w-full min-w-0"
+        />
+      </div>
+    </Labeled>
   );
 }
 
@@ -210,25 +239,31 @@ function DivisionFilter({ selected, setSelected }) {
         : `${selected.length} divisions`;
 
   return (
-    <div className="flex flex-col" ref={ref}>
-      <label className="text-sm font-medium">Division</label>
+    <div className="flex flex-col gap-1 min-w-0" ref={ref}>
+      <span className="eyebrow" id="f-division">
+        Division
+      </span>
       <div className="relative">
         <button
           type="button"
+          aria-labelledby="f-division"
+          aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
-          className="bg-gray-900 text-white border border-gray-700 rounded p-2 min-w-[160px] text-left"
+          className="field w-full text-left flex items-center justify-between gap-2"
         >
-          {label} <span className="float-right text-gray-400">▾</span>
+          <span className="truncate">{label}</span>
+          <span aria-hidden="true" className="text-subtle">▾</span>
         </button>
         {open && (
-          <div className="absolute z-20 mt-1 w-max min-w-full bg-gray-900 border border-gray-700 rounded shadow-lg p-2 max-h-64 overflow-y-auto">
+          <div className="absolute z-20 mt-1 w-max min-w-full panel shadow-lg p-2 max-h-72 overflow-y-auto">
             {DIVISIONS.map((division) => (
               <label
                 key={division}
-                className="flex items-center gap-2 px-1 py-1 hover:bg-gray-800 rounded cursor-pointer whitespace-nowrap"
+                className="flex items-center gap-2 px-2 py-1.5 hover:bg-surface-2 rounded cursor-pointer whitespace-nowrap"
               >
                 <input
                   type="checkbox"
+                  className="accent-[var(--accent)] w-4 h-4"
                   checked={selected.includes(division)}
                   onChange={() => toggle(division)}
                 />
@@ -247,19 +282,16 @@ function CompetitorFilters({ isCompetitor, stats, statOps, setStatOp, divisions,
   if (!isCompetitor) return null;
   return (
     <>
-      {/* Competitor stats */}
-      <div className="flex gap-2 flex-wrap">
-        {stats.map(([name, value, setter]) => (
-          <StatFilter
-            key={name}
-            name={name}
-            value={value}
-            setValue={setter}
-            op={statOps[name] ?? "eq"}
-            setOp={setStatOp}
-          />
-        ))}
-      </div>
+      {stats.map(([name, value, setter]) => (
+        <StatFilter
+          key={name}
+          name={name}
+          value={value}
+          setValue={setter}
+          op={statOps[name] ?? "eq"}
+          setOp={setStatOp}
+        />
+      ))}
 
       {/* Division: any Competitor card */}
       <DivisionFilter selected={divisions} setSelected={setDivisions} />
@@ -294,7 +326,9 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     setStatOps((prev) => ({ ...prev, [name]: op }));
 
   // Page size (lives in URL via Home; controlled here for UI)
-  const [pageSize, setPageSize] = useState(20);
+  const [pageSize, setPageSize] = useState(DEFAULT_PAGE_SIZE);
+  // Phone: filters fold away behind a button
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   // Hydrate inputs when URL-provided defaults change
   useEffect(() => {
@@ -421,100 +455,126 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     ["technique", technique, setTechnique],
   ];
 
+  const activeFilters = [
+    cardType,
+    skillReq,
+    atkType,
+    playOrder,
+    power,
+    agility,
+    strike,
+    submission,
+    grapple,
+    technique,
+    divisions.length ? "d" : "",
+  ].filter(Boolean).length;
+  const sizes = PAGE_SIZES.includes(pageSize) ? PAGE_SIZES : [...PAGE_SIZES, pageSize].sort((a, b) => a - b);
+
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="flex flex-wrap items-center gap-4 bg-neutral-900 p-4 rounded shadow-md"
-    >
-      {/* Text search */}
-      <input
-        type="text"
-        placeholder="Search name, rules, or tags..."
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        className="flex-1 min-w-[220px] bg-gray-900 text-white border border-gray-700 rounded p-2"
-      />
-
-      {/* Card Type (full set) */}
-      <select value={cardType} onChange={handleCardTypeChange} className={SELECT_CLASS}>
-        <option value="">All Types</option>
-        <option value="MainDeckCard">Main Deck</option>
-        <option value="SingleCompetitorCard">Single Competitor</option>
-        <option value="TornadoCompetitorCard">Tornado Competitor</option>
-        <option value="TrioCompetitorCard">Trio Competitor</option>
-        <option value="EntranceCard">Entrance</option>
-        <option value="SpectacleCard">Spectacle</option>
-        <option value="CrowdMeterCard">Crowd Meter</option>
-      </select>
-
-      {/* Skill Requirement — applies across card types (mostly Main Deck) */}
-      <select
-        value={skillReq}
-        onChange={(e) => setSkillReq(e.target.value)}
-        className={SELECT_CLASS}
-        aria-label="Skill requirement filter"
-        title="Filter to cards with skill requirements"
-      >
-        {SKILL_REQ_OPTIONS.map((o) => (
-          <option key={o.value || "none"} value={o.value}>
-            {o.label}
-          </option>
-        ))}
-      </select>
-
-      <MainDeckFilters
-        isMainDeck={isMainDeck}
-        atkType={atkType}
-        setAtkType={setAtkType}
-        playOrder={playOrder}
-        setPlayOrder={setPlayOrder}
-        deckCardNumberMin={deckCardNumberMin}
-        setDeckCardNumberMin={setDeckCardNumberMin}
-        deckCardNumberMax={deckCardNumberMax}
-        setDeckCardNumberMax={setDeckCardNumberMax}
-      />
-
-      <CompetitorFilters
-        isCompetitor={isCompetitor}
-        stats={competitorStats}
-        statOps={statOps}
-        setStatOp={setStatOp}
-        divisions={divisions}
-        setDivisions={setDivisions}
-      />
-
-      {/* Page size selector (inside Search UI) */}
-      <div className="flex items-center gap-2">
-        <label htmlFor="pageSize" className="text-sm text-gray-300">
-          Page size:
+    <form onSubmit={handleSubmit} className="panel p-3 sm:p-4" role="search">
+      {/* Text search + actions */}
+      <div className="flex flex-wrap sm:flex-nowrap gap-2">
+        <label htmlFor="q" className="sr-only">
+          Search cards
         </label>
-        <select
-          id="pageSize"
-          value={pageSize}
-          onChange={handlePageSizeChange}
-          className="bg-gray-900 text-white border border-gray-700 rounded p-2"
+        <input
+          id="q"
+          type="search"
+          placeholder="Search names, rules or tags"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className="field basis-full sm:basis-auto flex-1 min-w-0 text-base"
+          enterKeyHint="search"
+        />
+        <button type="submit" className="btn btn-primary flex-1 sm:flex-none">
+          Search
+        </button>
+        <button
+          type="button"
+          className="btn flex-1 sm:flex-none md:hidden"
+          aria-expanded={filtersOpen}
+          aria-controls="search-filters"
+          onClick={() => setFiltersOpen((o) => !o)}
         >
-          <option value={20}>20</option>
-          <option value={50}>50</option>
-          <option value={100}>100</option>
-        </select>
+          Filters{activeFilters ? ` (${activeFilters})` : ""}
+        </button>
       </div>
 
-      <button
-        type="submit"
-        className="bg-purple-700 text-white px-4 py-2 rounded hover:bg-purple-600 transition"
+      {/* Filters: always shown from md up; folded behind the button on phones */}
+      <div
+        id="search-filters"
+        className={`${filtersOpen ? "grid" : "hidden"} md:grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-4`}
       >
-        Search
-      </button>
+        <Labeled label="Card type" htmlFor="f-type">
+          <select id="f-type" value={cardType} onChange={handleCardTypeChange} className={SELECT_CLASS}>
+            <option value="">All types</option>
+            <option value="MainDeckCard">Main Deck</option>
+            <option value="SingleCompetitorCard">Single Competitor</option>
+            <option value="TornadoCompetitorCard">Tornado Competitor</option>
+            <option value="TrioCompetitorCard">Trio Competitor</option>
+            <option value="EntranceCard">Entrance</option>
+            <option value="SpectacleCard">Spectacle</option>
+            <option value="CrowdMeterCard">Crowd Meter</option>
+          </select>
+        </Labeled>
 
-      <button
-        type="button"
-        onClick={handleViewTable}
-        className="hidden md:inline-block bg-indigo-700 text-white px-4 py-2 rounded hover:bg-indigo-600 transition"
-        title="Open full results as a table (no pagination)"
-      >
-        View Table
-      </button>
+        <Labeled label="Skill requirement" htmlFor="f-skill">
+          <select
+            id="f-skill"
+            value={skillReq}
+            onChange={(e) => setSkillReq(e.target.value)}
+            className={SELECT_CLASS}
+          >
+            {SKILL_REQ_OPTIONS.map((o) => (
+              <option key={o.value || "none"} value={o.value}>
+                {o.value === "" ? "Any" : o.label}
+              </option>
+            ))}
+          </select>
+        </Labeled>
+
+        <MainDeckFilters
+          isMainDeck={isMainDeck}
+          atkType={atkType}
+          setAtkType={setAtkType}
+          playOrder={playOrder}
+          setPlayOrder={setPlayOrder}
+          deckCardNumberMin={deckCardNumberMin}
+          setDeckCardNumberMin={setDeckCardNumberMin}
+          deckCardNumberMax={deckCardNumberMax}
+          setDeckCardNumberMax={setDeckCardNumberMax}
+        />
+
+        <Labeled label="Per page" htmlFor="pageSize">
+          <select id="pageSize" value={pageSize} onChange={handlePageSizeChange} className={SELECT_CLASS}>
+            {sizes.map((n) => (
+              <option key={n} value={n}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </Labeled>
+
+        <CompetitorFilters
+          isCompetitor={isCompetitor}
+          stats={competitorStats}
+          statOps={statOps}
+          setStatOp={setStatOp}
+          divisions={divisions}
+          setDivisions={setDivisions}
+        />
+
+        <div className="col-span-full flex justify-end">
+          <button
+            type="button"
+            onClick={handleViewTable}
+            className="btn"
+            title="Open all matching cards as one table"
+          >
+            View as table
+          </button>
+        </div>
+      </div>
     </form>
   );
 }

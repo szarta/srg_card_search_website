@@ -9,7 +9,7 @@
 {% if not_found %}
 <p id="suggest" hidden>Looking for a card? <a id="suggest-link" href="/">Search for “<span id="suggest-q"></span>”</a></p>
 {% endif %}
-<p><a href="/">Search all cards</a> · <a href="/browse/main-deck">Browse by card type</a> · <a href="/create-list">Create a list</a></p>
+<p class="external"><a class="btn btn-primary" href="/">Search all cards</a> <a class="btn" href="/browse/main-deck">Browse by card type</a> <a class="btn" href="/create-list">Create a list</a></p>
 {% if not_found %}
 <script>
 // A renamed card's old link (/card/<slug>, /cards/slug/<slug>) is the likeliest

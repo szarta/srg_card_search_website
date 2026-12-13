@@ -1,7 +1,26 @@
 {% extends "base.html" %}
 {% block title %}{{ title }} cards | SRG Supershow Card Search{% endblock %}
-{% block head %}<link rel="canonical" href="https://get-diced.com/browse/{{ title|lower|replace(' ', '-') }}">{% endblock %}
+{% block head %}
+<link rel="canonical" href="https://get-diced.com/browse/{{ slug }}">
+<meta name="description" content="All {{ count }} SRG Supershow {{ title }} cards, with images and links to each card's rules and stats.">
+{% endblock %}
 {% block body %}
-<h1>{{ title }} ({{ cards|length }})</h1>
-<ul>{% for c in cards %}<li><a href="/card/{{ c.slug }}">{{ c.name }}</a></li>{% endfor %}</ul>
+<p class="eyebrow">Browse cards · {{ "{:,}".format(count) }}</p>
+<h1>{{ title }}</h1>
+<nav class="type-tabs" aria-label="Card types">
+  {% for t in types %}<a href="/browse/{{ t.slug }}"{% if t.slug == slug %} aria-current="page"{% endif %}>{{ t.label }}</a>{% endfor %}
+</nav>
+{% if groups|length > 1 %}
+<nav class="jump" aria-label="Jump to">
+  {% for g in groups %}<a href="#{{ g.anchor }}">{{ g.short }}</a>{% endfor %}
+</nav>
+{% endif %}
+{% for g in groups %}
+<section class="browse-group" id="{{ g.anchor }}">
+  {% if groups|length > 1 %}<h2>{{ g.label }} <small>{{ g.cards|length }}</small></h2>{% endif %}
+  <div class="tile-grid">
+    {% for c in g.cards %}<a class="tile" href="/card/{{ c.slug }}"><img class="tile__img" src="/images/thumbnails/{{ c.uuid[:2] }}/{{ c.uuid }}.webp" alt="" width="150" height="210" loading="lazy" decoding="async"><span class="tile__name">{{ c.name }}</span></a>{% endfor %}
+  </div>
+</section>
+{% endfor %}
 {% endblock %}

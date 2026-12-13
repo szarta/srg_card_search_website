@@ -3,24 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#110e17">
 <title>{% block title %}SRG Supershow Card Search | get-diced.com{% endblock %}</title>
 {% block head %}{% endblock %}
 <link rel="icon" href="/favicon.ico">
-<style>
-body{margin:0;background:#111;color:#eee;font:16px/1.5 system-ui,sans-serif}
-a{color:#7dd3fc}main{max-width:960px;margin:0 auto;padding:1rem}
-header{padding:.75rem 1rem;background:#1c1c1c}header a{color:#fff;font-weight:700;text-decoration:none}
-.card{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:1.5rem}
-@media(max-width:700px){.card{grid-template-columns:1fr}}
-.card img{width:100%;border-radius:12px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:0;list-style:none}
-.stats li{background:#222;border-radius:8px;padding:.4rem;text-align:center}
-.tags span{display:inline-block;background:#333;border-radius:4px;padding:0 .4rem;margin:.1rem}
-.text{white-space:pre-line}
-</style>
+<link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ site_css }}">
 </head>
 <body>
-<header><a href="/">get-diced.com</a> · <a href="/browse/main-deck">Browse</a></header>
-<main>{% block body %}{% endblock %}</main>
+{# Keep in step with the React header/footer in frontend/src/components/SiteChrome.jsx #}
+{% set nav = [("/", "Search"), ("/browse/main-deck", "Browse"), ("/decks", "Decks"),
+              ("/create-list", "Create List"), ("/finish-calculator", "Finish Calculator")] %}
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="/">Get<span>-Diced</span></a>
+    <nav class="site-nav" aria-label="Main">
+      {% for href, label in nav %}<a href="{{ href }}"{% if active == label %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+    </nav>
+    <details class="site-menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main">
+        {% for href, label in nav %}<a href="{{ href }}"{% if active == label %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+      </nav>
+    </details>
+  </div>
+</header>
+<main class="page">{% block body %}{% endblock %}</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>
+      <h2>Cards</h2>
+      <ul>{% for href, label in nav %}<li><a href="{{ href }}">{{ label }}</a></li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2>SRG</h2>
+      <ul>
+        <li><a href="https://supershowthegame.com" rel="noopener">Official site</a></li>
+        <li><a href="https://www.srgpc.net/" rel="noopener">SRGPC card database</a></li>
+        <li><a href="https://supershow-scoring.app" rel="noopener">Supershow Scoring (competitor rankings)</a></li>
+        <li><a href="https://www.facebook.com/groups/824706107919586/" rel="noopener">Supershow Facebook group</a></li>
+        <li><a href="https://www.facebook.com/groups/1022514771216225" rel="noopener">Card trading group</a></li>
+        <li><a href="https://supershowaftermarket.myshopify.com/" rel="noopener">Supershow Aftermarket</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>About</h2>
+      <ul>
+        <li><a href="/privacy">Privacy policy</a></li>
+        <li><a href="https://github.com/szarta/srg_card_search_website" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="site-footer__legal">get-diced.com is an unofficial fan database. All SRG Supershow card names, artwork and rules are © SRG Universe.</p>
+</footer>
 </body>
 </html>

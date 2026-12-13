@@ -860,11 +860,17 @@ Result: **no application secrets on the public host.**
    Decks-node sign-in method (passkeys, email magic link, OAuth) can wait. It
    doesn't block this migration.
 2. **Submissions:** drop and link, or keep (§5.2)? If dropping, where should the link point?
+   **Answered 2026-12-12: dropped, no link** (people who use the site contact
+   Brandon directly). Pages, routes and footer links removed.
 3. **Legacy card JSON:** keep (§5.3)?
 4. **Discord bot:** retire for good, or re-host elsewhere later? It works
    unchanged against the static JSON, with a new token.
 5. **`/lists/<slug>.txt|json`:** do these exist on the server (`ls` the nginx
    root)? If so, they come into the repo. If not, the code path is dead.
+   **Answered 2026-12-12: dead.** No `lists/` in the old nginx root, build or
+   repo, and nothing links to `?list=`. The loader is removed from CreateList.
+   (The hand-written deck reviews are `frontend/public/articles/*.md` at
+   `/decks/<slug>`, which work.)
 6. **Hostnames:** does `www.get-diced.com` (or any other name or AAAA record)
    exist? It goes on the cert and in `httpd.conf`. **Partly answered
    2026-12-12:** `get-diced.com` has an A record only, no AAAA, and the Cloud
@@ -887,3 +893,6 @@ Result: **no application secrets on the public host.**
 12. **"8000+ cards":** `cards.yaml` has 6,874. Is anything missing from it
     (cards not yet entered, or variants counted separately)?
 13. **Is there an iOS app**, or any client besides the Android app? I only found the Android one.
+    **Answered 2026-12-12:** yes, an iOS app matching the Android one is built
+    but not released (waiting on a signed rights release). Before it ships,
+    check that it uses the same §2.1 contract, and rerun `invoke contract`.

@@ -6,8 +6,6 @@ import DeckList from "./pages/DeckList";
 import ArticlePage from "./pages/ArticlePage";
 import TableView from "./pages/TableView";
 
-import SubmitMissingCard from "./pages/SubmitMissingCard";
-import SubmitMissingImage from "./pages/SubmitMissingImage";
 import CreateList from "./pages/CreateList";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import FinishCalculator from "./pages/FinishCalculator";
@@ -71,11 +69,8 @@ function Layout() {
               <ul className="space-y-1">
                 <li><a className="hover:text-srgPurple" href="/">Search</a></li>
                 <li><a className="hover:text-srgPurple" href="/create-list">Create List</a></li>
-                <li><a className="hover:text-srgPurple" href="/submit-missing-card">Submit Missing Card</a></li>
-                <li><a className="hover:text-srgPurple" href="/submit-missing-image">Submit Missing Image</a></li>
                 <li><a className="hover:text-srgPurple" href="/finish-calculator">Finish Calculator</a></li>
                 <li><a className="hover:text-srgPurple" href="/decks">Decks</a></li>
-                <li><a className="hover:text-srgPurple" href="/run-it-back">Run It Back</a></li>
               </ul>
             </div>
             <div>
@@ -117,8 +112,6 @@ const router = createBrowserRouter([
       { path: "/decks", element: <DeckList /> },
       { path: "/decks/:slug", element: <ArticlePage /> },
       { path: "/create-list", element: <CreateList /> },
-      { path: "/submit-missing-card", element: <SubmitMissingCard /> },
-      { path: "/submit-missing-image", element: <SubmitMissingImage /> },
       { path: "/finish-calculator", element: <FinishCalculator /> },
       { path: "/privacy", element: <PrivacyPolicy /> },
       { path: "*", element: <NotFound /> },

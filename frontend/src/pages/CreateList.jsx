@@ -46,24 +46,6 @@ async function fetchSharedListData(sharedId) {
   };
 }
 
-// Load curated list text from .txt (preferred) or .json; null if neither exists.
-async function fetchCuratedListText(slug) {
-  try {
-    const txtRes = await fetch(`/lists/${slug}.txt`);
-    if (txtRes.ok) return await txtRes.text();
-  } catch { /* ignore and try json */ }
-
-  try {
-    const jsonRes = await fetch(`/lists/${slug}.json`);
-    if (jsonRes.ok) {
-      const j = await jsonRes.json();
-      return Array.isArray(j?.names) ? j.names.join("\n") : "";
-    }
-  } catch { /* ignore */ }
-
-  return null;
-}
-
 // Resolve card names to rows (client-side, from the search index).
 async function buildListRows(names) {
   const data = await cardsByNames(names);
@@ -110,15 +92,13 @@ function missingWarning(missing) {
 }
 
 function computeExportFileName(query) {
-  const list = query.get("list");
-  if (list) return `${list}.csv`;
   const shared = query.get("shared");
   if (shared) return `shared-list-${shared}.csv`;
   return "custom-list.csv";
 }
 
 function hasListParam(query) {
-  return Boolean(query.get("list") || query.get("shared"));
+  return Boolean(query.get("shared"));
 }
 
 function ErrorBanner({ errors }) {
@@ -170,22 +150,10 @@ export default function CreateList() {
     }
   };
 
-  // Load curated list from files (existing functionality)
-  const loadCuratedList = async (slug) => {
-    const t = await fetchCuratedListText(slug);
-    if (t !== null) setText(t);
-  };
-
-  // Load curated lists or shared lists
+  // Load a shared list (?shared=<id>)
   useEffect(() => {
-    const slug = query.get("list");
     const sharedId = query.get("shared");
-
-    if (sharedId) {
-      loadSharedList(sharedId);
-    } else if (slug) {
-      loadCuratedList(slug);
-    }
+    if (sharedId) loadSharedList(sharedId);
   }, [query]);
 
   const handleBuild = async () => {

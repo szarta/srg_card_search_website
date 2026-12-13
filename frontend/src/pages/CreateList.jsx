@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import DeckGridFromNames from "../components/DeckGridFromNames.jsx";
 import { cardsByNames, cardsByUuids } from "../lib/cardIndex";
+import { sharedListUrl } from "../lib/decksApi";
 
 function useQuery() {
   const { search } = useLocation();
@@ -26,7 +27,7 @@ function parseNames(text) {
 // Fetch a shared list and hydrate its cards. Returns { notFound } for a missing
 // id, otherwise { name, rows, names, missing }.
 async function fetchSharedListData(sharedId) {
-  const res = await fetch(`/api/shared-lists/${sharedId}`);
+  const res = await fetch(sharedListUrl(sharedId));
   if (!res.ok) {
     if (res.status === 404) return { notFound: true };
     throw new Error(`HTTP ${res.status}`);
@@ -86,7 +87,7 @@ function prepareShareUuids(rows) {
 }
 
 async function createSharedList(listName, cardUuids) {
-  const res = await fetch("/api/shared-lists", {
+  const res = await fetch(sharedListUrl(), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({

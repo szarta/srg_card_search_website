@@ -8,6 +8,7 @@ import CardLink from "../components/CardLink";
 import CardImage from "../components/CardImage";
 import DeckGridFromNames from "../components/DeckGridFromNames";
 import { cardsByNames } from "../lib/cardIndex";
+import { sharedListUrl } from "../lib/decksApi";
 
 // Parse [[[Name]]] (big image) and [[Name]] (link) inline
 function renderBracketInline(text, keyPrefix = "t") {
@@ -97,7 +98,7 @@ async function createSharedDeck(names, title, articleTitle) {
   const cardMap = indexCardsByName(data.rows || []);
   const { slots, cardUuids } = buildDeckPayload(names, cardMap);
 
-  const shareResponse = await fetch("/api/shared-lists", {
+  const shareResponse = await fetch(sharedListUrl(), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({

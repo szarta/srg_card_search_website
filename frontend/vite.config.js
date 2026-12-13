@@ -44,17 +44,16 @@ function staticCardData() {
 export default defineConfig({
   plugins: [react(), staticCardData()],
 
-  // Shared lists and submissions still need the old backend (or, later,
-  // decks.get-diced.com). Everything else is served by the plugin above.
+  // Submissions still need the old backend. Shared lists go straight to
+  // decks.get-diced.com (src/lib/decksApi.js; VITE_DECKS_API to override).
+  // Everything else is served by the plugin above.
   server: {
     proxy: {
-      '/api/shared-lists': 'http://localhost:8000',
       '/api/submissions': 'http://localhost:8000',
     },
   },
   preview: {
     proxy: {
-      '/api/shared-lists': 'http://localhost:8000',
       '/api/submissions': 'http://localhost:8000',
     },
   },

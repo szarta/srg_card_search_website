@@ -154,6 +154,15 @@ def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sam
     c.run(f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}")
 
 
+@task(help={"out": "also write the report as Markdown to this file",
+            "only": "comma-separated checks: images,articles,relations,finishes,fields"})
+def validate(c, out=None, only=None):
+    """Card data and image report: missing images, article names that match no
+    card, broken relations, competitor finishes, card fields. Changes nothing."""
+    args = (f" --out {out}" if out else "") + (f" --only {only}" if only else "")
+    c.run(f"{PY} scripts/validate_data.py{args}")
+
+
 def _run(c, cmd, apply):
     print(("+ " if apply else "[dry-run] ") + cmd)
     if apply:

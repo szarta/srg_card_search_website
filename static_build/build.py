@@ -431,11 +431,15 @@ def main() -> None:
             "image": image,
             **({"additionalProperty": props} if props else {}),
         }
-        related = lambda key: [  # noqa: E731
-            {"name": by_uuid[r]["name"], "slug": slugs[r], "uuid": r}
-            for r in (c.get(key) or [])
-            if r in by_uuid
-        ]
+        related = lambda key: sorted(  # noqa: E731
+            ({"name": by_uuid[r]["name"], "slug": slugs[r], "uuid": r,
+              "num": by_uuid[r].get("deck_card_number"),
+              "atk": by_uuid[r].get("atk_type")}
+             for r in (c.get(key) or [])
+             if r in by_uuid),
+            # finishes in deck order (#28 Strike, #29 Grapple, #30 Submission)
+            key=lambda x: (x["num"] is None, x["num"] or 0) if key == "related_finishes" else 0,
+        )
         html = card_tpl.render(
             c=c,
             slug=slug,

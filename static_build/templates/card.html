@@ -40,7 +40,10 @@
     {% if c.get('errata_text') %}<section class="card-section"><h2>Errata</h2><p class="rules">{{ c.errata_text }}</p></section>{% endif %}
     {% if c.get('comments') %}<p class="rules"><em>{{ c.comments }}</em></p>{% endif %}
     {% if c.get('tags') %}<section class="card-section"><h2>Tags</h2><ul class="chips">{% for t in c.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul></section>{% endif %}
-    {% if related_finishes %}<section class="card-section"><h2>Finishes</h2><ul class="link-list">{% for r in related_finishes %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if related_finishes %}<section class="card-section"><h2>Finishes</h2>
+      <ul class="finish-list">{% for r in related_finishes %}
+        <li><a href="/card/{{ r.slug }}"><span class="finish-tag">{% if r.num is not none %}#{{ r.num }}{% endif %}{% if r.atk %} {{ r.atk }}{% endif %}</span><span class="finish-name">{{ r.name }}</span></a></li>{% endfor %}
+      </ul></section>{% endif %}
     {% if related_cards %}<section class="card-section"><h2>Related cards</h2><ul class="link-list">{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
     {% if c.get('srg_url') or c.get('srgpc_url') %}
     <p class="external">

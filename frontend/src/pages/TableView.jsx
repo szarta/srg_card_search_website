@@ -18,16 +18,18 @@ function buildQuery(filters, limit, offset) {
 
   if (filters.query) q.append("q", filters.query);
   if (filters.cardType) q.append("card_type", filters.cardType);
-  if (filters.atkType) q.append("atk_type", filters.atkType);
   if (filters.division) q.append("division", filters.division);
-  if (filters.skillReq) q.append("has_requirements", filters.skillReq);
+  // Only Main Deck and Entrance cards have skill requirements
+  if (filters.skillReq && ["", "MainDeckCard", "EntranceCard"].includes(filters.cardType || ""))
+    q.append("has_requirements", filters.skillReq);
 
-  if (filters.playOrder) {
-    const po = filters.playOrder === "Follow Up" ? "Followup" : filters.playOrder;
-    q.append("play_order", po);
-  }
-
+  // Attack type, play order and deck number exist only on Main Deck cards
   if (filters.cardType === "MainDeckCard") {
+    if (filters.atkType) q.append("atk_type", filters.atkType);
+    if (filters.playOrder) {
+      const po = filters.playOrder === "Follow Up" ? "Followup" : filters.playOrder;
+      q.append("play_order", po);
+    }
     appendInt(q, "deck_card_number_min", filters.deckCardNumberMin);
     appendInt(q, "deck_card_number_max", filters.deckCardNumberMax);
   }

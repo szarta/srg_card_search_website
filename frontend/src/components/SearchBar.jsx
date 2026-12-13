@@ -10,6 +10,9 @@ const COMPETITOR_TYPES = [
 
 const SELECT_CLASS = "field w-full";
 
+// Card types that have skill requirements (All types shows the filter too).
+const SKILL_REQ_TYPES = ["", "MainDeckCard", "EntranceCard"];
+
 // A labelled filter control (label above, full width of its grid cell)
 function Labeled({ label, htmlFor, className = "", children }) {
   return (
@@ -95,7 +98,6 @@ function normalizeDefaults(d) {
 
 // Attack type / play order / deck-number filters — only meaningful for Main Deck cards.
 function MainDeckFilters({
-  isMainDeck,
   atkType,
   setAtkType,
   playOrder,
@@ -105,7 +107,6 @@ function MainDeckFilters({
   deckCardNumberMax,
   setDeckCardNumberMax,
 }) {
-  const title = isMainDeck ? undefined : "Choose the Main Deck type to use this filter";
   return (
     <>
       <Labeled label="Attack type" htmlFor="f-atk">
@@ -114,8 +115,6 @@ function MainDeckFilters({
           value={atkType}
           onChange={(e) => setAtkType(e.target.value)}
           className={SELECT_CLASS}
-          disabled={!isMainDeck}
-          title={title}
         >
           <option value="">Any</option>
           <option value="Strike">Strike</option>
@@ -130,8 +129,6 @@ function MainDeckFilters({
           value={playOrder}
           onChange={(e) => setPlayOrder(e.target.value)}
           className={SELECT_CLASS}
-          disabled={!isMainDeck}
-          title={title}
         >
           <option value="">Any</option>
           <option value="Lead">Lead</option>
@@ -150,8 +147,6 @@ function MainDeckFilters({
             placeholder="1"
             value={deckCardNumberMin}
             onChange={(e) => setDeckCardNumberMin(e.target.value)}
-            disabled={!isMainDeck}
-            title={title}
             min="1"
             max="30"
             className="field w-full min-w-0"
@@ -164,8 +159,6 @@ function MainDeckFilters({
             placeholder="27"
             value={deckCardNumberMax}
             onChange={(e) => setDeckCardNumberMax(e.target.value)}
-            disabled={!isMainDeck}
-            title={title}
             min="1"
             max="30"
             className="field w-full min-w-0"
@@ -391,6 +384,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     const v = e.target.value;
     setCardType(v);
     // Clear fields that don't apply when switching card types
+    if (!SKILL_REQ_TYPES.includes(v)) setSkillReq("");
     if (v !== "MainDeckCard") {
       setDeckCardNumberMin("1");
       setDeckCardNumberMax("27");
@@ -518,6 +512,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
           </select>
         </Labeled>
 
+        {SKILL_REQ_TYPES.includes(cardType) && (
         <Labeled label="Skill requirement" htmlFor="f-skill">
           <select
             id="f-skill"
@@ -532,9 +527,10 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
             ))}
           </select>
         </Labeled>
+        )}
 
+        {isMainDeck && (
         <MainDeckFilters
-          isMainDeck={isMainDeck}
           atkType={atkType}
           setAtkType={setAtkType}
           playOrder={playOrder}
@@ -544,6 +540,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
           deckCardNumberMax={deckCardNumberMax}
           setDeckCardNumberMax={setDeckCardNumberMax}
         />
+        )}
 
         <Labeled label="Per page" htmlFor="pageSize">
           <select id="pageSize" value={pageSize} onChange={handlePageSizeChange} className={SELECT_CLASS}>

@@ -63,8 +63,11 @@ function buildFetchParams(f, pNum, lNum) {
 
   if (f.query) params.append("q", f.query);
   if (f.cardType) params.append("card_type", f.cardType);
-  if (f.atkType) params.append("atk_type", f.atkType);
-  if (f.playOrder) params.append("play_order", f.playOrder);
+  // Attack type, play order and deck number exist only on Main Deck cards
+  if (f.cardType === "MainDeckCard") {
+    if (f.atkType) params.append("atk_type", f.atkType);
+    if (f.playOrder) params.append("play_order", f.playOrder);
+  }
 
   if (f.cardType === "MainDeckCard") {
     appendInt(params, "deck_card_number_min", f.deckCardNumberMin);
@@ -82,7 +85,9 @@ function buildFetchParams(f, pNum, lNum) {
   if (f.division) params.append("division", f.division);
 
   // Forward skill-requirement filter ("any" or a specific stat name)
-  if (f.skillReq) params.append("has_requirements", f.skillReq);
+  // Only Main Deck and Entrance cards have skill requirements
+  if (f.skillReq && ["", "MainDeckCard", "EntranceCard"].includes(f.cardType || ""))
+    params.append("has_requirements", f.skillReq);
 
   params.append("limit", String(lNum));
   params.append("offset", String((pNum - 1) * lNum));

@@ -13,6 +13,8 @@ Checks
   relations  related_cards / related_finishes pointing at uuids not in the data
   finishes   single competitors missing a #28 Strike, #29 Grapple or
              #30 Submission finish, or with a finish of the wrong number/type
+  divisions  single competitors with no division, or a division that isn't
+             one of the known ones (division formats on decks.get-diced need it)
   fields     main deck cards missing deck number, attack type or play order;
              competitors missing a stat; fields set on types that don't have them
 
@@ -41,6 +43,8 @@ from build import (  # noqa: E402
 FINISH_SET = {28: "Strike", 29: "Grapple", 30: "Submission"}
 MAIN_ONLY = ("deck_card_number", "atk_type", "play_order")
 SKILL_REQ_TYPES = {"MainDeckCard", "EntranceCard"}
+DIVISIONS = ("World Championship", "Underworld", "Global", "Intergalactic",
+             "United States", "Hardcore", "Old School", "Super Lucha")
 
 
 def norm(s: str) -> str:
@@ -139,6 +143,21 @@ def check_finishes(cards, by_uuid):
     return out
 
 
+def check_divisions(cards):
+    """Single competitors need a division (deck formats and the public deck
+    library filter by it). Tornado and Trios competitors have none."""
+    out = []
+    for c in cards:
+        if c["card_type"] not in COMPETITOR_TYPES:
+            continue
+        d = c.get("division")
+        if c["card_type"] == "SingleCompetitorCard" and not d:
+            out.append((c, "no division"))
+        elif d and d not in DIVISIONS:
+            out.append((c, f"unknown division '{d}' (expected one of: {', '.join(DIVISIONS)})"))
+    return out
+
+
 def check_fields(cards):
     out = []
     for c in cards:
@@ -201,6 +220,10 @@ def main() -> int:
     if want("finishes"):
         found = check_finishes(cards, by_uuid)
         sections.append(("Single competitor finishes", "Each needs at least one #28 Strike, #29 Grapple and #30 Submission finish linked (alternates are fine).",
+                         [card_line(c, slugs, w) for c, w in found]))
+    if want("divisions"):
+        found = check_divisions(cards)
+        sections.append(("Competitor divisions", "Set `division` in cards.yaml to one of: " + ", ".join(DIVISIONS) + ".",
                          [card_line(c, slugs, w) for c, w in found]))
     if want("fields"):
         found = check_fields(cards)

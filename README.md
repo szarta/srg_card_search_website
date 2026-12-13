@@ -118,7 +118,7 @@ Run from the repo root (`invoke --list`, `invoke --help <task>`):
 | `invoke images --src DIR` | Convert new scans to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
 | `invoke spa` | Build the Vite SPA into `frontend/dist`. |
 | `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `static_build/build.py` into `static_build/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests for faster page iteration. |
-| `invoke validate` | Report for fixing by hand: cards with no images, article card names that match no card (with the closest names), broken related cards, single competitors missing a #28/#29/#30 finish, missing or misplaced card fields. Changes nothing; `--out FILE` writes Markdown, `--only images,articles,...` limits it. |
+| `invoke validate` | Report for fixing by hand: cards with no images, article card names that match no card (with the closest names), broken related cards, single competitors missing a #28/#29/#30 finish, single competitors with no division, missing or misplaced card fields. Changes nothing; `--out FILE` writes Markdown, `--only images,articles,...` limits it. |
 | `invoke check` | Check the output against the mobile sync contract: manifest fields, DB hash, frozen `cards` columns, every listed image present. |
 | `invoke deploy` | Dry run: prints every step. |
 | `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses if `cards.yaml` isn't committed (`--allow-dirty`) or if the host has a newer copy of an image (`--force-images`). |

@@ -155,7 +155,7 @@ def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sam
 
 
 @task(help={"out": "also write the report as Markdown to this file",
-            "only": "comma-separated checks: images,articles,relations,finishes,fields"})
+            "only": "comma-separated checks: images,articles,relations,finishes,divisions,fields"})
 def validate(c, out=None, only=None):
     """Card data and image report: missing images, article names that match no
     card, broken relations, competitor finishes, card fields. Changes nothing."""

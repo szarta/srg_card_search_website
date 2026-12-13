@@ -488,10 +488,11 @@ Rollback: point nginx back at the old config (keep it as `srg.conf.pre-static`).
 
 Needs your approval: stops services, touches the Discord application.
 
-1. `pg_dump -Fc srg_cards`, the whole DB, plus a tarball of `uploads/`. Copy
-   both off-host and encrypt them (e.g. `age`). Store them on your machine and
-   one offline copy. **Nothing is deleted.** The DB stays on the old box until
-   it's decommissioned.
+1. `pg_dump -Fc srg_cards --exclude-table='rib_*'` (Run It Back is dropped
+   entirely, Q11: its tables aren't archived), plus a tarball of `uploads/`.
+   Copy both off-host and encrypt them (e.g. `age`). Store them on your machine
+   and one offline copy. **Nothing is deleted.** The DB stays on the old box
+   until it's decommissioned.
 2. Stop and disable `srg-discord-bot`. Remove its `.env` from the host. Then
    reset the bot token in the Discord developer portal, which invalidates the
    copy that sat on a public box.
@@ -844,7 +845,7 @@ Result: **no application secrets on the public host.**
 |---|---|
 | Card tables in Postgres | Derived from `cards.yaml`. Not migrated; included in the archive dump anyway. |
 | `shared_lists` | Stay in Postgres and are served by the interim decks node (§5.1). Backups and integrity checks against card data happen there (§5.4). Included in the Phase 3 archive dump too. |
-| `rib_users` (emails + key hashes), `rib_decks`, `rib_game_records`, `rib_matches` | Full `pg_dump -Fc` in Phase 3, encrypted, kept on your machine plus offline. **Not on the public host. Not deleted.** It's the reference data for the app's own storage. `rib_users` holds emails (PII), so set a retention date (Q11). |
+| `rib_users` (emails + key hashes), `rib_decks`, `rib_game_records`, `rib_matches` | **Not archived** (Q11, 2026-12-12: Run It Back dropped entirely). They stay in the old box's DB, untouched, until the box is decommissioned, and go with it. |
 | `uploads/missing_cards`, `uploads/missing_images` | Tarball in the same archive |
 
 ---
@@ -864,6 +865,7 @@ Result: **no application secrets on the public host.**
 3. **Legacy card JSON:** keep (§5.3)?
 4. **Discord bot:** retire for good, or re-host elsewhere later? It works
    unchanged against the static JSON, with a new token.
+   **Answered 2026-12-12: retired for good.** Phase 3 stops it and resets the token.
 5. **`/lists/<slug>.txt|json`:** do these exist on the server (`ls` the nginx
    root)? If so, they come into the repo. If not, the code path is dead.
    **Answered 2026-12-12: dead.** No `lists/` in the old nginx root, build or
@@ -883,12 +885,20 @@ Result: **no application secrets on the public host.**
 7. **Slug collisions:** is "first card in `cards.yaml` keeps the bare slug" OK
    for the 7 duplicate names?
 8. **Public RIB replays** (`/api/games/public`): freeze them as static pages, or drop?
-9. **Third-party API users:** before Phase 3, can you run a 30-day log summary
+   **Answered 2026-12-12: dropped.** Run It Back isn't a web feature any more;
+   it's desktop or mobile only. No replay pages, no web RIB.
+9. **Answered 2026-12-12: skipped.** Forward progress; anyone affected will
+   contact Brandon. (Original question kept below.)
+   **Third-party API users:** before Phase 3, can you run a 30-day log summary
    on the old box? For example:
    `awk '{print $7}' /var/log/nginx/access.log* | cut -d? -f1 | sed -E 's#/[0-9a-f]{32}#/:uuid#;s#/slug/.*#/slug/:s#' | sort | uniq -c | sort -rn | head -50`,
    plus the user agents hitting `/cards`.
 10. **Linode + OpenBSD:** a custom install is fine? Which OpenBSD release?
 11. **RIB archive retention:** how long to keep `rib_users` emails?
+    **Answered 2026-12-12: Run It Back is dropped entirely.** The Phase 3
+    archive leaves out the `rib_*` tables (emails, decks, game records,
+    matches); they go with the old box when it's decommissioned. The app keeps
+    its own storage, and the RIB code stays under `reference/` (§1.6).
 12. **"8000+ cards":** `cards.yaml` has 6,874. Is anything missing from it
     (cards not yet entered, or variants counted separately)?
 13. **Is there an iOS app**, or any client besides the Android app? I only found the Android one.

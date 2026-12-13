@@ -6,11 +6,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or stop any lead Grapple.
   comments: ''
   release_set: Unknown
   tags: []
+  is_stop: true
   text_lines_count: 3
 - name: Lift By The Skull
   db_uuid: 63435bc6822d4fc7ad382183e7decc19
@@ -18,11 +18,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     The player with fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: A Wrench In The Plan
   db_uuid: b45bf94346e24a3a898a7b2171345ed3
   card_type: MainDeckCard
@@ -3752,11 +3752,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The Crowd Meter is considered -1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Lightning Stifle
   db_uuid: f43f561c54844405b1c60f5e55619c68
   srg_url: https://supershowthegame.com/product/21-lightning-stifle/
@@ -3765,13 +3765,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player discards the bottom card of their deck.
 
     If this is a Triad match, you may add those cards to each player''s hand.'
   tags: []
+  is_stop: true
 - name: Dropping Dead Weight
   db_uuid: 8464e960abd34d8f9a575c8629c5e465
   card_type: MainDeckCard
@@ -3981,9 +3981,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Ladder" in the name, stop any Strike.
   tags: []
+  is_stop: true
 - name: Cut You Off
   db_uuid: 75cb31916a1640ba937cfab86ce52389
   card_type: MainDeckCard
@@ -4132,11 +4132,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     When Strikes are stopped, they have blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Drive Into the Planet
   db_uuid: d3c51fc0c20c4fb8b709b1fafbd001f2
   srg_url: https://supershowthegame.com/product/20-drive-into-the-planet/
@@ -5791,12 +5791,12 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: 'If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.
 
     Discard 1 Lead your opponent has in play.'
   tags:
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 5
 - name: Cheap Shot
   db_uuid: 29dd4a3038eb447ebe4c04bcd497f5df
@@ -5818,9 +5818,9 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: Each player flips 1 card or stop any Lead Grapple.
   tags: []
+  is_stop: true
   text_lines_count: 2
 - name: Chop in the Corner
   db_uuid: 3a3c1a15ce0d476ebd185d731f5edc52
@@ -5829,11 +5829,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.  Look at the top card of your opponent's deck, you may flip it.
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
   text_lines_count: 4
 - name: Chortling Low Blow
   db_uuid: 4df82af2be2c487e8d07878c5234f3ad
@@ -5956,11 +5956,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: 'Your next turn roll is +1.
 
     If the Crowd Meter is 2 or greater stop any Lead Grapple.'
   tags: []
+  is_stop: true
   text_lines_count: 3
 - name: Knock It Off
   db_uuid: c7b8e24e891647f683a333619a09196c
@@ -6069,10 +6069,10 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple.  Flip 1 card.
   tags:
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
 - name: Mule Kick
   db_uuid: f9f3672839fe429c9b08ae8d9ef9363e
@@ -6115,11 +6115,11 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: If your opponent does not have a Lead Grapple in play, stop any Lead Grapple. Draw 1 card, then bury 1 card in your hand.
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
   text_lines_count: 4
 - name: Pineapple
   db_uuid: 92f6f0f603704da080ac361b0b223811
@@ -6173,9 +6173,9 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  is_stop: true
   card_text: Each player shuffles their deck or stop any Lead Grapple.
   tags: []
+  is_stop: true
   text_lines_count: 2
 - name: Smack in the Head (V1)
   db_uuid: b9bf9f0faa3941358081c3e1d1e79dec
@@ -14070,11 +14070,11 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
-  is_stop: true
   card_text: 'If your Agility skill is greater than your opponent''s Agility skill, stop any Grapple.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Don't Touch My Drumsticks
   db_uuid: c4077b42b36643e8aaff7eafa0d84ae7
   srgpc_url: https://www.srgpc.net/cards/13/dont-touch-my-drumsticks/
@@ -14284,11 +14284,11 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
-  is_stop: true
   card_text: 'If your Strike skill is greater than your opponent''s Strike skill stop any Grapple.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Hip Smash
   db_uuid: d23769f1ca924e87ba378713f14734ec
   srgpc_url: https://www.srgpc.net/cards/13/hip-smash/
@@ -14822,11 +14822,11 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  is_stop: true
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Alvin the Cat's Lucky Day (Grapple)
   db_uuid: 2fa0d8c8f2ae42e293857461e2a93785
   srgpc_url: https://www.srgpc.net/cards/14/alvin-the-cats-lucky-day/
@@ -15282,11 +15282,11 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  is_stop: true
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Level Up Apron Driver
   db_uuid: 91c66b827c774fb2b1cfcc68c430b723
   srgpc_url: https://www.srgpc.net/cards/14/level-up-apron-driver
@@ -15737,13 +15737,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Shuffle 2 cards from your discard pile into your deck.'
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: All American Sheep Army
   db_uuid: d08e2853ed164700804d99964331d4c6
   srgpc_url: https://www.srgpc.net/cards/15/all-american-sheep-army/
@@ -15751,11 +15751,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Apply Leverage (V1)
   db_uuid: 9a06109feeea495188ec5d966dbc623c
   spotlight: true
@@ -15809,13 +15809,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Draw 2 cards.'
   tags: []
   requirements:
     - min_technique: 8
+  is_stop: true
 - name: Bear Hug (V1)
   db_uuid: c4bd29230d1248f9bc042434bf614b96
   srgpc_url: https://www.srgpc.net/cards/15/bear-hug/
@@ -15856,13 +15856,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique is greater than your opponent''s Technique, stop any Strike.
 
     Put 1 card from your discard pile on top of your deck.'
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Bend Around the Ring Post
   db_uuid: 5bf2cc2df56c4fe6b862cefce44f9196
   srgpc_url: https://www.srgpc.net/cards/15/bend-around-the-ring-post/
@@ -15870,11 +15870,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is at least 3 greater than your opponent''s Technique skill, stop any Strike.
 
     Look at your opponent''s hand.'
   tags: []
+  is_stop: true
 - name: Bladder-Breaking Bear Hug
   db_uuid: 49df4b8409184428a293dfc193a362be
   srgpc_url: https://www.srgpc.net/cards/15/bladder-breaking-bear-hug/
@@ -15896,13 +15896,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Your opponent discard 1 random card from their hand.'
   tags: []
   requirements:
     - min_power: 8
+  is_stop: true
 - name: Boot to the Neck
   db_uuid: 6757972234594f0a9ff9375b0d8d2e70
   srgpc_url: https://www.srgpc.net/cards/15/boot-to-the-neck/
@@ -15933,10 +15933,10 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: If your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: Bow and Arrow (Submission)
   db_uuid: 75c9e812a7294ab4be27c73b570c835b
   card_type: MainDeckCard
@@ -15954,13 +15954,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your Technique skill, stop any Strike.
 
     Your opponent''s next turn roll is -2.'
   tags: []
   requirements:
     - min_technique: 8
+  is_stop: true
 - name: Crackin' Down
   db_uuid: b8ab8d1d5b3f4b6fa193c3b0df67cd9b
   srgpc_url: https://www.srgpc.net/cards/15/crackin-down/
@@ -15998,11 +15998,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Crossarm Chickenwing (Submission)
   db_uuid: 450354ee23574441a02b3125e0d5eb71
   srgpc_url: https://www.srgpc.net/cards/15/crossarm-chickenwing-submission/
@@ -16086,11 +16086,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is at least 3 greater than your opponent''s Submission skill, stop any Strike.
 
     Look at your opponent''s hand.'
   tags: []
+  is_stop: true
 - name: Heel Hook
   db_uuid: 2d69c21537a94fbdb66f426588787bce
   srgpc_url: https://www.srgpc.net/cards/15/heel-hook/
@@ -16107,9 +16107,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: Each player flips 1 card or if your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags: []
+  is_stop: true
 - name: Hurricane Hold
   db_uuid: 7e88c8529c9245248f35f91fce7fddc8
   srgpc_url: https://www.srgpc.net/cards/15/hurricane-hold/
@@ -16137,11 +16137,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Inverted Leg Lock
   db_uuid: fcfe13c9b4b64720832cbf0d10635c50
   srgpc_url: https://www.srgpc.net/cards/15/inverted-leg-lock/
@@ -16188,11 +16188,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is at least 2 greater than your opponent''s Submission skill, stop any Strike.
 
     Your next turn roll is +1.'
   tags: []
+  is_stop: true
 - name: Llama Lock (Submission)
   db_uuid: b9690e28433a4d1bac0a4ff67b53af98
   srgpc_url: https://www.srgpc.net/cards/15/llama-lock/
@@ -16200,13 +16200,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your Submission skill, stop any Strike.
 
     Your next turn roll is +2.'
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Leg Lasso
   db_uuid: 0988eb5370534ef295a3d431b9c2f285
   srgpc_url: https://www.srgpc.net/cards/15/leg-lasso/
@@ -16226,11 +16226,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Microphone
 - name: Mind Warp
@@ -16240,11 +16240,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Skull Claw
   db_uuid: 23ce5aeb995a4b579ec2915d16ff1c95
   card_type: MainDeckCard
@@ -16293,11 +16293,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: Draw 1 card or if the Crowd Meter is 1 or greater and your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Rope Break (Power)
   db_uuid: 6c66c8d3e2914481bfd9f713ad147732
   srgpc_url: https://www.srgpc.net/cards/15/rope-break/
@@ -16339,11 +16339,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Strike.
   tags:
     - Old School Wave 1
     - Old School Wave 3
+  is_stop: true
 - name: Single Leg Torture Rack
   db_uuid: b20d03161a09413295974431d453682d
   srgpc_url: https://www.srgpc.net/cards/15/single-leg-torture-rack/
@@ -16380,13 +16380,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Choose 1 card your opponent has in play and discard it.'
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Spinning Hammer Hold
   db_uuid: 2e971c0eeca447d897226524cfe3d29f
   srgpc_url: https://www.srgpc.net/cards/15/spinning-hammer-hold/
@@ -16394,11 +16394,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: Split Finger Breaker
   db_uuid: 8a617622df424db3b5ebe96398b0ffed
   srgpc_url: https://www.srgpc.net/cards/15/split-finger-breaker/
@@ -16437,13 +16437,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'Draw 1 card.
 
     If the Crowd Meter is 1 or greater and your Technique sklil is greater than your opponent''s Technique skill, stop any Strike.'
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Takeover With The Ring Steps (V1)
   db_uuid: a176d7c027f7451f9747987c3c7a4959
   card_type: MainDeckCard
@@ -16520,11 +16520,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'Your next turn roll is +1.
 
     If your Technique skill is at least 2 greater than your opponent''s Technique skill, stop any Strike.'
   tags: []
+  is_stop: true
 - name: Triangle Choke
   db_uuid: 8307e0e7b25f48e699d247036717f87d
   srgpc_url: https://www.srgpc.net/cards/15/triangle-choke/
@@ -16557,9 +16557,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.  Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Microphone
 - name: Veteran Maneuver
@@ -16569,9 +16569,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: Each player flips 1 card or if your Technique skill is greater than your opponent's Technique skill, stop any Strike.
   tags: []
+  is_stop: true
 - name: Wall of Fire
   db_uuid: 559dbe43e2e94ed69a2ae89dc322274d
   srgpc_url: https://www.srgpc.net/cards/15/wall-of-fire/
@@ -16592,9 +16592,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: Each player flips 1 card or if your Submission skill is greater than your opponent's Submission skill, stop any Strike.
   tags: []
+  is_stop: true
 - name: Wrap in the Steel Chains
   db_uuid: 1364f1a69c944b70aec6f1dd43f8237e
   srgpc_url: https://www.srgpc.net/cards/15/wrap-in-the-steel-chains/
@@ -19138,11 +19138,11 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
-  is_stop: true
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Boot Over the Top
   db_uuid: 43d69424ea814e75b35e6237d6bac8f8
   srgpc_url: https://www.srgpc.net/cards/19/boot-over-the-top/
@@ -20387,11 +20387,11 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  is_stop: true
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Piledriver
   db_uuid: 10ad3bb7498e453490934b32bf074b5e
   srgpc_url: https://www.srgpc.net/cards/20/piledriver/
@@ -20747,22 +20747,22 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Your opponent and your tag team partner draw 1 card.
 
     You Cannot be prevented from double teaming or saving.'
   tags: []
+  is_stop: true
 - name: Never Lose Focus
   db_uuid: d1c482a0812c462790cca02417de7ac2
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike or each player chooses 1 card their opponent has in play and discards it.
   tags: []
+  is_stop: true
 - name: Chicken Wing of Crunchiness!
   db_uuid: 8c35ecca5dd9433aa076b7b5a12113a7
   card_type: MainDeckCard
@@ -20790,13 +20790,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player reveals the top card of their deck and adds it to their hand.
 
     If this is a Steel Cage or Liger''s Den match, you may flip both cards instead.'
   tags: []
+  is_stop: true
 - name: Ankle Lock
   db_uuid: a006a77d4d8941f68e7089b1fa4e0a6d
   srgpc_url: https://www.srgpc.net/cards/21/ankle-lock/
@@ -20831,11 +20831,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player draws 1 card.'
   tags: []
+  is_stop: true
 - name: Barrel It Up (Technique)
   db_uuid: 31b41aab40f24de4ae214833dc02a967
   srgpc_url: https://www.srgpc.net/cards/21/barrel-it-up/
@@ -20843,13 +20843,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Technique.'
   tags: []
   requirements:
     - min_technique: 8
+  is_stop: true
 - name: Beatdown in the Corner
   db_uuid: 4837d69512cd48d39c6817286a2e31d8
   srgpc_url: https://www.srgpc.net/cards/21/beatdown-in-the-corner/
@@ -20857,9 +20857,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: Each player flips 1 card or if your opponent has another Strike in play, stop any Strike.
   tags: []
+  is_stop: true
 - name: Big-Brain Plays
   db_uuid: c59caf7b6c804c43b0d8ab615e3e2269
   srgpc_url: https://www.srgpc.net/cards/21/big-brain-plays/
@@ -20867,9 +20867,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: Each player shuffles 1 Submission from their discard pile into their deck or if your opponent has another Strike in play, stop any Strike.
   tags: []
+  is_stop: true
 - name: Big Flex
   db_uuid: 4970e092dd1b46a785edc3647fe187ae
   srgpc_url: https://www.srgpc.net/cards/21/big-flex/
@@ -20895,13 +20895,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Submission.'
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Boss Beatdown
   db_uuid: 6f871ce26019410aaebd627f0c28eae6
   srgpc_url: https://www.srgpc.net/cards/21/boss-beatdown/
@@ -20938,12 +20938,12 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player buries 1 card in their hand.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Dark Dealings (Submission)
   db_uuid: 5f0177f46531409d9ee61ca16292a7bd
   srgpc_url: https://www.srgpc.net/cards/21/dark-dealings/
@@ -20967,11 +20967,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The Crowd Meter is considered +1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Duck the Leg
   db_uuid: 1b027fe8d28e43ea8e747d0667d95fbd
   srgpc_url: https://www.srgpc.net/cards/21/duck-the-leg/
@@ -20999,13 +20999,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater and your opponent has another Strike in play, stop any Strike.
 
     Your next turn roll is +1.'
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Feeling Catty (V1)
   db_uuid: 84cb8d36c8654781955f06e4b8de2104
   srgpc_url: https://www.srgpc.net/cards/21/feeling-catty/
@@ -21021,12 +21021,12 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent cannot increase their turn rolls.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Flying Headlock
   db_uuid: b228c9ab4ae2449d853e1c8e11de7c39
   srgpc_url: https://www.srgpc.net/cards/21/flying-headlock/
@@ -21069,13 +21069,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If the Crowd Meter is 1 or greater and your opponent has another Strike in play, stop any Strike.
 
     Draw 1 card.'
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Head and Arm Vice (V1)
   db_uuid: 6c091a30f945425f985df86c8533572b
   srgpc_url: https://www.srgpc.net/cards/21/head-and-arm-vice/
@@ -21083,22 +21083,22 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +1 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: Head and Arm Vice (V2)
   db_uuid: 43c67faf69064a6a9efb4e183c0acae2
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: Head Scissors
   db_uuid: 982a5a794aa74faa8d74e8e3026e6f3b
   srgpc_url: https://www.srgpc.net/cards/21/head-scissors/
@@ -21136,9 +21136,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If you have a card with "Ring Step" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
+  is_stop: true
   wants_keywords:
     - Ring Step
 - name: Hold the Sledgehammer
@@ -21148,11 +21148,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If you have a card in play with "Sledgehammer" in the name and your opponent has another Strike in play, stop any Strike.
 
     Your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Sledgehammer
 - name: Hold the Steel Chain
@@ -21162,9 +21162,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If you have a card with "Chain" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
+  is_stop: true
   wants_keywords:
     - Chain
 - name: Judo Choke
@@ -21250,10 +21250,10 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If your opponent has another Strike card in play, stop any Strike.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: Leg Scissors
   db_uuid: 1bdf3a83e0784c0d97854daa2557392f
   srgpc_url: https://www.srgpc.net/cards/21/leg-scissors/
@@ -21261,11 +21261,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Draw 2 cards.'
   tags: []
+  is_stop: true
 - name: Let it Ride, Baybay!
   db_uuid: d8a997a6ecf44fe29db95ce826151c11
   srgpc_url: https://www.srgpc.net/cards/21/let-it-ride-baybay/
@@ -21282,11 +21282,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Microphone Knockdown
   db_uuid: 431011a6d73e471da3dd506ec11258eb
   srgpc_url: https://www.srgpc.net/cards/21/microphone-knockdown/
@@ -21294,11 +21294,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Microphone
 - name: Mind Grab
@@ -21308,11 +21308,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player reveals 2 cards in their hand.'
   tags: []
+  is_stop: true
 - name: Neck Crank (V1)
   db_uuid: 70d11eaa8f5448889a4fcb84fb47fc32
   srgpc_url: https://www.srgpc.net/cards/21/neck-crank/
@@ -21355,13 +21355,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Shuffle 2 cards from your discard pile into your deck.'
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Octopus Hold
   db_uuid: 6d189703d2024aefb48a1b1b72984806
   srgpc_url: https://www.srgpc.net/cards/21/octopus-hold/
@@ -21378,11 +21378,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Power Rack
   db_uuid: 32084fc017cb4d79a2a2b0f271401f2a
   srgpc_url: https://www.srgpc.net/cards/21/power-rack/
@@ -21399,9 +21399,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or if your opponent has another Strike in play, stop any Strike.
   tags: []
+  is_stop: true
 - name: Roar to the Crowd
   db_uuid: 7a716dd2176848cfbf2e0ade32dd25ba
   srgpc_url: https://www.srgpc.net/cards/21/roar-to-the-crowd/
@@ -21420,13 +21420,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     +2 to Submission.'
   tags: []
   requirements:
     - min_technique: 8
+  is_stop: true
 - name: Roll Out of the Way
   db_uuid: 0e77f9dc38394f09a1445d4f1780dd6d
   srgpc_url: https://www.srgpc.net/cards/21/roll-out-of-the-way/
@@ -21447,9 +21447,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike or each player buries 1 card in their discard pile.
   tags: []
+  is_stop: true
 - name: Shoulder Claw
   db_uuid: 42e3b14087d54b4aa33ff3e0d03f98d9
   srgpc_url: https://www.srgpc.net/cards/21/shoulder-claw/
@@ -21467,12 +21467,12 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has 2 other Strikes in play, stop any Strike.
 
     Your opponent cannot force you to move cards from your hand to any other location.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Snap Arm Breaker
   db_uuid: 05bf211e2fc74ec7be5d37bef023ecda
   srgpc_url: https://www.srgpc.net/cards/21/snap-arm-breaker/
@@ -21539,13 +21539,13 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Copy the text of a Strike your opponent has in play until the end of the turn.'
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: The Madness Spreads (Grapple)
   db_uuid: 37bd5a41ed97461cb33e713e9a13571d
   srgpc_url: https://www.srgpc.net/cards/21/the-madness-spreads/
@@ -21588,9 +21588,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: If your opponent has another Strike in play, stop any Strike. Each player buries 1 card in their opponent's discard pile.
   tags: []
+  is_stop: true
 - name: American Sledgehammer Shot
   db_uuid: ad95b96207cb4ce296b4bfeeff39f142
   card_type: MainDeckCard
@@ -26160,11 +26160,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  is_stop: true
   card_text: 'If you have a card in play with "Sledgehammer" in the name, stop any Strike.
 
     Draw 2 cards, your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Sledgehammer
 - name: Blatant Chokehold
@@ -26274,11 +26274,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  is_stop: true
   card_text: 'If this is a Tag Team match, stop any Strike.
 
     Your Tag partner draws 1 card.'
   tags: []
+  is_stop: true
 - name: Double Armbar
   db_uuid: 24da2f850f4d43289999418be2c29f73
   srgpc_url: https://www.srgpc.net/cards/27/double-armbar/
@@ -26297,11 +26297,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  is_stop: true
   card_text: 'Draw 1 card.
 
     If you are a Tag Team or a Trio, stop any Strike.'
   tags: []
+  is_stop: true
 - name: Double Finger Lock
   db_uuid: b5c090e5392f4389ab838b7184516a5e
   srgpc_url: https://www.srgpc.net/cards/27/double-finger-lock/
@@ -26333,9 +26333,9 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  is_stop: true
   card_text: Each player flips 1 card or stop any Strike.
   tags: []
+  is_stop: true
 - name: Dragon Arm Lock
   db_uuid: bc6753ed2ecc48fcab76f5411434cf83
   srgpc_url: https://www.srgpc.net/cards/27/dragon-arm-lock/
@@ -26581,9 +26581,9 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  is_stop: true
   card_text: Each player adds the bottom card of their deck to their hand or stop any Strike.
   tags: []
+  is_stop: true
 - name: Shoulder Lock
   db_uuid: f320f033ea784a92a5f1fd924a366622
   srgpc_url: https://www.srgpc.net/cards/27/shoulder-lock/
@@ -38118,7 +38118,6 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  is_stop: true
   card_text: '+3 to Technique
 
     +2 to Submission
@@ -38130,6 +38129,7 @@
   related_cards:
     - 031f54737d3b44a791e52796563e64fb
     - 37ea70405f104388ac144a15b604e36b
+  is_stop: true
 - name: Jessica Havok
   db_uuid: 2eef1e4ccbf4488b9c3967144b1bac84
   srgpc_url: https://www.srgpc.net/cards/competitors/jessica-havok/
@@ -83582,11 +83582,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player flips 1 card.'
   tags: []
+  is_stop: true
 - name: Catch Sleeper Stretch
   db_uuid: 6d5702935cc34524b20919b78cbc934e
   srgpc_url: https://www.srgpc.net/cards/21/catch-sleeper-stretch/
@@ -83594,11 +83594,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'
   tags: []
+  is_stop: true
 - name: Death by Elbow (#28)
   db_uuid: 63dee69bb6034a0f8bcd9386d1ae2009
   srgpc_url: https://www.srgpc.net/cards/28/death-by-elbow/
@@ -84631,9 +84631,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Table" in the name, stop any Strike.
   tags: []
+  is_stop: true
   wants_keywords:
     - Table
 - name: That's Cheesy Chinlock
@@ -84654,11 +84654,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: The 4 Horsemen of the Apocalypse
   db_uuid: b235ff73d46c478e839527303e053664
   srgpc_url: https://www.srgpc.net/cards/15/the-4-horsemen-of-the-apocalypse/
@@ -85076,11 +85076,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Each player randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Kneeling Dragon Sleeper
   db_uuid: 9a69973e1d6249eab5124e5abdeba560
   srgpc_url: https://www.srgpc.net/cards/21/kneeling-dragon-sleeper/
@@ -85088,11 +85088,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     The player with the fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: Machine Gun Table Flip
   db_uuid: e04c0ff433db493e9afa9181a28c518b
   spotlight: true
@@ -86319,11 +86319,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission is greater than your opponents Submission skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Barbed Wire
 - name: Catch the Barbed Wire
@@ -86333,11 +86333,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponents Technique skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Barbed Wire
 - name: Ambush With The Barbed Wire
@@ -86347,11 +86347,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponents Technique skill, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Barbed Wire
 - name: Barbed Wire Knockdown
@@ -86361,11 +86361,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 21
-  is_stop: true
   card_text: 'If your opponent has another Strike in play, stop any Strike.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  is_stop: true
   wants_keywords:
     - Barbed Wire
 - name: Set Up the Barbed Wire
@@ -87531,11 +87531,11 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  is_stop: true
   card_text: 'If you have another Follow Up in play, discard 1 card you opponent has in play.
 
     If your opponent hit a Strike this turn, stop any Strike.'
   tags: []
+  is_stop: true
 - name: Ambush With The Thumbtacks
   db_uuid: 3f48325ae03844c995e36a9a1a44ccee
   card_type: MainDeckCard
@@ -91022,22 +91022,22 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'
   tags: []
+  is_stop: true
 - name: Ddddetroit Brainwash Breaker
   db_uuid: f10d184884e24deaa4188a03f32a8843
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  is_stop: true
   card_text: 'If your Submission skill is greater than your opponent''s Submission skill, stop any Strike.
 
     This card counts as 2 Follow Up Submissions in play.'
   tags: []
+  is_stop: true
 - name: The Internet Championship
   db_uuid: bf2127c98b074541917f396058f7a3a0
   card_type: EntranceCard

@@ -1,0 +1,60 @@
+# Update card data and deploy
+
+Takes a change to `backend/app/cards.yaml` to get-diced.com, the apps and
+decks.get-diced.com.
+
+## When to use
+
+- New cards, corrections, new tags or fields, `is_stop` and similar flags.
+- For why `cards.yaml` is the only place to edit, see
+  [decision 0002](../decisions/0002-cards-yaml-is-the-source-of-truth.md).
+
+## Prerequisites
+
+- [Development setup](../development.md#setup) and the
+  `get-diced-static-deploy` ssh alias.
+- For the last step, the `decks-deploy` alias and a checkout of the decks
+  repository.
+
+## Procedure
+
+### Step 1: Edit and normalise
+
+Edit `backend/app/cards.yaml`, then run `invoke uuids`. New cards get a
+`db_uuid`, and keys go into their standard order (the build does the same,
+so doing it now keeps the deploy from finding `cards.yaml` changed). `git diff`
+should show only your change plus any key moves.
+
+### Step 2: Look at the report
+
+`invoke validate` (or `--only` the checks you care about). It changes nothing
+([decision 0005](../decisions/0005-data-problems-are-reported.md)). Fix what
+you mean to fix in `cards.yaml`.
+
+### Step 3: Commit
+
+Commit `cards.yaml`. The deploy refuses it uncommitted.
+
+### Step 4: Dry run, then deploy
+
+    invoke deploy
+    invoke deploy --apply
+
+It worked when it prints `ok: … cards, … mobile images, db <hash>` and the
+`ln -sfh releases/<timestamp> …/current` line, and `git status` still shows
+`cards.yaml` clean. Open a changed card's page on get-diced.com.
+
+### Step 5: Refresh the decks mirror (optional)
+
+decks.get-diced.com polls get-diced's card export every 15 minutes. To pick
+the change up now, from the decks repository:
+
+    backend/.venv/bin/invoke -r . sync-cards
+
+It prints `cards loaded: <hash>, N cards (+added -removed)`.
+
+## Related documents
+
+- [mobile-sync-contract.md](../mobile-sync-contract.md): why a card change makes
+  every app re-download the DB once.
+- [add-card-images.md](add-card-images.md): images go up with the same deploy.

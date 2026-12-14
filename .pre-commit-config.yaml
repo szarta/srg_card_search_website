@@ -1,4 +1,6 @@
 ---
+# reference/ is retired code, kept to read (docs/decisions/0004).
+exclude: ^reference/
 repos:
   - repo: https://github.com/adrienverge/yamllint
     rev: v1.29.0
@@ -41,3 +43,9 @@ repos:
         language: system
         types_or: [python, javascript, jsx, ts, tsx]
         exclude: '(^|/)(venv|node_modules|dist)/'
+      - id: check-docs
+        name: Markdown links resolve
+        entry: python3 scripts/check_docs.py
+        language: system
+        pass_filenames: false
+        types: [markdown]

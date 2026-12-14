@@ -1,4 +1,4 @@
-// Shared lists live on decks.get-diced.com (plan §5.1). The site calls it
+// Shared lists live on decks.get-diced.com. The site calls it
 // directly: get-diced's static httpd only 307s /api/shared-lists*, and a
 // browser can't follow a redirect for a JSON POST (the CORS preflight isn't
 // redirected). The decks API allows any origin, without credentials.

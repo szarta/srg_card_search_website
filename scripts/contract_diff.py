@@ -2,12 +2,12 @@
 """Diff what the Android app (and other clients) get from production against a
 new deployment of the static build.
 
-Plan §2.1 is the contract. Checks, in order:
+docs/mobile-sync-contract.md is the contract. Checks, in order:
 
   1. /api/cards/manifest   same JSON shape and counts; the target's hash and
                            size match the DB it actually serves
   2. /api/cards/database   a real SQLite file; same tables and columns (the
-                           cards column list is frozen, §2.3); same rows
+                           cards column list is frozen, contract hazard 1); same rows
   3. /api/images/manifest  same shape; every entry identical
      /images/...           a sample: mobile image bytes match the manifest
                            hash; thumbnails and fullsize are WebP
@@ -138,7 +138,7 @@ def check_card_manifest(r, prod, target):
         r.check(p.get(k) == t.get(k), f"{k}: prod {p.get(k)} / target {t.get(k)}")
     if p.get("hash") != t.get("hash"):
         r.info(f"DB hash differs (prod {p['hash'][:12]}, target {t['hash'][:12]}): "
-               "every app re-downloads the DB once after cutover (§2.3 #5)")
+               "every app re-downloads the DB once after cutover (contract hazard 5)")
     return p, t
 
 
@@ -180,7 +180,7 @@ def check_database(r, prod, target, pm, tm):
              f"only target: {sorted(set(tcols) - set(pcols))}"])
     for name in sorted(set(pcols) & set(tcols)):
         # Column names, order and types: the app copies cards columns by name,
-        # and a mismatch silently empties users' card tables (§2.3 #1).
+        # and a mismatch silently empties users' card tables (contract hazard 1).
         r.check(pcols[name] == tcols[name], f"{name}: columns identical ({len(tcols[name])})",
                 [f"prod   {pcols[name]}", f"target {tcols[name]}"])
         cols = ", ".join(f'"{c}"' for c, _ in pcols[name])
@@ -218,9 +218,9 @@ def check_images(r, prod, target, sample):
     r.check(not bad_shape, "every target entry is {path, hash}", bad_shape)
     missing, extra = sorted(set(pi) - set(ti)), sorted(set(ti) - set(pi))
     changed = sorted(u for u in set(pi) & set(ti) if pi[u] != ti[u])
-    r.check(not missing, f"no entries missing from target", missing)
-    r.check(not extra, f"no extra entries on target", extra)
-    r.check(not changed, f"every shared entry identical (path and hash)",
+    r.check(not missing, "no entries missing from target", missing)
+    r.check(not extra, "no extra entries on target", extra)
+    r.check(not changed, "every shared entry identical (path and hash)",
             [f"{u}: prod {pi[u]} target {ti[u]}" for u in changed])
 
     uuids = sorted(ti)
@@ -259,7 +259,7 @@ def check_shared_lists(r, prod, target, ids, sample):
         loc = headers.get("Location")
         r.check(status == 307 and loc == DECKS + path,
                 f"target GET {path}: {status} -> {loc}")
-    # The app POSTs here to share. 307 keeps the method and body (§5.1).
+    # The app POSTs here to share. 307 keeps the method and body.
     payload = json.dumps({"name": "contract-diff probe", "card_uuids": []}).encode()
     status, headers, _ = fetch(target + "/api/shared-lists", method="POST", data=payload,
                                headers={"Content-Type": "application/json"})

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Static site generator for get-diced.com (PROTOTYPE).
+Static site generator for get-diced.com.
 
-Reads cards.yaml (the source of truth -- Postgres is only a derived copy) and
+Reads cards.yaml (the source of truth) and
 writes a self-contained tree that any plain file server can host:
 
   card/<slug>.html            per-card page, OG/Twitter/JSON-LD baked in

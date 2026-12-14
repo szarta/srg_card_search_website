@@ -2,7 +2,7 @@
 """Card data and image validation report: things for a person to fix by hand.
 
 Nothing here changes data. Each check lists what's wrong and where, so the fix
-(rescan an image, correct cards.yaml, edit an article) can be made at the
+(rescan an image, correct cards.yaml) can be made at the
 source. Run with `invoke validate`; `--out FILE` also writes the report as
 Markdown.
 
@@ -25,10 +25,7 @@ reading the data.
 from __future__ import annotations
 
 import argparse
-import difflib
-import re
 import sys
-from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,16 +43,6 @@ MAIN_ONLY = ("deck_card_number", "atk_type", "play_order")
 SKILL_REQ_TYPES = {"MainDeckCard", "EntranceCard"}
 DIVISIONS = ("World Championship", "Underworld", "Global", "Intergalactic",
              "United States", "Hardcore", "Old School", "Super Lucha")
-
-
-def norm(s: str) -> str:
-    """frontend/src/lib/cardIndex.js normalizeForMatching (deck fences)."""
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", "", (s or "").lower())).strip()
-
-
-def slug_of(s: str) -> str:
-    """cardIndex.js findCardByName's slug form ([[Name]] / [[[Name]]])."""
-    return re.sub(r"(^-|-$)", "", re.sub(r"[^a-z0-9]+", "-", s.lower()))
 
 
 def check_images(cards, images: Path):

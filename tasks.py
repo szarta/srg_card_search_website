@@ -1,8 +1,7 @@
 """
-get-diced publish workflow (PROTOTYPE -- see docs/static-migration-plan.md).
+get-diced publish workflow. How-to: docs/development.md; why: docs/decisions/.
 
-Replaces "git push, ssh in, run backend/app/workflow.sh". Everything is built
-on this machine; the public host only receives files.
+Everything is built on this machine; the public host only receives files.
 
     invoke uuids                           # new cards get db_uuids (cards.yaml, in place)
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
@@ -148,17 +147,17 @@ def check(c):
             "prod": "base URL of production (default https://get-diced.com)",
             "sample": "images and cards to sample (default 25)"})
 def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sample=25):
-    """Diff the mobile/API contract of a deployment against production (plan §2.1).
+    """Diff the mobile/API contract of a deployment against production (docs/mobile-sync-contract.md).
 
     Read-only against production; its one POST goes to the target, unfollowed."""
     c.run(f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}")
 
 
 @task(help={"out": "also write the report as Markdown to this file",
-            "only": "comma-separated checks: images,articles,relations,finishes,divisions,fields"})
+            "only": "comma-separated checks: images,capitals,relations,finishes,divisions,fields"})
 def validate(c, out=None, only=None):
-    """Card data and image report: missing images, article names that match no
-    card, broken relations, competitor finishes, card fields. Changes nothing."""
+    """Card data and image report (scripts/validate_data.py lists the checks).
+    Changes nothing: docs/decisions/0005-data-problems-are-reported.md."""
     args = (f" --out {out}" if out else "") + (f" --only {only}" if only else "")
     c.run(f"{PY} scripts/validate_data.py{args}")
 

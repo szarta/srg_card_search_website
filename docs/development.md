@@ -1,0 +1,78 @@
+# Development
+
+How to build, preview, check and deploy get-diced.com. For what the parts
+are, see [architecture](architecture.md); for why they are that way, see
+[decisions](decisions/README.md).
+
+## Setup
+
+    python -m venv ~/data/srg_venv
+    ~/data/srg_venv/bin/pip install -r static_build/requirements.txt
+    cd frontend && npm ci          # or let `invoke spa` do it the first time
+
+- Node: `npm run build` works on Node 18, but the Vite dev server needs
+  Node 20.19 or later (`nvm install 20.19.0`).
+- Deploying needs the ssh alias `get-diced-static-deploy`: a non-wheel user
+  that owns only the docroot. Root changes on the host go through its admin.
+
+## Layout
+
+| Path | What it is | Read before changing it |
+|---|---|---|
+| `backend/app/cards.yaml` | all card data | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md), [0006](decisions/0006-card-name-capitals.md) |
+| `backend/app/images/` | card images, not in git | [0008](decisions/0008-deploys-never-delete-images.md) |
+| `backend/app/*.py` | `cards.yaml` helpers the build uses (`cards_yaml.py`, `create_mobile_db.py`, `validate_cards.py`) and one-off data scripts | the [mobile sync contract](mobile-sync-contract.md), for `create_mobile_db.py` |
+| `static_build/` | `build.py` (cards.yaml → `static_build/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
+| `frontend/` | the Vite + React SPA (search, table, Create List) | |
+| `scripts/` | `validate_data.py` (data report), `contract_diff.py` (deployment diff) | [0005](decisions/0005-data-problems-are-reported.md) |
+| `helpers/` | image conversion and pruning, older data utilities | [procedures/add-card-images.md](procedures/add-card-images.md) |
+| `discord_bot/` | the Discord bot; runs on the decks host, pinned to a commit | its deployment is in the decks repo and vault notes |
+| `reference/` | retired code, never built | [0004](decisions/0004-run-it-back-retired.md) |
+| `tasks.py` | the `invoke` tasks below | |
+
+## Tasks
+
+Run from the repo root. `invoke --list` lists them; `invoke --help <task>`
+gives the options.
+
+| Task | What it does |
+|---|---|
+| `invoke uuids` | Give new cards a `db_uuid` and normalise `cards.yaml` in place. Commit the result. |
+| `invoke images --src DIR` | Convert source images to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
+| `invoke spa` | Build the SPA into `frontend/dist`. |
+| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `static_build/build.py` into `static_build/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
+| `invoke validate` | Data report for fixing by hand. Changes nothing. `--only images,capitals,…`, `--out FILE`. |
+| `invoke check` | Check `static_build/out` against the mobile sync contract. |
+| `invoke deploy` | Dry run: prints every step. |
+| `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses an uncommitted `cards.yaml` (`--allow-dirty`) or a newer image on the host (`--force-images`). |
+| `invoke contract --target URL --prod URL` | Diff two deployments' mobile/API contract. Read-only against `--prod`. |
+
+The procedures for the common jobs are in [procedures/](procedures/).
+
+## Local preview
+
+`npm run dev` in `frontend/` serves card data from `static_build/out` and
+images from `backend/app/images`, so run `invoke build` first. Shared lists go
+to decks.get-diced.com (`VITE_DECKS_API` overrides it). The card and browse
+pages are static (`static_build/templates`) and share
+`frontend/src/styles/site.css` with the SPA, so check them in
+`static_build/out` after a build.
+
+## Checks
+
+- `cd frontend && npx eslint src` lints the SPA.
+- `ruff check --select F tasks.py scripts static_build/*.py` catches Python
+  errors and unused names.
+- `invoke check` runs on every deploy; `invoke validate` is a report, never a
+  gate.
+- `scripts/check_docs.py` checks that links between Markdown files resolve.
+
+## Host notes
+
+- OpenBSD ships only `openrsync`: no `--link-dest`, no `--update`, and every
+  rsync needs `--rsync-path=openrsync`. `tasks.py` handles all of it.
+- `httpd` matches locations again after a `request rewrite`, and its
+  `location match` patterns are Lua patterns, which have no `(a|b)`
+  alternation. A new SPA route needs its own location block, which is a root
+  change on the host.
+- Custom error pages come from `errdocs/` in the release.

@@ -19,7 +19,7 @@ Defaults to editing cards.yaml in place.
 import re
 import sys
 
-from load_cards_from_yaml import read_yaml, write_yaml, reorder_dict_keys
+from cards_yaml import read_yaml, write_yaml, reorder_dict_keys
 
 SKILLS = ["power", "technique", "agility", "strike", "submission", "grapple"]
 _SKILL_ALT = "|".join(SKILLS)

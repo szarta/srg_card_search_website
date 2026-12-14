@@ -16,6 +16,8 @@ Checks
              #30 Submission finish, or with a finish of the wrong number/type
   divisions  single competitors with no division, or a division that isn't
              one of the known ones (division formats on decks.get-diced need it)
+  stats      competitors whose six stats aren't one each of 5-10 (singles),
+             10-20 by twos (Tornado: doubled) or 15-30 by threes (Trios: tripled)
   fields     main deck cards missing deck number, attack type or play order;
              competitors missing a stat; fields set on types that don't have them
 
@@ -42,6 +44,12 @@ from build import (  # noqa: E402
 FINISH_SET = {28: "Strike", 29: "Grapple", 30: "Submission"}
 MAIN_ONLY = ("deck_card_number", "atk_type", "play_order")
 SKILL_REQ_TYPES = {"MainDeckCard", "EntranceCard"}
+# Each competitor's six stats are one each of 5-10, times the team size.
+STAT_SCALE = {
+    "SingleCompetitorCard": 1,
+    "TornadoCompetitorCard": 2,
+    "TrioCompetitorCard": 3,
+}
 DIVISIONS = (
     "World Championship",
     "Underworld",
@@ -185,6 +193,31 @@ def check_divisions(cards):
     return out
 
 
+def check_stats(cards):
+    """Stat lines that break the 5-10 rule. Cards missing a stat are left to
+    check_fields."""
+    out = []
+    for c in cards:
+        k = STAT_SCALE.get(c["card_type"])
+        if not k or any(c.get(st) is None for st in STATS):
+            continue
+        want = [v * k for v in range(10, 4, -1)]
+        try:
+            line = [int(c[st]) for st in STATS]
+        except (TypeError, ValueError):
+            out.append((c, "a stat isn't a number"))
+            continue
+        if sorted(line, reverse=True) != want:
+            got = ", ".join(f"{st} {c[st]}" for st in STATS)
+            out.append(
+                (
+                    c,
+                    f"stats are {got}; expected one each of {', '.join(map(str, want))}",
+                )
+            )
+    return out
+
+
 def check_fields(cards):
     out = []
     for c in cards:
@@ -252,6 +285,12 @@ CHECKS = [
         "Competitor divisions",
         "Set `division` in cards.yaml to one of: " + ", ".join(DIVISIONS) + ".",
         lambda cards, by_uuid, images: check_divisions(cards),
+    ),
+    (
+        "stats",
+        "Competitor stat lines",
+        "Each competitor's six stats are one each of 10, 9, 8, 7, 6, 5 (Tornado: doubled; Trios: tripled).",
+        lambda cards, by_uuid, images: check_stats(cards),
     ),
     (
         "fields",

@@ -176,7 +176,7 @@ def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sam
 @task(
     help={
         "out": "also write the report as Markdown to this file",
-        "only": "comma-separated checks: images,capitals,relations,finishes,divisions,fields",
+        "only": "comma-separated checks: images,capitals,relations,finishes,divisions,stats,fields",
     }
 )
 def validate(c, out=None, only=None):

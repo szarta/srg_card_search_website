@@ -12,9 +12,10 @@ mobile WebP files for one or more cards, and ships them.
 ## Prerequisites
 
 - [Development setup](../development.md#setup).
-- This machine's `cards/images/` is current. The deploy refuses to
-  overwrite a newer image on the host
-  ([decision 0008](../decisions/0008-deploys-never-delete-images.md)).
+- This machine's `cards/images/` is current: `invoke pull-images --apply`
+  copies anything another machine added or replaced since. The deploy
+  refuses to go ahead while the host has an image this machine lacks or has
+  older ([decision 0008](../decisions/0008-deploys-never-delete-images.md)).
 
 ## Procedure
 

@@ -37,13 +37,14 @@ gives the options.
 | Task | What it does |
 |---|---|
 | `invoke uuids` | Give new cards a `db_uuid` and normalise `cards.yaml` in place. Commit the result. |
+| `invoke pull-images` | Dry run: lists images the host has that this machine lacks or has older. `--apply` copies them (keeping their modification times); never deletes or overwrites a newer local image. |
 | `invoke images --src DIR` | Convert source images to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
 | `invoke spa` | Build the SPA into `frontend/dist`. |
 | `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `site/build.py` into `site/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
 | `invoke validate` | Data report for fixing by hand. Changes nothing. `--only images,capitals,…`, `--out FILE`. |
 | `invoke check` | Check `site/out` against the mobile sync contract. |
 | `invoke deploy` | Dry run: prints every step. |
-| `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses an uncommitted `cards.yaml` (`--allow-dirty`) or a newer image on the host (`--force-images`). |
+| `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses an uncommitted `cards.yaml` (`--allow-dirty`), an image on the host that this machine lacks (run `pull-images`), or a newer image on the host (`pull-images`, or `--force-images`). |
 | `invoke contract --target URL --prod URL` | Diff two deployments' mobile/API contract. Read-only against `--prod`. |
 
 The procedures for the common jobs are in [procedures/](procedures/).

@@ -19,6 +19,7 @@ Requires: pip install -r site/requirements.txt
 
 from __future__ import annotations
 
+import io
 import json
 import sqlite3
 import sys
@@ -201,10 +202,9 @@ DEFAULT_HOST = "get-diced-static-deploy"  # ssh alias: non-wheel user owning the
 IMAGE_DIRS = ("fullsize", "thumbnails", "mobile")
 
 
-def _guard_images(c, host, force):
-    """Stop if the host has a newer, different copy of any image we'd push.
-
-    One ssh call lists mtime/size for every image on the host (BSD stat)."""
+def _host_images(c, host) -> dict[str, tuple[int, int]]:
+    """{path under images/: (mtime, size)} for every image on the host, in
+    one ssh call (BSD stat)."""
     out = c.run(
         f"ssh {host} 'cd {H_IMAGES} && find {' '.join(IMAGE_DIRS)} "
         f"-type f -name \\*.webp -exec stat -f \"%m %z %N\" {{}} +'",
@@ -214,22 +214,65 @@ def _guard_images(c, host, force):
     for line in out.splitlines():
         m, z, n = line.split(" ", 2)
         remote[n] = (int(m), int(z))
-    newer = []
-    for d in IMAGE_DIRS:
-        for f in (IMAGES / d).rglob("*.webp"):
-            rel = f.relative_to(IMAGES).as_posix()
-            st = f.stat()
-            r = remote.get(rel)
-            if r and r[0] > int(st.st_mtime) and r != (int(st.st_mtime), st.st_size):
-                newer.append(rel)
-    print(f"image guard: {len(remote)} on host, {len(newer)} newer there than here")
-    for n in newer[:20]:
-        print("  host newer:", n)
-    if newer and not force:
+    return remote
+
+
+def _compare_images(remote):
+    """(missing here, newer on the host and different) image paths."""
+    missing, newer = [], []
+    for rel, r in remote.items():
+        f = IMAGES / rel
+        if not f.exists():
+            missing.append(rel)
+            continue
+        st = f.stat()
+        if r[0] > int(st.st_mtime) and r != (int(st.st_mtime), st.st_size):
+            newer.append(rel)
+    return sorted(missing), sorted(newer)
+
+
+def _guard_images(c, host, force):
+    """Stop if the host has an image this machine lacks (the image manifest
+    is built from the local folder, so it would drop it), or a newer,
+    different copy of one we'd push."""
+    remote = _host_images(c, host)
+    missing, newer = _compare_images(remote)
+    print(
+        f"image guard: {len(remote)} on host, {len(missing)} missing here, "
+        f"{len(newer)} newer there than here"
+    )
+    for n in (missing + newer)[:20]:
+        print("  host has:", n)
+    if missing or (newer and not force):
         raise SystemExit(
-            "refusing to overwrite newer host images: pull them "
-            "first, or pass --force-images if the local ones are right"
+            "the host has images this machine lacks or has older: run "
+            "`invoke pull-images` first"
+            + ("" if missing else " (or --force-images if the local ones are right)")
         )
+
+
+@task(
+    help={"host": f"ssh destination (default {DEFAULT_HOST})", "apply": "actually copy"}
+)
+def pull_images(c, host=DEFAULT_HOST, apply=False):
+    """Copy images the host has and this machine lacks, or has older.
+
+    Never deletes or touches images that are newer here. Keeps the host's
+    modification times (the deploy's image guard relies on them). Dry run
+    unless --apply."""
+    missing, newer = _compare_images(_host_images(c, host))
+    want = missing + newer
+    print(f"pull-images: {len(missing)} missing here, {len(newer)} newer on the host")
+    for n in want[:20]:
+        print("  ", n)
+    if not want or not apply:
+        return
+    # openrsync can't send with --update, so: the exact list, as an archive.
+    c.run(
+        f"ssh {host} 'cd {H_IMAGES} && pax -w -x ustar' | tar -xf - -C {IMAGES}",
+        in_stream=io.StringIO("\n".join(want) + "\n"),
+    )
+    print(f"pulled {len(want)} image(s) into {IMAGES}")
 
 
 @task(

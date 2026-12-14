@@ -20,14 +20,18 @@ images folder could remove or roll back images the apps still need.
   the host has a newer copy of any image (`--force-images` overrides when
   the local copy is known to be right). OpenBSD's `openrsync` has no
   `--update`, hence the check.
+- It also refuses if the host has an image this machine doesn't (added
+  2026-12-13, when a second machine started adding images): the image
+  manifest is built from the local folder, so it would leave that image out.
+  No override; `invoke pull-images --apply` fetches what's missing.
 - Images go up before the release that lists them goes live (0003).
 
 ## Consequences
 
 - Copy images between machines with `rsync -a` or `cp -p`, never plain
   `cp`: the guard relies on real modification times.
-- Pull newer images from the host before deploying from a machine that is
-  behind.
+- Before adding images on a machine, run `invoke pull-images --apply`: the
+  host is where every machine's images meet.
 
 ## Related decisions
 

@@ -11,25 +11,27 @@ from collections import defaultdict
 
 # Valid card types
 VALID_CARD_TYPES = {
-    'MainDeckCard',
-    'SingleCompetitorCard',
-    'TornadoCompetitorCard',
-    'TrioCompetitorCard',
-    'EntranceCard',
-    'SpectacleCard',
-    'CrowdMeterCard'
+    "MainDeckCard",
+    "SingleCompetitorCard",
+    "TornadoCompetitorCard",
+    "TrioCompetitorCard",
+    "EntranceCard",
+    "SpectacleCard",
+    "CrowdMeterCard",
 }
 
 # Valid values for specific fields
-VALID_ATK_TYPES = {'Strike', 'Grapple', 'Submission', None}
-VALID_PLAY_ORDERS = {'Lead', 'Followup', 'Finish', None}
+VALID_ATK_TYPES = {"Strike", "Grapple", "Submission", None}
+VALID_PLAY_ORDERS = {"Lead", "Followup", "Finish", None}
+
 
 class ValidationError(Exception):
     pass
 
+
 def validate_required_fields(card, index):
     """Validate required fields are present."""
-    required = ['name', 'db_uuid', 'card_type']
+    required = ["name", "db_uuid", "card_type"]
     missing = [field for field in required if not card.get(field)]
 
     if missing:
@@ -37,18 +39,20 @@ def validate_required_fields(card, index):
             f"Card #{index} ({card.get('name', 'UNNAMED')}): Missing required fields: {', '.join(missing)}"
         )
 
+
 def validate_card_type(card, index):
     """Validate card_type is valid."""
-    card_type = card.get('card_type')
+    card_type = card.get("card_type")
     if card_type not in VALID_CARD_TYPES:
         raise ValidationError(
             f"Card #{index} ({card['name']}): Invalid card_type '{card_type}'. "
             f"Valid types: {', '.join(sorted(VALID_CARD_TYPES))}"
         )
 
+
 def validate_uuid_format(card, index):
     """Validate db_uuid format."""
-    uuid = card.get('db_uuid')
+    uuid = card.get("db_uuid")
     if not uuid or not isinstance(uuid, str):
         raise ValidationError(
             f"Card #{index} ({card['name']}): db_uuid must be a non-empty string"
@@ -58,31 +62,33 @@ def validate_uuid_format(card, index):
             f"Card #{index} ({card['name']}): db_uuid should be 32 characters (got {len(uuid)})"
         )
 
+
 def validate_main_deck_card(card, index):
     """Validate MainDeckCard specific fields."""
-    if card.get('atk_type') and card['atk_type'] not in VALID_ATK_TYPES:
+    if card.get("atk_type") and card["atk_type"] not in VALID_ATK_TYPES:
         raise ValidationError(
             f"Card #{index} ({card['name']}): Invalid atk_type '{card['atk_type']}'. "
             f"Valid types: Strike, Grapple, Submission"
         )
 
-    if card.get('play_order') and card['play_order'] not in VALID_PLAY_ORDERS:
+    if card.get("play_order") and card["play_order"] not in VALID_PLAY_ORDERS:
         raise ValidationError(
             f"Card #{index} ({card['name']}): Invalid play_order '{card['play_order']}'. "
             f"Valid orders: Lead, Followup, Finish"
         )
 
+
 def validate_competitor_card(card, index):
     """Validate Competitor card stats."""
-    stat_fields = ['power', 'agility', 'strike', 'submission', 'grapple', 'technique']
+    stat_fields = ["power", "agility", "strike", "submission", "grapple", "technique"]
 
     # Different stat ranges for different card types
-    card_type = card.get('card_type')
-    if card_type == 'SingleCompetitorCard':
+    card_type = card.get("card_type")
+    if card_type == "SingleCompetitorCard":
         max_stat = 20
-    elif card_type == 'TornadoCompetitorCard':
+    elif card_type == "TornadoCompetitorCard":
         max_stat = 25  # Tornado tags can have higher stats
-    elif card_type == 'TrioCompetitorCard':
+    elif card_type == "TrioCompetitorCard":
         max_stat = 30  # Trios can have even higher stats
     else:
         max_stat = 20  # Default
@@ -99,12 +105,11 @@ def validate_competitor_card(card, index):
                     f"Card #{index} ({card['name']}): {field}={value} is out of range (should be 0-{max_stat} for {card_type})"
                 )
 
+
 def validate_references(card, index, all_uuids):
     """Validate related_finishes and related_cards references."""
-    card_uuid = card.get('db_uuid')
-
     # Validate related_finishes
-    related_finishes = card.get('related_finishes', [])
+    related_finishes = card.get("related_finishes", [])
     if related_finishes and not isinstance(related_finishes, list):
         raise ValidationError(
             f"Card #{index} ({card['name']}): related_finishes must be a list"
@@ -117,7 +122,7 @@ def validate_references(card, index, all_uuids):
             )
 
     # Validate related_cards
-    related_cards = card.get('related_cards', [])
+    related_cards = card.get("related_cards", [])
     if related_cards and not isinstance(related_cards, list):
         raise ValidationError(
             f"Card #{index} ({card['name']}): related_cards must be a list"
@@ -129,14 +134,15 @@ def validate_references(card, index, all_uuids):
                 f"Card #{index} ({card['name']}): related_cards references unknown UUID: {related_uuid}"
             )
 
+
 def check_duplicates(cards):
     """Check for duplicate UUIDs and names."""
     uuid_to_cards = defaultdict(list)
     name_to_cards = defaultdict(list)
 
     for i, card in enumerate(cards, 1):
-        uuid = card.get('db_uuid')
-        name = card.get('name')
+        uuid = card.get("db_uuid")
+        name = card.get("name")
 
         if uuid:
             uuid_to_cards[uuid].append((i, name))
@@ -144,21 +150,26 @@ def check_duplicates(cards):
             name_to_cards[name].append((i, uuid))
 
     # Check duplicate UUIDs
-    duplicate_uuids = {uuid: cards for uuid, cards in uuid_to_cards.items() if len(cards) > 1}
+    duplicate_uuids = {
+        uuid: cards for uuid, cards in uuid_to_cards.items() if len(cards) > 1
+    }
     if duplicate_uuids:
         errors = []
         for uuid, cards_list in duplicate_uuids.items():
-            cards_str = ', '.join([f"#{i} ({name})" for i, name in cards_list])
+            cards_str = ", ".join([f"#{i} ({name})" for i, name in cards_list])
             errors.append(f"UUID {uuid} used by: {cards_str}")
-        raise ValidationError(f"Duplicate UUIDs found:\n  " + "\n  ".join(errors))
+        raise ValidationError("Duplicate UUIDs found:\n  " + "\n  ".join(errors))
 
     # Check duplicate names (warning only)
-    duplicate_names = {name: cards for name, cards in name_to_cards.items() if len(cards) > 1}
+    duplicate_names = {
+        name: cards for name, cards in name_to_cards.items() if len(cards) > 1
+    }
     if duplicate_names:
         print("\n⚠️  WARNING: Duplicate card names found:")
         for name, cards_list in duplicate_names.items():
-            cards_str = ', '.join([f"#{i} ({uuid})" for i, uuid in cards_list])
+            cards_str = ", ".join([f"#{i} ({uuid})" for i, uuid in cards_list])
             print(f"  '{name}' appears in: {cards_str}")
+
 
 def validate_cards_yaml(yaml_path):
     """Main validation function."""
@@ -183,14 +194,18 @@ def validate_cards_yaml(yaml_path):
     print(f"📊 Found {len(cards)} cards")
 
     # Collect all UUIDs for reference validation
-    all_uuids = {card.get('db_uuid') for card in cards if card.get('db_uuid')}
+    all_uuids = {card.get("db_uuid") for card in cards if card.get("db_uuid")}
 
     # Check for duplicates first
     check_duplicates(cards)
 
     # Validate each card
     errors = []
-    competitor_types = {'SingleCompetitorCard', 'TornadoCompetitorCard', 'TrioCompetitorCard'}
+    competitor_types = {
+        "SingleCompetitorCard",
+        "TornadoCompetitorCard",
+        "TrioCompetitorCard",
+    }
 
     for i, card in enumerate(cards, 1):
         try:
@@ -200,8 +215,8 @@ def validate_cards_yaml(yaml_path):
             validate_uuid_format(card, i)
 
             # Type-specific validation
-            card_type = card.get('card_type')
-            if card_type == 'MainDeckCard':
+            card_type = card.get("card_type")
+            if card_type == "MainDeckCard":
                 validate_main_deck_card(card, i)
             elif card_type in competitor_types:
                 validate_competitor_card(card, i)
@@ -226,8 +241,9 @@ def validate_cards_yaml(yaml_path):
     print(f"✅ Validation passed! All {len(cards)} cards are valid.\n")
     return True
 
-if __name__ == '__main__':
-    yaml_path = sys.argv[1] if len(sys.argv) > 1 else 'cards.yaml'
+
+if __name__ == "__main__":
+    yaml_path = sys.argv[1] if len(sys.argv) > 1 else "cards.yaml"
 
     try:
         if not validate_cards_yaml(yaml_path):
@@ -238,5 +254,6 @@ if __name__ == '__main__':
     except Exception as e:
         print(f"\n❌ UNEXPECTED ERROR: {e}\n")
         import traceback
+
         traceback.print_exc()
         sys.exit(1)

@@ -27,11 +27,16 @@ Facts (from Brandon):
 - Requirements above 10 (e.g. Strike 16) are Tornado/Trio-only cards
   (confirmed), compared with the unscaled stat.
 """
+
 from __future__ import annotations
 
 import re
 
-SCALES = {"SingleCompetitorCard": 1, "TornadoCompetitorCard": 2, "TrioCompetitorCard": 3}
+SCALES = {
+    "SingleCompetitorCard": 1,
+    "TornadoCompetitorCard": 2,
+    "TrioCompetitorCard": 3,
+}
 
 # (10 stat, 9 stat) -> archetype name
 ARCHETYPES = {
@@ -52,12 +57,16 @@ KEY_STOPS = {
 
 _STAT = r"(power|agility|strike|submission|grapple|technique)"
 _OWN_COMPARE = re.compile(
-    rf"\byour {_STAT}(?: skill)? is (?:greater|higher) than your {_STAT}(?: skill)?\b(?! of)", re.I)
+    rf"\byour {_STAT}(?: skill)? is (?:greater|higher) than your {_STAT}(?: skill)?\b(?! of)",
+    re.I,
+)
 
 
 _COMPARE_STOP = re.compile(
     rf"\bif your {_STAT}(?: skill)? is greater than your opponent'?s \w+(?: skill)?, "
-    r"stop any (strike|grapple|submission)", re.I)
+    r"stop any (strike|grapple|submission)",
+    re.I,
+)
 COMPARE_MIN = 8
 
 # number -> (stats compared, attack type it stops)
@@ -123,8 +132,12 @@ def classify(card) -> dict | None:
     if not reqs:
         return None
     cs = compare_stop(card)
-    info = {"reqs": reqs, "kind": "skill", "key_stop": key_stop_stat(card),
-            "compares": cs[0] if cs else None}
+    info = {
+        "reqs": reqs,
+        "kind": "skill",
+        "key_stop": key_stop_stat(card),
+        "compares": cs[0] if cs else None,
+    }
     vals = sorted(v for _, v in reqs)
     if vals == [9, 10]:
         info["kind"] = "iku_zo"
@@ -181,4 +194,6 @@ def key_stop_ok(comp, info) -> bool:
 def worth_running(comp, info) -> bool:
     """can_run, and a compare stop's stat is realistic (Al13n Invasion with
     Agility 5 is never online)."""
-    return can_run(comp, info) and (not info.get("compares") or compare_ok(comp, info["compares"]))
+    return can_run(comp, info) and (
+        not info.get("compares") or compare_ok(comp, info["compares"])
+    )

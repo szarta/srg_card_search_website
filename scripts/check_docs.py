@@ -28,8 +28,13 @@ FENCE = re.compile(r"^(```|~~~)")
 
 
 def tracked_markdown() -> list[Path]:
-    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "*.md"],
-                         cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(
+        ["git", "ls-files", "--cached", "--others", "--exclude-standard", "*.md"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
     return [ROOT / p for p in out.split() if not p.startswith(SKIP)]
 
 
@@ -51,7 +56,9 @@ def prose_lines(path: Path) -> list[tuple[int, str]]:
 
 
 def anchors(path: Path) -> set[str]:
-    return {slug(line.lstrip("#")) for _, line in prose_lines(path) if line.startswith("#")}
+    return {
+        slug(line.lstrip("#")) for _, line in prose_lines(path) if line.startswith("#")
+    }
 
 
 def broken_links(path: Path) -> list[str]:

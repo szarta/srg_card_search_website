@@ -37,16 +37,21 @@ LISTS_BACKUP = ROOT / "static_build/shared-lists-backup"  # optional, gitignored
 
 # Host layout (OpenBSD httpd chroots to /var/www; paths below are host paths).
 H_BASE = "/var/www/htdocs/get-diced"
-H_RELEASES = f"{H_BASE}/releases"   # one dir per deploy, hardlinked to the last
-H_CURRENT = f"{H_BASE}/current"     # symlink httpd serves as its root
-H_IMAGES = f"{H_BASE}/images"       # separate tree: 930 MB, never per-release
+H_RELEASES = f"{H_BASE}/releases"  # one dir per deploy, hardlinked to the last
+H_CURRENT = f"{H_BASE}/current"  # symlink httpd serves as its root
+H_IMAGES = f"{H_BASE}/images"  # separate tree: 930 MB, never per-release
 KEEP_RELEASES = 5
 
 # What installed Android apps (com.srg.inventory <= 1.0.19) deserialize.
 # Mirrors api/ApiModels.kt + GetDicedApi.kt in srg_collection_manager_app.
 CARDS_MANIFEST_FIELDS = {
-    "version": int, "generated": str, "filename": str, "hash": str,
-    "size_bytes": int, "card_count": int, "related_finishes_count": int,
+    "version": int,
+    "generated": str,
+    "filename": str,
+    "hash": str,
+    "size_bytes": int,
+    "card_count": int,
+    "related_finishes_count": int,
     "related_cards_count": int,
 }
 MOBILE_CARDS_COLUMNS = (
@@ -89,8 +94,12 @@ def spa(c):
         c.run("npm run build", pty=False)
 
 
-@task(help={"skip_mobile": "skip the SQLite/manifests (faster page iteration)",
-            "skip_spa": "reuse the last frontend/dist instead of rebuilding it"})
+@task(
+    help={
+        "skip_mobile": "skip the SQLite/manifests (faster page iteration)",
+        "skip_spa": "reuse the last frontend/dist instead of rebuilding it",
+    }
+)
 def build(c, skip_mobile=False, skip_spa=False):
     """Assign new UUIDs, validate cards.yaml, build the SPA, then static_build/out."""
     uuids(c)
@@ -129,8 +138,11 @@ def check(c):
         errors.append("card_count does not match the DB")
     conn.close()
     im = json.loads((OUT / "api/images/manifest.json").read_text())
-    missing = [u for u, i in im["images"].items()
-               if not (IMAGES / "mobile" / i["path"]).exists()]
+    missing = [
+        u
+        for u, i in im["images"].items()
+        if not (IMAGES / "mobile" / i["path"]).exists()
+    ]
     if missing:
         errors.append(f"{len(missing)} manifest images not on disk: {missing[:3]}")
     if im["image_count"] != len(im["images"]):
@@ -139,22 +151,34 @@ def check(c):
         print("FAIL", e)
     if errors:
         raise SystemExit(1)
-    print(f"ok: {man['card_count']} cards, {im['image_count']} mobile images, "
-          f"db {man['hash'][:12]}")
+    print(
+        f"ok: {man['card_count']} cards, {im['image_count']} mobile images, "
+        f"db {man['hash'][:12]}"
+    )
 
 
-@task(help={"target": "base URL of the deployment to test (default the new host by IP)",
-            "prod": "base URL of production (default https://get-diced.com)",
-            "sample": "images and cards to sample (default 25)"})
+@task(
+    help={
+        "target": "base URL of the deployment to test (default the new host by IP)",
+        "prod": "base URL of production (default https://get-diced.com)",
+        "sample": "images and cards to sample (default 25)",
+    }
+)
 def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sample=25):
     """Diff the mobile/API contract of a deployment against production (docs/mobile-sync-contract.md).
 
     Read-only against production; its one POST goes to the target, unfollowed."""
-    c.run(f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}")
+    c.run(
+        f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}"
+    )
 
 
-@task(help={"out": "also write the report as Markdown to this file",
-            "only": "comma-separated checks: images,capitals,relations,finishes,divisions,fields"})
+@task(
+    help={
+        "out": "also write the report as Markdown to this file",
+        "only": "comma-separated checks: images,capitals,relations,finishes,divisions,fields",
+    }
+)
 def validate(c, out=None, only=None):
     """Card data and image report (scripts/validate_data.py lists the checks).
     Changes nothing: docs/decisions/0005-data-problems-are-reported.md."""
@@ -181,9 +205,11 @@ def _guard_images(c, host, force):
     """Stop if the host has a newer, different copy of any image we'd push.
 
     One ssh call lists mtime/size for every image on the host (BSD stat)."""
-    out = c.run(f"ssh {host} 'cd {H_IMAGES} && find {' '.join(IMAGE_DIRS)} "
-                f"-type f -name \\*.webp -exec stat -f \"%m %z %N\" {{}} +'",
-                hide=True).stdout
+    out = c.run(
+        f"ssh {host} 'cd {H_IMAGES} && find {' '.join(IMAGE_DIRS)} "
+        f"-type f -name \\*.webp -exec stat -f \"%m %z %N\" {{}} +'",
+        hide=True,
+    ).stdout
     remote = {}
     for line in out.splitlines():
         m, z, n = line.split(" ", 2)
@@ -200,13 +226,20 @@ def _guard_images(c, host, force):
     for n in newer[:20]:
         print("  host newer:", n)
     if newer and not force:
-        raise SystemExit("refusing to overwrite newer host images: pull them "
-                         "first, or pass --force-images if the local ones are right")
+        raise SystemExit(
+            "refusing to overwrite newer host images: pull them "
+            "first, or pass --force-images if the local ones are right"
+        )
 
 
-@task(help={"host": f"ssh destination (default {DEFAULT_HOST})", "apply": "actually run",
-            "force_images": "push images even where the host copy is newer",
-            "allow_dirty": "deploy even if cards.yaml isn't committed"})
+@task(
+    help={
+        "host": f"ssh destination (default {DEFAULT_HOST})",
+        "apply": "actually run",
+        "force_images": "push images even where the host copy is newer",
+        "allow_dirty": "deploy even if cards.yaml isn't committed",
+    }
+)
 def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False, allow_dirty=False):
     """Build -> check -> push images -> push release -> switch.
 
@@ -221,9 +254,14 @@ def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False, allow_dirty=Fa
         # Published UUIDs are permanent: images, the mobile DB and saved
         # collections/decks key on them. Don't ship ones that exist only in
         # an uncommitted cards.yaml, where a checkout or reset would lose them.
-        if c.run(f"git diff --quiet HEAD -- {CARDS}", warn=True).failed and not allow_dirty:
-            raise SystemExit("cards.yaml has uncommitted changes (new UUIDs?): "
-                             "commit it first, or pass --allow-dirty")
+        if (
+            c.run(f"git diff --quiet HEAD -- {CARDS}", warn=True).failed
+            and not allow_dirty
+        ):
+            raise SystemExit(
+                "cards.yaml has uncommitted changes (new UUIDs?): "
+                "commit it first, or pass --allow-dirty"
+            )
     rel = time.strftime("%Y%m%d-%H%M%S")
     new = f"{H_RELEASES}/{rel}"
     # Deploys come from more than one machine, so an older local copy must never
@@ -234,16 +272,27 @@ def deploy(c, host=DEFAULT_HOST, apply=False, force_images=False, allow_dirty=Fa
     # No --delete: an incomplete local images folder must never remove images
     # the app may still need. Pruning images is a deliberate, separate step.
     # Only the three subdirs go: build.py's images/.image_pairs.json stays local.
-    _run(c, f"{RSYNC} {IMAGES}/fullsize {IMAGES}/thumbnails "
-            f"{IMAGES}/mobile {host}:{H_IMAGES}/", apply)
+    _run(
+        c,
+        f"{RSYNC} {IMAGES}/fullsize {IMAGES}/thumbnails "
+        f"{IMAGES}/mobile {host}:{H_IMAGES}/",
+        apply,
+    )
     # Stand-in for --link-dest: hardlink-copy the live release on the host,
     # then sync over it. Unchanged files stay shared; changed ones get new
     # inodes. On the very first deploy there is no `current` to copy.
-    _run(c, f"ssh {host} 'mkdir {new} && if [ -d {H_CURRENT}/ ]; then "
-            f"cd {H_CURRENT}/ && pax -rwl -p e . {new}; fi'", apply)
+    _run(
+        c,
+        f"ssh {host} 'mkdir {new} && if [ -d {H_CURRENT}/ ]; then "
+        f"cd {H_CURRENT}/ && pax -rwl -p e . {new}; fi'",
+        apply,
+    )
     _run(c, f"{RSYNC} --delete {OUT}/ {host}:{new}/", apply)
     # BSD ln: -h stops it following the existing symlink into the old release.
-    _run(c, f"ssh {host} 'ln -sfh releases/{rel} {H_CURRENT} && "
-            f"ls -1d {H_RELEASES}/* | sort -r | tail -n +{KEEP_RELEASES + 1} "
-            f"| xargs rm -rf'",  # POSIX only: OpenBSD has no `head -n -N`
-         apply)
+    _run(
+        c,
+        f"ssh {host} 'ln -sfh releases/{rel} {H_CURRENT} && "
+        f"ls -1d {H_RELEASES}/* | sort -r | tail -n +{KEEP_RELEASES + 1} "
+        f"| xargs rm -rf'",  # POSIX only: OpenBSD has no `head -n -N`
+        apply,
+    )

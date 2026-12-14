@@ -109,7 +109,6 @@ def normalize_entries(data: list[dict]):
         data[i] = reorder_dict_keys(e)
 
 
-
 class YamlDumper(yaml.SafeDumper):
     """Custom YAML dumper with proper formatting for lists."""
 
@@ -168,6 +167,7 @@ def prepare(path: str) -> list[str]:
     with open(tmp) as f:
         after = f.read()
     import os
+
     if after == before:
         os.remove(tmp)
         print(f"[OK] {path}: no new cards, already normalized")

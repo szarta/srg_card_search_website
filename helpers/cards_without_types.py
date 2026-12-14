@@ -44,8 +44,6 @@ def main(argv):
         logging.getLogger().setLevel(logging.INFO)
 
     y = read_yaml(args.filepath)
-    comp_without_rules = []
-    deck_card_without_rules = []
     card_types = {}
     for item in y:
         card_type = item["card_type"]

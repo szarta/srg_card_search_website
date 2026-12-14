@@ -16,7 +16,6 @@ data or secrets in anything you commit.
 | `tasks.py` | build, check, deploy | `docs/decisions/0008` (image upload rules) |
 | `frontend/` | the SPA | `docs/decisions/0001` (no server-side features) |
 | `discord_bot/` | live on the decks host, pinned to a commit | the decks repo's docs |
-| `reference/` | retired code | don't import from it or fix it: `docs/decisions/0004` |
 
 Docs index: `docs/README.md`. Commands: `docs/development.md`.
 

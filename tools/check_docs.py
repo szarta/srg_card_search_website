@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that relative links between Markdown files resolve.
 
-Every tracked *.md outside reference/ and docs/archive/ (records of the past,
+Every tracked *.md outside docs/archive/ (records of the past,
 whose links describe the tree as it was) is checked:
 
   [text](path)          the file or folder exists
@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent  # --root replaces it
-SKIP = ("reference/", "docs/archive/")
+SKIP = ("docs/archive/",)
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 FENCE = re.compile(r"^(```|~~~)")
 

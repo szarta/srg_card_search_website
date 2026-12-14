@@ -27,7 +27,6 @@ are, see [architecture](architecture.md); for why they are that way, see
 | `frontend/` | the Vite + React SPA (search, table, Create List) | |
 | `tools/` | run by hand: `validate_cards.py` and `validate_data.py` (checks and the data report), `convert_images.py` and `prune_images.py`, `check_docs.py`, older data utilities | [0005](decisions/0005-data-problems-are-reported.md), [procedures/add-card-images.md](procedures/add-card-images.md) |
 | `discord_bot/` | the Discord bot; runs on the decks host, pinned to a commit | its deployment is in the decks repo and vault notes |
-| `reference/` | retired code, never built | [0004](decisions/0004-run-it-back-retired.md) |
 | `tasks.py` | the `invoke` tasks below | |
 
 ## Tasks

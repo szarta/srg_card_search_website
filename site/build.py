@@ -275,7 +275,7 @@ def mobile_db_manifest(db_bytes: bytes, previous: dict | None) -> dict:
 
 
 def image_manifest(mobile_dir: Path, cache_path: Path, previous: dict | None) -> dict:
-    """Same shape as reference/mobile-scripts/generate_image_manifest.py. Hashes are cached
+    """Same shape as the old backend/app/generate_image_manifest.py (tag pre-static-migration). Hashes are cached
     by (size, mtime_ns) so a rebuild only re-hashes images that changed."""
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     images, new_cache = {}, {}

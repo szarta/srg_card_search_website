@@ -17,8 +17,8 @@ repository and in Brandon's vault notes, not here: this repository is public.
 ## Data flow
 
 ```
-backend/app/cards.yaml  ──invoke build──►  static_build/out  ──invoke deploy──►  get-diced.com
-backend/app/images/     ──invoke deploy (images tree, never deleted)──────────►  get-diced.com/images/
+cards/cards.yaml  ──invoke build──►  site/out  ──invoke deploy──►  get-diced.com
+cards/images/     ──invoke deploy (images tree, never deleted)──────────►  get-diced.com/images/
                                                                                        │
              ┌─────────────────────────────────────────────────────────────────────────┤
              ▼                              ▼                          ▼               ▼
@@ -40,13 +40,13 @@ backend/app/images/     ──invoke deploy (images tree, never deleted)──�
 
 ## What get-diced.com serves
 
-All of it comes from `static_build/out` (see the path list at the top of
-`static_build/build.py`):
+All of it comes from `site/out` (see the path list at the top of
+`site/build.py`):
 
 | Path | For | Notes |
 |---|---|---|
 | `/`, `/table`, `/create-list`, `/privacy` | browsers | the Vite SPA in `frontend/`; searches a generated index client-side |
-| `/card/<slug>`, `/browse/<type>` | browsers, crawlers | static pages from `static_build/templates/` with OG/JSON-LD baked in |
+| `/card/<slug>`, `/browse/<type>` | browsers, crawlers | static pages from `site/templates/` with OG/JSON-LD baked in |
 | `/api/cards/manifest`, `/api/cards/database`, `/api/images/manifest`, `/images/mobile/…` | mobile apps | frozen: see [mobile sync contract](mobile-sync-contract.md) |
 | `/cards/<uuid>.json`, `/cards/slug/<slug>.json` | Discord bot, old third-party links | legacy JSON shapes from the old API; keep them |
 | `/data/cards/manifest.json` and its files | decks.get-diced.com | full card export |

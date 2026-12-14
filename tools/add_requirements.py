@@ -18,8 +18,10 @@ Defaults to editing cards.yaml in place.
 
 import re
 import sys
+from pathlib import Path
 
-from cards_yaml import read_yaml, write_yaml, reorder_dict_keys
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cards"))
+from cards_yaml import read_yaml, write_yaml, reorder_dict_keys  # noqa: E402
 
 SKILLS = ["power", "technique", "agility", "strike", "submission", "grapple"]
 _SKILL_ALT = "|".join(SKILLS)

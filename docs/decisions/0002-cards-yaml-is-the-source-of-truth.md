@@ -13,13 +13,13 @@ through. Apps, decks, shared lists and saved links all store `db_uuid`s.
 
 ## Decision
 
-- Edit card data only in `backend/app/cards.yaml`. Every output (pages,
+- Edit card data only in `cards/cards.yaml`. Every output (pages,
   search index, legacy JSON, mobile DB, decks export) is generated from it.
 - `invoke uuids` gives new cards a `db_uuid` and normalises the file
-  (`backend/app/cards_yaml.py` owns the key order and formatting). Commit the
+  (`cards/cards_yaml.py` owns the key order and formatting). Commit the
   result: the deploy refuses an uncommitted `cards.yaml`.
 - A `db_uuid` never changes and is never reused, even when a card is renamed
-  or removed. `backend/app/validate_cards.py` runs first in every build and
+  or removed. `tools/validate_cards.py` runs first in every build and
   stops on a duplicate.
 
 ## Alternatives considered

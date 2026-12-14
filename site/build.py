@@ -24,8 +24,8 @@ Incremental: every file is written only if its bytes changed, so mtimes of
 unchanged files survive and a plain `rsync -a` ships only real changes.
 
 Usage:
-  python static_build/build.py [--cards backend/app/cards.yaml]
-                               [--images backend/app/images] [--out static_build/out]
+  python site/build.py [--cards cards/cards.yaml]
+                               [--images cards/images] [--out site/out]
 """
 
 from __future__ import annotations
@@ -47,7 +47,7 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-import skill_cards as sk  # noqa: E402  (static_build/ is on sys.path)
+import skill_cards as sk  # noqa: E402  (site/ is on sys.path)
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://get-diced.com"
@@ -222,9 +222,9 @@ INDEX_FIELDS = (
 
 # ------------------------------------------------------------- mobile outputs
 def build_mobile_db(cards_yaml: Path) -> bytes:
-    """Build the mobile SQLite exactly as backend/app/create_mobile_db.py does,
+    """Build the mobile SQLite exactly as mobile/create_mobile_db.py does,
     then verify the frozen column contract."""
-    sys.path.insert(0, str(ROOT / "backend" / "app"))
+    sys.path.insert(0, str(ROOT / "mobile"))
     import create_mobile_db as cmd  # noqa: E402  (reuse, don't fork, the schema)
 
     with tempfile.TemporaryDirectory() as td:
@@ -275,7 +275,7 @@ def mobile_db_manifest(db_bytes: bytes, previous: dict | None) -> dict:
 
 
 def image_manifest(mobile_dir: Path, cache_path: Path, previous: dict | None) -> dict:
-    """Same shape as backend/app/generate_image_manifest.py. Hashes are cached
+    """Same shape as reference/mobile-scripts/generate_image_manifest.py. Hashes are cached
     by (size, mtime_ns) so a rebuild only re-hashes images that changed."""
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     images, new_cache = {}, {}
@@ -306,7 +306,7 @@ def image_manifest(mobile_dir: Path, cache_path: Path, previous: dict | None) ->
 def check_mobile_images(images: Path) -> list[str]:
     """Return uuids whose fullsize image changed but whose mobile copy did not.
 
-    helpers/convert_images.py writes fullsize + thumbnail + mobile together
+    tools/convert_images.py writes fullsize + thumbnail + mobile together
     (and is what produced today's mobile set), so a rescan should change both.
     If only the fullsize changed, the app would never be offered the new image
     (it syncs by mobile-image hash). mtimes are unreliable -- copying the tree
@@ -365,9 +365,9 @@ def read_json(path: Path):
 # ---------------------------------------------------------------------- main
 def parse_args() -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--cards", type=Path, default=ROOT / "backend/app/cards.yaml")
-    ap.add_argument("--images", type=Path, default=ROOT / "backend/app/images")
-    ap.add_argument("--out", type=Path, default=ROOT / "static_build/out")
+    ap.add_argument("--cards", type=Path, default=ROOT / "cards/cards.yaml")
+    ap.add_argument("--images", type=Path, default=ROOT / "cards/images")
+    ap.add_argument("--out", type=Path, default=ROOT / "site/out")
     ap.add_argument("--skip-mobile", action="store_true")
     ap.add_argument(
         "--spa",
@@ -704,7 +704,7 @@ def write_mobile(w: Writer, args: argparse.Namespace) -> None:
     if stale:
         sys.exit(
             f"{len(stale)} mobile images missing or older than their "
-            f"fullsize (e.g. {stale[:3]}); run helpers/convert_images.py "
+            f"fullsize (e.g. {stale[:3]}); run tools/convert_images.py "
             "(`invoke images`) first"
         )
     db = build_mobile_db(args.cards)

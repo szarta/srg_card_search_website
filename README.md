@@ -6,15 +6,15 @@ every card, and the card data behind the get-diced mobile apps, the Discord
 bot and [decks.get-diced.com](https://decks.get-diced.com).
 
 get-diced.com is a static site. Everything is built from one file,
-`backend/app/cards.yaml`, and served as plain files from OpenBSD `httpd`.
+`cards/cards.yaml`, and served as plain files from OpenBSD `httpd`.
 Accounts, decks and shared lists live on decks.get-diced.com, which has its
 own repository.
 
 ## Quick start
 
     python -m venv ~/data/srg_venv
-    ~/data/srg_venv/bin/pip install -r static_build/requirements.txt
-    ~/data/srg_venv/bin/invoke build     # cards.yaml + SPA -> static_build/out
+    ~/data/srg_venv/bin/pip install -r site/requirements.txt
+    ~/data/srg_venv/bin/invoke build     # cards.yaml + SPA -> site/out
     cd frontend && npm run dev           # preview (Node >= 20.19)
 
 ## Docs

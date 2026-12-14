@@ -20,7 +20,7 @@ Nothing is written to production: the only POST goes to the target, and
 redirects are never followed.
 
 Usage:
-  python scripts/contract_diff.py [--prod URL] [--target URL] [--sample N]
+  python mobile/contract_diff.py [--prod URL] [--target URL] [--sample N]
 Exit status 1 if any check fails.
 """
 

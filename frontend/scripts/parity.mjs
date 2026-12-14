@@ -3,7 +3,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
-const OUT = path.resolve(process.argv[2] || "../static_build/out");
+const OUT = path.resolve(process.argv[2] || "../site/out");
 const API = process.argv[3] || "https://get-diced.com";
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (url, opts) => {

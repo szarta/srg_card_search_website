@@ -30,7 +30,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "static_build"))
+sys.path.insert(0, str(ROOT / "site"))
 from build import (  # noqa: E402
     COMPETITOR_TYPES,
     STATS,
@@ -226,7 +226,7 @@ CHECKS = [
     (
         "images",
         "Missing images",
-        "Scan or convert these (fullsize, thumbnail and mobile are made together by helpers/convert_images.py).",
+        "Scan or convert these (fullsize, thumbnail and mobile are made together by tools/convert_images.py).",
         lambda cards, by_uuid, images: check_images(cards, images),
     ),
     (
@@ -276,8 +276,8 @@ def render(cards: list[dict], sections: list[tuple[str, str, list[str]]]) -> str
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--cards", type=Path, default=ROOT / "backend/app/cards.yaml")
-    ap.add_argument("--images", type=Path, default=ROOT / "backend/app/images")
+    ap.add_argument("--cards", type=Path, default=ROOT / "cards/cards.yaml")
+    ap.add_argument("--images", type=Path, default=ROOT / "cards/images")
     ap.add_argument("--only", help="comma-separated checks to run (default: all)")
     ap.add_argument("--out", type=Path, help="also write the report here (Markdown)")
     args = ap.parse_args()

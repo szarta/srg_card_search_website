@@ -230,6 +230,31 @@ def save_mobile(src: Path, dst: Path, quality: int, dry: bool) -> None:
 # ---------- Main ----------
 
 
+def convert_one(src: Path, out: Path, shard: str, uuid: str, args) -> List[str]:
+    """Write whichever of fullsize, thumbnail and mobile are missing or older
+    than the scan; returns what it wrote (FULL, THUMB, MOBILE)."""
+    dst_full = out / "fullsize" / shard / f"{uuid}.webp"
+    dst_thumb = out / "thumbnails" / shard / f"{uuid}.webp"
+    dst_mobile = out / "mobile" / shard / f"{uuid}.webp"
+    action = []
+    if needs_build(src, dst_full):
+        save_full(src, dst_full, quality=args.quality, dry=args.dry_run)
+        action.append("FULL")
+    if needs_build(src, dst_thumb):
+        save_thumb(
+            src,
+            dst_thumb,
+            height=args.thumb_height,
+            quality=args.thumb_quality,
+            dry=args.dry_run,
+        )
+        action.append("THUMB")
+    if needs_build(src, dst_mobile):
+        save_mobile(src, dst_mobile, quality=args.mobile_quality, dry=args.dry_run)
+        action.append("MOBILE")
+    return action
+
+
 def main() -> None:
     args = parse_args()
 
@@ -292,29 +317,8 @@ def main() -> None:
             continue
 
         shard = uuid[:2]
-        dst_full = out_full_root / shard / f"{uuid}.webp"
-        dst_thumb = out_thumb_root / shard / f"{uuid}.webp"
-        dst_mobile = out_mobile_root / shard / f"{uuid}.webp"
-
-        action = []
-        if needs_build(src, dst_full):
-            save_full(src, dst_full, quality=args.quality, dry=args.dry_run)
-            action.append("FULL")
-            converted += 1
-        if needs_build(src, dst_thumb):
-            save_thumb(
-                src,
-                dst_thumb,
-                height=args.thumb_height,
-                quality=args.thumb_quality,
-                dry=args.dry_run,
-            )
-            action.append("THUMB")
-            converted += 1
-        if needs_build(src, dst_mobile):
-            save_mobile(src, dst_mobile, quality=args.mobile_quality, dry=args.dry_run)
-            action.append("MOBILE")
-            converted += 1
+        action = convert_one(src, args.out, shard, uuid, args)
+        converted += len(action)
 
         mapped += 1
         act = "+".join(action) if action else "SKIP_UP_TO_DATE"

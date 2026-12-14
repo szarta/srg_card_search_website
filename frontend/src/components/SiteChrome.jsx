@@ -1,5 +1,5 @@
 // Site header and footer. Same markup and classes (styles/site.css) as the
-// static pages' static_build/templates/base.html: keep the two in step.
+// static pages' site/templates/base.html: keep the two in step.
 import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
 

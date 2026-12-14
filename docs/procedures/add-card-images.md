@@ -12,7 +12,7 @@ mobile WebP files for one or more cards, and ships them.
 ## Prerequisites
 
 - [Development setup](../development.md#setup).
-- This machine's `backend/app/images/` is current. The deploy refuses to
+- This machine's `cards/images/` is current. The deploy refuses to
   overwrite a newer image on the host
   ([decision 0008](../decisions/0008-deploys-never-delete-images.md)).
 
@@ -27,8 +27,8 @@ keeps it from picking a similarly named card.
 
 ### Step 2: Dry run
 
-    python helpers/convert_images.py --yaml backend/app/cards.yaml \
-      --src <folder> --out backend/app/images \
+    python tools/convert_images.py --yaml cards/cards.yaml \
+      --src <folder> --out cards/images \
       --thumb-height 200 --cutoff 0.86 --dry-run
 
 Each file should print `[OK] … match='<card name>' (1.00)`, and the summary
@@ -38,7 +38,7 @@ Each file should print `[OK] … match='<card name>' (1.00)`, and the summary
 
 Run the same command without `--dry-run`, adding `--report <file.csv>` if you
 want a record. It writes
-`backend/app/images/{fullsize,thumbnails,mobile}/<xx>/<uuid>.webp`.
+`cards/images/{fullsize,thumbnails,mobile}/<xx>/<uuid>.webp`.
 `invoke validate --only images` should no longer list the card.
 
 ### Step 4: Record the source

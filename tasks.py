@@ -5,7 +5,7 @@ Everything is built on this machine; the public host only receives files.
 
     invoke uuids                           # new cards get db_uuids (cards.yaml, in place)
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
-    invoke build                           # cards.yaml + SPA -> static_build/out
+    invoke build                           # cards.yaml + SPA -> site/out
     invoke check                           # mobile-contract checks on the output
     invoke deploy                          # DRY RUN: prints what it would do
     invoke deploy --apply                  # build, check, push, switch
@@ -14,7 +14,7 @@ Everything is built on this machine; the public host only receives files.
 Card data and images flow out to the host. No user data lives on it: shared
 lists belong to decks.get-diced.com, which polls data/cards/manifest.json.
 
-Requires: pip install -r static_build/requirements.txt
+Requires: pip install -r site/requirements.txt
 """
 
 from __future__ import annotations
@@ -29,11 +29,11 @@ from invoke import task
 
 ROOT = Path(__file__).resolve().parent
 PY = sys.executable  # the venv running invoke; works without activating it
-CARDS = ROOT / "backend/app/cards.yaml"
-IMAGES = ROOT / "backend/app/images"
-OUT = ROOT / "static_build/out"
+CARDS = ROOT / "cards/cards.yaml"
+IMAGES = ROOT / "cards/images"
+OUT = ROOT / "site/out"
 FRONTEND = ROOT / "frontend"
-LISTS_BACKUP = ROOT / "static_build/shared-lists-backup"  # optional, gitignored
+LISTS_BACKUP = ROOT / "site/shared-lists-backup"  # optional, gitignored
 
 # Host layout (OpenBSD httpd chroots to /var/www; paths below are host paths).
 H_BASE = "/var/www/htdocs/get-diced"
@@ -62,7 +62,7 @@ MOBILE_CARDS_COLUMNS = (
 
 
 def _py(c, args: str):
-    c.run(f"{PY} static_build/build.py {args}", pty=False)
+    c.run(f"{PY} site/build.py {args}", pty=False)
 
 
 @task
@@ -70,17 +70,17 @@ def uuids(c):
     """Give new cards (no db_uuid) a UUID and normalize cards.yaml in place.
 
     Replaces the create_db.py + load_cards_from_yaml.py round trip: same
-    helpers (backend/app/cards_yaml.py), no Postgres. The new UUIDs exist only
+    helpers (cards/cards_yaml.py), no Postgres. The new UUIDs exist only
     in the rewritten cards.yaml, so commit it before deploying."""
-    c.run(f"{PY} backend/app/cards_yaml.py {CARDS}", pty=False)
+    c.run(f"{PY} cards/cards_yaml.py {CARDS}", pty=False)
 
 
 @task(help={"src": "folder of new scans", "dry_run": "print actions only"})
 def images(c, src, dry_run=False):
-    """Convert scans to fullsize + thumbnail + mobile WebP (helpers/convert_images.py)."""
+    """Convert scans to fullsize + thumbnail + mobile WebP (tools/convert_images.py)."""
     uuids(c)  # convert_images skips cards without a db_uuid
     c.run(
-        f"{PY} helpers/convert_images.py --yaml {CARDS} --src {src} --out {IMAGES}"
+        f"{PY} tools/convert_images.py --yaml {CARDS} --src {src} --out {IMAGES}"
         + (" --dry-run" if dry_run else "")
     )
 
@@ -101,12 +101,12 @@ def spa(c):
     }
 )
 def build(c, skip_mobile=False, skip_spa=False):
-    """Assign new UUIDs, validate cards.yaml, build the SPA, then static_build/out."""
+    """Assign new UUIDs, validate cards.yaml, build the SPA, then site/out."""
     uuids(c)
     # Runs first and stops the build (and so deploy) on failure. It is the only
     # duplicate-db_uuid check: build.py's uuid maps are last-wins, so a
     # copy/paste duplicate would silently drop a card from pages and the DB.
-    c.run(f"{PY} backend/app/validate_cards.py {CARDS}", pty=False)
+    c.run(f"{PY} tools/validate_cards.py {CARDS}", pty=False)
     if not skip_spa:
         spa(c)
     args = f"--spa {FRONTEND / 'dist'}"
@@ -169,7 +169,7 @@ def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sam
 
     Read-only against production; its one POST goes to the target, unfollowed."""
     c.run(
-        f"{PY} scripts/contract_diff.py --target {target} --prod {prod} --sample {sample}"
+        f"{PY} mobile/contract_diff.py --target {target} --prod {prod} --sample {sample}"
     )
 
 
@@ -180,10 +180,10 @@ def contract(c, target="http://172.239.53.61", prod="https://get-diced.com", sam
     }
 )
 def validate(c, out=None, only=None):
-    """Card data and image report (scripts/validate_data.py lists the checks).
+    """Card data and image report (tools/validate_data.py lists the checks).
     Changes nothing: docs/decisions/0005-data-problems-are-reported.md."""
     args = (f" --out {out}" if out else "") + (f" --only {only}" if only else "")
-    c.run(f"{PY} scripts/validate_data.py{args}")
+    c.run(f"{PY} tools/validate_data.py{args}")
 
 
 def _run(c, cmd, apply):

@@ -6,7 +6,7 @@ repos:
     rev: v1.29.0
     hooks:
       - id: yamllint  # to ensure all yaml is properly formatted
-        args: [-c=conf/yamllint.yaml]
+        args: [-c=.yamllint.yaml]
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.0.1  # Use the ref you want to point at
     hooks:
@@ -45,7 +45,7 @@ repos:
         exclude: '(^|/)(venv|node_modules|dist)/'
       - id: check-docs
         name: Markdown links resolve
-        entry: python3 scripts/check_docs.py
+        entry: python3 tools/check_docs.py
         language: system
         pass_filenames: false
         types: [markdown]

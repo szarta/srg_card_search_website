@@ -1,6 +1,6 @@
 # Update card data and deploy
 
-Takes a change to `backend/app/cards.yaml` to get-diced.com, the apps and
+Takes a change to `cards/cards.yaml` to get-diced.com, the apps and
 decks.get-diced.com.
 
 ## When to use
@@ -20,7 +20,7 @@ decks.get-diced.com.
 
 ### Step 1: Edit and normalise
 
-Edit `backend/app/cards.yaml`, then run `invoke uuids`. New cards get a
+Edit `cards/cards.yaml`, then run `invoke uuids`. New cards get a
 `db_uuid`, and keys go into their standard order (the build does the same,
 so doing it now keeps the deploy from finding `cards.yaml` changed). `git diff`
 should show only your change plus any key moves.

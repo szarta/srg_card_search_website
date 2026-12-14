@@ -21,7 +21,7 @@ Capitalise the first letter of every word in a card name, except:
 - shortened words: 'em, em', 'n, n
 
 Words that start with a digit or symbol are left alone. The exceptions live
-in `NAME_CASE_OK` and `WORD_CASE_OK` in `scripts/validate_data.py`;
+in `NAME_CASE_OK` and `WORD_CASE_OK` in `tools/validate_data.py`;
 `invoke validate --only capitals` reports anything else.
 
 ## Alternatives considered

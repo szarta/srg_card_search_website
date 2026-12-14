@@ -7,7 +7,7 @@ are, see [architecture](architecture.md); for why they are that way, see
 ## Setup
 
     python -m venv ~/data/srg_venv
-    ~/data/srg_venv/bin/pip install -r static_build/requirements.txt
+    ~/data/srg_venv/bin/pip install -r site/requirements.txt
     cd frontend && npm ci          # or let `invoke spa` do it the first time
 
 - Node: `npm run build` works on Node 18, but the Vite dev server needs
@@ -19,13 +19,13 @@ are, see [architecture](architecture.md); for why they are that way, see
 
 | Path | What it is | Read before changing it |
 |---|---|---|
-| `backend/app/cards.yaml` | all card data | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md), [0006](decisions/0006-card-name-capitals.md) |
-| `backend/app/images/` | card images, not in git | [0008](decisions/0008-deploys-never-delete-images.md) |
-| `backend/app/*.py` | `cards.yaml` helpers the build uses (`cards_yaml.py`, `create_mobile_db.py`, `validate_cards.py`) and one-off data scripts | the [mobile sync contract](mobile-sync-contract.md), for `create_mobile_db.py` |
-| `static_build/` | `build.py` (cards.yaml → `static_build/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
+| `cards/cards.yaml` | all card data | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md), [0006](decisions/0006-card-name-capitals.md) |
+| `cards/cards_yaml.py` | reads and writes `cards.yaml` (key order, formatting, new `db_uuid`s); the only way to rewrite it | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md) |
+| `cards/images/` | card images, not in git | [0008](decisions/0008-deploys-never-delete-images.md) |
+| `site/` | `build.py` (cards.yaml → `site/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
+| `mobile/` | `create_mobile_db.py` (the apps' SQLite schema, used by the build), `contract_diff.py` (deployment diff) | the [mobile sync contract](mobile-sync-contract.md) |
 | `frontend/` | the Vite + React SPA (search, table, Create List) | |
-| `scripts/` | `validate_data.py` (data report), `contract_diff.py` (deployment diff) | [0005](decisions/0005-data-problems-are-reported.md) |
-| `helpers/` | image conversion and pruning, older data utilities | [procedures/add-card-images.md](procedures/add-card-images.md) |
+| `tools/` | run by hand: `validate_cards.py` and `validate_data.py` (checks and the data report), `convert_images.py` and `prune_images.py`, `check_docs.py`, older data utilities | [0005](decisions/0005-data-problems-are-reported.md), [procedures/add-card-images.md](procedures/add-card-images.md) |
 | `discord_bot/` | the Discord bot; runs on the decks host, pinned to a commit | its deployment is in the decks repo and vault notes |
 | `reference/` | retired code, never built | [0004](decisions/0004-run-it-back-retired.md) |
 | `tasks.py` | the `invoke` tasks below | |
@@ -40,9 +40,9 @@ gives the options.
 | `invoke uuids` | Give new cards a `db_uuid` and normalise `cards.yaml` in place. Commit the result. |
 | `invoke images --src DIR` | Convert source images to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
 | `invoke spa` | Build the SPA into `frontend/dist`. |
-| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `static_build/build.py` into `static_build/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
+| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `site/build.py` into `site/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
 | `invoke validate` | Data report for fixing by hand. Changes nothing. `--only images,capitals,…`, `--out FILE`. |
-| `invoke check` | Check `static_build/out` against the mobile sync contract. |
+| `invoke check` | Check `site/out` against the mobile sync contract. |
 | `invoke deploy` | Dry run: prints every step. |
 | `invoke deploy --apply` | `build` → `check` → push images → new release dir → switch `current` → keep the last 5 releases. Refuses an uncommitted `cards.yaml` (`--allow-dirty`) or a newer image on the host (`--force-images`). |
 | `invoke contract --target URL --prod URL` | Diff two deployments' mobile/API contract. Read-only against `--prod`. |
@@ -51,21 +51,21 @@ The procedures for the common jobs are in [procedures/](procedures/).
 
 ## Local preview
 
-`npm run dev` in `frontend/` serves card data from `static_build/out` and
-images from `backend/app/images`, so run `invoke build` first. Shared lists go
+`npm run dev` in `frontend/` serves card data from `site/out` and
+images from `cards/images`, so run `invoke build` first. Shared lists go
 to decks.get-diced.com (`VITE_DECKS_API` overrides it). The card and browse
-pages are static (`static_build/templates`) and share
+pages are static (`site/templates`) and share
 `frontend/src/styles/site.css` with the SPA, so check them in
-`static_build/out` after a build.
+`site/out` after a build.
 
 ## Checks
 
 - `cd frontend && npx eslint src` lints the SPA.
-- `ruff check --select F tasks.py scripts static_build/*.py` catches Python
+- `ruff check --select F tasks.py tools mobile site` catches Python
   errors and unused names.
 - `invoke check` runs on every deploy; `invoke validate` is a report, never a
   gate.
-- `scripts/check_docs.py` checks that links between Markdown files resolve.
+- `tools/check_docs.py` checks that links between Markdown files resolve.
 
 ## Host notes
 

@@ -19,7 +19,7 @@ the data looks exactly like a checked fact.
 - Fixes go into `cards.yaml` by Brandon, or by an agent only when Brandon
   explicitly asks for that specific change.
 - A deliberate exception is recorded in the check itself (for example the
-  name-capital exceptions in `scripts/validate_data.py`), so the report shows
+  name-capital exceptions in `tools/validate_data.py`), so the report shows
   only real problems.
 
 ## Alternatives considered

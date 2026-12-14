@@ -1,7 +1,7 @@
 # get-diced (srg_card_search_website)
 
 get-diced.com: a static SRG Supershow card search site built from
-`backend/app/cards.yaml`, and the card data source for the mobile apps, the
+`cards/cards.yaml`, and the card data source for the mobile apps, the
 Discord bot and decks.get-diced.com. It is not the decks site (accounts,
 decks, shared lists: the private `decks_get_diced` repository) and not the
 mobile apps. This repository is public on GitHub: no host addresses, user
@@ -11,8 +11,8 @@ data or secrets in anything you commit.
 
 | Path | What it is | Read before changing it |
 |---|---|---|
-| `backend/app/cards.yaml` | all card data | `docs/decisions/0002`, `0005`, `0006` |
-| `static_build/build.py`, `backend/app/create_mobile_db.py` | the build and the mobile DB | `docs/mobile-sync-contract.md` |
+| `cards/cards.yaml` | all card data | `docs/decisions/0002`, `0005`, `0006` |
+| `site/build.py`, `mobile/create_mobile_db.py` | the build and the mobile DB | `docs/mobile-sync-contract.md` |
 | `tasks.py` | build, check, deploy | `docs/decisions/0008` (image upload rules) |
 | `frontend/` | the SPA | `docs/decisions/0001` (no server-side features) |
 | `discord_bot/` | live on the decks host, pinned to a commit | the decks repo's docs |
@@ -41,8 +41,8 @@ Docs index: `docs/README.md`. Commands: `docs/development.md`.
 ## Checks before committing
 
     cd frontend && npx eslint src && npm run build
-    ruff check --select F tasks.py scripts static_build/*.py
-    python3 scripts/check_docs.py
+    ruff check --select F tasks.py tools mobile site
+    python3 tools/check_docs.py
     ~/data/srg_venv/bin/invoke build --skip-spa && ~/data/srg_venv/bin/invoke check
 
 ## Maintaining this file

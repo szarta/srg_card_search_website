@@ -5,8 +5,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const OUT = path.join(ROOT, 'static_build/out')      // `invoke build` output
-const IMAGES = path.join(ROOT, 'backend/app/images') // served from outside the release, like the host
+const OUT = path.join(ROOT, 'site/out')      // `invoke build` output
+const IMAGES = path.join(ROOT, 'cards/images') // served from outside the release, like the host
 
 const TYPES = {
   '.json': 'application/json', '.webp': 'image/webp', '.html': 'text/html',

@@ -22,6 +22,7 @@ Checks
 Exit status is 0 even with findings (it's a report, not a gate); 2 on errors
 reading the data.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -41,16 +42,27 @@ from build import (  # noqa: E402
 FINISH_SET = {28: "Strike", 29: "Grapple", 30: "Submission"}
 MAIN_ONLY = ("deck_card_number", "atk_type", "play_order")
 SKILL_REQ_TYPES = {"MainDeckCard", "EntranceCard"}
-DIVISIONS = ("World Championship", "Underworld", "Global", "Intergalactic",
-             "United States", "Hardcore", "Old School", "Super Lucha")
+DIVISIONS = (
+    "World Championship",
+    "Underworld",
+    "Global",
+    "Intergalactic",
+    "United States",
+    "Hardcore",
+    "Old School",
+    "Super Lucha",
+)
 
 
 def check_images(cards, images: Path):
     out = []
     for c in cards:
         u = c["db_uuid"]
-        missing = [kind for kind in ("fullsize", "thumbnails", "mobile")
-                   if not (images / kind / u[:2] / f"{u}.webp").exists()]
+        missing = [
+            kind
+            for kind in ("fullsize", "thumbnails", "mobile")
+            if not (images / kind / u[:2] / f"{u}.webp").exists()
+        ]
         if missing:
             out.append((c, f"no {', '.join(missing)} image"))
     return out
@@ -58,9 +70,32 @@ def check_images(cards, images: Path):
 
 # Kept lower-case on purpose (Brandon, 2026-12-13): styled names, and in any
 # name foreign-language small words and shortened words.
-NAME_CASE_OK = {"xROYCE (V1)", "xROYCE (V2)", "xHidden Threatx", "ō-Yoroi", "Anika al'Namira"}
-WORD_CASE_OK = {"de", "del", "los", "las", "la", "y", "por", "más", "du", "di", "von", "no", "ni",
-                "'em", "em'", "'n", "n"}
+NAME_CASE_OK = {
+    "xROYCE (V1)",
+    "xROYCE (V2)",
+    "xHidden Threatx",
+    "ō-Yoroi",
+    "Anika al'Namira",
+}
+WORD_CASE_OK = {
+    "de",
+    "del",
+    "los",
+    "las",
+    "la",
+    "y",
+    "por",
+    "más",
+    "du",
+    "di",
+    "von",
+    "no",
+    "ni",
+    "'em",
+    "em'",
+    "'n",
+    "n",
+}
 
 
 def _cap_word(w: str) -> str:
@@ -69,7 +104,7 @@ def _cap_word(w: str) -> str:
     starting with a digit or symbol ("7th", "$tretch") are left alone."""
     i = len(w) - len(w.lstrip("(\"'\u201c\u2018\u00a1\u00bf"))
     if i < len(w) and w[i].islower():
-        return w[:i] + w[i].upper() + w[i + 1:]
+        return w[:i] + w[i].upper() + w[i + 1 :]
     return w
 
 
@@ -83,7 +118,12 @@ def check_capitals(cards):
         fixed = [w if w in WORD_CASE_OK else _cap_word(w) for w in words]
         if fixed != words:
             low = [w for w, f in zip(words, fixed) if w != f]
-            out.append((c, f"lower-case {', '.join(repr(w) for w in low)} → \"{' '.join(fixed)}\""))
+            out.append(
+                (
+                    c,
+                    f"lower-case {', '.join(repr(w) for w in low)} → \"{' '.join(fixed)}\"",
+                )
+            )
     return out
 
 
@@ -93,7 +133,9 @@ def check_relations(cards, by_uuid):
         for key in ("related_cards", "related_finishes"):
             gone = [u for u in (c.get(key) or []) if u not in by_uuid]
             if gone:
-                out.append((c, f"{key}: {len(gone)} unknown uuid(s) {', '.join(gone[:3])}"))
+                out.append(
+                    (c, f"{key}: {len(gone)} unknown uuid(s) {', '.join(gone[:3])}")
+                )
     return out
 
 
@@ -116,8 +158,13 @@ def check_finishes(cards, by_uuid):
         for f in fins:
             n, atk = f.get("deck_card_number"), f.get("atk_type")
             if FINISH_SET.get(n) != atk:
-                out.append((c, f"finish '{f['name']}' is #{n} {atk or 'no attack type'}, "
-                               "expected #28 Strike, #29 Grapple or #30 Submission"))
+                out.append(
+                    (
+                        c,
+                        f"finish '{f['name']}' is #{n} {atk or 'no attack type'}, "
+                        "expected #28 Strike, #29 Grapple or #30 Submission",
+                    )
+                )
     return out
 
 
@@ -132,7 +179,9 @@ def check_divisions(cards):
         if c["card_type"] == "SingleCompetitorCard" and not d:
             out.append((c, "no division"))
         elif d and d not in DIVISIONS:
-            out.append((c, f"unknown division '{d}' (expected one of: {', '.join(DIVISIONS)})"))
+            out.append(
+                (c, f"unknown division '{d}' (expected one of: {', '.join(DIVISIONS)})")
+            )
     return out
 
 
@@ -147,20 +196,82 @@ def check_fields(cards):
         else:
             extra = [k for k in MAIN_ONLY if c.get(k) not in (None, "")]
             if extra:
-                out.append((c, f"has {', '.join(extra)}, which only Main Deck cards have"))
+                out.append(
+                    (c, f"has {', '.join(extra)}, which only Main Deck cards have")
+                )
         if t in COMPETITOR_TYPES:
             missing = [s for s in STATS if c.get(s) is None]
             if missing:
                 out.append((c, f"missing stat(s) {', '.join(missing)}"))
         if c.get("requirements") and t not in SKILL_REQ_TYPES:
-            out.append((c, "has skill requirements, which only Main Deck and Entrance cards have"))
+            out.append(
+                (
+                    c,
+                    "has skill requirements, which only Main Deck and Entrance cards have",
+                )
+            )
     return out
 
 
 def card_line(c, slugs, what):
     label = TYPE_LABELS.get(c["card_type"], c["card_type"])
-    return (f"- **{c['name']}** ({label}) — {what}  \n"
-            f"  https://get-diced.com/card/{slugs[c['db_uuid']]} · `{c['db_uuid']}`")
+    return (
+        f"- **{c['name']}** ({label}) — {what}  \n"
+        f"  https://get-diced.com/card/{slugs[c['db_uuid']]} · `{c['db_uuid']}`"
+    )
+
+
+# (name for --only, report title, what to do, check(cards, by_uuid, images))
+CHECKS = [
+    (
+        "images",
+        "Missing images",
+        "Scan or convert these (fullsize, thumbnail and mobile are made together by helpers/convert_images.py).",
+        lambda cards, by_uuid, images: check_images(cards, images),
+    ),
+    (
+        "capitals",
+        "Card name capitals",
+        "Capitalise each word (Brandon, 2026-12-13); exceptions are NAME_CASE_OK / WORD_CASE_OK in this script.",
+        lambda cards, by_uuid, images: check_capitals(cards),
+    ),
+    (
+        "relations",
+        "Broken related cards",
+        "Relations to cards that are no longer in cards.yaml.",
+        lambda cards, by_uuid, images: check_relations(cards, by_uuid),
+    ),
+    (
+        "finishes",
+        "Single competitor finishes",
+        "Each needs at least one #28 Strike, #29 Grapple and #30 Submission finish linked (alternates are fine).",
+        lambda cards, by_uuid, images: check_finishes(cards, by_uuid),
+    ),
+    (
+        "divisions",
+        "Competitor divisions",
+        "Set `division` in cards.yaml to one of: " + ", ".join(DIVISIONS) + ".",
+        lambda cards, by_uuid, images: check_divisions(cards),
+    ),
+    (
+        "fields",
+        "Card fields",
+        "Missing fields, or fields on a card type that doesn't have them.",
+        lambda cards, by_uuid, images: check_fields(cards),
+    ),
+]
+
+
+def render(cards: list[dict], sections: list[tuple[str, str, list[str]]]) -> str:
+    total = sum(len(lines) for _, _, lines in sections)
+    report = [
+        f"# Card data validation\n\n{len(cards):,} cards checked; {total} finding(s).\n"
+    ]
+    for title, help_, lines in sections:
+        report.append(f"## {title} ({len(lines)})\n\n_{help_}_\n")
+        report.append("\n".join(lines) if lines else "None.")
+        report.append("")
+    return "\n".join(report) + "\n"
 
 
 def main() -> int:
@@ -179,41 +290,17 @@ def main() -> int:
     by_uuid = {c["db_uuid"]: c for c in cards}
     slugs = assign_slugs(cards)
     only = set(args.only.split(",")) if args.only else None
-    want = lambda name: only is None or name in only  # noqa: E731
 
-    sections = []  # (title, help, lines)
-    if want("images"):
-        found = check_images(cards, args.images)
-        sections.append(("Missing images", "Scan or convert these (fullsize, thumbnail and mobile are made together by helpers/convert_images.py).",
-                         [card_line(c, slugs, w) for c, w in found]))
-    if want("capitals"):
-        found = check_capitals(cards)
-        sections.append(("Card name capitals", "Capitalise each word (Brandon, 2026-12-13); exceptions are NAME_CASE_OK / WORD_CASE_OK in this script.",
-                         [card_line(c, slugs, w) for c, w in found]))
-    if want("relations"):
-        found = check_relations(cards, by_uuid)
-        sections.append(("Broken related cards", "Relations to cards that are no longer in cards.yaml.",
-                         [card_line(c, slugs, w) for c, w in found]))
-    if want("finishes"):
-        found = check_finishes(cards, by_uuid)
-        sections.append(("Single competitor finishes", "Each needs at least one #28 Strike, #29 Grapple and #30 Submission finish linked (alternates are fine).",
-                         [card_line(c, slugs, w) for c, w in found]))
-    if want("divisions"):
-        found = check_divisions(cards)
-        sections.append(("Competitor divisions", "Set `division` in cards.yaml to one of: " + ", ".join(DIVISIONS) + ".",
-                         [card_line(c, slugs, w) for c, w in found]))
-    if want("fields"):
-        found = check_fields(cards)
-        sections.append(("Card fields", "Missing fields, or fields on a card type that doesn't have them.",
-                         [card_line(c, slugs, w) for c, w in found]))
-
-    total = sum(len(lines) for _, _, lines in sections)
-    report = [f"# Card data validation\n\n{len(cards):,} cards checked; {total} finding(s).\n"]
-    for title, help_, lines in sections:
-        report.append(f"## {title} ({len(lines)})\n\n_{help_}_\n")
-        report.append("\n".join(lines) if lines else "None.")
-        report.append("")
-    text = "\n".join(report) + "\n"
+    sections = [
+        (
+            title,
+            help_,
+            [card_line(c, slugs, w) for c, w in check(cards, by_uuid, args.images)],
+        )
+        for name, title, help_, check in CHECKS
+        if only is None or name in only
+    ]
+    text = render(cards, sections)
 
     # Terminal: counts first, details below
     for title, _, lines in sections:

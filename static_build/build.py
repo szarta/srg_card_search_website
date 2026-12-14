@@ -284,7 +284,11 @@ def image_manifest(mobile_dir: Path, cache_path: Path, previous: dict | None) ->
         key = str(p.relative_to(mobile_dir))
         stamp = f"{st.st_size}:{st.st_mtime_ns}"
         hit = cache.get(key)
-        h = hit[1] if hit and hit[0] == stamp else hashlib.sha256(p.read_bytes()).hexdigest()
+        h = (
+            hit[1]
+            if hit and hit[0] == stamp
+            else hashlib.sha256(p.read_bytes()).hexdigest()
+        )
         new_cache[key] = [stamp, h]
         images[p.stem] = {"path": key, "hash": h}
     cache_path.write_text(json.dumps(new_cache))
@@ -333,6 +337,7 @@ def check_mobile_images(images: Path) -> list[str]:
         print(f"seeded {state_file} ({len(new_state)} image pairs)")
     return stale
 
+
 def check_shared_lists(lists_dir: Path, by_uuid: dict) -> list[str]:
     """Saved shared lists are user data created on the server; a publish must
     not orphan them. Report lists that reference uuids no longer in
@@ -349,6 +354,7 @@ def check_shared_lists(lists_dir: Path, by_uuid: dict) -> list[str]:
             problems.append(f"{f.name}: {len(gone)} missing card(s) {gone[:3]}")
     return problems
 
+
 def read_json(path: Path):
     try:
         return json.loads(path.read_text())
@@ -357,22 +363,27 @@ def read_json(path: Path):
 
 
 # ---------------------------------------------------------------------- main
-def main() -> None:
+def parse_args() -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--cards", type=Path, default=ROOT / "backend/app/cards.yaml")
     ap.add_argument("--images", type=Path, default=ROOT / "backend/app/images")
     ap.add_argument("--out", type=Path, default=ROOT / "static_build/out")
     ap.add_argument("--skip-mobile", action="store_true")
-    ap.add_argument("--spa", type=Path,
-                    help="Vite build output (frontend/dist) to publish at the site root")
-    ap.add_argument("--shared-lists", type=Path,
-                    help="dir of saved shared-list JSON (pulled from the server) "
-                         "to check against cards.yaml")
-    args = ap.parse_args()
+    ap.add_argument(
+        "--spa",
+        type=Path,
+        help="Vite build output (frontend/dist) to publish at the site root",
+    )
+    ap.add_argument(
+        "--shared-lists",
+        type=Path,
+        help="dir of saved shared-list JSON (pulled from the server) "
+        "to check against cards.yaml",
+    )
+    return ap.parse_args()
 
-    t0 = time.perf_counter()
-    args.out.mkdir(parents=True, exist_ok=True)
-    w = Writer(args.out)
+
+def make_env(w: Writer) -> Environment:
     env = Environment(
         loader=FileSystemLoader(Path(__file__).parent / "templates"),
         autoescape=select_autoescape(["html", "xml"]),
@@ -387,53 +398,151 @@ def main() -> None:
     css_name = f"assets/site.{hashlib.sha256(site_css).hexdigest()[:12]}.css"
     w.write(css_name, site_css)
     env.globals["site_css"] = "/" + css_name
+    return env
 
-    cards = load_cards(args.cards)
-    by_uuid = {c["db_uuid"]: c for c in cards}
-    slugs = assign_slugs(cards)
-    if args.shared_lists:
-        problems = check_shared_lists(args.shared_lists, by_uuid)
-        for p in problems:
-            print(f"WARNING shared list {p}")
-        print(f"shared lists checked: {len(list(args.shared_lists.glob('*.json')))}, "
-              f"with missing cards: {len(problems)}")
-    t_load = time.perf_counter()
 
-    # Skill cards: kinds, and which competitors can run them (skill_cards.py)
-    skill_info = {c["db_uuid"]: sk.classify(c) for c in cards if c.get("requirements")}
-    competitors = sorted((c for c in cards if c["card_type"] in COMPETITOR_TYPES),
-                         key=lambda c: c["name"].lower())
-    link = lambda c: {"name": c["name"], "slug": slugs[c["db_uuid"]]}  # noqa: E731
+def report_shared_lists(folder: Path, by_uuid: dict) -> None:
+    problems = check_shared_lists(folder, by_uuid)
+    for p in problems:
+        print(f"WARNING shared list {p}")
+    print(
+        f"shared lists checked: {len(list(folder.glob('*.json')))}, "
+        f"with missing cards: {len(problems)}"
+    )
 
-    def skill_context(c):
-        """Template data for the skill / stop sections, or None."""
-        info = skill_info.get(c["db_uuid"])
+
+class SkillContext:
+    """Template data for a card page's skill / stop sections (skill_cards.py)."""
+
+    def __init__(self, cards: list[dict], by_uuid: dict, slugs: dict):
+        self.by_uuid = by_uuid
+        self.slugs = slugs
+        self.skill_info = {
+            c["db_uuid"]: sk.classify(c) for c in cards if c.get("requirements")
+        }
+        self.competitors = sorted(
+            (c for c in cards if c["card_type"] in COMPETITOR_TYPES),
+            key=lambda c: c["name"].lower(),
+        )
+
+    def link(self, c: dict) -> dict:
+        return {"name": c["name"], "slug": self.slugs[c["db_uuid"]]}
+
+    def __call__(self, c: dict) -> dict | None:
+        info = self.skill_info.get(c["db_uuid"])
+        if info:
+            return self.skill_card(info)
         cs = sk.compare_stop(c)
-        if info:  # a skill card: its requirement and who can run it
-            runs = [x for x in competitors if sk.can_run(x, info)]
-            ctx = {"card": info, "label": sk.label, "count": len(runs)}
-            if info["kind"] in ("iku_zo", "equal8"):
-                ctx["competitors"] = [link(x) for x in runs]
-            if info["compares"]:
-                ctx["compare_ok"] = sum(sk.compare_ok(x, info["compares"]) for x in runs)
-            return ctx
-        if cs:  # a compare stop without requirements
-            return {"stop": cs, "label": sk.label,
-                    "compare_ok": sum(sk.compare_ok(x, cs[0]) for x in competitors),
-                    "count": len(competitors)}
-        if c["card_type"] in COMPETITOR_TYPES:  # what this competitor can run
-            ok = [(u, i) for u, i in skill_info.items() if sk.worth_running(c, i)]
-            pick = lambda kind: sorted(  # noqa: E731
-                (link(by_uuid[u]) for u, i in ok if i["kind"] == kind), key=lambda x: x["name"])
-            stops = sorted(({**link(by_uuid[u]), "stat": i["key_stop"]}
-                            for u, i in ok if i["key_stop"]), key=lambda x: x["name"])
-            return {"label": sk.label, "scale": sk.scale_of(c), "archetype": sk.archetype(c),
-                    "iku_zo": pick("iku_zo"), "equal8": pick("equal8"), "stops": stops,
-                    "others": sum(1 for _, i in ok if i["kind"] == "skill" and not i["key_stop"]),
-                    "lines": sk.stop_lines(c)}
+        if cs:
+            return self.compare_stop(cs)
+        if c["card_type"] in COMPETITOR_TYPES:
+            return self.competitor(c)
         return None
 
-    # Per-card pages + compat JSON
+    def skill_card(self, info: dict) -> dict:
+        """A skill card: its requirement and who can run it."""
+        runs = [x for x in self.competitors if sk.can_run(x, info)]
+        ctx = {"card": info, "label": sk.label, "count": len(runs)}
+        if info["kind"] in ("iku_zo", "equal8"):
+            ctx["competitors"] = [self.link(x) for x in runs]
+        if info["compares"]:
+            ctx["compare_ok"] = sum(sk.compare_ok(x, info["compares"]) for x in runs)
+        return ctx
+
+    def compare_stop(self, cs) -> dict:
+        """A compare stop without requirements."""
+        return {
+            "stop": cs,
+            "label": sk.label,
+            "compare_ok": sum(sk.compare_ok(x, cs[0]) for x in self.competitors),
+            "count": len(self.competitors),
+        }
+
+    def competitor(self, c: dict) -> dict:
+        """What this competitor can run."""
+        ok = [(u, i) for u, i in self.skill_info.items() if sk.worth_running(c, i)]
+
+        def pick(kind):
+            return sorted(
+                (self.link(self.by_uuid[u]) for u, i in ok if i["kind"] == kind),
+                key=lambda x: x["name"],
+            )
+
+        stops = sorted(
+            (
+                {**self.link(self.by_uuid[u]), "stat": i["key_stop"]}
+                for u, i in ok
+                if i["key_stop"]
+            ),
+            key=lambda x: x["name"],
+        )
+        return {
+            "label": sk.label,
+            "scale": sk.scale_of(c),
+            "archetype": sk.archetype(c),
+            "iku_zo": pick("iku_zo"),
+            "equal8": pick("equal8"),
+            "stops": stops,
+            "others": sum(
+                1 for _, i in ok if i["kind"] == "skill" and not i["key_stop"]
+            ),
+            "lines": sk.stop_lines(c),
+        }
+
+
+def card_jsonld(c: dict, canonical: str, image: str, description: str) -> dict:
+    props = []
+    if c["card_type"] in COMPETITOR_TYPES:
+        props = [
+            {"@type": "PropertyValue", "name": s.capitalize(), "value": str(c[s])}
+            for s in STATS
+            if c.get(s) is not None
+        ]
+    if c["card_type"] == "MainDeckCard" and c.get("deck_card_number") is not None:
+        props.append(
+            {
+                "@type": "PropertyValue",
+                "name": "Deck Card #",
+                "value": str(c["deck_card_number"]),
+            }
+        )
+    return {
+        "@context": "https://schema.org",
+        "@type": "Game",
+        "name": c["name"],
+        "url": canonical,
+        "description": description,
+        "identifier": c["db_uuid"],
+        "image": image,
+        **({"additionalProperty": props} if props else {}),
+    }
+
+
+def related_cards(c: dict, key: str, by_uuid: dict, slugs: dict) -> list[dict]:
+    return sorted(
+        (
+            {
+                "name": by_uuid[r]["name"],
+                "slug": slugs[r],
+                "uuid": r,
+                "num": by_uuid[r].get("deck_card_number"),
+                "atk": by_uuid[r].get("atk_type"),
+                "stop": bool(by_uuid[r].get("is_stop")),
+                "spotlight": bool(by_uuid[r].get("spotlight")),
+            }
+            for r in (c.get(key) or [])
+            if r in by_uuid
+        ),
+        # finishes in deck order (#28 Strike, #29 Grapple, #30 Submission)
+        key=lambda x: (x["num"] is None, x["num"] or 0)
+        if key == "related_finishes"
+        else 0,
+    )
+
+
+def write_card_pages(w: Writer, env: Environment, cards, by_uuid, slugs) -> None:
+    """Per-card pages, /card/<uuid> stubs and the compat JSON."""
+    skill_context = SkillContext(cards, by_uuid, slugs)
     card_tpl = env.get_template("card.html")
     redirect_tpl = env.get_template("redirect.html")
     for c in cards:
@@ -445,65 +554,35 @@ def main() -> None:
         if first_sentence(c.get("card_text")):
             bits.append(f"Rules: {first_sentence(c.get('card_text'))}")
         description = " — ".join(bits)[:300]
-        props = []
-        if c["card_type"] in COMPETITOR_TYPES:
-            props = [
-                {"@type": "PropertyValue", "name": s.capitalize(), "value": str(c[s])}
-                for s in STATS
-                if c.get(s) is not None
-            ]
-        if c["card_type"] == "MainDeckCard" and c.get("deck_card_number") is not None:
-            props.append(
-                {"@type": "PropertyValue", "name": "Deck Card #",
-                 "value": str(c["deck_card_number"])}
-            )
-        jsonld = {
-            "@context": "https://schema.org",
-            "@type": "Game",
-            "name": c["name"],
-            "url": canonical,
-            "description": description,
-            "identifier": u,
-            "image": image,
-            **({"additionalProperty": props} if props else {}),
-        }
-        related = lambda key: sorted(  # noqa: E731
-            ({"name": by_uuid[r]["name"], "slug": slugs[r], "uuid": r,
-              "num": by_uuid[r].get("deck_card_number"),
-              "atk": by_uuid[r].get("atk_type"),
-              "stop": bool(by_uuid[r].get("is_stop")),
-              "spotlight": bool(by_uuid[r].get("spotlight"))}
-             for r in (c.get(key) or [])
-             if r in by_uuid),
-            # finishes in deck order (#28 Strike, #29 Grapple, #30 Submission)
-            key=lambda x: (x["num"] is None, x["num"] or 0) if key == "related_finishes" else 0,
-        )
         html = card_tpl.render(
             c=c,
             slug=slug,
             canonical=canonical,
             image=image,
             description=description,
-            jsonld=jsonld,
+            jsonld=card_jsonld(c, canonical, image, description),
             type_label=TYPE_LABELS.get(c["card_type"], c["card_type"]),
             is_competitor=c["card_type"] in COMPETITOR_TYPES,
             stats=STATS,
-            related_cards=related("related_cards"),
-            related_finishes=related("related_finishes"),
+            related_cards=related_cards(c, "related_cards", by_uuid, slugs),
+            related_finishes=related_cards(c, "related_finishes", by_uuid, slugs),
             skill=skill_context(c),
             compare_min=sk.COMPARE_MIN,
             active="Browse",
         )
         w.write(f"card/{slug}.html", html)
         # /card/<uuid> keeps working: a tiny stub pointing at the canonical URL
-        w.write(f"card/{u}.html", redirect_tpl.render(
-            name=c["name"], slug=slug, canonical=canonical))
+        w.write(
+            f"card/{u}.html",
+            redirect_tpl.render(name=c["name"], slug=slug, canonical=canonical),
+        )
         body = compact_json(api_card(c, by_uuid))
         w.write(f"cards/{u}.json", body)
         w.write(f"cards/slug/{slug}.json", body)
-    t_pages = time.perf_counter()
 
-    # Search index (content-hashed so it can be cached forever)
+
+def write_search_index(w: Writer, cards, slugs) -> None:
+    """Search index (content-hashed so it can be cached forever)."""
     rows = [index_row(c, slugs[c["db_uuid"]]) for c in cards]
     idx = compact_json(rows).encode()
     idx_hash = hashlib.sha256(idx).hexdigest()[:12]
@@ -516,67 +595,188 @@ def main() -> None:
         ),
     )
 
-    # Full card export for machine consumers (decks.get-diced.com, srg_sim).
-    # Every cards.yaml field verbatim, including ones the website never reads
-    # (wants_keywords, text_lines_count, ...), plus the URL slug. Same
-    # manifest-with-hash pattern as the mobile sync: poll the manifest, fetch
-    # the hashed file only when the hash changes.
-    export = compact_json(
-        [c | {"slug": slugs[c["db_uuid"]]} for c in cards]
-    ).encode()
+
+def write_card_export(w: Writer, out: Path, cards, slugs) -> None:
+    """Full card export for machine consumers (decks.get-diced.com, srg_sim).
+
+    Every cards.yaml field verbatim, including ones the website never reads
+    (wants_keywords, text_lines_count, ...), plus the URL slug. Same
+    manifest-with-hash pattern as the mobile sync: poll the manifest, fetch
+    the hashed file only when the hash changes."""
+    export = compact_json([c | {"slug": slugs[c["db_uuid"]]} for c in cards]).encode()
     ex_hash = hashlib.sha256(export).hexdigest()
     ex_name = f"data/cards/cards.{ex_hash[:12]}.json"
     w.write(ex_name, export)
-    prev = read_json(args.out / "data/cards/manifest.json")
+    prev = read_json(out / "data/cards/manifest.json")
     if not (prev and prev.get("hash") == ex_hash):
-        prev = {"version": 1, "generated": datetime.now().isoformat(),
-                "hash": ex_hash, "card_count": len(cards), "file": "/" + ex_name}
+        prev = {
+            "version": 1,
+            "generated": datetime.now().isoformat(),
+            "hash": ex_hash,
+            "card_count": len(cards),
+            "file": "/" + ex_name,
+        }
     w.write("data/cards/manifest.json", json.dumps(prev, indent=2))
 
-    # Browse pages
+
+def browse_groups(ctype: str, group: list[dict], slugs: dict) -> list[dict]:
+    def tile(c):
+        return {"name": c["name"], "slug": slugs[c["db_uuid"]], "uuid": c["db_uuid"]}
+
+    if ctype != "MainDeckCard":
+        return [
+            {
+                "label": "",
+                "short": "",
+                "anchor": "cards",
+                "cards": [tile(c) for c in group],
+            }
+        ]
+    # One section per deck card number, with a jump bar
+    by_num = defaultdict(list)
+    for c in group:
+        by_num[c.get("deck_card_number")].append(tile(c))
+    return [
+        {
+            "label": f"Deck #{n}" if n is not None else "No number",
+            "short": str(n) if n is not None else "–",
+            "anchor": f"n{n}" if n is not None else "none",
+            "cards": by_num[n],
+        }
+        for n in sorted(by_num, key=lambda n: (n is None, n or 0))
+    ]
+
+
+def write_browse_pages(w: Writer, env: Environment, cards, slugs) -> None:
     by_type = defaultdict(list)
     for c in cards:
         by_type[c["card_type"]].append(c)
     browse_tpl = env.get_template("browse.html")
-    types = [{"label": label, "slug": slugify(label)}
-             for ctype, label in TYPE_LABELS.items() if ctype in by_type]
-    tile = lambda c: {"name": c["name"], "slug": slugs[c["db_uuid"]],  # noqa: E731
-                      "uuid": c["db_uuid"]}
+    types = [
+        {"label": label, "slug": slugify(label)}
+        for ctype, label in TYPE_LABELS.items()
+        if ctype in by_type
+    ]
     for ctype, group in by_type.items():
         group.sort(key=lambda c: (c.get("deck_card_number") or 0, c["name"].lower()))
-        if ctype == "MainDeckCard":
-            # One section per deck card number, with a jump bar
-            by_num = defaultdict(list)
-            for c in group:
-                by_num[c.get("deck_card_number")].append(tile(c))
-            groups = [{"label": f"Deck #{n}" if n is not None else "No number",
-                       "short": str(n) if n is not None else "–",
-                       "anchor": f"n{n}" if n is not None else "none",
-                       "cards": by_num[n]}
-                      for n in sorted(by_num, key=lambda n: (n is None, n or 0))]
-        else:
-            groups = [{"label": "", "short": "", "anchor": "cards",
-                       "cards": [tile(c) for c in group]}]
         label = TYPE_LABELS.get(ctype, ctype)
         w.write(
             f"browse/{slugify(label)}.html",
-            browse_tpl.render(title=label, slug=slugify(label), count=len(group),
-                              types=types, groups=groups, active="Browse"),
+            browse_tpl.render(
+                title=label,
+                slug=slugify(label),
+                count=len(group),
+                types=types,
+                groups=browse_groups(ctype, group, slugs),
+                active="Browse",
+            ),
         )
 
-    # httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
-    # Outside the SPA, so they work even when the app's assets don't.
-    error_tpl = env.get_template("error.html")
-    w.write("errdocs/404.html", error_tpl.render(
-        heading="Page not found", not_found=True,
-        message="There's no page at this address. Card pages are named after "
-                "the card, so a renamed card's old link ends up here."))
-    w.write("errdocs/err.html", error_tpl.render(
-        heading="$RESPONSE_CODE $HTTP_ERROR", not_found=False,
-        message="Something went wrong loading this page. Try again, or start "
-                "from the search page."))
 
-    # Sitemap
+def write_error_pages(w: Writer, env: Environment) -> None:
+    """httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
+
+    Outside the SPA, so they work even when the app's assets don't."""
+    error_tpl = env.get_template("error.html")
+    w.write(
+        "errdocs/404.html",
+        error_tpl.render(
+            heading="Page not found",
+            not_found=True,
+            message="There's no page at this address. Card pages are named after "
+            "the card, so a renamed card's old link ends up here.",
+        ),
+    )
+    w.write(
+        "errdocs/err.html",
+        error_tpl.render(
+            heading="$RESPONSE_CODE $HTTP_ERROR",
+            not_found=False,
+            message="Something went wrong loading this page. Try again, or start "
+            "from the search page.",
+        ),
+    )
+
+
+def write_mobile(w: Writer, args: argparse.Namespace) -> None:
+    """Mobile sync outputs: the SQLite DB and the two manifests."""
+    stale = check_mobile_images(args.images)
+    if stale:
+        sys.exit(
+            f"{len(stale)} mobile images missing or older than their "
+            f"fullsize (e.g. {stale[:3]}); run helpers/convert_images.py "
+            "(`invoke images`) first"
+        )
+    db = build_mobile_db(args.cards)
+    w.write("api/cards/srg_cards_mobile.db", db)
+    prev = read_json(args.out / "api/cards/manifest.json")
+    w.write(
+        "api/cards/manifest.json",
+        json.dumps(mobile_db_manifest(db, prev), indent=2),
+    )
+    prev = read_json(args.out / "api/images/manifest.json")
+    im = image_manifest(
+        args.images / "mobile", args.out.parent / ".image-hash-cache.json", prev
+    )
+    w.write("api/images/manifest.json", json.dumps(im, indent=2))
+
+
+def keep_mobile_outputs(w: Writer, out: Path) -> None:
+    """With --skip-mobile, keep the previous mobile outputs: pruning them would
+    404 the app's sync endpoints on the next deploy."""
+    for rel in (
+        "api/cards/srg_cards_mobile.db",
+        "api/cards/manifest.json",
+        "api/images/manifest.json",
+    ):
+        if (out / rel).exists():
+            w.paths.add(rel)
+
+
+def copy_spa(w: Writer, spa: Path) -> None:
+    """The SPA (search, table, create-list, ...). Copied through the writer so
+    unchanged files keep their mtimes, and pruned like the rest."""
+    if not (spa / "index.html").exists():
+        sys.exit(f"--spa {spa}: no index.html (run `npm run build` in frontend/)")
+    for p in sorted(spa.rglob("*")):
+        if p.is_file():
+            w.write(p.relative_to(spa).as_posix(), p.read_bytes())
+
+
+def write_gzip_siblings(w: Writer, out: Path) -> None:
+    """Pre-compressed siblings for httpd's `gzip-static` (it serves foo.gz when
+    the client accepts gzip). Only the big text assets the SPA loads on every
+    visit; mtime=0 keeps the bytes identical across rebuilds."""
+    for rel in sorted(w.paths):
+        if re.fullmatch(
+            r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)"
+            r"|browse/.+\.html",
+            rel,
+        ):
+            w.write(rel + ".gz", gzip.compress((out / rel).read_bytes(), 9, mtime=0))
+
+
+def main() -> None:
+    args = parse_args()
+    t0 = time.perf_counter()
+    args.out.mkdir(parents=True, exist_ok=True)
+    w = Writer(args.out)
+    env = make_env(w)
+
+    cards = load_cards(args.cards)
+    by_uuid = {c["db_uuid"]: c for c in cards}
+    slugs = assign_slugs(cards)
+    if args.shared_lists:
+        report_shared_lists(args.shared_lists, by_uuid)
+    t_load = time.perf_counter()
+
+    write_card_pages(w, env, cards, by_uuid, slugs)
+    t_pages = time.perf_counter()
+
+    write_search_index(w, cards, slugs)
+    write_card_export(w, args.out, cards, slugs)
+    write_browse_pages(w, env, cards, slugs)
+    write_error_pages(w, env)
     w.write(
         "sitemap.xml",
         env.get_template("sitemap.xml").render(
@@ -585,49 +785,15 @@ def main() -> None:
     )
     t_index = time.perf_counter()
 
-    # Mobile sync outputs
     t_mobile = t_index
     if not args.skip_mobile:
-        stale = check_mobile_images(args.images)
-        if stale:
-            sys.exit(f"{len(stale)} mobile images missing or older than their "
-                     f"fullsize (e.g. {stale[:3]}); run helpers/convert_images.py "
-                     "(`invoke images`) first")
-        db = build_mobile_db(args.cards)
-        w.write("api/cards/srg_cards_mobile.db", db)
-        prev = read_json(args.out / "api/cards/manifest.json")
-        w.write("api/cards/manifest.json",
-                json.dumps(mobile_db_manifest(db, prev), indent=2))
-        prev = read_json(args.out / "api/images/manifest.json")
-        im = image_manifest(args.images / "mobile",
-                            args.out.parent / ".image-hash-cache.json", prev)
-        w.write("api/images/manifest.json", json.dumps(im, indent=2))
+        write_mobile(w, args)
         t_mobile = time.perf_counter()
-
-    # The SPA (search, table, create-list, articles, ...). Copied through the
-    # writer so unchanged files keep their mtimes, and pruned like the rest.
     if args.spa:
-        if not (args.spa / "index.html").exists():
-            sys.exit(f"--spa {args.spa}: no index.html (run `npm run build` in frontend/)")
-        for p in sorted(args.spa.rglob("*")):
-            if p.is_file():
-                w.write(p.relative_to(args.spa).as_posix(), p.read_bytes())
-
-    # Pre-compressed siblings for httpd's `gzip-static` (it serves foo.gz when
-    # the client accepts gzip). Only the big text assets the SPA loads on every
-    # visit; mtime=0 keeps the bytes identical across rebuilds.
-    for rel in sorted(w.paths):
-        if re.fullmatch(r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)"
-                        r"|browse/.+\.html", rel):
-            w.write(rel + ".gz", gzip.compress((args.out / rel).read_bytes(), 9, mtime=0))
-
+        copy_spa(w, args.spa)
+    write_gzip_siblings(w, args.out)
     if args.skip_mobile:
-        # Keep the previous mobile outputs: pruning them would 404 the app's
-        # sync endpoints on the next deploy.
-        for rel in ("api/cards/srg_cards_mobile.db", "api/cards/manifest.json",
-                    "api/images/manifest.json"):
-            if (args.out / rel).exists():
-                w.paths.add(rel)
+        keep_mobile_outputs(w, args.out)
     removed = w.prune()
     print(
         f"cards={len(cards)} files={len(w.paths)} written={w.written} "

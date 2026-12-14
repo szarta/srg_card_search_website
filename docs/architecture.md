@@ -60,7 +60,8 @@ or an account lives on decks.get-diced.com
 
 ## Where the old code went
 
-The FastAPI server, the Postgres loaders and Run It Back are under
-`reference/`, unbuilt and undeployed
+The FastAPI server and the Postgres loaders are under `reference/`, unbuilt
+and undeployed; Run It Back's code is in the engine's repository, `srg_sim`,
+under `run-it-back/`
 ([decision 0004](decisions/0004-run-it-back-retired.md)). The tag
 `pre-static-migration` (on `main`) marks the code before the migration removed anything.

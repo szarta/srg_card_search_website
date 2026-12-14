@@ -14,9 +14,10 @@ removed the server it needed. Its database tables were not archived (plan Q11).
 
 - Run It Back is not served. `/run-it-back` returns 404 on get-diced.com, and
   its routes are out of the SPA.
-- Its code (frontend, backend, the Rust engine's WASM build, the design notes)
-  is under `reference/run-it-back/` for the app team to read. The rest of the
-  old FastAPI server is under `reference/fastapi-server/`.
+- Its code (frontend, backend, the design notes) is in the engine's
+  repository, `srg_sim`, under `run-it-back/` (moved there 2026-12-13; it was
+  under `reference/run-it-back/` here until then). The rest of the old
+  FastAPI server is under `reference/fastapi-server/`.
 - Nothing under `reference/` is built, tested, linted or deployed. The tag
   `pre-static-migration` (on `main`) marks the code before the migration
   removed anything.

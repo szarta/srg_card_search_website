@@ -25,6 +25,11 @@ Edit `cards/cards.yaml`, then run `invoke uuids`. New cards get a
 so doing it now keeps the deploy from finding `cards.yaml` changed). `git diff`
 should show only your change plus any key moves.
 
+For a competitor's finishes, `cards/finishes.txt` is a blank #28 Strike,
+#29 Grapple and #30 Submission to paste into `cards.yaml` and fill in. After
+`invoke uuids` gives them their `db_uuid`s, add those to the competitor's
+`related_finishes` (and to every competitor that shares them).
+
 ### Step 2: Look at the report
 
 `invoke validate` (or `--only` the checks you care about). It changes nothing

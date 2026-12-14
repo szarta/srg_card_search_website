@@ -1701,7 +1701,8 @@
   submission: 10
   grapple: 6
   card_text: 'Once per turn roll: When your target rolls Submission for their turn roll: Flip 1 card, then add 1 Submission from your discard pile to your hand.'
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -1709,6 +1710,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Quantum Quake
   db_uuid: 040232a9ce804e3eb4ea2a25283f6298
   card_type: MainDeckCard
@@ -1856,6 +1860,69 @@
     - 9327c43c2433458b8957329a05ab6ac3
     - 19c81a08844f41168571930dd9142b4d
   is_stop: true
+- name: The Chain Of Torment
+  db_uuid: 0bc891d14e1645cda42030c98d5441f2
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Technique
+
+    +1 to Strike
+
+    When this card is in your discard pile: After you force your opponent to re-roll their turn roll, you may discard 1 card from your hand to add this card to your hand.'
+  tags: []
+  related_cards:
+    - d7a4d360d24545809a143d0cf1e69663
+    - 08559cdcf0704b188fbe388192e2181e
+    - a01036ebb5bf49e382f6c9668fd04cc7
+    - 221d8474bf084404ac43c826c2491184
+    - 8dc8327cc95f423aa5b8ac3acf2a4fb4
+    - 749f53f3b17942139d09aa4a05ca90a9
+    - 9327c43c2433458b8957329a05ab6ac3
+    - 19c81a08844f41168571930dd9142b4d
+- name: Skullfire Whirlwind
+  db_uuid: 0d6c01d96ff145b19c21fba79c3c396f
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Grapple
+
+    If you forced your opponent to re-roll their last turn roll, you may re-roll your Finish roll.'
+  tags: []
+  related_cards:
+    - d7a4d360d24545809a143d0cf1e69663
+    - 08559cdcf0704b188fbe388192e2181e
+    - a01036ebb5bf49e382f6c9668fd04cc7
+    - 221d8474bf084404ac43c826c2491184
+    - 8dc8327cc95f423aa5b8ac3acf2a4fb4
+    - 749f53f3b17942139d09aa4a05ca90a9
+    - 9327c43c2433458b8957329a05ab6ac3
+    - 19c81a08844f41168571930dd9142b4d
+- name: Chained In The Tide
+  db_uuid: ed4c52d0e7174bd1997040e17899eac9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +2 to Technique
+
+    +1 to Submission
+
+    If stopped, discard 1 card from your hand, then add 1 Follow Up Submission from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - d7a4d360d24545809a143d0cf1e69663
+    - 08559cdcf0704b188fbe388192e2181e
+    - a01036ebb5bf49e382f6c9668fd04cc7
+    - 221d8474bf084404ac43c826c2491184
+    - 8dc8327cc95f423aa5b8ac3acf2a4fb4
+    - 749f53f3b17942139d09aa4a05ca90a9
+    - 9327c43c2433458b8957329a05ab6ac3
+    - 19c81a08844f41168571930dd9142b4d
 - name: Create A Pro World Title
   db_uuid: 51e99e6ef89a49379db35f8a8b8a2f81
   card_type: EntranceCard
@@ -3531,6 +3598,7 @@
   tags: []
 - name: Scoot Over Goose!
   db_uuid: 1cd35e5378df4aeda5f4bcc19b2ff2fd
+  srgpc_url: https://www.srgpc.net/cards/1/scoot-over-goose
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -4680,7 +4748,8 @@
   submission: 8
   grapple: 9
   card_text: 'When you hit a card, your opponent randomly reveals a card in their hand: if it is a stop, draw 2 cards.'
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -4688,6 +4757,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Chibi
   db_uuid: a9015fd930594327831767247044e2fa
   srg_url: https://supershowthegame.com/product/chibi/
@@ -4972,7 +5044,8 @@
 
     Once per turn, when you rolled the chosen skill for your turn roll: You may switch 1 card in your hand with 1 card in your discard pile of the same card type (Lead, Follow up, Finish).'
   comments: This is the Scallywag version (Scallywag Logo)
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -4980,6 +5053,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Pirate Bay Torrent
   db_uuid: da8b7c809226422ba2a4c0b03b0f546a
   srg_url: https://supershowthegame.com/product/dread-pirate-tech-support/
@@ -5788,6 +5864,7 @@
   text_lines_count: 5
 - name: Cobra Kick
   db_uuid: 059ccf0a8c2947c7ae7e50bc2621ece8
+  srgpc_url: https://www.srgpc.net/cards/1/cobra-kick
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -6066,6 +6143,7 @@
   text_lines_count: 3
 - name: Old School Tackle
   db_uuid: 448de8f652124ba287444b5a5a261b05
+  srgpc_url: https://www.srgpc.net/cards/1/old-school-tackle
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -6180,7 +6258,7 @@
   text_lines_count: 2
 - name: Smack In The Head (V1)
   db_uuid: b9bf9f0faa3941358081c3e1d1e79dec
-  srgpc_url: https://www.srgpc.net/cards/1/smack-in-the-head-v2/
+  srgpc_url: https://www.srgpc.net/cards/1/smack-in-the-head/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -6192,6 +6270,7 @@
   text_lines_count: 4
 - name: Smack In The Head (V2)
   db_uuid: f281f07aebc64f63a32af62d506ee1a4
+  srgpc_url: https://www.srgpc.net/cards/1/smack-in-the-head-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -6214,6 +6293,7 @@
   text_lines_count: 4
 - name: Snap Punch
   db_uuid: 5c28c4f4405a4f16832912352e947194
+  srg_url: https://supershowthegame.com/product/01-snap-punch/
   srgpc_url: https://www.srgpc.net/cards/1/snap-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -6281,6 +6361,7 @@
   text_lines_count: 4
 - name: Volley Of Strikes
   db_uuid: b9e4bb79d75949e28f842480a0af0e1e
+  srg_url: https://supershowthegame.com/product/01-volley-of-strikes/
   srgpc_url: https://www.srgpc.net/cards/1/volley-of-strikes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -6292,6 +6373,7 @@
   text_lines_count: 3
 - name: Wind Up
   db_uuid: 66ddd578606049c1bd3f3c2e0ea12c1c
+  srg_url: https://supershowthegame.com/product/01-wind-up/
   srgpc_url: https://www.srgpc.net/cards/1/wind-up/
   card_type: MainDeckCard
   atk_type: Strike
@@ -6302,6 +6384,7 @@
   text_lines_count: 4
 - name: Yellow Card
   db_uuid: 595709f863764df1a4596fcbc52eabad
+  srg_url: https://supershowthegame.com/product/01-yellow-card/
   srgpc_url: https://www.srgpc.net/cards/1/yellow-card/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27729,7 +27812,8 @@
   submission: 5
   grapple: 6
   card_text: When you roll 5 or less, your opponent discards 1 card from their hand.
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -27737,6 +27821,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Anastasia Morningstar (V1)
   db_uuid: 7542616eb8064027b33b2d0651a77d9e
   srg_url: https://supershowthegame.com/product/anastasia-morningstar/
@@ -44065,7 +44152,8 @@
   submission: 9
   grapple: 10
   card_text: When your opponent stops a card, they discard 1 card from their hand.
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -44073,6 +44161,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Deputy Dango
   db_uuid: 38a5391801c4447da6ea182bd53eb6f0
   srgpc_url: https://www.srgpc.net/cards/competitors/deputy-dango/
@@ -57028,6 +57119,7 @@
   card_text: 'When your opponent rolls 9 or 10 for their turn roll: draw 1 card then bury 1 card in your hand.'
   tags:
     - Hall of Fame
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -57035,6 +57127,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: Mark F'n Perre
   db_uuid: 1f53f0225dc8495aa98d9e344a618bd1
   srgpc_url: https://www.srgpc.net/cards/competitors/mark-fn-perre/
@@ -63827,7 +63922,8 @@
   card_text: 'During your turn:
 
     When you hit a card with a Stop, your next roll is +1.'
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -63835,6 +63931,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: The Prince Of Fashion
   db_uuid: 9f81d2d70a2a404b9058967f1c452e2b
   srg_url: https://supershowthegame.com/product/the-prince-of-fashion/
@@ -64021,7 +64120,8 @@
   submission: 7
   grapple: 5
   card_text: 'When you roll Technique for your turn roll: Your opponent randomly reveals a card in their hand; if it is a Stop, they discard it.'
-  tags: []
+  tags:
+    - Scallywag Logo
   related_finishes:
     - 040232a9ce804e3eb4ea2a25283f6298
     - 120a4a3ffc124a21be376a2d5f6df56d
@@ -64029,6 +64129,9 @@
     - 01d7642fbfae4817a4ff1c01f175e9e8
     - c97d0ef041cd4e33824b7583bd7fc0a1
     - cd01ac08134342bda5826e44a1ff1c9d
+    - 0bc891d14e1645cda42030c98d5441f2
+    - 0d6c01d96ff145b19c21fba79c3c396f
+    - ed4c52d0e7174bd1997040e17899eac9
 - name: The Professor Matthew Smith
   db_uuid: 925317f7c28841d181df7d38d363b0ff
   srgpc_url: https://www.srgpc.net/cards/competitors/the-professor-matthew-smith/
@@ -91088,6 +91191,7 @@
     - Holiday
 - name: A Kangaroo Kick
   db_uuid: f35170474cee46aa97ef90d2e123fd06
+  srgpc_url: https://www.srgpc.net/1-a-kangaroo-kick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -91100,6 +91204,7 @@
   text_lines_count: 4
 - name: Holiday Wrapping Paper
   db_uuid: 4c02c2628e5d42d28b0f946e609574eb
+  srgpc_url: https://www.srgpc.net/cards/1/holiday-wrapping-paper/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -91116,6 +91221,7 @@
     - Wrapping Paper
 - name: Plátano Counter Dropkick
   db_uuid: dee755acea90460db3945e1a17a8a188
+  srgpc_url: https://www.srgpc.net/1-platano-counter-dropkick-2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -92387,6 +92493,7 @@
     - Ladder
 - name: Ladder (V2)
   db_uuid: de5f62bc85af4fafa86cdbba5e9fad07
+  srgpc_url: https://www.srgpc.net/cards/1/ladder-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead

@@ -36,6 +36,7 @@ KEY_ORDER = [
     "comments",
     "release_set",
     "tags",
+    "weapon_line",
     "requirements",
     "related_cards",
     "related_finishes",

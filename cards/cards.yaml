@@ -4052,6 +4052,8 @@
   deck_card_number: 15
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Ladder" in the name, stop any Strike.
   tags: []
+  weapon_line:
+    - Ladder
   is_stop: true
 - name: Cut You Off
   db_uuid: 75cb31916a1640ba937cfab86ce52389
@@ -4175,6 +4177,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Jurassic Chokeslam
   db_uuid: 21125f12c22b4086919eb14911780474
   card_type: MainDeckCard
@@ -4295,6 +4299,8 @@
   deck_card_number: 19
   card_text: If you have a card in play with "Ladder" in the name and your opponent has another Grapple in play, stop any Grapple.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Boulder Smash
@@ -5739,6 +5745,8 @@
   deck_card_number: 1
   card_text: 'Stop any Lead Grapple.  Reveal the top card of your deck: if it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -5789,6 +5797,8 @@
 
     If this match has "Table" in the name, choose 1 card your opponent has in play and discard it.'
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -5954,6 +5964,8 @@
   deck_card_number: 1
   card_text: 'Stop any Lead Grapple. Randomly reveal 1 card in your hand: If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -6025,6 +6037,8 @@
   deck_card_number: 1
   card_text: If you roll Technique for your Finish roll, your roll is +1.
   tags: []
+  weapon_line:
+    - Kendo Stick
   text_lines_count: 2
 - name: Knuckle Sandwich
   db_uuid: 6685aa34bcca4023ac467f534c6f6572
@@ -6075,6 +6089,8 @@
   deck_card_number: 1
   card_text: If you roll Strike for your Finish roll, your roll is +1.
   tags: []
+  weapon_line:
+    - Ladder
   text_lines_count: 2
 - name: Leap Frog
   db_uuid: b84f3c950bff4f3daaeaa23624b1974d
@@ -6210,6 +6226,8 @@
   deck_card_number: 1
   card_text: +1 to Strike during your breakout rolls.
   tags: []
+  weapon_line:
+    - Pineapple
   text_lines_count: 2
 - name: Rib Jab
   db_uuid: 4203911218f6497c84825c9ab234a596
@@ -6632,6 +6650,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   is_stop: true
   text_lines_count: 4
   wants_keywords:
@@ -6867,6 +6887,8 @@
   deck_card_number: 2
   card_text: If you roll Agility for your Finish roll, it is +1.
   tags: []
+  weapon_line:
+    - Steel Chair
   text_lines_count: 2
 - name: Swift Arm Wrestling (Agility)
   db_uuid: d9ea3f4ffdfd430ba4a8e3e721bad716
@@ -6902,6 +6924,8 @@
   deck_card_number: 2
   card_text: If you roll Grapple for your Finish roll, your roll is +1.
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 2
 - name: Walk Through Fire
   db_uuid: e005bae3477845d9b798ee01412a06ed
@@ -6996,6 +7020,8 @@
   deck_card_number: 2
   card_text: +1 to Grapple during your breakout rolls.
   tags: []
+  weapon_line:
+    - Trash Can
   text_lines_count: 2
 - name: Wheelbarrow Slam
   db_uuid: 013ed92f2e3144c78d111babe65b0943
@@ -7375,6 +7401,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -7424,6 +7452,8 @@
   deck_card_number: 3
   card_text: If you roll Power for your Finish roll, your roll is +1.
   tags: []
+  weapon_line:
+    - Ring Step
   text_lines_count: 2
 - name: Short Squeeze Hold (V1)
   db_uuid: 1e905dc8f8b7416ab7f6dc314452fa94
@@ -7471,6 +7501,8 @@
   deck_card_number: 3
   card_text: +1 to Submission during your breakout rolls.
   tags: []
+  weapon_line:
+    - Sledgehammer
   text_lines_count: 2
 - name: Smother
   db_uuid: 1007d21cef2f4a3c9b1e8a4bf6de553e
@@ -7504,6 +7536,8 @@
   deck_card_number: 3
   card_text: If you roll Submission for your Finish roll, it is +1.
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Steel Chain (V2)
   db_uuid: 9ecc4dcff1bc40779cdd748eeda8471b
   card_type: MainDeckCard
@@ -7514,6 +7548,8 @@
 
     If this is a Steel Chain match, you may shuffle 2 cards from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Stomp You Out
   db_uuid: 95c40de419114cf1abb200830792e722
   srgpc_url: https://www.srgpc.net/cards/3/stomp-you-out/
@@ -7631,6 +7667,8 @@
 
     Reveal the top card of your deck: if it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -7819,6 +7857,8 @@
 
     Randomly reveal 1 card in your hand: If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -7834,6 +7874,8 @@
 
     Draw 1 card or choose 1 card your opponent has in play and discard it.'
   tags: []
+  weapon_line:
+    - Kendo Stick
   is_stop: true
   text_lines_count: 4
 - name: Going Over The Kendo Stick (V2)
@@ -7846,6 +7888,8 @@
 
     Draw 1 card, discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Kendo Stick
   is_stop: true
   text_lines_count: 4
 - name: Going Over The Ladder
@@ -7859,6 +7903,8 @@
 
     Draw 1 card, choose 1 card your opponent has in play and discard it.'
   tags: []
+  weapon_line:
+    - Ladder
   is_stop: true
   text_lines_count: 4
 - name: Going Over The Pineapple
@@ -7872,6 +7918,8 @@
 
     Draw 1 card. Discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Pineapple
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -8100,6 +8148,8 @@
 
     Put 1 card with "Trash Can" in the name from your discard pile on top of your deck.'
   tags: []
+  weapon_line:
+    - Trash Can
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -8259,6 +8309,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
   is_stop: true
 - name: Spin It To Win It
   db_uuid: 032116f5b74e4d8fa75293380d1ae2f5
@@ -8475,6 +8527,8 @@
 
     Randomly reveal 1 card in your hand: if it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   is_stop: true
   text_lines_count: 4
   wants_keywords:
@@ -8490,6 +8544,8 @@
 
     Draw 1 card or shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Steel Chair
   is_stop: true
   text_lines_count: 5
 - name: Going Over The Steel Chair (V2)
@@ -8502,6 +8558,8 @@
 
     Draw 1 card, shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Steel Chair
   is_stop: true
   text_lines_count: 5
 - name: Going Over The Table
@@ -8515,6 +8573,8 @@
 
     Draw 1 card and shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Table
   is_stop: true
   text_lines_count: 5
 - name: Going Over The Trash Can
@@ -8528,6 +8588,8 @@
 
     Draw 1 card. Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Trash Can
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -8812,6 +8874,8 @@
 
     Put 1 card with "Sledgehammer" in the name from your discard pile on top of your deck.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   text_lines_count: 5
   wants_keywords:
     - Sledgehammer
@@ -9233,6 +9297,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -9248,6 +9314,8 @@
 
     Draw 1 card or your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Ring Step
   is_stop: true
   text_lines_count: 5
 - name: Going Over The Sledgehammer
@@ -9261,6 +9329,8 @@
 
     Draw 1 card. Your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   text_lines_count: 6
   is_stop: true
   wants_keywords:
@@ -9276,6 +9346,8 @@
 
     Draw 1 card, your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
   is_stop: true
   text_lines_count: 4
 - name: Grab Hold
@@ -9390,6 +9462,8 @@
 
     Put 1 card with "Pineapple" in the name from your discard pile on top of your deck.'
   tags: []
+  weapon_line:
+    - Pineapple
   text_lines_count: 5
   wants_keywords:
     - Pineapple
@@ -9601,6 +9675,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   text_lines_count: 8
   wants_keywords:
     - Bat
@@ -9742,6 +9818,8 @@
 
     Randomly reveal 1 card in your hand: if it has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   text_lines_count: 6
   wants_keywords:
     - Drumstick
@@ -9868,6 +9946,8 @@
 
     When your opponent increases their turn roll, draw 1 card.'
   tags: []
+  weapon_line:
+    - Kendo Stick
   text_lines_count: 6
   wants_keywords:
     - Kendo Stick
@@ -9891,6 +9971,8 @@
   deck_card_number: 7
   card_text: Search your deck for 1 card with "Ladder" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Ladder
   text_lines_count: 5
   wants_keywords:
     - Ladder
@@ -9973,6 +10055,8 @@
 
     Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
   tags: []
+  weapon_line:
+    - Pineapple
   text_lines_count: 5
   wants_keywords:
     - Pineapple
@@ -10629,6 +10713,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   text_lines_count: 5
   wants_keywords:
     - Guitar
@@ -10877,6 +10963,8 @@
 
     When your opponent increases their turn roll, draw 1 card.'
   tags: []
+  weapon_line:
+    - Steel Chair
   text_lines_count: 6
   wants_keywords:
     - Steel Chair
@@ -11003,6 +11091,8 @@
   deck_card_number: 8
   card_text: Search your deck for 1 card with "Table" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -11108,6 +11198,8 @@
 
     Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
   tags: []
+  weapon_line:
+    - Trash Can
   text_lines_count: 5
   wants_keywords:
     - Trash Can
@@ -11645,6 +11737,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   text_lines_count: 6
   wants_keywords:
     - Microphone
@@ -11721,6 +11815,8 @@
 
     When your opponent increases their turn roll, draw 1 card.'
   tags: []
+  weapon_line:
+    - Ring Step
   text_lines_count: 6
   wants_keywords:
     - Ring Steps
@@ -11784,6 +11880,8 @@
 
     Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   text_lines_count: 5
   wants_keywords:
     - Sledgehammer
@@ -11838,6 +11936,8 @@
   deck_card_number: 9
   card_text: Search your deck for 1 card with "Steel Chain" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Steel Chain
   text_lines_count: 5
   wants_keywords:
     - Steel Chain
@@ -12312,6 +12412,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Bat
     - Baseball Bat
@@ -12324,6 +12426,8 @@
   deck_card_number: 10
   card_text: Your opponent's next turn roll is -1 for each card you have in play with "Kendo Stick" in the name.
   tags: []
+  weapon_line:
+    - Kendo Stick
   wants_keywords:
     - Kendo Stick
 - name: Gathering The Ladder
@@ -12335,6 +12439,8 @@
   deck_card_number: 10
   card_text: Your next turn roll is +1 for each card you have in play with "Ladder" in the name.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Gathering The Pineapple
@@ -12346,6 +12452,8 @@
   deck_card_number: 10
   card_text: Shuffle 1 Strike from your discard pile into your deck for each card you have in play with "Pineapple" in the name.
   tags: []
+  weapon_line:
+    - Pineapple
   wants_keywords:
     - Pineapple
 - name: Gathering The Drumsticks
@@ -12357,6 +12465,8 @@
   deck_card_number: 10
   card_text: 'Draw 1 card for each other card you have in play with "Drumstick" in the name.  Randomly reveal 1 card in your hand: If it has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Gut Shot (V1)
@@ -12602,6 +12712,8 @@
   deck_card_number: 10
   card_text: Your next turn roll is +1 for each card you have in play with "Steel Chain" in the name.
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: Sucker Punch (Strike)
@@ -12675,6 +12787,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Head Plant
   db_uuid: 6476793cbb9a4a5ca45ed1f1eb6eeffc
   card_type: MainDeckCard
@@ -12923,6 +13037,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: Gathering The Steel Chair
@@ -12934,6 +13050,8 @@
   deck_card_number: 11
   card_text: Your opponent's next turn roll is -1 for each card you have in play with "Steel Chair" in the name.
   tags: []
+  weapon_line:
+    - Steel Chair
   wants_keywords:
     - Steel Chair
 - name: Gathering The Table
@@ -12944,6 +13062,8 @@
   deck_card_number: 11
   card_text: Your next turn roll is +1 for each card you have in play with "Table" in the name.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Gathering The Trash Can
@@ -12955,6 +13075,8 @@
   deck_card_number: 11
   card_text: Shuffle 1 Grapple from your discard pile into your deck for each card you have in play with "Trash Can" in the name.
   tags: []
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Getting Over
@@ -13236,6 +13358,8 @@
   deck_card_number: 11
   card_text: Your next turn roll is +1 for each card you have in play with "Steel Chain" in the name.
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: Suplex Into The Ropes
@@ -13545,6 +13669,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   wants_keywords:
     - Microphone
 - name: Gathering The Ring Steps
@@ -13556,6 +13682,8 @@
   deck_card_number: 12
   card_text: Your opponent's next turn roll is -1 for each card you have in play with "Ring Step" in the name.
   tags: []
+  weapon_line:
+    - Ring Step
   wants_keywords:
     - Ring Step
 - name: Gathering The Sheep
@@ -13578,6 +13706,8 @@
   deck_card_number: 12
   card_text: Shuffle 1 Submission from your discard pile into your deck for each card you have in play with "Sledgehammer" in the name.
   tags: []
+  weapon_line:
+    - Sledgehammer
   wants_keywords:
     - Sledgehammer
 - name: Gathering The Steel Chain
@@ -13589,6 +13719,8 @@
   deck_card_number: 12
   card_text: Your next turn roll is +1 for each card you have in play with "Steel Chain" in the name.
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: Grind It Out
@@ -14039,6 +14171,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Baseball Bat
 - name: Catch The Baseball Bat
@@ -14051,6 +14185,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Baseball Bat
 - name: American Air Assault
@@ -14193,6 +14329,8 @@
   deck_card_number: 13
   card_text: If your Agility skill is greater than your opponent's Agility skill, stop any Grapple. Rnadomly reveal 1 card in your hand; if it has "Drumstick" in the name, bury 1 card in any player's discard pile.
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Drumstick Takeover
@@ -14204,6 +14342,8 @@
   deck_card_number: 13
   card_text: If your Strike skill is greater than your opponent's Strike skill, stop any Grapple. Randomly reveal 1 card in your hand; if it has "Drumstick" in the name, bury 1 card in any player's discard pile.
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Duck 1 Take 1 (V1)
@@ -14660,6 +14800,8 @@
   deck_card_number: 13
   card_text: If your Strike skill is at least 4 greater than your opponent's Strike skill, or this match has "Ladder" in the name, stop any Grapple.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Slingshot Stomp (Submission)
@@ -14781,6 +14923,8 @@
   deck_card_number: 13
   card_text: Bury 3 cards in your opponent's discard pile.
   tags: []
+  weapon_line:
+    - Kendo Stick
 - name: Takeover With The Kendo Stick (V2)
   db_uuid: 58c12c4a6ded4067b2d874f371bcb75e
   card_type: MainDeckCard
@@ -14789,6 +14933,8 @@
   deck_card_number: 13
   card_text: Bury 3 cards in your opponent's discard pile.  The Crowd Meter is considered -1 for all effects.
   tags: []
+  weapon_line:
+    - Kendo Stick
 - name: Takeover With The Ladder
   db_uuid: 536c92cd6b6c435c8254b37874f8e820
   srgpc_url: https://www.srgpc.net/cards/13/takeover-with-the-ladder/
@@ -14798,6 +14944,8 @@
   deck_card_number: 13
   card_text: Take 3 cards from your discard pile and shuffle them into your deck.
   tags: []
+  weapon_line:
+    - Ladder
 - name: Takeover With The Pineapple (V1)
   db_uuid: 38f5ab67df404b56a7381f60561d314c
   srgpc_url: https://www.srgpc.net/cards/13/takeover-with-the-pineapple-v2/
@@ -14807,6 +14955,8 @@
   deck_card_number: 13
   card_text: Flip 3 cards.
   tags: []
+  weapon_line:
+    - Pineapple
 - name: Takeover With The Pineapple (V2)
   db_uuid: 232304ed765845d1926508ee15e9232b
   card_type: MainDeckCard
@@ -14817,6 +14967,8 @@
 
     Add 1 card with "Pineapple" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Pineapple
   wants_keywords:
     - Pineapple
 - name: Tandem Chin Kicks
@@ -14886,6 +15038,8 @@
   deck_card_number: 13
   card_text: Your "Knockdown the Ladder" and "Knockdown the Steel Chain" are Finishes instead. If you have "Knockdown the Ladder" in play, this card is a Finish instead.
   tags: []
+  weapon_line:
+    - Ladder
   related_cards:
     - fbb77ed95adc4564ae62b844fd31e073
     - b5f3821913f14a9ea4b45eb95aa3959b
@@ -15058,6 +15212,8 @@
 
     Randomly reveal 1 card in your hand; if it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: Catch The Ropes (Agility)
@@ -15299,6 +15455,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: Head Scissor Takedown
@@ -15692,6 +15850,8 @@
   deck_card_number: 14
   card_text: Bury 3 cards in your opponent's discard pile.
   tags: []
+  weapon_line:
+    - Steel Chair
 - name: Takeover With The Table
   db_uuid: 9a34fb22e17a48eaa428df3a474f332a
   srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-table/
@@ -15701,6 +15861,8 @@
   deck_card_number: 14
   card_text: Take 3 cards from your discard pile and shuffle them into your deck.
   tags: []
+  weapon_line:
+    - Table
 - name: Takeover With The Trash Can (V1)
   db_uuid: 0860276881ab4f3f8e6ad8de1c329f40
   srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-trash-can/
@@ -15710,6 +15872,8 @@
   deck_card_number: 14
   card_text: Flip 3 cards.
   tags: []
+  weapon_line:
+    - Trash Can
 - name: Takeover With The Trash Can (V2)
   db_uuid: c90152ed4b2142eca8bcc1294809ea99
   srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-trash-can-2/
@@ -15721,6 +15885,8 @@
 
     Add 1 card with "Trash Can" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Thicker Than Water
@@ -15741,6 +15907,8 @@
   deck_card_number: 14
   card_text: If your Grapple skill is at least 4 greater than your opponent's Grapple skill, or this match has "Table" in the name, stop any Submission.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Toss Your Dad Over The Top
@@ -15763,6 +15931,8 @@
   deck_card_number: 14
   card_text: Your "Knockdown the Table" and "Knockdown the Ladder" are Finishes instead. If you have "Knockdown the Table" in play, this card is a Finish instead.
   tags: []
+  weapon_line:
+    - Table
   related_cards:
     - 1c655f78aba24d4ab6470a51f372b80f
     - fbb77ed95adc4564ae62b844fd31e073
@@ -16339,6 +16509,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   wants_keywords:
     - Microphone
@@ -16561,6 +16733,8 @@
   deck_card_number: 15
   card_text: Bury 3 cards in your opponent's discard pile.
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Takeover With The Ring Steps (V2)
   db_uuid: d716cf1bf44241529c7a04e39c0d60a8
   card_type: MainDeckCard
@@ -16571,6 +16745,8 @@
 
     The Crowd Meter is considered -1 for all effects.'
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Fluting Frenzy
   db_uuid: 4f165365eb314d1badfcd4b046f21aa2
   card_type: MainDeckCard
@@ -16600,6 +16776,8 @@
   deck_card_number: 15
   card_text: Flip 3 cards.
   tags: []
+  weapon_line:
+    - Sledgehammer
 - name: Takeover With The Sledgehammer (V2)
   db_uuid: c2137fa2893a4dbfb991ae211adc00f2
   srgpc_url: https://www.srgpc.net/cards/15/takeover-with-the-sledgehammer-v2/
@@ -16611,6 +16789,8 @@
 
     Add 1 card with "Sledgehammer" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   wants_keywords:
     - Sledgehammer
 - name: Takeover With The Steel Chain
@@ -16622,6 +16802,8 @@
   deck_card_number: 15
   card_text: Take 3 cards from your discard pile and shuffle them into your deck.
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Trap In The Corner
   db_uuid: fb2cc43b283849cfb83e19e2ef798b78
   srgpc_url: https://www.srgpc.net/cards/15/trap-in-the-corner/
@@ -16656,6 +16838,8 @@
   deck_card_number: 15
   card_text: Your "Knockdown the Table" and "Knockdown the Steel Chain" are Finishes instead. If you have "Knockdown the Steel Chain" in play, this card is a Finish instead.
   tags: []
+  weapon_line:
+    - Steel Chain
   related_cards:
     - 1c655f78aba24d4ab6470a51f372b80f
     - b5f3821913f14a9ea4b45eb95aa3959b
@@ -16668,6 +16852,8 @@
   deck_card_number: 15
   card_text: 'If your Technique skill is greater than your opponent''s Technique skill, stop any Strike.  Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   wants_keywords:
     - Microphone
@@ -16796,6 +16982,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Ambush With The Kendo Stick
@@ -16808,6 +16996,8 @@
 
     You may add 1 other card you have in play with "Kendo Stick" in the name to your hand.'
   tags: []
+  weapon_line:
+    - Kendo Stick
   wants_keywords:
     - Kendo Stick
 - name: Ambush With The Ladder
@@ -16821,6 +17011,8 @@
 
     Add 1 card with "Ladder" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Ambush With A Baseball Bat
@@ -16833,6 +17025,8 @@
 
     Reveal the top card of your deck: if it has "Baseball Bat" in the name, add that card to your hand and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Baseball Bat
 - name: It's Chaos & Pandemonium
@@ -16856,6 +17050,8 @@
   deck_card_number: 16
   card_text: Draw 1 card for each card you have in play with "Pineapple" in the name, then bury 1 card in your hand.
   tags: []
+  weapon_line:
+    - Pineapple
   wants_keywords:
     - Pineapple
 - name: Big Boot
@@ -17572,6 +17768,8 @@
 
     Add 1 card with "Microphone" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Microphone
 - name: Demolition Driver (#17)
   db_uuid: 22404c28050c4e6bb29bb5decaad9037
   card_type: MainDeckCard
@@ -17630,6 +17828,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: Ambush With The Steel Chair
@@ -17643,6 +17843,8 @@
 
     You may add 1 other card you have in play with "Steel Chair" in the name to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chair
   wants_keywords:
     - Steel Chair
 - name: Ambush With The Table
@@ -17655,6 +17857,8 @@
 
     Add 1 card with "Table" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Ambush With The Trash Can
@@ -17666,6 +17870,8 @@
   deck_card_number: 17
   card_text: Draw 1 card for each card you have in play with "Trash Can" in the name, then bury 1 card in your hand.
   tags: []
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Back In Business
@@ -18241,6 +18447,8 @@
 
     Add 1 card with "Steel Chain" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: Suplex
@@ -18365,6 +18573,8 @@
 
     Add 1 card with "Drumstick" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Drumstick
 - name: The Result Is The Same
   db_uuid: 69411638d3ad4f8aa0af692db64185af
   card_type: MainDeckCard
@@ -18421,6 +18631,8 @@
 
     You may add 1 other card you have in play with "Ring Step" in the name to your hand.'
   tags: []
+  weapon_line:
+    - Ring Step
   wants_keywords:
     - Ring Step
 - name: Ambush With The Sledgehammer
@@ -18432,6 +18644,8 @@
   deck_card_number: 18
   card_text: Draw 1 card for each card you have in play with "Sledgehammer" in the name, then bury 1 card in your hand.
   tags: []
+  weapon_line:
+    - Sledgehammer
   wants_keywords:
     - Sledgehammer
 - name: Ambush With The Steel Chain
@@ -18445,6 +18659,8 @@
 
     Add 1 card with "Steel Chain" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: American Arm Stretch
@@ -18470,6 +18686,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   wants_keywords:
     - Microphone
 - name: Back Bender
@@ -19229,6 +19447,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Baseball Bat
 - name: Blindside Kick
@@ -19284,6 +19504,8 @@
 
     If this card is flipped by "Set Up the Steel Chain", add it to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Cosmic Uppercut
   db_uuid: 42a31bb5bfe04eed926240cf30393c6d
   srgpc_url: https://www.srgpc.net/cards/19/cosmic-uppercut/
@@ -19389,6 +19611,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Finger Stomp
@@ -19461,6 +19685,8 @@
   deck_card_number: 19
   card_text: If you have a card with "Kendo Stick" in the name in play and your opponent has another Grapple in play, stop any Grapple.
   tags: []
+  weapon_line:
+    - Kendo Stick
   wants_keywords:
     - Kendo Stick
 - name: Hold The Pineapple
@@ -19474,6 +19700,8 @@
 
     Discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Pineapple
   wants_keywords:
     - Pineapple
 - name: Isolate And Attack (Strike)
@@ -19551,6 +19779,8 @@
 
     You may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Kendo Stick
 - name: Knockdown The Ladder
   db_uuid: fbb77ed95adc4564ae62b844fd31e073
   spotlight: true
@@ -19563,6 +19793,8 @@
 
     If this card is flipped by "Set Up the Ladder" add it to your hand.'
   tags: []
+  weapon_line:
+    - Ladder
 - name: Knockdown The Pineapple
   db_uuid: 8c321e03580a460e8b8ba123d8f5d5fa
   srgpc_url: https://www.srgpc.net/cards/19/knockdown-the-pineapple/
@@ -19574,6 +19806,8 @@
 
     If stopped, you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Pineapple
 - name: Leaping Knee To The Face
   db_uuid: b6df8b8a5b904f0cad7578afcb6fdb91
   srgpc_url: https://www.srgpc.net/cards/19/leaping-knee-to-the-face/
@@ -20158,6 +20392,8 @@
 
     If this card is flipped by "Set Up the Steel Chain", add it to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Boulder Breaker
   db_uuid: 1643167a263a419089f9fb14a35dbda1
   srgpc_url: https://www.srgpc.net/cards/20/boulder-breaker/
@@ -20348,6 +20584,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: High Impact Back Drop (Strike)
@@ -20372,6 +20610,8 @@
   deck_card_number: 20
   card_text: If you have a card with "Steel Chair" in the name in play and your opponent has another Submission in play, stop any Submission.
   tags: []
+  weapon_line:
+    - Steel Chair
   wants_keywords:
     - Steel Chair
 - name: Hold The Trash Can
@@ -20385,6 +20625,8 @@
 
     Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Hurricanrana
@@ -20429,6 +20671,8 @@
 
     You may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Steel Chair
 - name: Knockdown The Table
   db_uuid: 1c655f78aba24d4ab6470a51f372b80f
   spotlight: true
@@ -20441,6 +20685,8 @@
 
     If this card is flipped by "Set Up the Table" add it to your hand.'
   tags: []
+  weapon_line:
+    - Table
 - name: Knockdown The Trash Can
   db_uuid: 94d9ad80cd5244dba58211f236a75669
   srgpc_url: https://www.srgpc.net/cards/20/knockdown-the-trash-can/
@@ -20452,6 +20698,8 @@
 
     If stopped, you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Trash Can
 - name: Mind Shield
   db_uuid: 1bfae06a66b3452eac1c6aabca03adf7
   srgpc_url: https://www.srgpc.net/cards/20/mind-shield/
@@ -21247,6 +21495,8 @@
   deck_card_number: 21
   card_text: If you have a card with "Ring Step" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
+  weapon_line:
+    - Ring Step
   is_stop: true
   wants_keywords:
     - Ring Step
@@ -21261,6 +21511,8 @@
 
     Your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   is_stop: true
   wants_keywords:
     - Sledgehammer
@@ -21273,6 +21525,8 @@
   deck_card_number: 21
   card_text: If you have a card with "Chain" in the name in play and your opponent has another Strike in play, stop any Strike.
   tags: []
+  weapon_line:
+    - Steel Chain
   is_stop: true
   wants_keywords:
     - Chain
@@ -21330,6 +21584,8 @@
 
     You may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Knockdown The Steel Chain
   db_uuid: b5f3821913f14a9ea4b45eb95aa3959b
   spotlight: true
@@ -21342,6 +21598,8 @@
 
     If this card is flipped by "Set Up the Steel Chain" add it to your hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Knockdown The Sledgehammer
   db_uuid: 9c4b4ac7c098452d828e2330b8c54114
   card_type: MainDeckCard
@@ -21352,6 +21610,8 @@
 
     If stopped, you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Sledgehammer
 - name: Leg Lock
   db_uuid: 630b12050d8843d0b7810e0acab11bad
   srgpc_url: https://www.srgpc.net/cards/21/leg-lock/
@@ -21407,6 +21667,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   wants_keywords:
     - Microphone
@@ -22421,6 +22683,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Bat
     - Baseball Bat
@@ -22433,6 +22697,8 @@
   deck_card_number: 22
   card_text: 'Flip 5 cards. Add 2 cards with "Drumstick" in the name from your discard pile to your hand. Randomly reveal 1 card in your hand: If it has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Set Up The Kendo Stick
@@ -22444,6 +22710,8 @@
   deck_card_number: 22
   card_text: Search your deck or discard pile for 1 Strike and put it on top of your shuffled deck.  If either play rolls Technique for thier turn roll, their roll is +1.
   tags: []
+  weapon_line:
+    - Kendo Stick
 - name: Showboat
   db_uuid: 9660c331904246c099c57b5d811b7459
   card_type: MainDeckCard
@@ -22478,6 +22746,8 @@
 
     All Finish Strikes have the added text "Your Finish rolls are +1".'
   tags: []
+  weapon_line:
+    - Ladder
 - name: Set Up The Pineapple
   db_uuid: 62c61ec9024840ae983874fa9019893b
   srgpc_url: https://www.srgpc.net/cards/22/set-up-the-pineapple/
@@ -22491,6 +22761,8 @@
 
     If either player rolls Strike for their breakout roll, their roll is +1.'
   tags: []
+  weapon_line:
+    - Pineapple
 - name: Send It Home
   db_uuid: 7bf9bbc9966043fbbb12162a8d043130
   srg_url: https://supershowthegame.com/product/kickstarter-comic-promos/
@@ -23451,6 +23723,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   wants_keywords:
     - Guitar
 - name: Set Up The Steel Chair
@@ -23464,6 +23738,8 @@
 
     If either player rolls Agility for their turn roll, their roll is +1.'
   tags: []
+  weapon_line:
+    - Steel Chair
 - name: Set Up The Table
   db_uuid: dd1cdbf9a8e44ffcace7d828a13966aa
   srgpc_url: https://www.srgpc.net/cards/23/set-up-the-table/
@@ -23475,6 +23751,8 @@
 
     All Finish Grapples have the added text "Your Finish rolls are +1".'
   tags: []
+  weapon_line:
+    - Table
 - name: Set Up The Trash Can
   db_uuid: 2bd87f3076ac4a83b61813f51562ea17
   srgpc_url: https://www.srgpc.net/cards/23/set-up-the-trash-can/
@@ -23488,6 +23766,8 @@
 
     If either player rolls Grapple for their breakout roll, their roll is +1.'
   tags: []
+  weapon_line:
+    - Trash Can
 - name: Slam Into The Barricade
   db_uuid: 162e7bfc4db34ef9943144f5b63bb775
   srgpc_url: https://www.srgpc.net/cards/23/slam-into-the-barricade/
@@ -24423,6 +24703,8 @@
   deck_card_number: 24
   card_text: "Flip 5 cards.  Add 2 cards with \"Microphone\" in the name from your discard pile to your hand. \nRandomly reveal 1 card in your hand: If it has \"Microphone\" in the name, your next turn roll is +1."
   tags: []
+  weapon_line:
+    - Microphone
   wants_keywords:
     - Microphone
 - name: Set Up The Ring Steps
@@ -24436,6 +24718,8 @@
 
     If either player rolls Power for their turn roll, their roll is +1.'
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Set Up The Sledgehammer
   db_uuid: cdbeada3ef80478a944efeec72abf70c
   srgpc_url: https://www.srgpc.net/cards/24/set-up-the-sledgehammer/
@@ -24449,6 +24733,8 @@
 
     If either player rolls Submission for their breakout roll, their roll is +1.'
   tags: []
+  weapon_line:
+    - Sledgehammer
 - name: Set Up The Steel Chain
   db_uuid: a74f326ba3b345478d07af9a7ad52178
   srgpc_url: https://www.srgpc.net/cards/24/set-up-the-steel-chain/
@@ -24460,6 +24746,8 @@
 
     All Finish Submissions have the added text "Your Finish rolls are +1.".'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Split Shoulder Scissors
   db_uuid: 3529a319778c4dc18eccf73fa376a755
   srgpc_url: https://www.srgpc.net/cards/24/split-shoulder-scissors/
@@ -24735,6 +25023,8 @@
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
   tags: []
+  weapon_line:
+    - Baseball Bat
   is_stop: true
   wants_keywords:
     - Baseball Bat
@@ -24761,6 +25051,8 @@
 
     Randomly reveal 1 card in your hand; If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   tags: []
+  weapon_line:
+    - Drumstick
   is_stop: true
   wants_keywords:
     - Drumstick
@@ -24774,6 +25066,8 @@
 
     Draw 2 cards or discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Kendo Stick
 - name: Backlash With The Ladder
   db_uuid: c74ab0024bfb41c2b0708763d2f382a4
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-ladder/
@@ -24785,6 +25079,8 @@
 
     Draw 2 cards, discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Ladder
 - name: Backlash With The Pineapple
   db_uuid: a0d28bbe23ef46e9bbf6e54cba50ee35
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-pineapple/
@@ -24796,6 +25092,8 @@
 
     Draw 2 cards, discard 1 card your opponent has in play.'
   tags: []
+  weapon_line:
+    - Pineapple
   wants_keywords:
     - Pineapple
 - name: Boss Beats
@@ -25425,6 +25723,8 @@
 
     Randomly reveal 1 card in your hand: if it has "Guitar" in the name, draw 1 card.'
   tags: []
+  weapon_line:
+    - Guitar
   is_stop: true
   wants_keywords:
     - Guitar
@@ -25439,6 +25739,8 @@
 
     Draw 2 cards or shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Steel Chair
 - name: Backlash With The Steel Chair (V2)
   db_uuid: 08ba4390a2d54004a89c39aab45fa479
   card_type: MainDeckCard
@@ -25449,6 +25751,8 @@
 
     Draw 2 cards. Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Steel Chair
 - name: Backlash With The Table
   db_uuid: c40c366f6db845e8bba9ba0ed13db1b9
   card_type: MainDeckCard
@@ -25459,6 +25763,8 @@
 
     Draw 2 cards, shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Table
 - name: Backlash With The Trash Can
   db_uuid: ee4ad97e515c41c3896bbef266d6634f
   srgpc_url: https://www.srgpc.net/cards/26/backlash-with-the-trash-can/
@@ -25470,6 +25776,8 @@
 
     Draw 2 cards, shuffle 1 card from your discard pile into your deck.'
   tags: []
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Backslide
@@ -26132,6 +26440,8 @@
 
     If you have "Set Up the Table" or "Table" in play, this card is also a Finish.'
   tags: []
+  weapon_line:
+    - Table
   is_stop: true
 - name: Taunting Impact Suplex
   db_uuid: 049d8d86b4ea476da0f5e7409d23005b
@@ -26227,6 +26537,8 @@
 
     Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
   tags: []
+  weapon_line:
+    - Microphone
   is_stop: true
   wants_keywords:
     - Microphone
@@ -26241,6 +26553,8 @@
 
     Draw 2 cards or your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Backlash With The Ring Steps (V2)
   db_uuid: 88c840b9d8c94b16bb91355a4bcf243b
   card_type: MainDeckCard
@@ -26251,6 +26565,8 @@
 
     Draw 2 cards.  Your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Ring Step
 - name: Backlash With The Steel Chain
   db_uuid: 1b1d4906d3144e00a5c3c64b3e5757f8
   srgpc_url: https://www.srgpc.net/cards/27/cradle-with-the-steel-chain/
@@ -26262,6 +26578,8 @@
 
     Draw 2 cards.  Your opponent buries 1 random card in their hand.'
   tags: []
+  weapon_line:
+    - Steel Chain
 - name: Backlash With The Sledgehammer
   db_uuid: b86367853be34213bab45fce8d654b0d
   srgpc_url: https://www.srgpc.net/cards/27/backlash-with-the-sledgehammer/
@@ -26273,6 +26591,8 @@
 
     Draw 2 cards, your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Sledgehammer
   is_stop: true
   wants_keywords:
     - Sledgehammer
@@ -83541,6 +83861,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Crucifix Roll Up
   db_uuid: 62841d13465e4afbb8900d1ecb6a0ea2
   spotlight: true
@@ -83784,6 +84106,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
   is_stop: true
 - name: Till I Collapse
   db_uuid: 4e27aad6eaad43eaae226cfe5074668d
@@ -83847,6 +84171,8 @@
 
     If this match has "Table" in the name, choose 1 card your opponent has in play and discard it.'
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -83910,6 +84236,8 @@
 
     If this match has "Table" in the name, choose 1 card your opponent has in play and discard it.'
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -84226,6 +84554,8 @@
   deck_card_number: 7
   card_text: Search your deck for 1 card with "Table" in the name, add it to your hand or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -84298,6 +84628,8 @@
   deck_card_number: 9
   card_text: Search your deck for 1 card with "Table" in the name, add it to your hand or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Table
   text_lines_count: 5
   wants_keywords:
     - Table
@@ -84405,6 +84737,8 @@
   deck_card_number: 10
   card_text: Your next turn roll is +1 for each card you have in play with "Table" in the name.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Unchained Wizard Knee
@@ -84490,6 +84824,8 @@
   deck_card_number: 12
   card_text: Your next turn roll is +1 for each card you have in play with "Table" in the name.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Banhammer Block
@@ -84522,6 +84858,8 @@
   deck_card_number: 13
   card_text: If your Agility skill is at least 4 greater than your opponent's Agility skill, or this match has "Table" in the name, stop any Grapple.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Learning The House Rules
@@ -84589,6 +84927,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Takeover With The Thumbtacks
   db_uuid: de98bd303d724bb197f733ea3523ddb9
   card_type: MainDeckCard
@@ -84599,6 +84939,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Sadistic Slam (Power)
   db_uuid: b860109eea18449b945dc8a8fb0f12a6
   card_type: MainDeckCard
@@ -84765,6 +85107,8 @@
   deck_card_number: 15
   card_text: If your Technique skill is at least 4 greater than your opponent's Technique skill, or this match has "Table" in the name, stop any Strike.
   tags: []
+  weapon_line:
+    - Table
   is_stop: true
   wants_keywords:
     - Table
@@ -84863,6 +85207,8 @@
 
     Add 1 card with "Table" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Jaw-Breaking Knee
@@ -84946,6 +85292,8 @@
 
     If this card is flipped by "Set up the Table" add it to your hand.'
   tags: []
+  weapon_line:
+    - Table
 - name: Gut Wrench Powerbomb
   db_uuid: 4f97d1d38ba94c76bdf0f24c50eb1932
   srgpc_url: https://www.srgpc.net/cards/17/gut-wrench-powerbomb/
@@ -85032,6 +85380,8 @@
 
     Add 1 card with "Table" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Thunderous Rib Cracker
@@ -85131,6 +85481,8 @@
   deck_card_number: 20
   card_text: If you have a card in play with "Table" in the name and your opponent has another Submission in play, stop any Submission.
   tags: []
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Old School Shoulder Breaker
@@ -85238,6 +85590,8 @@
 
     If this card is flipped by "Set up the Table", add it to your hand.'
   tags: []
+  weapon_line:
+    - Table
 - name: Fireball (#22)
   db_uuid: e57f47edb44948799a0ed1642842a2dc
   card_type: MainDeckCard
@@ -85433,6 +85787,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Bossiest Bossaball Throw
   db_uuid: 8a795030a6a94b7dbf5fa26dc61ea4bd
   card_type: MainDeckCard
@@ -85813,6 +86169,8 @@
 
     If you have "Set Up the Ladder" or "Ladder" in play, this card is also a Finish.'
   tags: []
+  weapon_line:
+    - Ladder
   is_stop: true
 - name: Bladder Punch
   db_uuid: 6d8ffb5ec42e4470827e73fd7bfcd653
@@ -85869,6 +86227,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
   is_stop: true
 - name: Game-Time Drop
   db_uuid: a9f9d35d59ec429fb161752b6de961b1
@@ -85986,6 +86346,8 @@
 
     If you have "Set Up the Steel Chain" or "Steel Chain" in play, this card is also a Finish.'
   tags: []
+  weapon_line:
+    - Steel Chain
   is_stop: true
 - name: Cosmic Rest Hold
   db_uuid: fc0caee9d298483ead2154fd1f49d27a
@@ -86062,6 +86424,8 @@
   card_text: Your Technique and Strike are +1 for each other card you have in play with "Kendo Stick" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Kendo Stick
   wants_keywords:
     - Kendo Stick
 - name: Splash Through The Table
@@ -86078,6 +86442,8 @@
     If you have 2 cards in play with "Table" in the name, this card is considered to have your competitor logo.'
   tags:
     - Logoless
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: A Powerful Drumstick Sealing
@@ -86095,6 +86461,8 @@
     When you have 2 cards with "Drumstick" in the name in play, this card is considered to have your Competitor logo.'
   tags:
     - Logoless
+  weapon_line:
+    - Drumstick
   wants_keywords:
     - Drumstick
 - name: Tooth And Nailed
@@ -86121,7 +86489,10 @@
   play_order: Finish
   deck_card_number: 29
   card_text: Your Power and Grapple are +1 for each other card you have in play with "Table" in the name.
-  tags: []
+  tags:
+    - Logoless
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Dropple-Ganger
@@ -86181,6 +86552,8 @@
   card_text: Your Grapple and Submission are +1 for each other card you have in play with "Table" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Fire Hammer Slam
@@ -86236,6 +86609,8 @@
 
     When you reveal the top card of your deck and it does not have "Thumbtack" in the name, you may shuffle your deck and reveal another card instead.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: We Won't Be Denied
   db_uuid: cbc022bc848642b9b1af24225daafd9c
   card_type: EntranceCard
@@ -86398,6 +86773,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -86413,6 +86790,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -86428,6 +86807,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   text_lines_count: 8
   wants_keywords:
     - Barbed Wire
@@ -86442,6 +86823,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   wants_keywords:
     - Barbed Wire
 - name: Barbed Wire Takeover
@@ -86455,6 +86838,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   wants_keywords:
     - Barbed Wire
@@ -86469,6 +86854,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   wants_keywords:
     - Barbed Wire
@@ -86483,6 +86870,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   wants_keywords:
     - Barbed Wire
@@ -86497,6 +86886,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   wants_keywords:
     - Barbed Wire
@@ -86511,6 +86902,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   wants_keywords:
     - Barbed Wire
 - name: Barbed Wire Backlash
@@ -86524,6 +86917,8 @@
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Barbed Wire
   is_stop: true
   wants_keywords:
     - Barbed Wire
@@ -86539,6 +86934,8 @@
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, you may re-roll your Finish roll.'
   tags:
     - Logoless
+  weapon_line:
+    - Barbed Wire
   wants_keywords:
     - Barbed Wire
 - name: This Is Where The Fun Begins
@@ -87420,6 +87817,8 @@
 
     It is considered Crowd Meter 2 for your card effects with "Chain" in the name.'
   tags: []
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Chain
 - name: Never Give Up With Tia Lupita
@@ -87678,6 +88077,8 @@
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
   tags: []
+  weapon_line:
+    - Thumbtack
 - name: Corner-Conrana
   db_uuid: cb631225f25548588d13775cd89b9d67
   card_type: MainDeckCard
@@ -88364,6 +88765,8 @@
   card_text: Your Power and Submission are +1 for each other card you have in play with "Ring Step" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Ring Step
   wants_keywords:
     - Ring Step
 - name: Dangerous Ankle Lock
@@ -88470,6 +88873,8 @@
     When you have 2 cards with "Microphone" in play, this card is considered to have your Competitor logo.'
   tags:
     - Logoless
+  weapon_line:
+    - Microphone
 - name: Sheepshooter (Submission)
   db_uuid: 1f5265c1f7074d908a08850ce3e542f6
   srg_url: https://supershowthegame.com/product/30-sheepshooter/
@@ -88496,6 +88901,8 @@
   card_text: Your Agility and Submission are +1 for each other card you have in play with "Sledgehammer" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Sledgehammer
   wants_keywords:
     - Sledgehammer
 - name: God Of Madness
@@ -88725,6 +89132,8 @@
     Reveal the top card of your deck, if it has "Baseball Bat" in the name, you may re-roll your Finish roll.'
   tags:
     - Logoless
+  weapon_line:
+    - Baseball Bat
   wants_keywords:
     - Baseball Bat
 - name: Atomic Clothesline
@@ -88783,6 +89192,8 @@
   card_text: Your Power and Strike are +1 for each other card you have in play with "Pineapple" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Pineapple
   wants_keywords: Pineapple
 - name: Frog Splash (Agility)
   db_uuid: 21e66fb039c9436592942e9c0c09de9b
@@ -89220,6 +89631,8 @@
   card_text: Your Technique and Grapple are +1 for each other card you have in play with "Trash Can" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Trash Can
   wants_keywords:
     - Trash Can
 - name: Powerslam
@@ -89273,6 +89686,8 @@
   card_text: Your Power and Grapple are +1 for each other card you have in play with "Table" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Table
   wants_keywords:
     - Table
 - name: Stunning Steel Chair Drop
@@ -89284,6 +89699,8 @@
   card_text: Your Agility and Grapple are +1 for each other card you have in play with "Steel Chair" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Steel Chair
   wants_keywords:
     - Steel Chair
 - name: Super Diving Face Drop Out Of Nowhere!
@@ -89325,6 +89742,8 @@
     When you have 2 cards with "Guitar" in the name in play, this card is considered to have your competitor logo.'
   tags:
     - Logoless
+  weapon_line:
+    - Guitar
 - name: The Big Finish
   db_uuid: 69eed4c711a548b8b4711b9569786260
   card_type: MainDeckCard
@@ -91215,6 +91634,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   is_stop: true
   text_lines_count: 4
   wants_keywords:
@@ -91242,6 +91663,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   is_stop: true
   text_lines_count: 4
   wants_keywords:
@@ -91257,6 +91680,8 @@
     Reveal the bottom card of your deck, if it has "Holiday" in the name, you may choose both skills.'
   tags:
     - Logoless
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Holiday
 - name: Backlash With The Holiday Wrapping Paper
@@ -91271,6 +91696,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   is_stop: true
   wants_keywords:
     - Wrapping Paper
@@ -91288,6 +91715,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Hold The Holiday Wrapping Paper
@@ -91302,6 +91731,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Missile Dropkick From The Sky
@@ -91322,6 +91753,8 @@
 
     Add 1 card with "Guitar" in the name from your discard pile to your hand.'
   tags: []
+  weapon_line:
+    - Guitar
 - name: Ambush With The Holiday Wrapping Paper
   db_uuid: 81dadffd2280408383e180532abd766f
   card_type: MainDeckCard
@@ -91334,6 +91767,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Turn Up The Holiday Wrapping Paper
@@ -91350,6 +91785,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Takeover With The Holiday Wrapping Paper
@@ -91364,6 +91801,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Catch The Holiday Wrapping Paper
@@ -91378,6 +91817,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
 - name: Gathering The Holiday Wrapping Paper
@@ -91392,6 +91833,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   wants_keywords:
     - Holiday
     - Wrapping Paper
@@ -91409,6 +91852,8 @@
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
   tags: []
+  weapon_line:
+    - Holiday Wrapping Paper
   text_lines_count: 6
   wants_keywords:
     - Holiday
@@ -92326,6 +92771,8 @@
   card_text: Your Agility and Strike are +1 for each other card you have in play with "Ladder" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Unsealed Powerbomb Through The Ladder
@@ -92339,7 +92786,10 @@
     +2 to Strike
 
     If you have 2 cards in play with "Ladder" in the name, this card is considered to have your Competitor logo.'
-  tags: []
+  tags:
+    - Logoless
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Figure Four Ladder Lock
@@ -92351,6 +92801,8 @@
   card_text: Your Grapple and Submission are +1 for each other card you have in play with "Ladder" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: King-Sized Dirt Bomb
@@ -92373,6 +92825,8 @@
   deck_card_number: 14
   card_text: If your Power skill is at least 4 greater than your opponent's Power skill, or this match has "Ladder" in the name, stop any Submission.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Climbing The Union Ladder
@@ -92383,6 +92837,8 @@
   deck_card_number: 12
   card_text: Your next turn roll is +1 for each card you have in paly with "Ladder" in the name.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: On Top Of The Ladder
@@ -92393,6 +92849,8 @@
   deck_card_number: 11
   card_text: Your next turn roll is +1 for each card you have in play with "Ladder" in the name.
   tags: []
+  weapon_line:
+    - Ladder
   wants_keywords:
     - Ladder
 - name: Bombard With The Ladder
@@ -92403,6 +92861,8 @@
   deck_card_number: 9
   card_text: Search your deck for 1 card with "Ladder" in the name and add it to your hand, or each player buries 1 card in their hand.
   tags: []
+  weapon_line:
+    - Ladder
   text_lines_count: 5
   wants_keywords:
     - Ladder
@@ -92453,6 +92913,8 @@
 
     If this match has "Ladder" in the name, your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Ladder
   text_lines_count: 5
   wants_keywords:
     - Ladder
@@ -92502,6 +92964,8 @@
 
     If this match has "Ladder" in the name, your opponent randomly buries 1 card in their hand.'
   tags: []
+  weapon_line:
+    - Ladder
   text_lines_count: 5
   wants_keywords:
     - Ladder
@@ -93570,6 +94034,8 @@
   card_text: Your Technique and Submission are +1 for each other card you have in play with "Steel Chain" in the name.
   tags:
     - Logoless
+  weapon_line:
+    - Steel Chain
   wants_keywords:
     - Steel Chain
 - name: Flying Through The Stars With The Sabers Of Light
@@ -93584,6 +94050,8 @@
 
     If you have another Saber of Light card in play, you may discard 1 card from your hand to re-roll your Finish roll.'
   tags:
+    - Logoless
+  weapon_line:
     - Saber of Light
 - name: Blocking With The Saber Of Light
   db_uuid: ed5aecfb2e8b4973bd52299d0ddc35d7
@@ -93594,7 +94062,8 @@
   card_text: 'Stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   is_stop: true
   wants_keywords:
@@ -93608,7 +94077,8 @@
   card_text: 'If you have 3 other Saber of Light cards in play, this card is a Finish instead.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93621,7 +94091,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93634,7 +94105,8 @@
   card_text: 'If you have another Saber of Light card in play, your next turn roll is +3.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93649,7 +94121,8 @@
     Put 1 card from your discard pile on top of your deck.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93662,7 +94135,8 @@
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93675,7 +94149,8 @@
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93688,7 +94163,8 @@
   card_text: 'If you have another Saber of Light in play, put 1 Grapple from your discard pile on top of your deck.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   wants_keywords:
     - Training With
@@ -93703,7 +94179,8 @@
     If your next turn roll is 10, your opponent''s turn roll is -1.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   text_lines_count: 8
   wants_keywords:
@@ -93717,7 +94194,8 @@
   card_text: 'Stop any Follow Up Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   is_stop: true
   text_lines_count: 5
@@ -93732,7 +94210,8 @@
   card_text: 'Stop any Lead Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
   is_stop: true
   text_lines_count: 5
@@ -93742,7 +94221,8 @@
   db_uuid: 795528a6f5bd49e7abb574c8fa88e040
   card_type: EntranceCard
   card_text: You are considered to have a Saber of Light in play for your card effects.
-  tags:
+  tags: []
+  weapon_line:
     - Saber of Light
 - name: Total Recall (#29)
   db_uuid: e7e82ddc89284d25bac9a36960c18c13
@@ -96241,7 +96721,10 @@
   card_text: 'Choose Power or Grapple; If you roll that skill for your Finish roll, it is +3.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
-  tags: []
+  tags:
+    - Logoless
+  weapon_line:
+    - Thumbtack
 - name: SJW
   db_uuid: 8949b428fd4d44eaa804d5a01b5ba2ff
   card_type: SingleCompetitorCard

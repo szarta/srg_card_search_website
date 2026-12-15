@@ -46,6 +46,7 @@
   comments: ''
   release_set: Unknown
   tags: []
+  is_stop: true
 - name: Soborno
   db_uuid: aebe9e8baa0046ddbde13690b7c18455
   card_type: SingleCompetitorCard
@@ -782,6 +783,7 @@
     - 258cee74f15b452e85bc92754f82dd0e
   wants_keywords:
     - Trash Can
+  is_stop: true
 - name: Straight Trash
   db_uuid: 405ed37a86044038851fc23caae39086
   srg_url: https://supershowthegame.com/product/12-grapple-matt/
@@ -1163,6 +1165,7 @@
   tags: []
   related_cards:
     - 4c59dca707f641e7bb45e2aa533c1ba6
+  is_stop: true
 - name: The Above Average Warrior
   db_uuid: bb8f720590c44fe189ce68af24a73598
   srgpc_url: https://www.srgpc.net/competitors/the-above-average-warrior/
@@ -1376,6 +1379,7 @@
     - 3ebc8a70bd834b31b85381984de3ea5c
     - ab2ce049ab6b49ce96d50089b770b14c
     - 12518693612b42238adbe4e7f1562d3c
+  is_stop: true
 - name: The Paper Cut
   db_uuid: 4fcb3ec9e7144d628ae94a12855ca46e
   card_type: MainDeckCard
@@ -1669,7 +1673,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: +3 to Strike\n+1 to Grapple\nStop "Derailed"
+  card_text: '+3 to Strike
+
+    +1 to Grapple
+
+    Stop "Derailed"'
   tags: []
   related_cards:
     - c55b4d45a80342fd985aae1570e1ab61
@@ -3247,6 +3255,7 @@
 
     The player with fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: Nacho Knockout
   db_uuid: 7ea6c4fdf49e408da7626eaf3c291497
   card_type: MainDeckCard
@@ -3270,6 +3279,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 3
+  is_stop: true
 - name: Circling Up With The Real Beaters
   db_uuid: c5b127a934604c208d50e693526a238a
   srg_url: https://supershowthegame.com/product/circling-up-with-the-real-beaters/
@@ -4179,6 +4189,7 @@
   tags: []
   weapon_line:
     - Thumbtack
+  is_stop: true
 - name: Jurassic Chokeslam
   db_uuid: 21125f12c22b4086919eb14911780474
   card_type: MainDeckCard
@@ -4189,6 +4200,7 @@
 
     When Submissions are stopped, they have blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Jurassic Clothesline
   db_uuid: 3fda3cd6417b429d834ef95572c9d9f3
   card_type: MainDeckCard
@@ -4199,6 +4211,7 @@
 
     When Grapples are stopped, they have blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Jurassic Crush
   db_uuid: 4c2e124efe254e4597eb5696e7d34ff6
   card_type: MainDeckCard
@@ -4224,6 +4237,7 @@
 
     If this is a Triad match, you may add those cards to each player''s hand.'
   tags: []
+  is_stop: true
 - name: Side Chin Lock
   db_uuid: e93b7670656a48f6beaf9980d0e30109
   srg_url: https://supershowthegame.com/product/12-side-chin-lock/
@@ -4257,6 +4271,7 @@
 
     The player with fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: Ring Collapse
   db_uuid: 6175890040484215ade0d29c08b2639d
   card_type: MainDeckCard
@@ -4277,6 +4292,7 @@
 
     The player with the fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: The Seven Seals (Strike)
   db_uuid: 9a58dadddf4d496386cdb4887febeae8
   srg_url: https://supershowthegame.com/product/14-the-seven-seals/
@@ -4291,6 +4307,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Hold The Ladder
   db_uuid: fdb157d7a15b400abb00a9598d3592cc
   card_type: MainDeckCard
@@ -4303,6 +4320,7 @@
     - Ladder
   wants_keywords:
     - Ladder
+  is_stop: true
 - name: Boulder Smash
   db_uuid: 99f1a008a4fb4a05873aa4117052418a
   srg_url: https://supershowthegame.com/product/19-boulder-smash/
@@ -4317,6 +4335,7 @@
 
     Is this is a Triad match, you may add those cards to each player''s hand.'
   tags: []
+  is_stop: true
 - name: Derailed
   db_uuid: 8734e9fde50c47b7a2e51cbc1adbc6de
   srg_url: https://supershowthegame.com/product/06-derailed/
@@ -4342,6 +4361,7 @@
   card_text: If your opponent has another Grapple in play, stop any Grapple.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: Art The Seal
   db_uuid: abec1bc1bede476cb22839213ccb31b9
   srg_url: https://supershowthegame.com/product/art-the-seal/
@@ -4887,6 +4907,7 @@
   tags: []
   related_cards:
     - 00e44c96da69423b95a40b5d756354b4
+  is_stop: true
 - name: Colby W Cram
   db_uuid: 2b5d9774058b458c94d7a88322d0114d
   srg_url: https://supershowthegame.com/product/colby-w-cram/
@@ -5503,6 +5524,7 @@
   deck_card_number: 19
   card_text: If your opponent has another Grapple in play, stop any Grapple.  Each player buries 1 card in their opponent's discard pile.
   tags: []
+  is_stop: true
 - name: Rope Ladder From The Jumbotron
   db_uuid: aef9375c26324249ba45a5edb6c8a7c6
   spotlight: true
@@ -5524,6 +5546,7 @@
   deck_card_number: 20
   card_text: If your opponent has another Submission in play, stop any Submission.  Each player buries 1 card in their opponent's discard pile.
   tags: []
+  is_stop: true
 - name: Pineapple Slam
   db_uuid: bed412555ead427e9bb2d6dae224525d
   srg_url: https://supershowthegame.com/product/17-pineapple-slam/
@@ -6494,6 +6517,7 @@
   card_text: Each player shuffles their deck or stop any Lead Submission.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Brotherly Love
   db_uuid: 594ce59beca0489eb9601faac8d308d9
   srgpc_url: https://www.srgpc.net/cards/2/brotherly-love/
@@ -6616,6 +6640,7 @@
   card_text: Each player flips 1 card or stop any Submission.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Flying Diving Corner Steel Chair Leg Sault
   db_uuid: 56c4a43ea5424288b7cb0de425e9c514
   srgpc_url: https://www.srgpc.net/cards/2/flying-diving-corner-steel-chair-leg-sault/
@@ -6680,6 +6705,7 @@
     If the Crowd Meter is 2 or greater stop any Lead Submission.'
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Impact Drop
   db_uuid: b4d18381213546d099172a4aa75736a6
   srgpc_url: https://www.srgpc.net/cards/2/impact-drop/
@@ -6690,6 +6716,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Lead Submission.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Kitty-Cat-A-Pult
   db_uuid: b9b122f7023049b2bcf64d563f415c84
   srgpc_url: https://www.srgpc.net/cards/2/kitty-cat-a-pult/
@@ -7196,6 +7223,7 @@
   card_text: Each player flips 1 card or stop any Lead Strike.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Eye Gouge
   db_uuid: 1871568baeab440487a8e45e175b5dc4
   srgpc_url: https://www.srgpc.net/cards/3/eye-gouge/
@@ -7389,6 +7417,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Lead Strike.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Microphone Swing
   db_uuid: 9fa7dd6a34564c79bfcef45456652739
   srg_url: https://supershowthegame.com/product/03-microphone-swing/
@@ -7516,6 +7545,7 @@
     If the Crowd Meter is 2 or greater stop any Lead Strike.'
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Snap Headlock
   db_uuid: 8fea0c80200f497c920d95c56af5a51b
   srgpc_url: https://www.srgpc.net/cards/3/snap-headlock
@@ -7768,6 +7798,7 @@
   card_text: Each player shuffles their deck or stop any Follow Up Grapple.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Capoeira Kick
   db_uuid: d898f79793e14c3b9c408978c774bed8
   srgpc_url: https://www.srgpc.net/cards/4/capoeira-kick/
@@ -7846,6 +7877,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Follow Up Grapple.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Going Over The Drumstick
   db_uuid: 0f7e1e633d4d41ac8c6d5d3e5fd646b1
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-drumstick/
@@ -8004,6 +8036,7 @@
   card_text: Each player flips 1 card or stop any Follow Up Grapple.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Meditate
   db_uuid: a80323c57af7429999f35b162d42ce73
   srgpc_url: https://www.srgpc.net/cards/4/meditate/
@@ -8275,6 +8308,7 @@
   tags:
     - Super Lucha
   text_lines_count: 3
+  is_stop: true
 - name: Tornado Kick
   db_uuid: a9198188719949a68fa6cbcdc693e318
   srgpc_url: https://www.srgpc.net/cards/4/tornado-kick/
@@ -8287,6 +8321,7 @@
     If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.'
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Twisting Lash
   db_uuid: 448f1b0759cc4c4b8b816b80a7218be4
   srgpc_url: https://www.srgpc.net/cards/4/twisting-lash/
@@ -8299,6 +8334,7 @@
     Draw 1 card. Your opponent randomly buries 1 card in their hand.'
   tags: []
   text_lines_count: 4
+  is_stop: true
 - name: Going Over The Thumbtacks
   db_uuid: 8bc1c4bcabc84fcf879e828b34479f37
   card_type: MainDeckCard
@@ -8324,6 +8360,7 @@
   tags:
     - Super Lucha
   text_lines_count: 4
+  is_stop: true
 - name: American Triple Skull Slam
   db_uuid: eb377f32850b46f5b6972f3186e94770
   srgpc_url: https://www.srgpc.net/cards/5/american-triple-skull-slam/
@@ -8334,6 +8371,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Follow Up Submission.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Apron Bomb
   db_uuid: e47598df708c4a638070213b9d5816a3
   srgpc_url: https://www.srgpc.net/cards/5/apron-bomb/
@@ -8401,6 +8439,7 @@
   tags:
     - Super Lucha
   text_lines_count: 3
+  is_stop: true
 - name: Catch Chicken Wing
   db_uuid: a61e57cc2b2c44c1bb4b008ec21ad1a9
   srgpc_url: https://www.srgpc.net/cards/5/catch-chicken-wing/
@@ -8426,6 +8465,7 @@
   card_text: Each player shuffles their deck or stop any Follow Up Submission.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Crunching Chain Assault
   db_uuid: c193e7feee8e4084a2e4fc86f81ee6d7
   srg_url: https://supershowthegame.com/product/05-crunching-steel-chain-assault/
@@ -8438,6 +8478,7 @@
 
     Draw 1 card, your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Deadlocked
   db_uuid: 8a77c055c89348709875ed148e54cc56
   srgpc_url: https://www.srgpc.net/cards/5/deadlocked/
@@ -8620,6 +8661,7 @@
   card_text: If the Crowd Meter is 1 or greater, stop any Follow Up Submission.  This match has no disqualifications.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: High Speed Suplex
   db_uuid: d9b088ded1714f5aaeb9b7e850b776d4
   srgpc_url: https://www.srgpc.net/cards/5/high-speed-suplex/
@@ -8632,6 +8674,7 @@
     If the Crowd Meter is 2 or greater, stop any Follow Up Submission.'
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Jawbreaker
   db_uuid: a9bdb0af14884bf384e0b6a94f23912c
   srgpc_url: https://www.srgpc.net/cards/5/jawbreaker/
@@ -8656,6 +8699,7 @@
   tags:
     - Old School Wave 3
   text_lines_count: 6
+  is_stop: true
 - name: Legendary Lockdown (Power)
   db_uuid: 31a28355b6814593b440d723981b119f
   srg_url: https://supershowthegame.com/product/05-legendary-lockdown/
@@ -8778,6 +8822,7 @@
   card_text: Each player flips 1 card or stop any Follow Up Submission.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Sidewind Wonder-Plex
   db_uuid: 3e7b44a7d6c146799ee6e4b9270e62b7
   srg_url: https://supershowthegame.com/product/05-sidewind-wonder-plex/
@@ -8851,6 +8896,7 @@
     - Old School Wave 2
     - Old School Wave 3
   text_lines_count: 4
+  is_stop: true
 - name: Toss Over The Rope
   db_uuid: d58db1f18d344e7fa452abf66231b477
   card_type: MainDeckCard
@@ -8863,6 +8909,7 @@
   tags:
     - Old School Wave 3
   text_lines_count: 5
+  is_stop: true
 - name: Swing And A Sledgehammer
   db_uuid: 283de487289f43ac8f438f83cea75a3e
   srgpc_url: https://www.srgpc.net/cards/5/swing-and-a-sledgehammer/
@@ -8879,6 +8926,7 @@
   text_lines_count: 5
   wants_keywords:
     - Sledgehammer
+  is_stop: true
 - name: Swing DDT
   db_uuid: c78f960127fe460598ba805fb555584f
   srgpc_url: https://www.srgpc.net/cards/5/swing-ddt/
@@ -8946,6 +8994,7 @@
   tags:
     - Super Lucha
   text_lines_count: 4
+  is_stop: true
 - name: A Welcomed Distraction
   db_uuid: 1b3e9ce9896645a6a0c35411a1295485
   srg_url: https://supershowthegame.com/product/06-a-welcomed-distraction/
@@ -8959,6 +9008,7 @@
     This match has no disqualifications.'
   tags: []
   text_lines_count: 4
+  is_stop: true
 - name: Ankle Trap
   db_uuid: d2186a790f7b4cd7ac6d496fb2f7657d
   srgpc_url: https://www.srgpc.net/cards/6/ankle-trap/
@@ -9005,6 +9055,7 @@
     - Old School Wave 2
     - Old School Wave 3
   text_lines_count: 4
+  is_stop: true
 - name: Armlock Over The Apron
   db_uuid: 98b751726e2349e687482b6c0813e1ed
   srgpc_url: https://www.srgpc.net/cards/6/armlock-over-the-apron/
@@ -9029,6 +9080,7 @@
   tags:
     - Old School Wave 3
   text_lines_count: 6
+  is_stop: true
 - name: Stump Puller
   db_uuid: e6e91c7a4dd8484c8d2c64628e927b35
   card_type: MainDeckCard
@@ -9041,6 +9093,7 @@
   tags:
     - Old School Wave 3
   text_lines_count: 5
+  is_stop: true
 - name: Blink
   db_uuid: 66a8fa9ceef141bdac634eb92b71beb3
   srgpc_url: https://www.srgpc.net/cards/6/blink/
@@ -9128,6 +9181,7 @@
     If the Crowd Meter is 2 or greater, stop any Follow Up Strike.'
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Cosmic Arm Trap
   db_uuid: 9d1ec574f3ee4daba7493c48f6a9de47
   srgpc_url: https://www.srgpc.net/cards/6/cosmic-trap/
@@ -9199,6 +9253,7 @@
   card_text: Each player adds the bottom card of their deck to their hand or stop any Follow Up Strike.
   tags: []
   text_lines_count: 3
+  is_stop: true
 - name: Embrace The Cringe
   db_uuid: 938ca75d43e142b1888c5b961da26c61
   srgpc_url: https://www.srgpc.net/cards/6/embrace-the-cringe/
@@ -9272,6 +9327,7 @@
     Shuffle 1 card from your discard pile into your deck.'
   tags: []
   text_lines_count: 6
+  is_stop: true
 - name: Fujiwara Armbar
   db_uuid: 0471327d448c4712819f4702f90137ed
   srgpc_url: https://www.srgpc.net/cards/6/fujiwara-armbar/
@@ -9412,6 +9468,7 @@
   tags:
     - Super Lucha
   text_lines_count: 3
+  is_stop: true
 - name: Knee Bar
   db_uuid: b14038b10078470084fa4f97930f7f3d
   srgpc_url: https://www.srgpc.net/cards/6/knee-bar/
@@ -9451,6 +9508,7 @@
   card_text: Each player flips 1 card or stop any Follow Up Strike.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Scissor Me Handsome Pineapple
   db_uuid: 1dd43170465745e386e637e9a5d9faec
   srgpc_url: https://www.srgpc.net/cards/6/scissor-me-handsome-pineapple/
@@ -9467,6 +9525,7 @@
   text_lines_count: 5
   wants_keywords:
     - Pineapple
+  is_stop: true
 - name: Shoulder Buster
   db_uuid: e22bf860d2794d1398902aa9e8c63f4c
   srgpc_url: https://www.srgpc.net/cards/6/shoulder-buster/
@@ -9493,6 +9552,7 @@
   text_lines_count: 5
   wants_keywords:
     - Ladder
+  is_stop: true
 - name: Sleeper Bomb
   db_uuid: 1185da00a9954f3690d25ea9b05f8506
   srg_url: https://supershowthegame.com/product/06-sleeper-bomb/
@@ -9550,6 +9610,7 @@
   card_text: Each player shuffles their deck or stop any Follow Up Strike.
   tags: []
   text_lines_count: 2
+  is_stop: true
 - name: Work Over
   db_uuid: 94d587d3610e4f72b4fd918cca53c5c8
   srgpc_url: https://www.srgpc.net/cards/6/work-over/
@@ -12729,6 +12790,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Surprise Attack
   db_uuid: 9318fbd151b341d4a2cbec9c920a07cf
   srgpc_url: https://www.srgpc.net/cards/10/surprise-attack/
@@ -14150,6 +14212,7 @@
   deck_card_number: 13
   card_text: Stop any Finish Grapple that cannot be stopped. Your opponent's maximum hand size is -1.
   tags: []
+  is_stop: true
 - name: Al13N Invasion (Submission)
   db_uuid: 9e901f9a7d654524b28debe00a753ba4
   srgpc_url: https://www.srgpc.net/cards/13/al13n-invasion/
@@ -14161,6 +14224,7 @@
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Baseball Bat Takeover
   db_uuid: 7f1e6865feaa4b7da354a562f0ef394b
   card_type: MainDeckCard
@@ -14175,6 +14239,7 @@
     - Baseball Bat
   wants_keywords:
     - Baseball Bat
+  is_stop: true
 - name: Catch The Baseball Bat
   db_uuid: b2f1ac1ff5f74af08c8c023e13254d90
   card_type: MainDeckCard
@@ -14189,6 +14254,7 @@
     - Baseball Bat
   wants_keywords:
     - Baseball Bat
+  is_stop: true
 - name: American Air Assault
   db_uuid: 495df9f58c564dc889ef0815853a4a78
   srgpc_url: https://www.srgpc.net/cards/13/american-air-assault/
@@ -14209,6 +14275,7 @@
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Basement Dropkick
   db_uuid: 2c1156270a824e5dbd35326200abbe20
   srgpc_url: https://www.srgpc.net/cards/13/basement-dropkick/
@@ -14220,6 +14287,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Boot To The Head
   db_uuid: b8175340989a4f8e9d9ba17deddfc0c7
   srgpc_url: https://www.srgpc.net/cards/13/boot-to-the-head/
@@ -14231,6 +14299,7 @@
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: Break The Seal (Strike)
   db_uuid: 0501c8fc842843438d921f6a4e6e4633
   srgpc_url: https://www.srgpc.net/cards/13/break-the-seal/
@@ -14253,6 +14322,7 @@
   deck_card_number: 13
   card_text: Each player flips 1 card or if your Strike skill is greater than your opponent's Strike skill, stop any Grapple.
   tags: []
+  is_stop: true
 - name: Chained Elbow Slam
   db_uuid: e7399975fe9f45aeb5119f6478fac7db
   srgpc_url: https://www.srgpc.net/cards/13/chained-elbow-slam/
@@ -14264,6 +14334,7 @@
   tags: []
   wants_keywords:
     - Chain
+  is_stop: true
 - name: Charging Spear (Strike)
   db_uuid: 12f9cb40b0f9400281f9ca96ab56b638
   srgpc_url: https://www.srgpc.net/cards/13/charging-spear/
@@ -14277,6 +14348,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Cold Cocked Elbow
   db_uuid: 6eaf5c5b34b04687b22d44b3e6bc7492
   srgpc_url: https://www.srgpc.net/cards/13/cold-cocked-elbow/
@@ -14297,6 +14369,7 @@
 
     Draw 1 card then bury 1 card in your hand.'
   tags: []
+  is_stop: true
 - name: Corner Slingshot (Agility)
   db_uuid: 2faf498a93224155b250b76c5fdaaf6a
   srgpc_url: https://www.srgpc.net/cards/13/corner-slingshot/
@@ -14333,6 +14406,7 @@
     - Drumstick
   wants_keywords:
     - Drumstick
+  is_stop: true
 - name: Drumstick Takeover
   db_uuid: ff8b564832954c228ea4301432a9dbee
   srgpc_url: https://www.srgpc.net/cards/13/drumstick-takeover/
@@ -14346,6 +14420,7 @@
     - Drumstick
   wants_keywords:
     - Drumstick
+  is_stop: true
 - name: Duck 1 Take 1 (V1)
   db_uuid: d69fcd5666884f83a2d6d88210c737b1
   spotlight: true
@@ -14358,6 +14433,7 @@
 
     When this card is in your discard pile, if your opponent stops a Strike, you may add it to your hand.'
   tags: []
+  is_stop: true
 - name: Duck 1 - Take 1 (V2)
   db_uuid: a0befa0f98384d7a891b0b6574737b36
   spotlight: true
@@ -14368,6 +14444,7 @@
   card_text: If either player stopped a card last turn, this card is also a Lead.  When this card is in your discard pile, and either player stops a Strike, you may add this card to your hand.
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Enzuigiri (Strike)
   db_uuid: 1ce5dc9c3d9749db80cdbc265e5876a8
   srgpc_url: https://www.srgpc.net/cards/13/enzuigiri-strike/
@@ -14405,6 +14482,7 @@
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Flying Body Press (V1)
   db_uuid: 350c43e697de4f799d0e277874198773
   srgpc_url: https://www.srgpc.net/cards/13/flying-body-press/
@@ -14505,6 +14583,7 @@
 
     Your next turn roll is +1.'
   tags: []
+  is_stop: true
 - name: Hedonist
   db_uuid: 938e767fa57645fcad954c65175536f3
   srgpc_url: https://www.srgpc.net/cards/13/hedonist/
@@ -14560,6 +14639,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  is_stop: true
 - name: Kick In The Ropes
   db_uuid: 095264251cae480981abcfcd179702da
   srgpc_url: https://www.srgpc.net/cards/13/kick-in-the-ropes/
@@ -14583,6 +14663,7 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Flying Fist Drop
   db_uuid: 5f6a8cb4b55c4c98866fb2e6a650e480
   card_type: MainDeckCard
@@ -14761,6 +14842,7 @@
   card_text: If your Strike skill is greater than your opponent's Strike skill, stop any Grapple.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: Running Lariat (Strike)
   db_uuid: ad9f1abb83d4415e8ff64e7c0a633c7b
   card_type: MainDeckCard
@@ -14804,6 +14886,7 @@
     - Ladder
   wants_keywords:
     - Ladder
+  is_stop: true
 - name: Slingshot Stomp (Submission)
   db_uuid: 15c2381d802d46bb8bea9562313fb44a
   srgpc_url: https://www.srgpc.net/cards/13/slingshot-stomp/
@@ -14817,6 +14900,7 @@
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Spinning Crossbody
   db_uuid: 7bc470809ecf416cb804fee581fb230f
   srgpc_url: https://www.srgpc.net/cards/13/spinning-crossbody/
@@ -14877,6 +14961,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Steel Chain Spin
   db_uuid: f40febdff67946279c449f9b8a10e19d
   srg_url: https://supershowthegame.com/product/13-steel-chain-spin/
@@ -14903,6 +14988,7 @@
 
     If your Agility skill is at least 2 greater than your opponent''s Agility skill, stop any Grapple.'
   tags: []
+  is_stop: true
 - name: Swinging Kicks
   db_uuid: ca4a1948d379433584f3e9d061032d91
   srgpc_url: https://www.srgpc.net/cards/13/swinging-kicks/
@@ -14914,6 +15000,7 @@
 
     Look at your opponent''s hand.'
   tags: []
+  is_stop: true
 - name: Takeover With The Kendo Stick (V1)
   db_uuid: 85ca3029225048888debcb1681bc1400
   srgpc_url: https://www.srgpc.net/cards/13/takeover-with-the-kendo-stick-v2/
@@ -15056,6 +15143,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  is_stop: true
 - name: Unreal Rope Balance
   db_uuid: 69023ec550614c05a8fa91ffa451e2e0
   srgpc_url: https://www.srgpc.net/cards/13/unreal-rope-balance/
@@ -15065,6 +15153,7 @@
   deck_card_number: 13
   card_text: Each player flips 1 card or if your Agility skill is greater than your opponent's Agility skill, stop any Grapple.
   tags: []
+  is_stop: true
 - name: Ura-zuki (Technique)
   db_uuid: b4d1d9bc02934c3b96ae58c4ad89e387
   srgpc_url: https://www.srgpc.net/cards/13/ura-zuki/
@@ -15078,6 +15167,7 @@
   tags: []
   requirements:
     - min_technique: 8
+  is_stop: true
 - name: Al13n Boot Drop
   db_uuid: fe6c2777a7e249438a2842f9c888d685
   srgpc_url: https://www.srgpc.net/cards/14/al13n-boot-drop/
@@ -15158,6 +15248,7 @@
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Throw Into The Turnbuckle
   db_uuid: 62f6c71adda247b2bd554b946f704932
   srg_url: https://supershowthegame.com/product/14-throw-into-the-turnbuckle-dojo-unlocked-from-gp2/
@@ -15216,6 +15307,7 @@
     - Guitar
   wants_keywords:
     - Guitar
+  is_stop: true
 - name: Catch The Ropes (Agility)
   db_uuid: 3aebaea664064346b166bff127e16ffc
   srgpc_url: https://www.srgpc.net/cards/14/catch-the-ropes/
@@ -15260,6 +15352,7 @@
   requirements:
     - min_power: 10
     - min_grapple: 9
+  is_stop: true
 - name: Corner Snake Eyes
   db_uuid: 353c577e950b40e48cde04d6198a46a3
   srgpc_url: https://www.srgpc.net/cards/14/corner-snake-eyes/
@@ -15290,6 +15383,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Dangerous Slam
   db_uuid: aae536d617944eb8aff4133f0bcc5e47
   srgpc_url: https://www.srgpc.net/cards/14/dangerous-slam/
@@ -15301,6 +15395,7 @@
 
     If your Power skill is at least 2 greater than your opponent''s Power skill, stop any Submission.'
   tags: []
+  is_stop: true
 - name: Dangerous Suplex
   db_uuid: b5001c5af3ca4df39a38f6914b068d7e
   srgpc_url: https://www.srgpc.net/cards/14/dangerous-suplex/
@@ -15312,6 +15407,7 @@
 
     Look at your opponent''s hand.'
   tags: []
+  is_stop: true
 - name: DDT
   db_uuid: 226b283843d6423cabe6fa55cfa038ae
   srgpc_url: https://www.srgpc.net/cards/14/ddt/
@@ -15322,6 +15418,7 @@
   card_text: If your Grapple skill is greater than your opponent's Grapple skill, stop any Submission.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: DDT (Grapple)
   db_uuid: a572f334141f4ffca56ea83153d1e67a
   card_type: MainDeckCard
@@ -15396,6 +15493,7 @@
   tags: []
   requirements:
     - min_power: 8
+  is_stop: true
 - name: Falling Powerslam
   db_uuid: 22ce4c4eb4f14b6cae463afced6d8b32
   srgpc_url: https://www.srgpc.net/cards/14/flipping-powerslam/
@@ -15408,6 +15506,7 @@
     - Old School Wave 1
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Fisherman Suplex
   db_uuid: 1fcdaa5ac7814c0a97dcb2288e2e385b
   srgpc_url: https://www.srgpc.net/cards/14/fisherman-suplex/
@@ -15432,6 +15531,7 @@
 
     Draw 1 card then bury 1 card in your hand.'
   tags: []
+  is_stop: true
 - name: Flipping Powerslam
   db_uuid: 78e15b690a4243fbacafd2c9f5e6bf4c
   card_type: MainDeckCard
@@ -15459,6 +15559,7 @@
     - Guitar
   wants_keywords:
     - Guitar
+  is_stop: true
 - name: Head Scissor Takedown
   db_uuid: 80f1be665cd44eb28b47fc7306fe5911
   srgpc_url: https://www.srgpc.net/cards/14/head-scissor-takedown/
@@ -15470,6 +15571,7 @@
   tags: []
   wants_keywords:
     - Chain
+  is_stop: true
 - name: Heel Sweep
   db_uuid: 490e65a4366e45c3aa27395ffe5dc2f6
   srgpc_url: https://www.srgpc.net/cards/14/heel-sweep/
@@ -15563,6 +15665,7 @@
   deck_card_number: 14
   card_text: Each player flips 1 card or if your Grapple skill is greater than your opponent's Grapple skill, stop any Submission.
   tags: []
+  is_stop: true
 - name: Limit Break
   db_uuid: 5b460bf5513a4c1a8f41d94a5dce5f79
   srgpc_url: https://www.srgpc.net/cards/14/limit-break/
@@ -15574,6 +15677,7 @@
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Lower Lumbar Buster
   db_uuid: 3a097daa7f88462d9dba04f46c112486
   srgpc_url: https://www.srgpc.net/cards/14/lower-lumbar-buster/
@@ -15606,6 +15710,7 @@
 
     Each player reveals 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Oklahoma Stampede (Grapple)
   db_uuid: d45705f3ea974566b7a5f1b853184e38
   card_type: MainDeckCard
@@ -15642,6 +15747,7 @@
 
     Your next turn roll is +1.'
   tags: []
+  is_stop: true
 - name: Power Breaker
   db_uuid: 9d914e3bfff2443abd5597980cf8c503
   srgpc_url: https://www.srgpc.net/cards/14/power-breaker/
@@ -15653,6 +15759,7 @@
 
     Look at your opponent''s hand.'
   tags: []
+  is_stop: true
 - name: Pull Down The Ropes (Grapple)
   db_uuid: 30bf8aad2264401fb07376bc982dab12
   srgpc_url: https://www.srgpc.net/cards/14/pull-down-the-ropes/
@@ -15666,6 +15773,7 @@
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Radical Bomb
   db_uuid: d9e11573cc9443d1ac7f112d829d70cb
   srgpc_url: https://www.srgpc.net/cards/14/radical-bomb/
@@ -15701,6 +15809,7 @@
   tags: []
   requirements:
     - min_power: 8
+  is_stop: true
 - name: Samoan Driver
   db_uuid: 17e2e79d0be0418aa3e23b341dd70bd3
   srgpc_url: https://www.srgpc.net/cards/14/samoan-driver/
@@ -15745,6 +15854,7 @@
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Snap Back Drop
   db_uuid: 61d610a69c7b44c7a8764f0812219451
   srgpc_url: https://www.srgpc.net/cards/14/snap-back-drop/
@@ -15770,6 +15880,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  is_stop: true
 - name: Spike Powerbomb
   db_uuid: 47621b3eb87e4e4bb07b8099e148629d
   srgpc_url: https://www.srgpc.net/cards/14/spike-powerbomb/
@@ -15781,6 +15892,7 @@
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: Spine Into The Ring Apron
   db_uuid: 42b8683049b04585af942d7a2fa61d5d
   srgpc_url: https://www.srgpc.net/cards/14/spine-into-the-ring-apron/
@@ -15794,6 +15906,7 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Springboard Cutter
   db_uuid: 2d99a58207ac44b29a2285b740a65169
   srgpc_url: https://www.srgpc.net/cards/14/springboard-stunner/
@@ -15817,6 +15930,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Surprise Cutter (V1)
   db_uuid: f1ad724d2fc547ddb9ba0371556143ee
   spotlight: true
@@ -15829,6 +15943,7 @@
 
     When this card is in your discard pile and your opponent stops a Grapple, add this card to your hand.'
   tags: []
+  is_stop: true
 - name: Surprise Cutter (V2)
   db_uuid: b376e984f4674698bff5d50f2f020000
   spotlight: true
@@ -15841,6 +15956,7 @@
     When this card is in your discard pile, and either player stops a Grapple, you may add this card to your hand.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Takeover With The Steel Chair
   db_uuid: 2be35a3f9b4c44b89dd396bdde9c1811
   srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-steel-chair-v2/
@@ -15911,6 +16027,7 @@
     - Table
   wants_keywords:
     - Table
+  is_stop: true
 - name: Toss Your Dad Over The Top
   db_uuid: 6d46cbc369c949a680d16031bd1b9b2a
   srgpc_url: https://www.srgpc.net/cards/14/toss-your-dad-over-the-top/
@@ -15971,6 +16088,7 @@
   deck_card_number: 14
   card_text: Each player flips 1 card or if your Power skill is greater than your opponent's Power skill, stop any Submission.
   tags: []
+  is_stop: true
 - name: Sub-Atomic Drop
   db_uuid: 73d3cba0ab4f4dd987fadc17f9909c3a
   srgpc_url: https://www.srgpc.net/cards/14/sub-atomic-drop/
@@ -16047,6 +16165,7 @@
 
     When this card is in your discard pile and your opponent stops a Submission, add this card to your hand.'
   tags: []
+  is_stop: true
 - name: Apply Leverage (V2)
   db_uuid: e8f1b3d72942407cbd7bb16d5812b6e0
   spotlight: true
@@ -16601,6 +16720,7 @@
 
     Draw 1 card then bury 1 card in your hand.'
   tags: []
+  is_stop: true
 - name: Run The Ropes
   db_uuid: 843766b1914d4b3698795d4968d7c145
   srgpc_url: https://www.srgpc.net/cards/15/run-the-ropes/
@@ -16901,6 +17021,7 @@
   tags: []
   wants_keywords:
     - Chain
+  is_stop: true
 - name: You Outkicked Your Coverage, Pal!
   db_uuid: 66e7786eb0da4a029ae005fae8d9f54a
   card_type: MainDeckCard
@@ -19410,6 +19531,7 @@
   deck_card_number: 19
   card_text: If your opponent has another Grapple in play, stop any Grapple or each player chooses 1 card their opponent has in play and discards it.
   tags: []
+  is_stop: true
 - name: All American Baattering Ram
   db_uuid: 8c735afc21ea420f8b41543267be7950
   srgpc_url: https://www.srgpc.net/cards/19/all-american-baattering-ram/
@@ -19436,6 +19558,7 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Baseball Bat Knockdown
   db_uuid: a45e9e87f4fd45b1a724094ae5864092
   srgpc_url: https://www.srgpc.net/cards/19/baseball-bat-knockdown/
@@ -19451,6 +19574,7 @@
     - Baseball Bat
   wants_keywords:
     - Baseball Bat
+  is_stop: true
 - name: Blindside Kick
   db_uuid: 150a02faff9842b1b5862dc74e737650
   srgpc_url: https://www.srgpc.net/cards/19/blindside-kick/
@@ -19460,6 +19584,7 @@
   deck_card_number: 19
   card_text: Each player flips 1 card or if your opponent has another Grapple in play, stop any Grapple.
   tags: []
+  is_stop: true
 - name: Blindside Smash
   db_uuid: 6ff9ea12ebc84264b9a6e3ccc31c6f2a
   srgpc_url: https://www.srgpc.net/cards/19/blindside-smash/
@@ -19492,6 +19617,7 @@
 
     This card counts as 2 Follow Up Strikes in play.'
   tags: []
+  is_stop: true
 - name: Cosmic Steel Chain Whip
   db_uuid: b9cd5a40c2004d829cca4225a340ee07
   spotlight: true
@@ -19517,6 +19643,7 @@
 
     or each player buries 1 card in their discard pile.'
   tags: []
+  is_stop: true
 - name: Counter Punching (Agility)
   db_uuid: fa47c664aa2f4c7eb750d8176bbfd4e7
   srgpc_url: https://www.srgpc.net/cards/19/counter-punching/
@@ -19530,6 +19657,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  is_stop: true
 - name: Death Defying Elbow Drop (V1)
   db_uuid: 0c0a3d3523af430595a897fa757e9c43
   srgpc_url: https://www.srgpc.net/cards/19/death-defying-elbow-drop/
@@ -19587,6 +19715,7 @@
   deck_card_number: 19
   card_text: Each player adds the bottom card of their deck to their hand or if your opponent has another Grapple in play, stop any Grapple.
   tags: []
+  is_stop: true
 - name: Dragon Gate Crash
   db_uuid: b687f6ae6f354444a7f4a1a08cad5537
   srgpc_url: https://www.srgpc.net/cards/19/dragon-gate-crash/
@@ -19600,6 +19729,7 @@
 
     If this is a Steel Cage or Liger''s Den match, you may flip both cards instead.'
   tags: []
+  is_stop: true
 - name: Drumstick Knockdown
   db_uuid: 745503fbb1f5497a98fda0207590e1a7
   srgpc_url: https://www.srgpc.net/cards/19/drumstick-knockdown/
@@ -19615,6 +19745,7 @@
     - Drumstick
   wants_keywords:
     - Drumstick
+  is_stop: true
 - name: Finger Stomp
   db_uuid: 45d3fecd7df942d1a18f22b96844391c
   srgpc_url: https://www.srgpc.net/cards/19/finger-stomp/
@@ -19635,6 +19766,7 @@
 
     +1 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: Gut Punch (V2)
   db_uuid: 0331aec0751a45a5a12d90fa519def03
   card_type: MainDeckCard
@@ -19645,6 +19777,7 @@
 
     +2 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: Head Over Yeet
   db_uuid: 5f8e48c7f7bf4871a1ec9cb9f812f205
   srgpc_url: https://www.srgpc.net/cards/19/head-over-yeet/
@@ -19689,6 +19822,7 @@
     - Kendo Stick
   wants_keywords:
     - Kendo Stick
+  is_stop: true
 - name: Hold The Pineapple
   db_uuid: 0fdc7f47bb1c4531b6484c95be92cbed
   srgpc_url: https://www.srgpc.net/cards/19/hold-the-pineapple/
@@ -19704,6 +19838,7 @@
     - Pineapple
   wants_keywords:
     - Pineapple
+  is_stop: true
 - name: Isolate And Attack (Strike)
   db_uuid: 0fc3b4ee34244f48a7bd75e4d38c351b
   srgpc_url: https://www.srgpc.net/cards/19/isolate-and-attack/
@@ -19730,6 +19865,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Kick To The Head
   db_uuid: 98e8f4755d09437789683e66d554df7b
   srgpc_url: https://www.srgpc.net/cards/19/kick-to-the-head/
@@ -19921,6 +20057,7 @@
     Your opponent cannot increase their turn rolls.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Outsider Distraction
   db_uuid: 9fc7d84e32f345d38278fd2a5a86a848
   srgpc_url: https://www.srgpc.net/cards/19/outsider-distraction/
@@ -19953,6 +20090,7 @@
   requirements:
     - min_agility: 10
     - min_strike: 9
+  is_stop: true
 - name: Power Punching
   db_uuid: 518c88dc8f0e4902b9342cb3b40280e7
   srgpc_url: https://www.srgpc.net/cards/19/power-punching/
@@ -19975,6 +20113,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Punch Into The Turnbuckle (Agility)
   db_uuid: d2ffe1617c734e8fb50e0c0d98396a44
   srgpc_url: https://www.srgpc.net/cards/19/punch-into-the-turnbuckle/
@@ -19988,6 +20127,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  is_stop: true
 - name: Rain Down
   db_uuid: 3bf913cbb85f4a8ebdee84b5426d1745
   srgpc_url: https://www.srgpc.net/cards/19/rain-down/
@@ -20010,6 +20150,7 @@
 
     Your opponent randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Repeated Superkicks (Submission)
   db_uuid: e48ba3b7926a4b3680cfcaaefc2bdaa5
   srgpc_url: https://www.srgpc.net/cards/19/repeated-superkicks/
@@ -20023,6 +20164,7 @@
   tags: []
   requirements:
     - min_submission: 8
+  is_stop: true
 - name: Save The Bacon! (Strike)
   db_uuid: 83ad66c9de7345ebbf62cb3cb742793d
   srgpc_url: https://www.srgpc.net/cards/19/save-the-bacon/
@@ -20036,6 +20178,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Series Of Kicks
   db_uuid: 816eedf545494030bf30fb5e4b6e6a8f
   srgpc_url: https://www.srgpc.net/cards/19/series-of-kicks/
@@ -20075,6 +20218,7 @@
 
     Draw 2 cards.'
   tags: []
+  is_stop: true
 - name: Skull Kick
   db_uuid: 8d73406a2f5b4e079ae5804dce8f6934
   srgpc_url: https://www.srgpc.net/cards/19/skull-kick/
@@ -20095,6 +20239,7 @@
   deck_card_number: 19
   card_text: Each player shuffles 1 Strike from their discard pile into their deck or if your opponent has another Grapple in play, stop any Grapple.
   tags: []
+  is_stop: true
 - name: Somersault Senton
   db_uuid: 9645c367bb6f4bca8c9da5c138411180
   srgpc_url: https://www.srgpc.net/cards/19/somersault-senton/
@@ -20158,6 +20303,7 @@
 
     Each player reveals 2 cards in their hand.'
   tags: []
+  is_stop: true
 - name: That's A Paddlin'
   db_uuid: aae4ad8b102040c39acb1f7c3f3f2762
   srgpc_url: https://www.srgpc.net/cards/19/thats-a-paddlin/
@@ -20168,6 +20314,7 @@
   card_text: If your opponent has another Grapple in play, stop any Finish Grapple. Draw 1 card.
   tags:
     - Super Lucha
+  is_stop: true
 - name: The 718 (Strike)
   db_uuid: e2015f24413a4dd68fc7ae78fba3d78a
   srgpc_url: https://www.srgpc.net/cards/19/the-718-strike/
@@ -20214,6 +20361,7 @@
     Your opponent cannot force you to move cards from your hand to any other location.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: The Hat Trick (Strike)
   db_uuid: 6c4269cddbd5419780da4c90fdf28e28
   srgpc_url: https://www.srgpc.net/cards/19/the-hat-trick/
@@ -20271,6 +20419,7 @@
     Each player buries 1 card in their hand.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Trust Drop
   db_uuid: 096182e3070b4b0391976ca44aebddf4
   srgpc_url: https://www.srgpc.net/cards/19/trust-drop/
@@ -20280,6 +20429,7 @@
   deck_card_number: 19
   card_text: If your opponent stops this card they bury 1 card in their hand.
   tags: []
+  is_stop: true
 - name: Drop Dead Gorgeous
   db_uuid: d8de3b1ba3f240f0a30f2540185da784
   card_type: MainDeckCard
@@ -20292,6 +20442,7 @@
 
     You cannot be prevented from double teaming or saving.'
   tags: []
+  is_stop: true
 - name: Fade Away
   db_uuid: 4cc0a60e6a104b5199ab267bb918454a
   card_type: MainDeckCard
@@ -20300,6 +20451,7 @@
   deck_card_number: 20
   card_text: If your opponent has another Submission in play, stop any Submission or each player chooses 1 card their opponent has in play and discards it.
   tags: []
+  is_stop: true
 - name: Airplane Slam
   db_uuid: 560ba7f5c61946f8828dcfde7cef7382
   srg_url: https://supershowthegame.com/product/08-airplane-spin/
@@ -20348,6 +20500,7 @@
     Your opponent cannot increase their turn rolls.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Backbuster (V1)
   db_uuid: c758940d0c504f949600594d9710644e
   srgpc_url: https://www.srgpc.net/cards/20/backbuster/
@@ -20368,6 +20521,7 @@
     Your opponent cannot force you to move cards from your hand to any other location.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Fierce Fisherman Suplex
   db_uuid: 82c256f957f848ef97a48f839d794e7c
   srgpc_url: https://www.srgpc.net/cards/20/fierce-fisherman-suplex/
@@ -20380,6 +20534,7 @@
     Draw 1 card.'
   tags:
     - Super Lucha
+  is_stop: true
 - name: Big Steel Chain Throw
   db_uuid: 65d6c368c28c4773aab606168c98e225
   spotlight: true
@@ -20405,6 +20560,7 @@
 
     Draw 2 cards.'
   tags: []
+  is_stop: true
 - name: Bridging Suplex
   db_uuid: 5671ce23f4d4456ba91c75c9c0f2e575
   srgpc_url: https://www.srgpc.net/cards/20/bridging-suplex/
@@ -20432,6 +20588,7 @@
   deck_card_number: 20
   card_text: Each player flips 1 card or if your opponent has another Submission in play, stop any Submission.
   tags: []
+  is_stop: true
 - name: Cultural Downfall
   db_uuid: 5d788c2cadd7423a867f0f1f4190665e
   srgpc_url: https://www.srgpc.net/cards/20/cultural-downfall/
@@ -20445,6 +20602,7 @@
   tags: []
   requirements:
     - min_power: 8
+  is_stop: true
 - name: Detroit Breaker Bomb
   db_uuid: 7e3b39ce46a24cdf8d7a84fba6cdaa2f
   srgpc_url: https://www.srgpc.net/cards/20/detroit-breaker-bomb/
@@ -20485,6 +20643,7 @@
   deck_card_number: 20
   card_text: If your opponent has another Submission in play, stop any Submission or each player buries 1 card in their discard pile.
   tags: []
+  is_stop: true
 - name: Drop On The Floor (#20)
   db_uuid: 05492d7935bc49b9bc54febac62d051c
   srgpc_url: https://www.srgpc.net/cards/20/drop-over-the-top/
@@ -20494,6 +20653,7 @@
   deck_card_number: 20
   card_text: Each player adds the bottom card of their deck to their hand or if your opponent has another Submission in play, stop any Submission.
   tags: []
+  is_stop: true
 - name: Drop Over The Top
   db_uuid: 1731e66b4e444f71a896cec4fce3f60b
   card_type: MainDeckCard
@@ -20588,6 +20748,7 @@
     - Guitar
   wants_keywords:
     - Guitar
+  is_stop: true
 - name: High Impact Back Drop (Strike)
   db_uuid: cd5501e9ef644b63ba9ae92ee448157e
   srgpc_url: https://www.srgpc.net/cards/20/high-impact-back-drop/
@@ -20601,6 +20762,7 @@
   tags: []
   requirements:
     - min_strike: 8
+  is_stop: true
 - name: Hold The Steel Chair
   db_uuid: cc6b18ddd1f04dd6aabdf531f9debaef
   srgpc_url: https://www.srgpc.net/cards/20/hold-the-steel-chair/
@@ -20614,6 +20776,7 @@
     - Steel Chair
   wants_keywords:
     - Steel Chair
+  is_stop: true
 - name: Hold The Trash Can
   db_uuid: cd22f710c8234b8e9288c42439366ea0
   srgpc_url: https://www.srgpc.net/cards/20/hold-the-trash-can/
@@ -20629,6 +20792,7 @@
     - Trash Can
   wants_keywords:
     - Trash Can
+  is_stop: true
 - name: Hurricanrana
   db_uuid: 3936e1072eb64e4ab600ba3f6107697a
   srgpc_url: https://www.srgpc.net/cards/20/hurricanrana/
@@ -20711,6 +20875,7 @@
 
     Each player reveals 2 cards in their hand.'
   tags: []
+  is_stop: true
 - name: Neckbreaker
   db_uuid: 636509a8a72d4e8fb340fafcf9b8e17d
   srgpc_url: https://www.srgpc.net/cards/20/neckbreaker/
@@ -20721,6 +20886,7 @@
   card_text: If your opponent has another Submission in play, stop any Submission.
   tags:
     - Old School Wave 1
+  is_stop: true
 - name: Never Backing Down
   db_uuid: c129fe5ea83c4caa97af3118a23e00a1
   card_type: MainDeckCard
@@ -20729,6 +20895,7 @@
   deck_card_number: 20
   card_text: Each player shuffles 1 Grapple from their discard pile into their deck or if your opponent has another Submission in play, stop any Submission.
   tags: []
+  is_stop: true
 - name: Pancake Slam
   db_uuid: 5f4475182857499db105c8c3c6661d23
   srgpc_url: https://www.srgpc.net/cards/20/panic-slam/
@@ -20761,6 +20928,7 @@
     Each player buries 1 card in their hand.'
   tags:
     - Old School Wave 3
+  is_stop: true
 - name: Press Slam (Grapple)
   db_uuid: 1a5d9a8a26a24f2cb51ee4b26499286b
   srgpc_url: https://www.srgpc.net/cards/20/press-slam-grapple/
@@ -20841,6 +21009,7 @@
 
     Each player reveals the top card of their deck and adds it to their hand.  If this is a Steel Cage or Liger''s Den match, you may flip both cards instead.'
   tags: []
+  is_stop: true
 - name: Sheer Drop Brainbuster
   db_uuid: abfa57f79c954676b1b24839c3b25646
   srgpc_url: https://www.srgpc.net/cards/20/sheer-drop-brainbuster/
@@ -20865,6 +21034,7 @@
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Skull Slam
   db_uuid: ff8842b730e4447ebf679e3444bf4b46
   srgpc_url: https://www.srgpc.net/cards/20/skull-slam/
@@ -20878,6 +21048,7 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+  is_stop: true
 - name: Slam Out Of The Ring
   db_uuid: 81dc3e518aaa4998a1d2ece11c417b23
   srgpc_url: https://www.srgpc.net/cards/20/slam-out-of-the-ring/
@@ -20916,6 +21087,7 @@
 
     +1 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: Spinebuster (V2)
   db_uuid: f31334d1d4f64e6399d1298430453621
   card_type: MainDeckCard
@@ -20926,6 +21098,7 @@
 
     +2 to your next turn roll.'
   tags: []
+  is_stop: true
 - name: STO Backbreaker
   db_uuid: 6bac102efff540539c5b90d1dfc982f4
   srgpc_url: https://www.srgpc.net/cards/20/sto-backbreaker/
@@ -20950,6 +21123,7 @@
 
     Your opponent randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Super Powerbomb (Power)
   db_uuid: 2ecb0737e9244d04807b32f573cdfeb9
   srgpc_url: https://www.srgpc.net/cards/20/super-powerbomb/
@@ -20963,6 +21137,7 @@
   tags: []
   requirements:
     - min_power: 8
+  is_stop: true
 - name: Super Shoulder Breaker
   db_uuid: 16ade5b3ef2e4713b596450e3ab48c3a
   card_type: MainDeckCard
@@ -21038,6 +21213,7 @@
   tags:
     - Old School Wave 2
     - Old School Wave 3
+  is_stop: true
 - name: Teaching From The Dark (Grapple)
   db_uuid: 8da7ef986bd24b6aafc65c8849a8f95a
   srgpc_url: https://www.srgpc.net/cards/20/teaching-from-the-dark/
@@ -21066,6 +21242,7 @@
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Thunderous Flex
   db_uuid: d66659b2f2c546fbbe3297116b753eb5
   srg_url: https://supershowthegame.com/product/20-thunderous-flex/
@@ -21131,6 +21308,7 @@
     Draw 2 cards.'
   tags:
     - Super Lucha
+  is_stop: true
 - name: A Powerful Hand Buster
   db_uuid: fc5de0a5e2b84c16b13e3cf24c0fb490
   srgpc_url: https://www.srgpc.net/cards/21/a-powerful-hand-buster/
@@ -21245,6 +21423,7 @@
   deck_card_number: 21
   card_text: If your opponent stops this card, take 1 card from your discard pile and add it to your hand.
   tags: []
+  is_stop: true
 - name: Body Tangle (Submission)
   db_uuid: 190d5544bfbf4d9fb7b5614a439e970f
   srgpc_url: https://www.srgpc.net/cards/21/body-tangle/
@@ -21551,6 +21730,7 @@
     Draw 1 card.'
   tags:
     - Super Lucha
+  is_stop: true
 - name: Kissing Booth
   db_uuid: 67b6e4bf89c34aebb78c2d5cc0a17b81
   srgpc_url: https://www.srgpc.net/cards/21/kissing-booth/
@@ -22399,6 +22579,7 @@
 
     Your next turn roll is +2.'
   tags: []
+  is_stop: true
 - name: Fire One Across The Bow (Strike)
   db_uuid: a5b3a331d4c942a7a22a5d309b2ab7f1
   srgpc_url: https://www.srgpc.net/cards/22/fire-one-across-the-bow/
@@ -22593,6 +22774,7 @@
   deck_card_number: 22
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
+  is_stop: true
 - name: The Opening Act
   db_uuid: be03498d58ad418f9ac634f5e4f03cf3
   srgpc_url: https://www.srgpc.net/cards/22/the-opening-act/
@@ -23336,6 +23518,7 @@
 
     Your next turn roll is +2.'
   tags: []
+  is_stop: true
 - name: Flipping Flapjacks Of Fury!
   db_uuid: 26339b0e3aad42b696ef156f744a572c
   srgpc_url: https://www.srgpc.net/cards/23/flipping-flapjacks-of-fury/
@@ -23517,6 +23700,7 @@
   deck_card_number: 23
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
+  is_stop: true
 - name: Kitchen Sink (#23)
   db_uuid: f14b10b2a096450f838be90cf6388f16
   srgpc_url: https://www.srgpc.net/cards/23/kitchen-sink/
@@ -24082,6 +24266,7 @@
 
     Your next turn roll is +2.'
   tags: []
+  is_stop: true
 - name: Blindside Bombing
   db_uuid: e25f63e0e895462d9bd668e8b6e81c32
   srgpc_url: https://www.srgpc.net/cards/24/blindside-bombing/
@@ -24288,6 +24473,7 @@
   deck_card_number: 24
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
+  is_stop: true
 - name: Finger Snap
   db_uuid: 97d109ed440744a597d7b1d52849b124
   srgpc_url: https://www.srgpc.net/cards/24/finger-snap/
@@ -25068,6 +25254,7 @@
   tags: []
   weapon_line:
     - Kendo Stick
+  is_stop: true
 - name: Backlash With The Ladder
   db_uuid: c74ab0024bfb41c2b0708763d2f382a4
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-ladder/
@@ -25081,6 +25268,7 @@
   tags: []
   weapon_line:
     - Ladder
+  is_stop: true
 - name: Backlash With The Pineapple
   db_uuid: a0d28bbe23ef46e9bbf6e54cba50ee35
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-pineapple/
@@ -25096,6 +25284,7 @@
     - Pineapple
   wants_keywords:
     - Pineapple
+  is_stop: true
 - name: Boss Beats
   db_uuid: a584ef6f4006424f896fd794e9041625
   srg_url: https://supershowthegame.com/product/25-boss-beats/
@@ -25170,6 +25359,7 @@
 
     If you are a Tag Team or a Trio, stop any Grapple.'
   tags: []
+  is_stop: true
 - name: Double Dropkick
   db_uuid: 93d23387cb9244a494310c617790054e
   srgpc_url: https://www.srgpc.net/cards/25/double-dropkick/
@@ -25179,6 +25369,7 @@
   deck_card_number: 25
   card_text: Each player flips 1 card or stop any Grapple.
   tags: []
+  is_stop: true
 - name: Double Heel Kick
   db_uuid: df924e5962fc402088ee34a8e498c622
   srgpc_url: https://www.srgpc.net/cards/25/double-heel-kick/
@@ -25323,6 +25514,7 @@
 
     Your Tag Team partner draws 1 card.'
   tags: []
+  is_stop: true
 - name: Mayhem Maul
   db_uuid: d908d9173f934beb844d9540b1f0087b
   srgpc_url: https://www.srgpc.net/cards/25/mayhem-maul/
@@ -25334,6 +25526,7 @@
 
     If the Crowd Meter is 2 or greater or this is a Steel Cage match, stop any Finish Grapple.'
   tags: []
+  is_stop: true
 - name: Mid-Air Collision
   db_uuid: 9242ea4bd0dd438291ff564490912bec
   srgpc_url: https://www.srgpc.net/cards/25/mid-air-collision/
@@ -25407,6 +25600,7 @@
   deck_card_number: 25
   card_text: Each player adds the bottom card of their deck to their hand or stop any Grapple.
   tags: []
+  is_stop: true
 - name: Roaring Elbow
   db_uuid: 9c30906a4adc4c9db0c20ac56095c486
   srgpc_url: https://www.srgpc.net/cards/25/roaring-elbow/
@@ -25576,6 +25770,7 @@
 
     Draw 2 cards. Your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Throat Chop
   db_uuid: 206f86d6c2d142e38ee895ea3235d383
   srgpc_url: https://www.srgpc.net/cards/25/throat-chop/
@@ -25656,11 +25851,11 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
-  tags: []
-  is_stop: true
-  rules_text: 'Stop any Submission.
+  card_text: 'Stop any Submission.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
+  tags: []
+  is_stop: true
 - name: Alpaca Slam
   db_uuid: 662a432d1fe84d3288ab055dff4f6021
   srgpc_url: https://www.srgpc.net/cards/26/alpaca-slam/
@@ -25741,6 +25936,7 @@
   tags: []
   weapon_line:
     - Steel Chair
+  is_stop: true
 - name: Backlash With The Steel Chair (V2)
   db_uuid: 08ba4390a2d54004a89c39aab45fa479
   card_type: MainDeckCard
@@ -25753,6 +25949,7 @@
   tags: []
   weapon_line:
     - Steel Chair
+  is_stop: true
 - name: Backlash With The Table
   db_uuid: c40c366f6db845e8bba9ba0ed13db1b9
   card_type: MainDeckCard
@@ -25765,6 +25962,7 @@
   tags: []
   weapon_line:
     - Table
+  is_stop: true
 - name: Backlash With The Trash Can
   db_uuid: ee4ad97e515c41c3896bbef266d6634f
   srgpc_url: https://www.srgpc.net/cards/26/backlash-with-the-trash-can/
@@ -25780,6 +25978,7 @@
     - Trash Can
   wants_keywords:
     - Trash Can
+  is_stop: true
 - name: Backslide
   db_uuid: 7549343d055948a489ed68e87f106550
   srg_url: https://supershowthegame.com/product/26-backslide/
@@ -25900,6 +26099,7 @@
 
     If the Crowd Meter is 2 or greater or this is a Steel Cage match, stop any Finish Submission.'
   tags: []
+  is_stop: true
 - name: Death Stomps
   db_uuid: 026360d7fbd040a6bbdc44fc5518ec17
   srgpc_url: https://www.srgpc.net/cards/26/death-stomps/
@@ -25982,6 +26182,7 @@
 
     Draw 2 cards. Your opponent randomly buries 1 card in their hand.'
   tags: []
+  is_stop: true
 - name: Double Arm Facebuster
   db_uuid: e3c472d899174869b7e0df26a6eb6023
   srgpc_url: https://www.srgpc.net/cards/26/double-arm-facebuster/
@@ -26031,6 +26232,7 @@
 
     If you are a Tag Team or a Trio, stop any Submission.'
   tags: []
+  is_stop: true
 - name: Double Underhook Back Buster
   db_uuid: b64cde3215014233a6ed42e1c882c1ea
   srgpc_url: https://www.srgpc.net/cards/26/double-underhook-back-buster/
@@ -26040,6 +26242,7 @@
   deck_card_number: 26
   card_text: Each player flips 1 card or stop any Submission.
   tags: []
+  is_stop: true
 - name: Dragon Control
   db_uuid: e087a44c624f425f80cfeb2d3dda3925
   srgpc_url: https://www.srgpc.net/cards/26/dragon-control/
@@ -26155,6 +26358,7 @@
   deck_card_number: 26
   card_text: Each player adds the bottom card of their deck to their hand or stop any Submission.
   tags: []
+  is_stop: true
 - name: Make It Rain
   db_uuid: 9404f75d867340f697198594c39d87b9
   srgpc_url: https://www.srgpc.net/cards/26/make-it-rain/
@@ -26466,6 +26670,7 @@
 
     Your Tag Team partner draws 1 card.'
   tags: []
+  is_stop: true
 - name: King's Whip
   db_uuid: c705c79f422d46df860ca9aba10e51f6
   card_type: MainDeckCard
@@ -26555,6 +26760,7 @@
   tags: []
   weapon_line:
     - Ring Step
+  is_stop: true
 - name: Backlash With The Ring Steps (V2)
   db_uuid: 88c840b9d8c94b16bb91355a4bcf243b
   card_type: MainDeckCard
@@ -26567,6 +26773,7 @@
   tags: []
   weapon_line:
     - Ring Step
+  is_stop: true
 - name: Backlash With The Steel Chain
   db_uuid: 1b1d4906d3144e00a5c3c64b3e5757f8
   srgpc_url: https://www.srgpc.net/cards/27/cradle-with-the-steel-chain/
@@ -26580,6 +26787,7 @@
   tags: []
   weapon_line:
     - Steel Chain
+  is_stop: true
 - name: Backlash With The Sledgehammer
   db_uuid: b86367853be34213bab45fce8d654b0d
   srgpc_url: https://www.srgpc.net/cards/27/backlash-with-the-sledgehammer/
@@ -26805,6 +27013,7 @@
 
     If the Crowd Meter is 2 or greater or this is a Steel Cage match, stop any Finish Strike.'
   tags: []
+  is_stop: true
 - name: Flip Out Of The Ring
   db_uuid: 1f5f8e9c5fe24125bca5d5c67f7aed69
   srgpc_url: https://www.srgpc.net/cards/27/flip-out-of-the-ring/
@@ -27705,6 +27914,7 @@
   tags: []
   related_cards:
     - f4a9e71c2fb446c192037af4278e7311
+  is_stop: true
 - name: Timely Ocarina
   db_uuid: c2512e91a35e4283baf01fbbd2358d30
   card_type: MainDeckCard
@@ -27912,6 +28122,7 @@
   related_cards:
     - fae93ed792e548029db624a4eb65c08d
     - 716732d07b1e4881b1f908405391b4a0
+  is_stop: true
 - name: Alex Kane
   db_uuid: 34172f8d50054d639928f3736621afd3
   srg_url: https://supershowthegame.com/product/alex-kane/
@@ -28555,6 +28766,7 @@
   tags: []
   related_cards:
     - 51aff101c37346fba003d6e1f21105b1
+  is_stop: true
 - name: The Prize Counter
   db_uuid: 4bf3c601a0634b4397b8f19e4de5ad12
   spotlight: true
@@ -30991,6 +31203,7 @@
   related_cards:
     - 98eb1b96fced4564a2792083660d3709
     - 180073d7502e46bd957a7379a99afe54
+  is_stop: true
 - name: You Won't Beat Me!
   db_uuid: cd64f01e7ff547c4853df37c39058a19
   card_type: MainDeckCard
@@ -31168,6 +31381,7 @@
   related_cards:
     - c532848bb45141a5814f044a590a80f8
     - fb9bb0244bed4be9b393fdd17778a2cb
+  is_stop: true
 - name: Big Game Leroy
   db_uuid: b9d9ab11e1104c798637faebafd14825
   srg_url: https://supershowthegame.com/product/big-game-leroy/
@@ -32102,6 +32316,7 @@
   tags: []
   related_cards:
     - 9e917043501e4163bf34be7ba7b6212f
+  is_stop: true
 - name: Colossal Choke
   db_uuid: dcf83ba2d954449193ce9daae2682f70
   card_type: MainDeckCard
@@ -32210,6 +32425,7 @@
   tags: []
   related_cards:
     - 48da9bdffa8744b0af0d37f59d56ba2e
+  is_stop: true
 - name: Derailed From Victory
   db_uuid: d3af14f38ee14bbe8932695ff85c7603
   card_type: MainDeckCard
@@ -36112,6 +36328,7 @@
   tags: []
   related_cards:
     - 5a74b42a67f04dc49ab389fa85990732
+  is_stop: true
 - name: Kaiser Wolf
   db_uuid: d06978f5f81f477bb9dd27d0287c0008
   srg_url: https://supershowthegame.com/product/kaiser-wold/
@@ -38463,6 +38680,7 @@
   related_cards:
     - 031f54737d3b44a791e52796563e64fb
     - 37ea70405f104388ac144a15b604e36b
+  is_stop: true
 - name: Cartwheel Kick (V2)
   db_uuid: 4a75602ab00a49d8beab048b06c373dc
   card_type: MainDeckCard
@@ -38905,6 +39123,7 @@
   tags: []
   related_cards:
     - 71989d2b62a44dafb3f0ad94537395c7
+  is_stop: true
 - name: Krampus
   db_uuid: 9aea25a1ebc64c38bcae52df7777e63e
   srgpc_url: https://www.srgpc.net/cards/competitors/krampus/
@@ -41968,6 +42187,7 @@
   tags: []
   related_cards:
     - 9cf747fb137c4f36a025d5194af5705c
+  is_stop: true
 - name: Captain El Shoes
   db_uuid: 1d055bd6b3664fa987d0f23da3cf3fd1
   srgpc_url: https://www.srgpc.net/competitors/captain-el-shoes/
@@ -42885,6 +43105,7 @@
   tags: []
   related_cards:
     - 9ef0e6cb61584512900eb71b7aa274a1
+  is_stop: true
 - name: The Fool's Errand
   db_uuid: 606a81234dec4f7a976af74ac1bbfecc
   card_type: MainDeckCard
@@ -46858,6 +47079,7 @@
   related_cards:
     - 2862f5de471b45539cbc9fedbe11aeb5
     - a6edec7629c74333afc0be9086e933d7
+  is_stop: true
 - name: Candy Coated Suicide
   db_uuid: 52123bba8ed047afbb0f68628d7265a7
   card_type: MainDeckCard
@@ -47835,6 +48057,7 @@
   tags: []
   related_cards:
     - 30db51ec9a66447eb781f3663d2b70a5
+  is_stop: true
 - name: Fox Assassin (V2)
   db_uuid: 483f70a0f19841288d1d8ea046225744
   card_type: SingleCompetitorCard
@@ -47891,6 +48114,7 @@
   tags: []
   related_cards:
     - 483f70a0f19841288d1d8ea046225744
+  is_stop: true
 - name: Emo Foxworthy
   db_uuid: 7d0a9983e49b4bd1b3ce01d60e9e8b4b
   card_type: SingleCompetitorCard
@@ -48557,6 +48781,7 @@
   tags: []
   related_cards:
     - e4717f091f0e489a9e0b16d29cf73fb1
+  is_stop: true
 - name: Funtime Bob (V1)
   db_uuid: b7b746a51bf5436da9c4ba172c7ff504
   srg_url: https://supershowthegame.com/product/funtime-bob/
@@ -48806,6 +49031,7 @@
   tags: []
   related_cards:
     - 0f15d434bd974b2a906aa62268028efb
+  is_stop: true
 - name: GDD (V1)
   db_uuid: 9df52313a2554e1eb4dd9e0eca8632f3
   srgpc_url: https://www.srgpc.net/cards/competitors/gdd/
@@ -51318,6 +51544,7 @@
   tags: []
   related_cards:
     - 1aeb79fc58f445b8ab7fe8bc2aebfcec
+  is_stop: true
 - name: Lullaby Of Woe
   db_uuid: 9b312da39bb34d778e436de7bdf7c757
   card_type: MainDeckCard
@@ -54049,6 +54276,7 @@
   tags: []
   related_cards:
     - 43ac7d0570b24608a28f525f00156ffe
+  is_stop: true
 - name: Titan's Chokeslam
   db_uuid: a3048e3c540a46709ce67d4cd6878b56
   card_type: MainDeckCard
@@ -55489,6 +55717,7 @@
     - b0f985ab713b4bc29df222f797d3c13e
     - e2bac1fd8d714ca8a1864b32dc79cb04
     - b25eb5160c88425cb1a8e36cb04dc9db
+  is_stop: true
 - name: Lily Mai (V2)
   db_uuid: e2bac1fd8d714ca8a1864b32dc79cb04
   srgpc_url: https://www.srgpc.net/competitor/lily-mai-v2/
@@ -55869,6 +56098,7 @@
   related_cards:
     - cf93b1f8e4794f98b4282c71d2e29234
     - a3dc1cd621024041800ecfc693c48b89
+  is_stop: true
 - name: Suicida Pact (V2)
   db_uuid: d98097576a584913b85979ee57cb21a5
   card_type: MainDeckCard
@@ -55918,6 +56148,7 @@
   related_cards:
     - cf93b1f8e4794f98b4282c71d2e29234
     - a3dc1cd621024041800ecfc693c48b89
+  is_stop: true
 - name: Suicida Pact (V1)
   db_uuid: 02938b9d7074477f94f5152e880e9dca
   card_type: MainDeckCard
@@ -58503,6 +58734,7 @@
     - 87f6c1678eaa4008bbdc8c3df45d36fa
     - 79d6196f1e334e54beba5be194847bc5
     - f6b76009bcb4461994a9d8bd57dd9ac4
+  is_stop: true
 - name: Jack Hunter Stunner
   db_uuid: 0b4e6988c37a4a64bfe9138d87c78d0f
   card_type: MainDeckCard
@@ -58933,6 +59165,7 @@
     - 7d6b5c3f0cfd4d7eba9f32935aa9664c
     - fe65f8f490b14ffdaca7c80756e652f6
     - 44630c22a56448b9a0f6af124078364d
+  is_stop: true
 - name: Board Control
   db_uuid: e9cb45033e004269b5302680800b1a4a
   card_type: MainDeckCard
@@ -59868,6 +60101,7 @@
   tags: []
   related_cards:
     - ef7590095e2b41abae70c4f60eb06bc5
+  is_stop: true
 - name: Doomsday
   db_uuid: 687f5c2914cb4f54be14c28a9f86ac9f
   card_type: MainDeckCard
@@ -65120,6 +65354,7 @@
   tags: []
   related_cards:
     - 6e915bbeb0b148a4a578992b50c63bbe
+  is_stop: true
 - name: Drop Toe Hold Onto A Steel Chair
   db_uuid: 79abad884e74407d902a6718297c24d3
   card_type: MainDeckCard
@@ -65455,6 +65690,7 @@
   tags: []
   related_cards:
     - 98dd6f69389340bbadb5b192792ea1f6
+  is_stop: true
 - name: Rhino Driver
   db_uuid: df6c0bcbb7784e38b55f58d2d0f10cb2
   card_type: MainDeckCard
@@ -67607,6 +67843,7 @@
   related_cards:
     - bbad60422a9c403b97980cc9efab48c1
     - 2f1fdc7ea8ff448f902d7ba425e2f167
+  is_stop: true
 - name: Grave Danger
   db_uuid: 8fdf933b857e445daaf7fbfbc3955a5e
   card_type: MainDeckCard
@@ -67622,6 +67859,7 @@
   related_cards:
     - bbad60422a9c403b97980cc9efab48c1
     - 2f1fdc7ea8ff448f902d7ba425e2f167
+  is_stop: true
 - name: Scarlett Graves (V2)
   db_uuid: 2f1fdc7ea8ff448f902d7ba425e2f167
   srgpc_url: https://www.srgpc.net/competitors/scarlett-graves-2/
@@ -69343,6 +69581,7 @@
   tags: []
   related_cards:
     - a1b507c0d9c243eaa9b9dbf8777f6db9
+  is_stop: true
 - name: Split
   db_uuid: 3f3f8b5b536443bb8552f182a2bf9fa0
   srgpc_url: https://www.srgpc.net/cards/competitors/split/
@@ -70671,6 +70910,7 @@
   tags: []
   related_cards:
     - 0e42a47bc46d470a9c8db554bb0edf6b
+  is_stop: true
 - name: TJ Marconi
   db_uuid: e14019134fab4819bfd60e35943ce375
   srgpc_url: https://www.srgpc.net/cards/competitors/tj-marconi/
@@ -70877,6 +71117,7 @@
   tags: []
   related_cards:
     - cd74ed7f79184db582a82ecd92058c28
+  is_stop: true
 - name: The Trash Compactor
   db_uuid: 8a6159551155457e8cd35041d144557e
   card_type: MainDeckCard
@@ -71594,6 +71835,7 @@
   tags: []
   related_cards:
     - ffd691775c394d1da1bf0fbd218453d9
+  is_stop: true
 - name: Troll Nelson
   db_uuid: 48cc9654a9c74d01943f0cb1eb0d7d67
   card_type: MainDeckCard
@@ -71610,6 +71852,7 @@
   tags: []
   related_cards:
     - ffd691775c394d1da1bf0fbd218453d9
+  is_stop: true
 - name: The Uncaged Beast
   db_uuid: 0beebc490ed0447f9a1323c470f94454
   srg_url: https://supershowthegame.com/product/uncaged-beast/
@@ -72374,6 +72617,7 @@
   tags: []
   related_cards:
     - 81fa1f8c73a04f7e8010d951be00e4c0
+  is_stop: true
 - name: Viral
   db_uuid: a35ca200648749e5be284b5904b94523
   srgpc_url: https://www.srgpc.net/cards/competitors/viral/
@@ -72967,6 +73211,7 @@
   tags: []
   related_cards:
     - f4d37bc8209e4db5b7eb75f4bdf8aaaf
+  is_stop: true
 - name: Ospreay-Style Figure-Four
   db_uuid: 88701c9710a24693ac7aa2a78ff63e61
   card_type: MainDeckCard
@@ -73335,6 +73580,7 @@
   related_cards:
     - 1d95016390584633a75af97a73f0e46e
     - 8ce90a57c8a3456c87e0407099515e87
+  is_stop: true
 - name: It's Clobbering Time
   db_uuid: 77262c21426b4e24a698a5a78fe4bad6
   card_type: MainDeckCard
@@ -73697,6 +73943,7 @@
     - 7ed49e996f284cc8a973dd9118ad4c90
   wants_keywords:
     - Steel Chain
+  is_stop: true
 - name: Zack Sabre Jr. (V2)
   db_uuid: 6359a3a6d77d45ae8e05f43c37b5a001
   srgpc_url: https://www.srgpc.net/cards/competitors/zack-sabre-jr-njpw/
@@ -73791,6 +74038,7 @@
   tags: []
   related_cards:
     - eae7c1b5fdc14e27bafc9106566cf89c
+  is_stop: true
 - name: Rage Quit
   db_uuid: cf12cdafb5054428a64efc2ea21f5462
   card_type: MainDeckCard
@@ -74528,6 +74776,7 @@
     - cf70eb630fbd4f35b55ca9df52b8c5c0
     - 20f71ac49c4b4f29998ebc7e69657087
     - 01294f0b05eb48ddaf8dd763b852a7ad
+  is_stop: true
 - name: Readiest Moonsault Ever
   db_uuid: e466fe26c2174300ad966f2f222ebc39
   card_type: MainDeckCard
@@ -78330,6 +78579,7 @@
   tags: []
   related_cards:
     - 7bc2886de7e34870819b0dd6536cdf8b
+  is_stop: true
 - name: Spur & Reins
   db_uuid: 125dd8e17ea14fd6ae5b3f03766c5863
   card_type: MainDeckCard
@@ -79817,6 +80067,7 @@
   tags: []
   related_cards:
     - d35236745f0a4554b20205b440660315
+  is_stop: true
 - name: A Spartan T-Bag
   db_uuid: 0b4a4ffe222c4de69d393001cec62018
   card_type: MainDeckCard
@@ -80551,6 +80802,7 @@
   tags: []
   related_cards:
     - 3913fe4166ac45be8219d7241b663d19
+  is_stop: true
 - name: The Bow Tie
   db_uuid: a553e9ebe4154ac1ac3f6c232ca801ed
   card_type: MainDeckCard
@@ -81154,6 +81406,7 @@
   tags: []
   related_cards:
     - f4a3aea48e544fac9e4edf24b5d07235
+  is_stop: true
 - name: The Back Stretch
   db_uuid: 8e191d075f8b421eb6fbdfc63a2d1d4d
   srg_url: https://supershowthegame.com/product/the-back-stretch/
@@ -81383,6 +81636,7 @@
 
     Add 1 card from your discard pile to your hand.'
   tags: []
+  is_stop: true
 - name: Down The Wormhole
   db_uuid: 16892f40e8e54697874f8eca021681d8
   srg_url: https://supershowthegame.com/product/boss-and-fauxtista-halloween/
@@ -83415,6 +83669,7 @@
   related_cards:
     - 3cc05805288f4e449952b5d86889671f
     - f54e8cac51c34f5b88b0b5fee2c87ce7
+  is_stop: true
 - name: 'Yeong-Wonhan Gomun: Eternal Torture'
   db_uuid: c37e48abe151472d939bdf1ce733222e
   card_type: MainDeckCard
@@ -83750,6 +84005,7 @@
   deck_card_number: 13
   card_text: If your Agility skill is greater than your opponent's Agility skill, stop any Follow Up or Finish Grapple, even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: Over The Top, But Not Out
   db_uuid: e90ddb5e35854ec6b68504c8c6b0c252
   card_type: MainDeckCard
@@ -83802,6 +84058,7 @@
   deck_card_number: 15
   card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Follow Up Strike or Finish Strike even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: Clothesline Over The Top Rope (#7)
   db_uuid: 4f3e2d273fae47659777c12652073c7b
   card_type: MainDeckCard
@@ -83920,6 +84177,7 @@
 
     Each player flips 1 card.'
   tags: []
+  is_stop: true
 - name: Fling Into The Ring Ropes
   db_uuid: 15b9f78c110d4fc98240d86813b40f86
   card_type: MainDeckCard
@@ -83931,6 +84189,7 @@
     Bury 1 Grapple in either player''s discard pile.'
   tags:
     - Super Lucha
+  is_stop: true
 - name: Death Riding DDT
   db_uuid: 85f73f91fe9549649baf47a5bafbaaf6
   srgpc_url: https://www.srgpc.net/cards/20/death-riding-ddt/
@@ -83942,6 +84201,7 @@
 
     Each player randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Cosmic Revolution
   db_uuid: 365916d3df4a41a28daff7e514519067
   srgpc_url: https://www.srgpc.net/cards/12/cosmic-revolution/
@@ -84027,6 +84287,7 @@
 
     Bury 1 Submission in either player''s discard pile.'
   tags: []
+  is_stop: true
 - name: Neck Spin
   db_uuid: fbe98a0ef0094575859e1cfe7d930689
   card_type: MainDeckCard
@@ -84839,6 +85100,7 @@
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Cosmic Fire Punch
   db_uuid: 18b396a4c4ca42dbb319801f107d0361
   srgpc_url: https://www.srgpc.net/13-cosmic-fire-punch/
@@ -84848,6 +85110,7 @@
   deck_card_number: 13
   card_text: If your Strike skill is greater than your opponent's Strike skill, stop any Follow Up Grapple or Finish Grapple even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: I Am The Table
   db_uuid: 31464fb1fb8c46ab9f6628d791148e11
   srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
@@ -84862,6 +85125,7 @@
     - Table
   wants_keywords:
     - Table
+  is_stop: true
 - name: Learning The House Rules
   db_uuid: 59e634f8a2ae4b8dab81176bfac5a327
   srgpc_url: https://www.srgpc.net/cards/13/learning-the-house-rules/
@@ -84873,6 +85137,7 @@
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Lucha Mode
   db_uuid: d2a4284f4c374c2996b9790e2c115b7e
   srg_url: https://supershowthegame.com/product/13-lucha-mode/
@@ -84885,6 +85150,7 @@
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: Rip It N Ship It
   db_uuid: 393b6e12d47c4891b5637a41bd13781d
   srgpc_url: https://www.srgpc.net/cards/13/rip-it-n-ship-it/
@@ -84929,6 +85195,7 @@
   tags: []
   weapon_line:
     - Thumbtack
+  is_stop: true
 - name: Takeover With The Thumbtacks
   db_uuid: de98bd303d724bb197f733ea3523ddb9
   card_type: MainDeckCard
@@ -84941,6 +85208,7 @@
   tags: []
   weapon_line:
     - Thumbtack
+  is_stop: true
 - name: Sadistic Slam (Power)
   db_uuid: b860109eea18449b945dc8a8fb0f12a6
   card_type: MainDeckCard
@@ -84996,6 +85264,7 @@
 
     Each player buries 1 card in their opponent''s discard pile.'
   tags: []
+  is_stop: true
 - name: Cosmic Big Business
   db_uuid: 1825d5a016d04dac9cd7304c37f13147
   srgpc_url: https://www.srgpc.net/cards/14/cosmic-big-business/
@@ -85005,6 +85274,7 @@
   deck_card_number: 14
   card_text: If your Grapple skill is greater than your opponent's Grapple skill, stop any Follow Up Submission or Finish Submission even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: Grab The Chair
   db_uuid: 08245d9f6530498aa8fb166dadaba65a
   srgpc_url: https://www.srgpc.net/cards/14/grab-the-chair/
@@ -85025,6 +85295,7 @@
   deck_card_number: 14
   card_text: If your Power skill is greater than your opponent's Power skill, stop any Follow Up Submission or Finish Submission even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: Lightning-Fast Whip
   db_uuid: d4a5a5ae81804b1da2903bae84f0f920
   srgpc_url: https://www.srgpc.net/cards/14/lightning-fast-whip/
@@ -85055,6 +85326,7 @@
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Attack In The Ropes
   db_uuid: 90b8a20b5a034fc1b304e027806f1a7a
   srgpc_url: https://www.srgpc.net/cards/15/attack-in-the-ropes/
@@ -85086,6 +85358,7 @@
   deck_card_number: 15
   card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Follow Up or Finish Strike, even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: 'Stunting Potion #51'
   db_uuid: d06fa40b158946f4b74de295052654b9
   srgpc_url: https://www.srgpc.net/cards/15/stunting-potion-51/
@@ -85097,6 +85370,7 @@
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
   tags: []
+  is_stop: true
 - name: Taunt From The Table
   db_uuid: 623e04e77164460d9594dbc95de258c4
   srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
@@ -85144,6 +85418,7 @@
   deck_card_number: 15
   card_text: If your Submission skill is greater than your opponent's Submission skill, stop any Follow Up Strike or Finish Strike even if it cannot be stopped.
   tags: []
+  is_stop: true
 - name: The Most Magical Hold
   db_uuid: 3b71288bbf584f9aadc08e68c6a90a83
   srgpc_url: https://www.srgpc.net/cards/15/the-most-magical-hold/
@@ -85418,6 +85693,7 @@
 
     The player with the fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: Choppin' Lumber
   db_uuid: 0bd12a18508846f7840d3c41b8e12655
   card_type: MainDeckCard
@@ -85429,6 +85705,7 @@
     Bury 1 Strike in either player''s discard pile.'
   tags:
     - Super Lucha
+  is_stop: true
 - name: Jumping Dodge
   db_uuid: e29e1de9075a4c41ba661755cdf69369
   srgpc_url: https://www.srgpc.net/cards/19/jumping-dodge/
@@ -85440,6 +85717,7 @@
 
     Each player randomly discards 1 card from their hand.'
   tags: []
+  is_stop: true
 - name: Middle Rope Missile Kick
   db_uuid: 9b8311f1f33d4ca3b312dcf5564da3a7
   card_type: MainDeckCard
@@ -85450,6 +85728,7 @@
 
     Each player flips 1 card.'
   tags: []
+  is_stop: true
 - name: He's My Friend, He's My Alibi
   db_uuid: 2fd9894b4a4b457895af25651c213398
   card_type: MainDeckCard
@@ -85460,6 +85739,7 @@
 
     Your opponent and your tag team partner draw 1 card.'
   tags: []
+  is_stop: true
 - name: Terror Strikes
   db_uuid: 9da20eb2255748b3aec0f1cb1f0dcac6
   srgpc_url: https://www.srgpc.net/cards/19/terror-strikes/
@@ -85471,6 +85751,7 @@
 
     The Crowd Meter is considered +1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Clear Off The Table
   db_uuid: 6ff609b823944c6692aa77e250a9030c
   srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
@@ -85485,6 +85766,7 @@
     - Table
   wants_keywords:
     - Table
+  is_stop: true
 - name: Old School Shoulder Breaker
   db_uuid: d84eea58cf254ddead5bb47036a30e11
   srgpc_url: https://www.srgpc.net/cards/20/old-school-shoulder-breaker/
@@ -85496,6 +85778,7 @@
 
     This card counts as 2 Follow Up Grapples in play.'
   tags: []
+  is_stop: true
 - name: Sizing You Up
   db_uuid: 0acae6bc97a04657952b738510883145
   srgpc_url: https://www.srgpc.net/cards/20/sizing-you-up/
@@ -85518,6 +85801,7 @@
 
     The Crowd Meter is considered +1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Wonderful Championship Mugs (Grapple)
   db_uuid: 64775305ff9544eaa4cd87992504fb13
   srgpc_url: https://www.srgpc.net/card/20/wonderful-championship-mugs/
@@ -85531,6 +85815,7 @@
   tags: []
   requirements:
     - min_grapple: 8
+  is_stop: true
 - name: Over The Shoulder Slam
   db_uuid: 7d8cb36169ed416297e003cc369a104f
   srgpc_url: https://www.srgpc.net/cards/20/over-the-shoulder-slam/
@@ -85542,6 +85827,7 @@
 
     The player with the fewest cards in hand draws 1 card.'
   tags: []
+  is_stop: true
 - name: All Eyes On Me
   db_uuid: b91b3db5aef542eb85390ec0ed88efd5
   srgpc_url: https://www.srgpc.net/cards/21/all-eyes-on-me/
@@ -86217,6 +86503,7 @@
 
     Draw 2 cards. Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
 - name: Backlash With The Thumbtacks
   db_uuid: 4e388e9fffc64f3abd8d3fa6cc9bd92b
   card_type: MainDeckCard
@@ -86335,6 +86622,7 @@
 
     Draw 2 cards. Shuffle 1 card from your discard pile into your deck.'
   tags: []
+  is_stop: true
 - name: Cradle With The Steel Chain
   db_uuid: 68d2116c59be4a4e85d359fcd68028f5
   srg_url: https://supershowthegame.com/product/long-island-table-top-promo-bundle-deal/
@@ -86568,6 +86856,7 @@
 
     The Crowd Meter is considered -1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Figure-4 Knee Cracker
   db_uuid: 4ff683b4853e48eeaa21b33fa465d626
   card_type: MainDeckCard
@@ -88038,6 +88327,7 @@
 
     If your opponent hit a Grapple this turn, stop any Grapple.'
   tags: []
+  is_stop: true
 - name: Flying Back Elbow (V2)
   db_uuid: 053ce5ef1df8451b9c7a0b65b92f07d2
   card_type: MainDeckCard
@@ -88056,6 +88346,7 @@
 
     The Crowd Meter is considered -1 for all Stop text.'
   tags: []
+  is_stop: true
 - name: Veggie-Slice
   db_uuid: ea8e85a558b048cd9e7542effe5f6969
   card_type: MainDeckCard
@@ -88089,6 +88380,7 @@
 
     If your opponent hit a Submission this turn, stop any Submission.'
   tags: []
+  is_stop: true
 - name: Leon Slater
   db_uuid: 0d55504666344a1686f8fdada45cb7bc
   srg_url: https://supershowthegame.com/product/leon-slater/
@@ -89547,6 +89839,7 @@
     If stopped, you lose the match via disqualification.'
   tags:
     - Logoless
+  is_stop: true
 - name: FTL
   db_uuid: ee0defe517514f26860c5b695dbdd159
   card_type: MainDeckCard
@@ -89944,6 +90237,7 @@
   tags: []
   related_cards:
     - 05d2c7245f2048528f7367e5ca8a137e
+  is_stop: true
 - name: Steel Chain Choke
   db_uuid: 91871b5d535548db9b15b73ae97124e9
   card_type: MainDeckCard
@@ -91537,6 +91831,7 @@
 
     This card counts as 2 Follow up Strikes in play.'
   tags: []
+  is_stop: true
 - name: Gas Money
   db_uuid: 90edf0770e114d23b533ca16e14c9fdb
   card_type: MainDeckCard
@@ -91547,6 +91842,7 @@
 
     This card counts as 2 Follow Up Strikes in play.'
   tags: []
+  is_stop: true
 - name: Double German Suplex
   db_uuid: 12c920efe70e4512951cf54e77d566f5
   card_type: MainDeckCard
@@ -91557,6 +91853,7 @@
 
     This card counts as 2 Follow Up Grapples in play.'
   tags: []
+  is_stop: true
 - name: Union-Sanctioned Fire Bomb
   db_uuid: 14a26104217748708c129de022b03142
   card_type: MainDeckCard
@@ -91567,6 +91864,7 @@
 
     This card counts as 2 Follow Up Grapples in play.'
   tags: []
+  is_stop: true
 - name: Bird-Brained Headlock
   db_uuid: 2237258edd664c26819dc9c9f3c9afa7
   card_type: MainDeckCard
@@ -91735,6 +92033,7 @@
     - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
+  is_stop: true
 - name: Missile Dropkick From The Sky
   db_uuid: 6118dc49b7804494a8e2a27d1196e6fd
   card_type: MainDeckCard
@@ -91805,6 +92104,7 @@
     - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
+  is_stop: true
 - name: Catch The Holiday Wrapping Paper
   db_uuid: cdfeac893117413cbdcb4851d08dd5e9
   card_type: MainDeckCard
@@ -91821,6 +92121,7 @@
     - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
+  is_stop: true
 - name: Gathering The Holiday Wrapping Paper
   db_uuid: cae5087146344eff8bdebaedb793cbd8
   card_type: MainDeckCard
@@ -92829,6 +93130,7 @@
     - Ladder
   wants_keywords:
     - Ladder
+  is_stop: true
 - name: Climbing The Union Ladder
   db_uuid: 4be9397d450b41e78e0ce9ecf83c5020
   card_type: MainDeckCard
@@ -92890,6 +93192,7 @@
     Discard 1 card your opponent has in play.'
   tags: []
   text_lines_count: 6
+  is_stop: true
 - name: Swift Spear
   db_uuid: 39ad99952b2140c589e745db03615110
   card_type: MainDeckCard
@@ -92903,6 +93206,7 @@
     Discard 1 card your opponent has in play.'
   tags: []
   text_lines_count: 6
+  is_stop: true
 - name: Old School Ladder Lock
   db_uuid: 81fa6b1cc40a4d2c8b190d3e8b80546d
   card_type: MainDeckCard
@@ -93087,6 +93391,7 @@
 
     Discard 1 card your opponent has in play.'
   tags: []
+  is_stop: true
 - name: Protect Your Neck
   db_uuid: a486ba7d1d8d475db4b28721ced1b2db
   card_type: MainDeckCard
@@ -93097,6 +93402,7 @@
 
     Discard 1 card your opponent has in play.'
   tags: []
+  is_stop: true
 - name: Popa Press Slam (Power)
   db_uuid: 34cc3de073f14d2ab8f6b8327d84f595
   card_type: MainDeckCard
@@ -93332,6 +93638,7 @@
   tags: []
   related_cards:
     - ecfddbb19fbb45d2847e30dc6a027832
+  is_stop: true
 - name: Pressure On People
   db_uuid: c7be5bb910f847579b2c187721694322
   card_type: MainDeckCard
@@ -94096,6 +94403,7 @@
     - Saber of Light
   wants_keywords:
     - Training With
+  is_stop: true
 - name: Rhythmic Ready Stance
   db_uuid: 87e225468cdf4814823927790fbcd7a9
   card_type: MainDeckCard
@@ -94140,6 +94448,7 @@
     - Saber of Light
   wants_keywords:
     - Training With
+  is_stop: true
 - name: Union Light Printer Jam Resolver
   db_uuid: e657ca0ecc3b4f519acda4b1337eb140
   card_type: MainDeckCard
@@ -94154,6 +94463,7 @@
     - Saber of Light
   wants_keywords:
     - Training With
+  is_stop: true
 - name: Prepare For War
   db_uuid: e14786d3f1d24f42a261de452c0d9890
   card_type: MainDeckCard
@@ -94436,6 +94746,7 @@
   tags: []
   related_cards:
     - e1c622913f79416a899b8fd39ac0b9f9
+  is_stop: true
 - name: Math Guy
   db_uuid: 913eb19fc206422782d287f4aa23f11d
   card_type: SingleCompetitorCard
@@ -94849,6 +95160,7 @@
   tags: []
   related_cards:
     - 9826c24dec564015b0aa567a51d241ce
+  is_stop: true
 - name: Firestarter Rocket
   db_uuid: fb3e9c2b36114fedab8ff2909da841e6
   card_type: MainDeckCard
@@ -96149,6 +96461,7 @@
   tags: []
   related_cards:
     - 7856b03bb89e465aa1795e518be290e8
+  is_stop: true
 - name: Xia Brookside
   db_uuid: 7faf73c71b774d0a857a0f72d25e77f7
   card_type: SingleCompetitorCard

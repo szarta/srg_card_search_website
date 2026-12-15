@@ -601,7 +601,7 @@ server "get-diced.com" {
     root "/htdocs/get-diced/current"
     gzip-static                          # serves foo.gz if present (7.1+)
     errdocs "/htdocs/get-diced/current/errdocs"  # 404.html, err.html from the build
-    connection max request body 1024     # static only: nothing accepts bodies
+    connection max request body 65536    # /api/shared-lists POSTs must fit before the 307
     errdocs "/htdocs/get-diced/current/errdocs"
 
     # Images live outside releases.

@@ -37947,7 +37947,7 @@
   tags:
     - New Japan
   related_finishes:
-    - 8e3db67fc80348098e4f8a24d47aab99
+    - 3cee21242dd4439f9edbfbd0f2e99ed2
     - 08c1d2a050984c88bb3b7b6231dd2817
     - f33984defca34a05a6f76e4ed68ecb64
 - name: Sabre-Splx
@@ -74698,8 +74698,9 @@
     - 8e3db67fc80348098e4f8a24d47aab99
     - df4fa4058d284a43862f4f201d056260
     - a3d4e9edb43048428d41bce636d2babf
-- name: Penalty Kick
+- name: Penalty Kick (V2)
   db_uuid: 8e3db67fc80348098e4f8a24d47aab99
+  srgpc_url: https://www.srgpc.net/cards/competitors/zack-sabre-jr-njpw/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -74714,7 +74715,6 @@
   tags: []
   related_cards:
     - 6359a3a6d77d45ae8e05f43c37b5a001
-    - 98d943afc0ad4074a534d4e92ab0b9dc
 - name: Zack Driver
   db_uuid: df4fa4058d284a43862f4f201d056260
   card_type: MainDeckCard
@@ -100039,3 +100039,20 @@
   related_cards:
     - 8c57d96fbf76423384286e0604c7aff7
   alt_art_of: 6f67b3c45eb14949b7461374daa05cef
+- name: Penalty Kick (V1)
+  db_uuid: 3cee21242dd4439f9edbfbd0f2e99ed2
+  srgpc_url: https://www.srgpc.net/cards/competitors/zack-sabre-jr/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Agility
+
+    +3 to Strike
+
+    Take 3 cards from your discard pile and shuffle them into your deck.
+
+    When you have zero cards in your deck, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - 98d943afc0ad4074a534d4e92ab0b9dc

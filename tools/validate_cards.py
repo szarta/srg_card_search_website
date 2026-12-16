@@ -135,6 +135,29 @@ def validate_references(card, index, all_uuids):
             )
 
 
+def validate_alt_art(card, index, by_uuid):
+    """alt_art_of names the main card this one is a different art of
+    (docs/decisions/0009): a known uuid, not itself, of the same card type,
+    and not itself an alternate art (no chains)."""
+    main = card.get("alt_art_of")
+    if main is None:
+        return
+    where = f"Card #{index} ({card['name']}): alt_art_of"
+    if main not in by_uuid:
+        raise ValidationError(f"{where} references unknown UUID: {main}")
+    if main == card["db_uuid"]:
+        raise ValidationError(f"{where} points at itself")
+    target = by_uuid[main]
+    if target.get("card_type") != card.get("card_type"):
+        raise ValidationError(
+            f"{where} points at a different card type ({target['name']})"
+        )
+    if target.get("alt_art_of"):
+        raise ValidationError(
+            f"{where} points at another alternate art ({target['name']})"
+        )
+
+
 def check_duplicates(cards):
     """Check for duplicate UUIDs and names."""
     uuid_to_cards = defaultdict(list)
@@ -195,6 +218,7 @@ def validate_cards_yaml(yaml_path):
 
     # Collect all UUIDs for reference validation
     all_uuids = {card.get("db_uuid") for card in cards if card.get("db_uuid")}
+    by_uuid = {card["db_uuid"]: card for card in cards if card.get("db_uuid")}
 
     # Check for duplicates first
     check_duplicates(cards)
@@ -223,6 +247,7 @@ def validate_cards_yaml(yaml_path):
 
             # Validate references
             validate_references(card, i, all_uuids)
+            validate_alt_art(card, i, by_uuid)
 
         except ValidationError as e:
             errors.append(str(e))

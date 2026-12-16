@@ -19,3 +19,4 @@ the reason, and where it stops. The title is the rule.
 | [0006](0006-card-name-capitals.md) | Card names capitalise every word, with named exceptions |
 | [0007](0007-card-image-sources.md) | srgpc.net images may fill gaps; clean scans replace them |
 | [0008](0008-deploys-never-delete-images.md) | Deploys never delete or overwrite newer images on the host |
+| [0009](0009-alternate-arts-are-cards.md) | An alternate art is its own card, marked with `alt_art_of` |

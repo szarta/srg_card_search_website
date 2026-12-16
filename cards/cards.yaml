@@ -1637,6 +1637,7 @@
 - name: Sharpshooter (Adam Priest)
   db_uuid: 53f2706a3ff849c3a47e4f8a5369db1b
   srg_url: https://supershowthegame.com/product/adam-priest/
+  srgpc_url: https://www.srgpc.net/cards/competitors/adam-priest
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -1648,6 +1649,7 @@
 - name: Agatha Mai (V1)
   db_uuid: c55b4d45a80342fd985aae1570e1ab61
   srg_url: https://supershowthegame.com/product/agatha-mai/
+  srgpc_url: https://www.srgpc.net/cards/competitors/agatha-mai
   card_type: SingleCompetitorCard
   division: Hardcore
   power: 8
@@ -1711,6 +1713,7 @@
     - c55b4d45a80342fd985aae1570e1ab61
 - name: Agatha Mai (V2)
   db_uuid: 08559cdcf0704b188fbe388192e2181e
+  srgpc_url: https://www.srgpc.net/cards/competitors/agatha-mai-scallywag
   card_type: SingleCompetitorCard
   division: Intergalactic
   power: 8
@@ -2313,6 +2316,7 @@
 - name: Impact Is Family (V1)
   db_uuid: 37a75d37b70c40fc93e62b9290b3331c
   srg_url: https://supershowthegame.com/product/entrance-impact-is-family/
+  srgpc_url: https://www.srgpc.net/cards/entrances/impact-is-family/
   card_type: EntranceCard
   card_text: 'Your opponent''s Spotlight cards have blank text.
 
@@ -2321,6 +2325,7 @@
 - name: Impact Is Family (V2)
   db_uuid: 9ee10069af7146ab828991ff079a360b
   srg_url: https://supershowthegame.com/product/entrance-impact-is-family-alt/
+  srgpc_url: https://www.srgpc.net/cards/entrances/impact-is-family-new/
   card_type: EntranceCard
   card_text: Your opponent's Spotlight Finishes have blank text.
   tags: []
@@ -2351,24 +2356,29 @@
 
     If you ended your turn without playing a card, you may reroll your next turn roll, that roll is +1.'
   tags: []
-- name: Juggler's Paradise (V1)
+- name: Juggler's Paradise
   db_uuid: f324f3af18454eb6ae455971e9667e55
   srg_url: https://supershowthegame.com/product/entrance-jugglers-paradise-world-champion-edition/
+  srgpc_url: https://www.srgpc.net/cards/entrances/jugglers-paradise/
   card_type: EntranceCard
   card_text: 'Once per match: If you ended your turn without playing a card, look at the top 3 cards of your deck, randomly add 1 to your hand, put 1 in your discard pile, and put the other on top of your deck.'
   tags: []
-- name: Juggler's Paradise (V2)
+- name: Juggler's Paradise (ALT-1)
   db_uuid: 16c240453b524c74830c1d4dbc32225d
   srg_url: https://supershowthegame.com/product/entrance-jugglers-paradise/
+  srgpc_url: https://www.srgpc.net/cards/entrances/jugglers-paradise/
   card_type: EntranceCard
   card_text: 'Once per match: If you ended your turn without playing a card, look at the top 3 cards of your deck, randomly add 1 to your hand, put 1 in your discard pile, and put the other on top of your deck.'
   tags: []
-- name: Juggler's Paradise (V3)
+  alt_art_of: f324f3af18454eb6ae455971e9667e55
+- name: Juggler's Paradise (ALT-2)
   db_uuid: aeea6b965164490d847b2144912d4160
   srg_url: https://supershowthegame.com/product/entrance-jugglers-paradise/
+  srgpc_url: https://www.srgpc.net/cards/entrances/jugglers-paradise/
   card_type: EntranceCard
   card_text: 'Once per match: If you ended your turn without playing a card, look at the top 3 cards of your deck, randomly add 1 to your hand, put 1 in your discard pile, and put the other on top of your deck.'
   tags: []
+  alt_art_of: f324f3af18454eb6ae455971e9667e55
 - name: Jump The Bell
   db_uuid: 95c1e43c19e04f9bbe992407d1da23fa
   srg_url: https://supershowthegame.com/product/entrance-jump-the-bell/
@@ -57549,9 +57559,9 @@
 - name: Nap Time! (V1)
   db_uuid: ff0ac97f72cf46b4a4861e37f540e231
   card_type: MainDeckCard
-  atk_type: Grapple
+  atk_type: Submission
   play_order: Finish
-  deck_card_number: 29
+  deck_card_number: 30
   card_text: '+2 to Technique
 
     +1 to Submission
@@ -57564,9 +57574,9 @@
   db_uuid: f51220f40c7248d7bb50d2a67bc67728
   spotlight: true
   card_type: MainDeckCard
-  atk_type: Submission
+  atk_type: Grapple
   play_order: Finish
-  deck_card_number: 30
+  deck_card_number: 29
   card_text: '+1 to Submission
 
     +1 to Grapple
@@ -84445,6 +84455,12 @@
     When any player rolls 30, look at the top 3 cards of your deck, flip 1, bury 1, and put the other on top of your deck and add 1 Finish from your discard pile to your hand or your opponent''s next turn roll is -3.'
   tags:
     - Faction Wars Hall of Fame
+  related_cards:
+    - 5d762e9b0091476e82e97ea73034fefa
+    - 01d7da804407400684e6243d0bc5774a
+    - 3e393847dd0940018f4921d4b6dd9c3a
+    - ed9f1e55e6094478bf87e93f209347a4
+    - def74dd5530540ce8a9e903bc10fd620
 - name: The Higher Class (V2)
   db_uuid: e18ebfba1579417aaea354b0c4168969
   srg_url: https://supershowthegame.com/product/the-higher-class-v2/
@@ -84460,6 +84476,11 @@
     When any player rolls 30, look at the top 3 cards of your deck, flip 1, bury 1, and put the other on top of your deck and add 1 Finish from your discard pile to your hand or your opponent''s next turn roll is -3.'
   tags:
     - Faction Wars Hall of Fame
+  related_cards:
+    - 0f52d4e11c9b43bb975967aade20f0fc
+    - c3a4f97f97024dc7aba6e6321cf47bd2
+    - c4a11e2c1cc1428c82d6c46a4f1f3646
+    - def74dd5530540ce8a9e903bc10fd620
 - name: The Line
   db_uuid: 766bda5233b642a3aa2714637e68de62
   srg_url: https://supershowthegame.com/product/the-line/

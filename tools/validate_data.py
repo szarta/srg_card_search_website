@@ -11,7 +11,8 @@ Checks
   capitals   card names with a word that doesn't start with a capital (the app
              sorts by exact name, so "the" and "The" sort apart); exceptions
              in NAME_CASE_OK / WORD_CASE_OK
-  relations  related_cards / related_finishes pointing at uuids not in the data
+  relations  related_cards / related_finishes / alt_art_of pointing at uuids
+             not in the data
   finishes   single competitors missing a #28 Strike, #29 Grapple or
              #30 Submission finish, or with a finish of the wrong number/type
   divisions  single competitors with no division, or a division that isn't
@@ -138,8 +139,10 @@ def check_capitals(cards):
 def check_relations(cards, by_uuid):
     out = []
     for c in cards:
-        for key in ("related_cards", "related_finishes"):
-            gone = [u for u in (c.get(key) or []) if u not in by_uuid]
+        for key in ("related_cards", "related_finishes", "alt_art_of"):
+            refs = c.get(key) or []
+            refs = [refs] if isinstance(refs, str) else refs
+            gone = [u for u in refs if u not in by_uuid]
             if gone:
                 out.append(
                     (c, f"{key}: {len(gone)} unknown uuid(s) {', '.join(gone[:3])}")

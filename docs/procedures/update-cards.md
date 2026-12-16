@@ -30,6 +30,10 @@ For a competitor's finishes, `cards/finishes.txt` is a blank #28 Strike,
 `invoke uuids` gives them their `db_uuid`s, add those to the competitor's
 `related_finishes` (and to every competitor that shares them).
 
+An alternate art (same text and stats, new art) is a new card with
+`alt_art_of: <main card's db_uuid>`; see
+[decision 0009](../decisions/0009-alternate-arts-are-cards.md).
+
 ### Step 2: Look at the report
 
 `invoke validate` (or `--only` the checks you care about). It changes nothing

@@ -40,6 +40,7 @@ KEY_ORDER = [
     "requirements",
     "related_cards",
     "related_finishes",
+    "alt_art_of",
 ]
 
 

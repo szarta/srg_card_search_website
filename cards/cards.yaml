@@ -82821,6 +82821,7 @@
     - e22393623b474346a39e93dae92f620d
     - af7fb58dea1c4a499ed16767c916ec08
     - 23306b5fe097480bae0f94cd1ddc8a02
+  help_wanted: It carries Candy MaM's logo and one more competitor logo we can't identify. Which competitor is it?
 - name: Sweet Innuendos (V2)
   db_uuid: 2a812c8ba41943f89f576a7d8a9876d9
   srg_url: https://supershowthegame.com/product/sweet-innuendos-full-set/
@@ -100135,3 +100136,45 @@
   alt_art_of: 06fcaa263e744f85828ad02f2e749d81
   wants_keywords:
     - Ash
+- name: Double The Funtime (Grapple)
+  db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 17
+  card_text: 'Cannot be stopped by "Apocalypse".
+
+    If you have another Follow Up in play, add 1 card from your discard pile to your hand.'
+  tags: []
+  requirements:
+    - min_grapple: 8
+- name: Diving Knee Drop (Grapple)
+  db_uuid: d4060f5b0cfa4adfadf5ef8f9d3dfa4f
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/22-diving-knee-drop-grapple/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Choose 1 card your opponent has in play and discard it.
+
+    When this card is in your discard pile and you roll Grapple for your turn roll, you may add this card to your hand.'
+  tags: []
+  requirements:
+    - min_grapple: 8
+- name: Decollating Neckbreaker (Grapple)
+  db_uuid: 4c8c84eb89c94b48aa176403d91f4528
+  srgpc_url: https://www.srgpc.net/cards/29/decollating-neckbreaker/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Grapple
+
+    Draw 1 card.
+
+    If your Finish roll is 6 or less, it is +2.'
+  tags:
+    - Logoless
+  requirements:
+    - min_grapple: 8

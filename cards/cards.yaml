@@ -100178,3 +100178,16 @@
     - Logoless
   requirements:
     - min_grapple: 8
+- name: Bridging Cosmic Suplex (Power)
+  db_uuid: 824cf3a070b4427ab86d63a85fcf2a45
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: 'If your opponent has another Submission in play, stop any Submission.
+
+    Choose 1 card your opponent has in play and discard it.'
+  tags: []
+  requirements:
+    - min_power: 8
+  is_stop: true

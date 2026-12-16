@@ -39439,6 +39439,9 @@
     - c59fb716f8b3427897478829d884a240
     - 7139c69adda34a9e8975ec1f250bc108
     - 021f9b41c5cc41688fb878d37b9353a3
+    - 51b40bf5e57443f38f72b8222336ba22
+    - 321af19e6f3b4d0480b2ed3fdf69f422
+    - 5849d4795243492db2beccf4a98a169c
 - name: '"Who Wants To Be King?"'
   db_uuid: c59fb716f8b3427897478829d884a240
   srg_url: https://supershowthegame.com/product/king-bjorn/
@@ -41006,6 +41009,9 @@
     - 8918117c813f48b68d08ead300343dd9
     - b7ab78174494436ca85c43ea5d1dee53
     - 79426630e1644e5aaef959ecbb53da34
+    - 51b40bf5e57443f38f72b8222336ba22
+    - 321af19e6f3b4d0480b2ed3fdf69f422
+    - 5849d4795243492db2beccf4a98a169c
 - name: Flying Holmgang
   db_uuid: 7ab882d2cdb849c8b8bee5d466e87b20
   srg_url: https://supershowthegame.com/product/bjorn-the-norseman/
@@ -41086,6 +41092,9 @@
     - 8918117c813f48b68d08ead300343dd9
     - b7ab78174494436ca85c43ea5d1dee53
     - 79426630e1644e5aaef959ecbb53da34
+    - 51b40bf5e57443f38f72b8222336ba22
+    - 321af19e6f3b4d0480b2ed3fdf69f422
+    - 5849d4795243492db2beccf4a98a169c
 - name: Love Rocket
   db_uuid: 2c1985cf1dd245139c868d5d09c1b97d
   card_type: MainDeckCard
@@ -96421,6 +96430,9 @@
     - 8918117c813f48b68d08ead300343dd9
     - b7ab78174494436ca85c43ea5d1dee53
     - 79426630e1644e5aaef959ecbb53da34
+    - 51b40bf5e57443f38f72b8222336ba22
+    - 321af19e6f3b4d0480b2ed3fdf69f422
+    - 5849d4795243492db2beccf4a98a169c
 - name: Mummy Dust
   db_uuid: b7ab78174494436ca85c43ea5d1dee53
   card_type: MainDeckCard
@@ -99567,3 +99579,63 @@
   tags: []
   related_cards:
     - bc241b85fa3b4b86a7e5aec17ab685c4
+- name: Flying Holmgang (ALT-1)
+  db_uuid: 51b40bf5e57443f38f72b8222336ba22
+  srgpc_url: https://www.srgpc.net/cards/competitors/bjorn-the-norseman/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Technique
+
+    +2 to Strike
+
+    Flip 1 card.  Look at the bottom 3 cards of any player''s deck, then randomly bury them.'
+  tags: []
+  related_cards:
+    - da6ce3bf4d2f4f36840d958baf646f69
+    - b3d0a1dcf7eb4879b98056d2fc7b0ae9
+    - d9a4d476808c4f43bd536ab181a3c275
+    - 1ea91ed2c91747f7806571a25debc498
+  alt_art_of: 7ab882d2cdb849c8b8bee5d466e87b20
+- name: Norseman's Slam (ALT-1)
+  db_uuid: 321af19e6f3b4d0480b2ed3fdf69f422
+  srgpc_url: https://www.srgpc.net/cards/competitors/bjorn-the-norseman/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Strike
+
+    +3 to Submission
+
+    Flip 1 card.
+
+    Your opponent chooses either player to randomly bury 1 card in their discard pile.'
+  tags: []
+  related_cards:
+    - da6ce3bf4d2f4f36840d958baf646f69
+    - b3d0a1dcf7eb4879b98056d2fc7b0ae9
+    - d9a4d476808c4f43bd536ab181a3c275
+    - 1ea91ed2c91747f7806571a25debc498
+  alt_art_of: 103e04d1b819421bbe60905038774755
+- name: From The Pinnacle To The Pit
+  db_uuid: 5849d4795243492db2beccf4a98a169c
+  srgpc_url: https://www.srgpc.net/cards/competitors/bjorn-the-norseman/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +4 to Technique
+
+    +1 to Grapple
+
+    If this is a Ravensblood Cemetery Match: When your opponent rolls for a Breakout, they randomly bury 1 card in their hand.'
+  tags: []
+  related_cards:
+    - da6ce3bf4d2f4f36840d958baf646f69
+    - b3d0a1dcf7eb4879b98056d2fc7b0ae9
+    - d9a4d476808c4f43bd536ab181a3c275
+    - 1ea91ed2c91747f7806571a25debc498

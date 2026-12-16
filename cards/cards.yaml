@@ -48524,6 +48524,7 @@
   is_stop: true
 - name: Fox Assassin (V2)
   db_uuid: 483f70a0f19841288d1d8ea046225744
+  srgpc_url: https://www.srgpc.net/cards/competitors/fox-assassin-iku-zo/
   card_type: SingleCompetitorCard
   division: World Championship
   power: 5
@@ -81098,6 +81099,7 @@
 
     Once per match: All players in the match draw 3 cards, then bury all cards they have in play.'
   tags: []
+  help_wanted: Which logo it carries (General Manager John Calace's or its own) and its finishes; srgpc doesn't have it.
 - name: Scrappers
   db_uuid: d159fc362f2c49e2b730c3806319e5f5
   srgpc_url: https://www.srgpc.net/competitor/scrappers/
@@ -84487,6 +84489,9 @@
     - df4a7e8e8f6a4b8caa87c2234938f6ee
     - 00ba26808be048f1812d581a65b46adb
     - 9ba25c0ed57947d8b35ea9f30da70094
+    - 7c5109e2ad9e44ad8d5c6799d9320e10
+    - 1959d389b80a40edbd1067638cd02ae1
+    - 28ce398d8fb344dab0a7ca1814ce2f9a
   wants_keywords:
     - Shot
 - name: 'Jeugusa: Death Strike'
@@ -94876,6 +94881,7 @@
     - cfbd07805a96492a8c39e554a67b3997
 - name: Lawman Nick (Old School)
   db_uuid: 499707d2d91a478594faa237568a3183
+  srgpc_url: https://www.srgpc.net/cards/competitors/lawman-nick/
   card_type: SingleCompetitorCard
   power: 8
   technique: 6
@@ -99372,3 +99378,52 @@
   tags: []
   related_cards:
     - e6db65933cde485eaa9c848bc29140ba
+- name: 'Jeugusa: Death Strike (ALT-1)'
+  db_uuid: 7c5109e2ad9e44ad8d5c6799d9320e10
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-good-the-bad-and-the-whiskey/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +2 to Technique
+
+    +1 to Strike'
+  tags: []
+  related_cards:
+    - 3cc05805288f4e449952b5d86889671f
+  alt_art_of: 9e58305626554e9caf7dc101d5920c3e
+- name: 'Chong Jagi Paebae: Total Self Defeat (ALT-1)'
+  db_uuid: 1959d389b80a40edbd1067638cd02ae1
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-good-the-bad-and-the-whiskey/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +2 to Technique
+
+    If the Crowd Meter is 2 or greater and you have 0 cards in play, stop any Finish Submission.'
+  tags: []
+  related_cards:
+    - 3cc05805288f4e449952b5d86889671f
+  alt_art_of: b10575053f8a4750a44e1ed4d0a21b5d
+  is_stop: true
+- name: Justice Is Served (ALT-1)
+  db_uuid: 28ce398d8fb344dab0a7ca1814ce2f9a
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-good-the-bad-and-the-whiskey/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +3 to Agility
+
+    Draw 2 cards.  Your opponent buries 1 card in their hand.'
+  tags: []
+  related_cards:
+    - 3cc05805288f4e449952b5d86889671f
+  alt_art_of: 9ba25c0ed57947d8b35ea9f30da70094

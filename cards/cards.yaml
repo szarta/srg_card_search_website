@@ -44829,7 +44829,7 @@
     - 22fc31f1623c47ddbe0181323885ff64
     - 55a8ab46b35f4279942a7d3245abb51e
     - bdd44e9db09c4edd9186dd1d158922d2
-- name: The Drill That Will Pierce Heavens
+- name: The Drill That Will Pierce The Heavens
   db_uuid: 22fc31f1623c47ddbe0181323885ff64
   card_type: MainDeckCard
   atk_type: Strike
@@ -44846,8 +44846,7 @@
   related_cards:
     - f95778408dbf46dca6c1450f3d8b7967
     - f30a1db266744fc0b201dbf7d2fd3f90
-    - 323e4ac05b4a4492b4530097511d113f
-- name: Billion-Fold Trichiliocosm Buster
+- name: Billion-Fold World Trichiliocosm Buster
   db_uuid: 55a8ab46b35f4279942a7d3245abb51e
   card_type: MainDeckCard
   atk_type: Grapple
@@ -44862,7 +44861,6 @@
   related_cards:
     - f95778408dbf46dca6c1450f3d8b7967
     - f30a1db266744fc0b201dbf7d2fd3f90
-    - 323e4ac05b4a4492b4530097511d113f
 - name: Release Control Art Restriction Zero
   db_uuid: bdd44e9db09c4edd9186dd1d158922d2
   spotlight: true
@@ -45702,9 +45700,9 @@
     - 852c77e809974386bfb8023ff2b70d47
     - 829558750e004882b6edd66ee7024f64
     - c28f5da49868464bb43d5ed51ef25bb9
-    - 22fc31f1623c47ddbe0181323885ff64
-    - 55a8ab46b35f4279942a7d3245abb51e
-    - 1b9c4c4abe2141edb86cb543267ba004
+    - b5230db4c6bb40d89bc9a557264688d6
+    - 3b622520265d45a3b7e2e8a63d39c998
+    - e630b820fb4e45ffbac699d29b8cd1ec
 - name: The Pipin' Hot Scoop
   db_uuid: 852c77e809974386bfb8023ff2b70d47
   card_type: MainDeckCard
@@ -45759,7 +45757,6 @@
     If you re-roll your Finish roll, your Finish roll is +2.'
   tags: []
   related_cards:
-    - 323e4ac05b4a4492b4530097511d113f
     - 6bc2e09bc00f4936b33bbddfccb8fa10
 - name: The Director Of Operations
   db_uuid: c13a2cfe42b54d8c86b23d5e2ff3f243
@@ -76923,6 +76920,10 @@
   grapple: 14
   card_text: When you have equal or fewer cards in your hand than your opponent and you would bump, your roll is instead +9000
   tags: []
+  related_finishes:
+    - 3ac9b2ac4960435d975593a50471df95
+    - 60c5029222c34599b667396918ef6446
+    - dbfe65a9629847329336b5a94180104b
 - name: Commodore Terror Skull
   db_uuid: f9a79090f8954ced812232f2c4d6b2af
   srg_url: https://supershowthegame.com/product/commodore-terror-skull/
@@ -78183,6 +78184,10 @@
 
     +4 to Power.'
   tags: []
+  related_finishes:
+    - 662e9299ede14655b2726a973e68d7e6
+    - d07f42e49cc44c5eab06e168e8e82696
+    - e595e89c746242c3b689894ccbd1aad8
 - name: Firing Squad
   db_uuid: 3d7de5897b71403f9fc33d89d0c20a2c
   srg_url: https://supershowthegame.com/product/firing-squad/
@@ -99117,3 +99122,145 @@
   tags: []
   related_cards:
     - 3962a653574a4b79a88407bb6829cc55
+- name: Special Golden Beam Cannon
+  db_uuid: 3ac9b2ac4960435d975593a50471df95
+  srgpc_url: https://www.srgpc.net/cards/competitors/cock-a-doodle-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +1 to Agility
+
+    +1 to Strike
+
+    Draw 1 card. If you are at maximum handsize, quadruple these bonuses.'
+  tags: []
+  related_cards:
+    - 1dcda13fa9d445f1a8347d6f2e54bdae
+- name: Hard And Fast Mean Bean Machine
+  db_uuid: 60c5029222c34599b667396918ef6446
+  srgpc_url: https://www.srgpc.net/cards/competitors/cock-a-doodle-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Grapple
+
+    Your opponent''s Submission is -4.
+
+    If your opponent has fewer cards in their hand than you, they get 2 Breakout Rolls this turn.'
+  tags: []
+  related_cards:
+    - 1dcda13fa9d445f1a8347d6f2e54bdae
+- name: Cock-a-Doodle-Doom!
+  db_uuid: dbfe65a9629847329336b5a94180104b
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/cock-a-doodle-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+12 to Submission
+
+    When this card is in your discard pile and you have more cards in your hand than your opponent:
+
+    Once per turn, you may re-roll your Finish Roll.'
+  tags: []
+  related_cards:
+    - 1dcda13fa9d445f1a8347d6f2e54bdae
+- name: Tell It To The Cleaning Lady On Monday!
+  db_uuid: 662e9299ede14655b2726a973e68d7e6
+  srgpc_url: https://www.srgpc.net/cards/competitors/final-form-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    If stopped, draw 3 cards then discard 1 card in your hand, or your opponent flips 1 card.'
+  tags: []
+  related_cards:
+    - f513e6e02c9446ceac133ea9783fca21
+- name: Time Skip Taijutsu
+  db_uuid: d07f42e49cc44c5eab06e168e8e82696
+  srgpc_url: https://www.srgpc.net/cards/competitors/final-form-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Technique
+
+    +2 to Grapple
+
+    Draw 1 for each card you have in play (Max +4), or shuffle 2 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - f513e6e02c9446ceac133ea9783fca21
+- name: Infinite Tsukuyomi
+  db_uuid: e595e89c746242c3b689894ccbd1aad8
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/final-form-dick-thunderlips/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +7 to Submission
+
+    When this card is in your discard pile, this match has no maximum hand size.'
+  tags: []
+  related_cards:
+    - f513e6e02c9446ceac133ea9783fca21
+- name: The Drill That Will Pierce The Heavens (ALT-1)
+  db_uuid: b5230db4c6bb40d89bc9a557264688d6
+  srg_url: https://supershowthegame.com/product/dastardly-dick-2-0/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Technique
+
+    +2 to Agility
+
+    Add 1 card from your discard pile to your hand.
+
+    Shuffle 2 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 323e4ac05b4a4492b4530097511d113f
+  alt_art_of: 22fc31f1623c47ddbe0181323885ff64
+- name: Billion-Fold World Trichiliocosm Buster (ALT-1)
+  db_uuid: 3b622520265d45a3b7e2e8a63d39c998
+  srg_url: https://supershowthegame.com/product/dastardly-dick-2-0/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +2 to Grapple
+
+    Look at your opponent''s hand, choose 2 cards and bury them.'
+  tags: []
+  related_cards:
+    - 323e4ac05b4a4492b4530097511d113f
+  alt_art_of: 55a8ab46b35f4279942a7d3245abb51e
+- name: Stardust Handshake (ALT-1)
+  db_uuid: e630b820fb4e45ffbac699d29b8cd1ec
+  srg_url: https://supershowthegame.com/product/dastardly-dick-2-0/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +1 to Technique
+
+    If you re-roll your Finish roll, your Finish roll is +2.'
+  tags: []
+  related_cards:
+    - 323e4ac05b4a4492b4530097511d113f
+  alt_art_of: 1b9c4c4abe2141edb86cb543267ba004

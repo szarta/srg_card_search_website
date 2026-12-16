@@ -60248,9 +60248,9 @@
     - ddb7901510544bf1b79aa2cbfc61d725
     - 89c76d332d7943dfbf693ecb6bd51469
     - b6ee7dcb0564452180c3f4fa720a28b3
-    - 9014a0be07c842ba920f6e3aae9e5712
-    - fe9ddea24e7544adb7e0e45e6627529f
-    - 3fe3c72a858347ceaac98b22b1ec9db1
+    - 03dbcf246a384e2bbb049f86807e2c75
+    - d71aaa9c47c94199978166fae6942d65
+    - a1076cbd0fe84d5d8830b60cc252f0c0
 - name: Autobahn Annihilator
   db_uuid: 3c01ce8540ea4a55ad3f710ad9ba3cbe
   card_type: MainDeckCard
@@ -64898,7 +64898,6 @@
   tags: []
   related_cards:
     - fcb3c164213a49be9ab0ae4a70bdc211
-    - dc9085f6ecfa4c50aa45d770b149caef
 - name: Brezel Bomb
   db_uuid: fe9ddea24e7544adb7e0e45e6627529f
   card_type: MainDeckCard
@@ -64915,7 +64914,6 @@
   tags: []
   related_cards:
     - fcb3c164213a49be9ab0ae4a70bdc211
-    - dc9085f6ecfa4c50aa45d770b149caef
 - name: Tod Ersticken
   db_uuid: 3fe3c72a858347ceaac98b22b1ec9db1
   card_type: MainDeckCard
@@ -64928,7 +64926,6 @@
   tags: []
   related_cards:
     - fcb3c164213a49be9ab0ae4a70bdc211
-    - dc9085f6ecfa4c50aa45d770b149caef
 - name: Pride
   db_uuid: 09df8a22bc694a29b7465cd9a80ee9f5
   srg_url: https://supershowthegame.com/product/pride/
@@ -99686,3 +99683,52 @@
   related_cards:
     - c81420517af242c78e431d4daa0cd7ca
   help_wanted: 'Card number #30 is a guess from its position; the text is from srgpc only. Need a photo of the card.'
+- name: Das Shake Out (ALT-1)
+  db_uuid: 03dbcf246a384e2bbb049f86807e2c75
+  srgpc_url: https://www.srgpc.net/cards/competitors/merlin-von-berlin/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Agility
+
+    +4 to Strike'
+  tags: []
+  related_cards:
+    - dc9085f6ecfa4c50aa45d770b149caef
+  alt_art_of: 9014a0be07c842ba920f6e3aae9e5712
+  help_wanted: Merlin von Berlin's printing, with the Merlin logo; known only from srgpc's text. Need a photo of the card.
+- name: Brezel Bomb (ALT-1)
+  db_uuid: d71aaa9c47c94199978166fae6942d65
+  srgpc_url: https://www.srgpc.net/cards/competitors/merlin-von-berlin/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +2 to Grapple
+
+    Once per turn:
+
+    If stopped, you may play 2 additional cards this turn.'
+  tags: []
+  related_cards:
+    - dc9085f6ecfa4c50aa45d770b149caef
+  alt_art_of: fe9ddea24e7544adb7e0e45e6627529f
+  help_wanted: Merlin von Berlin's printing, with the Merlin logo; known only from srgpc's text, which names it The Bretzel Bomb. Need a photo of the card.
+- name: Tod Ersticken (ALT-1)
+  db_uuid: a1076cbd0fe84d5d8830b60cc252f0c0
+  srgpc_url: https://www.srgpc.net/cards/competitors/merlin-von-berlin/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    When the Crowd Meter is 3 or greater, your opponent cannot breakout.'
+  tags: []
+  related_cards:
+    - dc9085f6ecfa4c50aa45d770b149caef
+  alt_art_of: 3fe3c72a858347ceaac98b22b1ec9db1
+  help_wanted: Merlin von Berlin's printing, with the Merlin logo; known only from srgpc's text. Need a photo of the card.

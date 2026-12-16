@@ -41,6 +41,7 @@ KEY_ORDER = [
     "related_cards",
     "related_finishes",
     "alt_art_of",
+    "help_wanted",
 ]
 
 

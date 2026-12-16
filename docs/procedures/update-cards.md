@@ -34,6 +34,12 @@ An alternate art (same text and stats, new art) is a new card with
 `alt_art_of: <main card's db_uuid>`; see
 [decision 0009](../decisions/0009-alternate-arts-are-cards.md).
 
+When a card is known to be incomplete (a finish nobody has recorded, an
+alternate art with no picture), give it `help_wanted: <what's missing>`. The
+public help wanted page (`/browse/help-wanted`) lists it, so players who own
+the card can send a photo. Remove the note when the gap is filled. It is not
+in the mobile DB.
+
 ### Step 2: Look at the report
 
 `invoke validate` (or `--only` the checks you care about). It changes nothing

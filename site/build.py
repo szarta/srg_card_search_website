@@ -13,7 +13,7 @@ writes a self-contained tree that any plain file server can host:
   data/index.json             pointer to the current index file + counts
   data/cards/manifest.json    full card export manifest (decks node polls this)
   browse/<type>.html          browse pages per card type
-  browse/help-wanted.html     cards missing a picture or finishes (served at /browse/help-wanted)
+  browse/help-wanted.html     known gaps, cards missing a picture or finishes (/browse/help-wanted)
   sitemap.xml
   api/cards/manifest.json     mobile: DB manifest   (served at /api/cards/manifest)
   api/cards/srg_cards_mobile.db  mobile: SQLite DB  (served at /api/cards/database)
@@ -717,7 +717,15 @@ def write_help_wanted(
             images / "fullsize" / c["db_uuid"][:2] / f"{c['db_uuid']}.webp"
         ).exists()
     ]
+    notes = [row(c, c["help_wanted"]) for c in cards if c.get("help_wanted")]
     sections = [
+        {
+            "anchor": "known",
+            "short": "Known gaps",
+            "title": "Known gaps",
+            "blurb": "Cards we know something is missing from.",
+            "rows": sorted(notes, key=lambda r: r["name"].lower()),
+        },
         {
             "anchor": "finishes",
             "short": "Finishes",

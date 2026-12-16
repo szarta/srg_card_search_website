@@ -158,6 +158,16 @@ def validate_alt_art(card, index, by_uuid):
         )
 
 
+def validate_help_wanted(card, index):
+    """help_wanted is a short note on what the data is missing, shown on the
+    public help wanted page (site/build.py)."""
+    note = card.get("help_wanted")
+    if note is not None and (not isinstance(note, str) or not note.strip()):
+        raise ValidationError(
+            f"Card #{index} ({card['name']}): help_wanted must be a non-empty string"
+        )
+
+
 def check_duplicates(cards):
     """Check for duplicate UUIDs and names."""
     uuid_to_cards = defaultdict(list)
@@ -248,6 +258,7 @@ def validate_cards_yaml(yaml_path):
             # Validate references
             validate_references(card, i, all_uuids)
             validate_alt_art(card, i, by_uuid)
+            validate_help_wanted(card, i)
 
         except ValidationError as e:
             errors.append(str(e))

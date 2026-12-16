@@ -66928,6 +66928,9 @@
     - 396bd59faaae43bd97f8948161d777d6
     - 372755ff81c248ef9bf3069f646b2438
     - d763c447d723413391187e8362e1079f
+    - 224392ea789d4873b6db09b34b64472e
+    - 8286a30e96f346d6b1f0bb6513e53343
+    - 7682fa7204e84fc4a9111d98ba84f637
 - name: Robert 'The Brain' Dunn (V2)
   db_uuid: caf514310b2a453cbd9fbe7a3affc12d
   srgpc_url: https://www.srgpc.net/cards/competitors/robert-the-brain-dunn/
@@ -66949,6 +66952,9 @@
     - 396bd59faaae43bd97f8948161d777d6
     - 372755ff81c248ef9bf3069f646b2438
     - d763c447d723413391187e8362e1079f
+    - 224392ea789d4873b6db09b34b64472e
+    - 8286a30e96f346d6b1f0bb6513e53343
+    - 7682fa7204e84fc4a9111d98ba84f637
 - name: Robert 'The Brain' Dunn (V3)
   db_uuid: b1c536d936c143d7b31a0ce0490f8bd9
   srgpc_url: https://www.srgpc.net/cards/competitors/robert-the-brain-dunn/
@@ -66970,6 +66976,9 @@
     - 396bd59faaae43bd97f8948161d777d6
     - 372755ff81c248ef9bf3069f646b2438
     - d763c447d723413391187e8362e1079f
+    - 224392ea789d4873b6db09b34b64472e
+    - 8286a30e96f346d6b1f0bb6513e53343
+    - 7682fa7204e84fc4a9111d98ba84f637
 - name: Artful Dodge
   db_uuid: 8fd1c286a8664a2f955f1fe245929090
   card_type: MainDeckCard
@@ -66986,7 +66995,7 @@
     - 5c61b09db55549b6a957926b3ae14a4b
     - caf514310b2a453cbd9fbe7a3affc12d
     - b1c536d936c143d7b31a0ce0490f8bd9
-- name: Turn Buckle Brain Buster
+- name: Top Buckle Brain Buster
   db_uuid: 8b7fb3c43aa8436eb615780fef8b61db
   card_type: MainDeckCard
   atk_type: Grapple
@@ -99427,3 +99436,53 @@
   related_cards:
     - 3cc05805288f4e449952b5d86889671f
   alt_art_of: 9ba25c0ed57947d8b35ea9f30da70094
+- name: Artful Dodge (ALT-1)
+  db_uuid: 224392ea789d4873b6db09b34b64472e
+  srgpc_url: https://www.srgpc.net/cards/competitors/robert-the-brain-dunn/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    If you re-rolled your last turn roll, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - 5c61b09db55549b6a957926b3ae14a4b
+    - caf514310b2a453cbd9fbe7a3affc12d
+    - b1c536d936c143d7b31a0ce0490f8bd9
+  alt_art_of: 8fd1c286a8664a2f955f1fe245929090
+- name: Top Buckle Brain Buster (ALT-1)
+  db_uuid: 8286a30e96f346d6b1f0bb6513e53343
+  srgpc_url: https://www.srgpc.net/cards/competitors/robert-the-brain-dunn/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +2 to Grapple
+
+    If you re-rolled your last turn roll, double these bonuses.'
+  tags: []
+  related_cards:
+    - 5c61b09db55549b6a957926b3ae14a4b
+    - caf514310b2a453cbd9fbe7a3affc12d
+    - b1c536d936c143d7b31a0ce0490f8bd9
+  alt_art_of: 8b7fb3c43aa8436eb615780fef8b61db
+- name: Guillotine Choke (Robert Dunn) (ALT-1)
+  db_uuid: 7682fa7204e84fc4a9111d98ba84f637
+  srgpc_url: https://www.srgpc.net/cards/competitors/robert-the-brain-dunn/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: If your opponent rolled their lowest skill for their turn or Breakout roll, their skills are -1 until the end of the turn.
+  tags: []
+  related_cards:
+    - 5c61b09db55549b6a957926b3ae14a4b
+    - caf514310b2a453cbd9fbe7a3affc12d
+    - b1c536d936c143d7b31a0ce0490f8bd9
+  alt_art_of: 396bd59faaae43bd97f8948161d777d6

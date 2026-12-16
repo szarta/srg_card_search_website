@@ -58996,6 +58996,27 @@
     - 9ea4104c753f45faad0b2ea35f1699be
     - 6907942cdd6b4bb6a78e8ce52f5c878a
 - name: Matt Nelan (V2)
+  db_uuid: 893fea43e4d445efa25952ca542e3c5d
+  srgpc_url: https://www.srgpc.net/cards/competitors/matt-nelan/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 7
+  agility: 6
+  strike: 5
+  submission: 10
+  grapple: 9
+  card_text: When your opponent increases their turn roll or decreases your turn roll, they randomly bury 1 card in their hand.
+  tags: []
+  related_finishes:
+    - 1bb3519cce4d4ec9b22dc4ea15e55153
+    - 22492b0462874d8a8dc750b0cf43a14b
+    - 816933dfc2ca41e78dfc89db3a166284
+    - 1cbfb769275c4352af95ef9ff956e92e
+    - 6af958ed1e0444e0b9e285e8095bf1ff
+    - 9ea4104c753f45faad0b2ea35f1699be
+    - 6907942cdd6b4bb6a78e8ce52f5c878a
+- name: Matt Nelan (V2) (ALT-1)
   db_uuid: 8d6ddda991594deaac7ce826cbda5787
   srg_url: https://supershowthegame.com/product/matt-nelan/
   srgpc_url: https://www.srgpc.net/cards/competitors/matt-nelan/
@@ -59017,6 +59038,7 @@
     - 6af958ed1e0444e0b9e285e8095bf1ff
     - 9ea4104c753f45faad0b2ea35f1699be
     - 6907942cdd6b4bb6a78e8ce52f5c878a
+  alt_art_of: 893fea43e4d445efa25952ca542e3c5d
 - name: The Original Top Rope Flying Headband Drop
   db_uuid: 1bb3519cce4d4ec9b22dc4ea15e55153
   card_type: MainDeckCard
@@ -59031,6 +59053,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
 - name: F Bomb
@@ -59048,6 +59071,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
 - name: You Know What I Do (V1)
@@ -59064,6 +59088,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
 - name: You Know What I Do (V2)
@@ -59082,6 +59107,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
 - name: Pineapple Smash
@@ -59094,6 +59120,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
 - name: Droppin' F Bombs
@@ -59112,6 +59139,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
   wants_keywords:
@@ -59130,6 +59158,7 @@
   tags: []
   related_cards:
     - 6a24d980f7fc4231aac3c2fa529c9576
+    - 893fea43e4d445efa25952ca542e3c5d
     - 8d6ddda991594deaac7ce826cbda5787
     - 70ec50606f764d35bbbbaf40618177da
   wants_keywords:
@@ -76242,6 +76271,8 @@
   grapple: 14
   card_text: When your opponent moves any number of cards from your discard pile with their card effect or Gimmick, copy that effect until the end of the turn. (Your skills cannot be increased in this way.)
   tags: []
+  related_finishes:
+    - 590e6af36d3344129605877c7d45b2b8
 - name: The Biggest Man In The Land
   db_uuid: bb68774ff47d4d2493d1a13cea5061f1
   srgpc_url: https://www.srgpc.net/competitor/the-biggest-man-in-the-land/
@@ -76332,11 +76363,78 @@
 
     When your opponent plays a Finish, you may discard a card with "Drop" or "Suplex" in the name to get +2 to your next Breakout roll.'
   tags: []
+  related_finishes:
+    - acbab1d329b64708ac4964954de5566a
+    - d2293fd39f414a2dba57ca88fa6b9c99
+    - 815d2bad33384d5a8bb422f0449a9976
+    - 57583a596e2244efbb9ff7baaafc7fac
   wants_keywords:
     - Kick
     - Boot
     - Drop
     - Suplex
+- name: Boot Damage
+  db_uuid: acbab1d329b64708ac4964954de5566a
+  srgpc_url: https://www.srgpc.net/cards/competitors/blue-eyed-fiends/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Agility
+
+    +1 to Strike
+
+    Draw the bottom 2 cards of your deck. Bury 1 card in your hand.'
+  tags: []
+  related_cards:
+    - 9f75a5cd8a224aa6a5a7b4c3bfaed380
+- name: Brain Drop Over The Top
+  db_uuid: d2293fd39f414a2dba57ca88fa6b9c99
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/blue-eyed-fiends/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +1 to Grapple
+
+    When this card is in your discard pile and you hit a card with "Suplex" in the name, you may shuffle this card into your deck.'
+  tags: []
+  related_cards:
+    - 9f75a5cd8a224aa6a5a7b4c3bfaed380
+- name: Ego Storm
+  db_uuid: 815d2bad33384d5a8bb422f0449a9976
+  srgpc_url: https://www.srgpc.net/cards/competitors/blue-eyed-fiends/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +2 to Agility
+
+    When you have a card in play with "Suplex" or "Drop" in the name, your opponent gets 2 Breakout Rolls.'
+  tags: []
+  related_cards:
+    - 9f75a5cd8a224aa6a5a7b4c3bfaed380
+- name: Guillotine Crush
+  db_uuid: 57583a596e2244efbb9ff7baaafc7fac
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/blue-eyed-fiends/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +4 to Submission
+
+    When your opponent plays a Strike, you may discard this card to blank its text until the end of the turn.'
+  tags: []
+  related_cards:
+    - 9f75a5cd8a224aa6a5a7b4c3bfaed380
 - name: Bootleggers Club
   db_uuid: 1f47228fa7374a83a9b3c28df42acc87
   srg_url: https://supershowthegame.com/product/boot-leggers/
@@ -76475,6 +76573,56 @@
     When your opponent would move any cards from their discard pile, they are instead randomly buried.'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - ef8e15d4fa1445d59040cb3f9956c43d
+    - df2b27faa4d84924b5b57e7cfaeb66d3
+    - 10e1c2c20a994842a7e302e239f5c47f
+- name: You're Wrong!
+  db_uuid: ef8e15d4fa1445d59040cb3f9956c43d
+  srgpc_url: https://www.srgpc.net/cards/competitors/brain-trust/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Technique
+
+    +3 to Grapple
+
+    If you have a card in play with "Swing and a" in the name, triple these bonuses.'
+  tags: []
+  related_cards:
+    - cb0720bf4a1d4f98b9c6421beb0bae5b
+- name: Riddle Me This?
+  db_uuid: df2b27faa4d84924b5b57e7cfaeb66d3
+  srgpc_url: https://www.srgpc.net/cards/competitors/brain-trust/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +7 to Agility
+
+    +6 to Grapple
+
+    Each time your opponent rolls for a Breakout Roll, they randomly discard 1 card from their hand.'
+  tags: []
+  related_cards:
+    - cb0720bf4a1d4f98b9c6421beb0bae5b
+- name: Get Guardino!
+  db_uuid: 10e1c2c20a994842a7e302e239f5c47f
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/brain-trust/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+5 to Technique
+
+    When this card is in your discard pile: Your opponent cannot look at other cards in your discard pile and cards they would choose in your discard pile are chosen randomly.'
+  tags: []
+  related_cards:
+    - cb0720bf4a1d4f98b9c6421beb0bae5b
 - name: Brimelight
   db_uuid: 2185fb6d71e54ad19fa567ff04464047
   srgpc_url: https://www.srgpc.net/competitor/brimelight/
@@ -76619,8 +76767,60 @@
 
     Your opponent''s Entrance cards without "L.F.F." in the name have blank text.'
   tags: []
+  related_finishes:
+    - 6d62cc199808403d85fcf8eb736e368b
+    - 197574c9455d4403b33a593db1591efb
+    - 9555ce2033cf41efb16f3ba868fe6595
   wants_keywords:
     - L.F.F.
+- name: The Parent-Teacher Conference
+  db_uuid: 6d62cc199808403d85fcf8eb736e368b
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/bugvseveryone/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to Power
+
+    +3 to Strike
+
+    When this card is in your discard pile: You may ignore the "That cannot be stopped" text on your cards.'
+  tags: []
+  related_cards:
+    - 6908d1b5831b40d7840875f5558a1f84
+- name: The All-Seeing Nanny Cam
+  db_uuid: 197574c9455d4403b33a593db1591efb
+  srgpc_url: https://www.srgpc.net/cards/competitors/bugvseveryone/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+8 to Power
+
+    +8 to Technique
+
+    +8 to Agility
+
+    You may use your Entrance card 1 additional time this match.'
+  tags: []
+  related_cards:
+    - 6908d1b5831b40d7840875f5558a1f84
+- name: Death Machine Daycare
+  db_uuid: 9555ce2033cf41efb16f3ba868fe6595
+  srgpc_url: https://www.srgpc.net/cards/competitors/bugvseveryone/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+14 to Technique
+
+    +3 to Submission
+
+    Your opponent discards 1 card from their hand, then randomly buries 1 card in their hand.'
+  tags: []
+  related_cards:
+    - 6908d1b5831b40d7840875f5558a1f84
 - name: Byrd
   db_uuid: 4174c483ab924b72b21343b1b37be712
   srg_url: https://supershowthegame.com/product/byrd/
@@ -77023,6 +77223,7 @@
   submission: 27
   grapple: 30
   card_text: At the start of the match, unblank your skill cards. Your skills are considered 3 higher than your opponent's for your card effects. When either player would draw a card, both players draw.
+  comments: Warlords Of The Sea is the preferred alternative, because of the bad blood with Robert Torn.
   tags: []
 - name: Cringe T
   db_uuid: 0fe96044960944f5b77d9e45040934e4
@@ -77122,6 +77323,52 @@
   grapple: 18
   card_text: Your opponent cannot draw cards except for winning turn rolls or bumps.
   tags: []
+  related_finishes:
+    - a438d6a770fa47309f1b0bb2214d735d
+    - b7cf08ae495f44ea8382e75a04412dcf
+    - 002c1d7d16ee46a299495aac9f077250
+- name: Steel Chair Conchairto
+  db_uuid: a438d6a770fa47309f1b0bb2214d735d
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/dangerous-alliance/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'If your Finish Roll is 14 or less, it is +3.
+
+    When you roll Strike for your Turn Roll, you may add this card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - b6419b038a244358a61a32d3d7d41cc4
+- name: Chairs Down
+  db_uuid: b7cf08ae495f44ea8382e75a04412dcf
+  srgpc_url: https://www.srgpc.net/cards/competitors/dangerous-alliance/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +6 to Strike'
+  tags: []
+  related_cards:
+    - b6419b038a244358a61a32d3d7d41cc4
+- name: Soup's Up
+  db_uuid: 002c1d7d16ee46a299495aac9f077250
+  srgpc_url: https://www.srgpc.net/cards/competitors/dangerous-alliance/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +1 to Grapple
+
+    If you broke out last turn and the Crowd Meter is 4 or greater, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - b6419b038a244358a61a32d3d7d41cc4
 - name: Double The Fun
   db_uuid: 0b1899f6a9654f5fb5fecdc5592adb9a
   srg_url: https://supershowthegame.com/product/double-the-fun/
@@ -77500,6 +77747,42 @@
 
     You may discard 1 card your opponent has in play, and you may bury 1 card in either player''s discard pile.'
   tags: []
+  related_finishes:
+    - e0348611908a440e84e14595661fcbb6
+    - e0776dd137bf430093a4bfabdfa8428c
+- name: Gross Misconduct
+  db_uuid: e0348611908a440e84e14595661fcbb6
+  srgpc_url: https://www.srgpc.net/cards/competitors/derby-dames/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Agility
+
+    +3 to Submission
+
+    If stopped, your opponent discards all Follow Ups they have in play.'
+  tags: []
+  related_cards:
+    - 8d1a2dbdd8f14f0f9cab6b640eeda523
+- name: Going Beast Mode
+  db_uuid: e0776dd137bf430093a4bfabdfa8428c
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/derby-dames/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Technique
+
+    +4 to Grapple
+
+    When this card is buried for your Gimmick, you may shuffle your deck.'
+  tags: []
+  related_cards:
+    - 8d1a2dbdd8f14f0f9cab6b640eeda523
 - name: DGM
   db_uuid: 1759b84ecbf34e998e68524d3d3a0862
   srgpc_url: https://www.srgpc.net/cards/competitors/dgm/
@@ -77527,9 +77810,56 @@
 
     When you hit a card with "Drop" or "Dive" in the name your opponent discards 1 card in their hand.  When you have 3 cards with "Drop" or "Dive" in the name in play, your opponent''s Gimmick is blank.'
   tags: []
+  related_finishes:
+    - 85999c21fbdd49b1a4501ae369f2c6ec
+    - f61105d10f254d149c81b5aa588f6fe9
+    - 07428ed1421e4025ac541425f8a78c35
   wants_keywords:
     - Drop
     - Dive
+- name: Boss-Raaaaaa-teeeeee Chop!!! (Dirty Jerz)
+  db_uuid: 85999c21fbdd49b1a4501ae369f2c6ec
+  srgpc_url: https://www.srgpc.net/cards/competitors/dirty-jerz/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power, Agility, and Strike for each card you have in play with "Boss" in the name.
+
+    Draw 2 cards for each card you have in play with "Chop" in the name.'
+  tags: []
+  related_cards:
+    - b977d5c8af7e479c938661bacbc52fa4
+- name: Cacata Drop (Dirty Jerz)
+  db_uuid: f61105d10f254d149c81b5aa588f6fe9
+  srgpc_url: https://www.srgpc.net/cards/competitors/dirty-jerz/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +2 to Technique
+
+    +4 to Agility
+
+    Flip 8 cards. Shuffle up to 8 cards with "Boss," "Chop," or "Drop" in the name from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - b977d5c8af7e479c938661bacbc52fa4
+- name: The Grave Shift (Dirty Jerz)
+  db_uuid: 07428ed1421e4025ac541425f8a78c35
+  srgpc_url: https://www.srgpc.net/cards/competitors/dirty-jerz/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Grapple
+
+    If you used your Gimmick to bump on the previous Turn Roll, your opponent gets 1 Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - b977d5c8af7e479c938661bacbc52fa4
 - name: Duo Decimal System
   db_uuid: fcf6365c9f444981bdfff76f7cf8385b
   srg_url: https://supershowthegame.com/product/duo-decimal-system/
@@ -82970,8 +83300,55 @@
 
     When you hit a card with "Drop" in the name, your opponent discards 1 card in their hand. When you have 3 cards with "Drop" in the name in play, your opponent''s Gimmick is blank.'
   tags: []
+  related_finishes:
+    - f86fba8d49ba466faf3665187d0bfeae
+    - 3355e63dc5df4f4a97324734fbd15f43
+    - bc694f712a72407daabbf49e6ab29f08
   wants_keywords:
     - Drop
+- name: Boss-Raaaaaa-teeeeee Chop!!! (The Boss's Favorite Tag Team)
+  db_uuid: f86fba8d49ba466faf3665187d0bfeae
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-bosss-favorite-tag-team/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power, Agility, and Strike for each card you have in play with "Boss" in the name.
+
+    Draw 2 cards for each card you have in play with "Chop" in the name.'
+  tags: []
+  related_cards:
+    - b4776c966fa84854a6af85a7178db968
+- name: Cacata Drop (The Boss's Favorite Tag Team)
+  db_uuid: 3355e63dc5df4f4a97324734fbd15f43
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-bosss-favorite-tag-team/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +2 to Technique
+
+    +4 to Agility
+
+    Flip 8 cards. Shuffle up to 8 cards with "Boss," "Chop," or "Drop" in the name from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - b4776c966fa84854a6af85a7178db968
+- name: The Grave Shift (The Boss's Favorite Tag Team)
+  db_uuid: bc694f712a72407daabbf49e6ab29f08
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-bosss-favorite-tag-team/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Grapple
+
+    If you used your Gimmick to bump on the previous Turn Roll, your opponent gets 1 Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - b4776c966fa84854a6af85a7178db968
 - name: The Corner Office
   db_uuid: e74c88478e7e4cd8bac37bfbf046abab
   srg_url: https://supershowthegame.com/product/the-corner-office/
@@ -83067,6 +83444,24 @@
   grapple: 16
   card_text: When you stop a card, add 1 non-Finish Lead from your discard pile to your hand.
   tags: []
+  related_finishes:
+    - 590e6af36d3344129605877c7d45b2b8
+- name: The Money Order
+  db_uuid: 590e6af36d3344129605877c7d45b2b8
+  srgpc_url: https://www.srgpc.net/cards/competitors/money-makers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Power
+
+    +4 to Agility
+
+    Flip 3 cards. Shuffle up to 3 Stops from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - d70874fdf31049e7a996f0464698c8ce
+    - 8fa7c780ce484084b9eaf58d5d343f0c
 - name: The Paddock
   db_uuid: b4842c45d6e24964bced1e7e2216debb
   srg_url: https://supershowthegame.com/product/the-paddock/

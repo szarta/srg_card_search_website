@@ -48251,6 +48251,9 @@
 
     If stopped, shuffle 3 cards from your discard pile into your deck.'
   tags: []
+  related_cards:
+    - ae2b1fde64e343da8848984231aa5c83
+    - 56d2caa296fc4cf1bf3aa14ddfe3bc31
 - name: Firefighter Driver
   db_uuid: 11f144af513c446d901413f6d6c5576a
   card_type: MainDeckCard
@@ -48263,6 +48266,9 @@
 
     Your opponent discards 1 card from their hand. Bury 1 card in your discard pile. When you have another Grapple with "Fire" in the name in play, triple these bonuses.'
   tags: []
+  related_cards:
+    - ae2b1fde64e343da8848984231aa5c83
+    - 56d2caa296fc4cf1bf3aa14ddfe3bc31
   wants_keywords:
     - Fire
 - name: Confined Space Entrapment
@@ -48277,6 +48283,9 @@
 
     Each time your opponent rolls for a breakout roll, they flip 3 cards.'
   tags: []
+  related_cards:
+    - ae2b1fde64e343da8848984231aa5c83
+    - 56d2caa296fc4cf1bf3aa14ddfe3bc31
 - name: Flip Gordon
   db_uuid: 23cd4515a4a14ddc9af09390a3a0865c
   srgpc_url: https://www.srgpc.net/cards/competitors/flip-gordon/
@@ -83814,6 +83823,8 @@
     - 48a342a8ebaa4d979840652dd7793607
     - 1b487c3c031c425daae55ab6dccb42cc
     - e367c98fe9d6426d9beef453e964b50f
+    - 2c94d3d309c242958f945e31379793e1
+    - faadbcd3cf054652b6d33154addbb0dd
 - name: Feels Like Time Is Flying
   db_uuid: e367c98fe9d6426d9beef453e964b50f
   card_type: MainDeckCard
@@ -100000,3 +100011,31 @@
   related_cards:
     - 3f3f8b5b536443bb8552f182a2bf9fa0
     - 627444f08925427b973a23be26369043
+- name: Temporal Paradox (ALT-1)
+  db_uuid: 2c94d3d309c242958f945e31379793e1
+  srgpc_url: https://www.srgpc.net/cards/competitors/time-travel-extraordinaires/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: Look at your opponent's hand or discard pile and choose 1 card.  This card copies its text until the end of the turn.
+  tags: []
+  related_cards:
+    - 8c57d96fbf76423384286e0604c7aff7
+  alt_art_of: 284a8a1a4eb046c6be6657b48433bfc2
+- name: The Time Warp (ALT-1)
+  db_uuid: faadbcd3cf054652b6d33154addbb0dd
+  srgpc_url: https://www.srgpc.net/cards/competitors/time-travel-extraordinaires/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +3 to Strike
+
+    If your opponent breaks out, you may shuffle this card into your deck.'
+  tags: []
+  related_cards:
+    - 8c57d96fbf76423384286e0604c7aff7
+  alt_art_of: 6f67b3c45eb14949b7461374daa05cef

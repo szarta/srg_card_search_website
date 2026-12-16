@@ -98510,3 +98510,610 @@
   wants_keywords:
     - Steel
     - Kick
+- name: 3 Nephews
+  db_uuid: 18897ca0528b4428bf42450295fb36ba
+  srgpc_url: https://www.srgpc.net/competitor-3-nephews/
+  card_type: TrioCompetitorCard
+  power: 15
+  technique: 21
+  agility: 30
+  strike: 24
+  submission: 18
+  grapple: 27
+  card_text: 'Your Power is +3 for each card with "Punch" in the name in play. (Max +9)
+
+    Your Technique is +3 for each card with "Kick" in the name in play. (Max +9)
+
+    Your Submission is +3 for each card with "Back" in the name in play. (Max +9)'
+  tags: []
+  related_finishes:
+    - 5df36d0a613e42689681fec4916d2901
+    - 02b94d2fbc7d4d468e839ee66f47eada
+    - be7eceb38e1d4f7d9a29f6f2da906547
+- name: Punch The Buzzer
+  db_uuid: 5df36d0a613e42689681fec4916d2901
+  srgpc_url: https://www.srgpc.net/competitor-3-nephews/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Power
+
+    +3 to Technique
+
+    +3 to Submission'
+  tags: []
+  related_cards:
+    - 18897ca0528b4428bf42450295fb36ba
+- name: Mega Mountain Avalanche Bomb
+  db_uuid: 02b94d2fbc7d4d468e839ee66f47eada
+  srgpc_url: https://www.srgpc.net/competitor-3-nephews/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    When your opponent breaks out, shuffle 3 cards with "Punch," "Kick," or "Back" into your deck, and draw 3 cards.'
+  tags: []
+  related_cards:
+    - 18897ca0528b4428bf42450295fb36ba
+- name: Death By Jelly Bean
+  db_uuid: be7eceb38e1d4f7d9a29f6f2da906547
+  srgpc_url: https://www.srgpc.net/competitor-3-nephews/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'When this card is in your discard pile, "Apocalypse" has blank text.
+
+    If you have 9 cards in play with "Punch," "Kick," or "Back" in the name, your opponent gets 1 Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - 18897ca0528b4428bf42450295fb36ba
+- name: BTE
+  db_uuid: 5986f2e7ffcb48ba83125c8b07711e56
+  srgpc_url: https://www.srgpc.net/competitor-bte/
+  card_type: TornadoCompetitorCard
+  power: 20
+  technique: 12
+  agility: 10
+  strike: 18
+  submission: 14
+  grapple: 16
+  card_text: 'When you hit a card with "Team" in the text, your Power, Technique, and Agility are +2 until the end of the next turn.
+
+    Replace "12" with "24" in the text of your "It''s High Noon" card.'
+  tags: []
+  related_cards:
+    - 6b02a038d22e4c2d9af227d644cd9cb0
+- name: Dark Prince
+  db_uuid: ae95b81af9624a8e90ab8524dcc352ae
+  srgpc_url: https://www.srgpc.net/competitor-dark-prince/
+  card_type: SingleCompetitorCard
+  division: Intergalactic
+  power: 7
+  technique: 6
+  agility: 10
+  strike: 9
+  submission: 8
+  grapple: 5
+  card_text: When you hit a card with "Ax," "Poison," or "Run" in the name, your next turn roll is +1.
+  tags: []
+  related_finishes:
+    - 6ec0404173de49f8a4a014c04e97503c
+    - eb459dd9ec2148a08c3d1dc2f34696e9
+    - 0e6122b259f240a6b4e5ab21e1fbc4c4
+- name: Valhalla Calling!
+  db_uuid: 6ec0404173de49f8a4a014c04e97503c
+  srgpc_url: https://www.srgpc.net/competitor-dark-prince/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Technique
+
+    +2 to Grapple
+
+    If you have cards in play with "Ax," "Poison," and "Run" in the name, double these bonuses.'
+  tags: []
+  related_cards:
+    - ae95b81af9624a8e90ab8524dcc352ae
+- name: Drengr Of Ragnarok
+  db_uuid: eb459dd9ec2148a08c3d1dc2f34696e9
+  srgpc_url: https://www.srgpc.net/competitor-dark-prince/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +1 to Strike
+
+    +2 to Grapple
+
+    Look at your opponent''s hand; choose a number of Follow Ups equal to the Crowd Meter and discard them.'
+  tags: []
+  related_cards:
+    - ae95b81af9624a8e90ab8524dcc352ae
+- name: Princeton Lock
+  db_uuid: 0e6122b259f240a6b4e5ab21e1fbc4c4
+  srgpc_url: https://www.srgpc.net/competitor-dark-prince/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +2 to Submission
+
+    If the Crowd Meter is 1 or less, and you have no other cards in play, stop any Finish Strike.'
+  tags: []
+  related_cards:
+    - ae95b81af9624a8e90ab8524dcc352ae
+- name: Defective Plungers
+  db_uuid: d407b3233451498a9da4850db883fea8
+  srgpc_url: https://www.srgpc.net/competitor-defective-plungers/
+  card_type: TornadoCompetitorCard
+  power: 18
+  technique: 12
+  agility: 20
+  strike: 10
+  submission: 16
+  grapple: 14
+  card_text: When you flip any number of cards, you may force your opponent to flip the same number of cards. If you flip a card with "Sledgehammer" or "Steel Chain" in the name, you may add it to your hand.
+  tags: []
+  related_finishes:
+    - a1dc898a06554f8ca8b6621742c8dd90
+    - 3176e036ebc64b19922e50b71551d182
+    - 644947bdc6f5459b8973d5d9750f45e5
+- name: The GBC
+  db_uuid: a1dc898a06554f8ca8b6621742c8dd90
+  srgpc_url: https://www.srgpc.net/competitor-defective-plungers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +4 to Technique
+
+    Once per turn:
+
+    If you flipped any number of cards during the last turn, you may re-roll your Finish Roll.'
+  tags: []
+  related_cards:
+    - d407b3233451498a9da4850db883fea8
+- name: Alabama Rocket Launcher
+  db_uuid: 3176e036ebc64b19922e50b71551d182
+  srgpc_url: https://www.srgpc.net/competitor-defective-plungers/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +2 to Submission
+
+    +2 to Grapple
+
+    If you have 3 or more cards in play with "Steel Chain" or "Sledgehammer" in the name, double these bonuses.'
+  tags: []
+  related_cards:
+    - d407b3233451498a9da4850db883fea8
+- name: The S&S Stretch
+  db_uuid: 644947bdc6f5459b8973d5d9750f45e5
+  srgpc_url: https://www.srgpc.net/competitor-defective-plungers/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Agility
+
+    +4 to Strike
+
+    When this card is in your discard pile and you hit a Defective Plungers Finish, you may put this card into play.'
+  tags: []
+  related_cards:
+    - d407b3233451498a9da4850db883fea8
+- name: For The Culture
+  db_uuid: 39c3d79915cd4454aa4122a1e3c70309
+  srgpc_url: https://www.srgpc.net/competitor-for-the-culture/
+  card_type: TrioCompetitorCard
+  power: 18
+  technique: 24
+  agility: 15
+  strike: 21
+  submission: 30
+  grapple: 27
+  card_text: When you hit a card with "Mic" in the name, draw 2 cards.
+  tags: []
+- name: Grumpy Appreciation Society
+  db_uuid: ab6eea32c1d94ac18014fe05b6f46306
+  srgpc_url: https://www.srgpc.net/competitor-grumpy-appreciation-society/
+  card_type: TornadoCompetitorCard
+  power: 20
+  technique: 18
+  agility: 16
+  strike: 10
+  submission: 14
+  grapple: 12
+  card_text: When you hit a card that starts with "G," "R," "U," "M," or "P," draw 1 card.
+  tags: []
+  related_cards:
+    - e36e342b06dd4893af23fd741fc16b24
+  related_finishes:
+    - 8b2f62fe4773439ca5d2cb54c162d6cf
+    - 4ac2fd4d4378460ebf99b16950ee9545
+    - af0f2260885b4019a4d6213449785507
+- name: My Seamen Rage
+  db_uuid: 8b2f62fe4773439ca5d2cb54c162d6cf
+  srgpc_url: https://www.srgpc.net/competitor-grumpy-appreciation-society/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +5 to Strike
+
+    Add each card you have in play with "Gas" or "Grump" in the name to your hand.'
+  tags: []
+  related_cards:
+    - ab6eea32c1d94ac18014fe05b6f46306
+- name: Welcome To My Grumpy Appreciation Society
+  db_uuid: 4ac2fd4d4378460ebf99b16950ee9545
+  srgpc_url: https://www.srgpc.net/competitor-grumpy-appreciation-society/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: Your Finish Roll is +2 for each "Backed By The Grumpy Groupies" revealed and other cards with "Grump" or "Gas" in the name.
+  tags: []
+  related_cards:
+    - ab6eea32c1d94ac18014fe05b6f46306
+- name: Terrible Day For Rain
+  db_uuid: af0f2260885b4019a4d6213449785507
+  srgpc_url: https://www.srgpc.net/competitor-grumpy-appreciation-society/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Strike
+
+    Your opponent''s Power is -2.
+
+    Your opponent''s Technique is -2.
+
+    You may reveal 1 copy of "Backed By The Grumpy Groupies" as an additional entrance card. (Max 3 copies revealed)'
+  tags: []
+  related_cards:
+    - ab6eea32c1d94ac18014fe05b6f46306
+- name: Jackie Big Foot
+  db_uuid: 915db3c1d5674a75b12627fe2cbd0d08
+  srgpc_url: https://www.srgpc.net/competitor/jackie-big-foot/
+  card_type: SingleCompetitorCard
+  division: Intergalactic
+  power: 6
+  technique: 8
+  agility: 7
+  strike: 5
+  submission: 10
+  grapple: 9
+  card_text: 'When you roll Agility for your Turn Roll:
+
+    Search your deck for 1 card with "Big" and 1 card with "Foot" in the name; randomly put 1 on top of your deck, and add the other to your hand.'
+  tags: []
+  related_finishes:
+    - 71d1db4802064f1c8224a675e432cc89
+    - 89e82d82ec9f4d24a9d392637c5aa984
+    - b1ff47dc61604c70bb779feeda6d0f16
+- name: Big Foot Off The Rope!
+  db_uuid: 71d1db4802064f1c8224a675e432cc89
+  srgpc_url: https://www.srgpc.net/competitor/jackie-big-foot/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +2 to Strike
+
+    If you rolled Agility for your Turn Roll, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - 915db3c1d5674a75b12627fe2cbd0d08
+- name: Big Jackmania Slam
+  db_uuid: 89e82d82ec9f4d24a9d392637c5aa984
+  srgpc_url: https://www.srgpc.net/competitor/jackie-big-foot/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power for each card you have in play with "Big" in the name.
+
+    +1 to Grapple'
+  tags: []
+  related_cards:
+    - 915db3c1d5674a75b12627fe2cbd0d08
+- name: Finding Big Foot
+  db_uuid: b1ff47dc61604c70bb779feeda6d0f16
+  srgpc_url: https://www.srgpc.net/competitor/jackie-big-foot/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Technique
+
+    +1 to Power
+
+    Add 1 card with "Big" and 1 card with "Foot" in the name from your discard pile to your hand; if you did, +2 to Technique and +2 to Power instead.'
+  tags: []
+  related_cards:
+    - 915db3c1d5674a75b12627fe2cbd0d08
+- name: Rudy
+  db_uuid: 767175b1706240cc8d3ac9742e98647f
+  srgpc_url: https://www.srgpc.net/competitor-rudy/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 9
+  technique: 7
+  agility: 6
+  strike: 10
+  submission: 5
+  grapple: 8
+  card_text: When your Follow Up Grapple or Finish Grapple is stopped, shuffle it into your deck.
+  tags: []
+  related_finishes:
+    - f1bc1677479d4f4e9dc90042438a55bd
+    - e9c33b3ebedd4f4c82393887336b0f7b
+    - c57011728092452b98f9ab49f87cc078
+- name: Defense Wins Championships
+  db_uuid: f1bc1677479d4f4e9dc90042438a55bd
+  srgpc_url: https://www.srgpc.net/competitor-rudy/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +2 to Submission'
+  tags: []
+  related_cards:
+    - 767175b1706240cc8d3ac9742e98647f
+- name: Chi Omega
+  db_uuid: e9c33b3ebedd4f4c82393887336b0f7b
+  srgpc_url: https://www.srgpc.net/competitor-rudy/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Grapple
+
+    Flip 4 cards.
+
+    Shuffle 1 Grapple from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 767175b1706240cc8d3ac9742e98647f
+- name: The 32 Special
+  db_uuid: c57011728092452b98f9ab49f87cc078
+  srgpc_url: https://www.srgpc.net/competitor-rudy/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your Technique and Submission are +1 for each Strike your opponent has in play (Max +3).
+  tags: []
+  related_cards:
+    - 767175b1706240cc8d3ac9742e98647f
+- name: Santa Boss
+  db_uuid: d188fa4daa4846e69b72ea6e238f66da
+  srgpc_url: https://www.srgpc.net/competitor-santa-boss/
+  card_type: SingleCompetitorCard
+  division: Intergalactic
+  power: 9
+  technique: 5
+  agility: 6
+  strike: 10
+  submission: 8
+  grapple: 7
+  card_text: Replace words in "" with "Boss" in your target's cards and Gimmick.
+  tags: []
+  related_cards:
+    - 602fdd091bc647358ec5530ec4c8104e
+  related_finishes:
+    - 7b93a36fead24318a2f01ec4ba0e5ca6
+    - 718cdab0ffc149f88ccb066cdda599f6
+    - 809a500f0bdf4c57b112ffc5720618c2
+- name: Grandmachine Got Run Over By A Reindeer
+  db_uuid: 7b93a36fead24318a2f01ec4ba0e5ca6
+  srgpc_url: https://www.srgpc.net/competitor-santa-boss/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Grapple
+
+    Shuffle 1 card from your discard pile into your deck.
+
+    If you have "Backed By The Grandmachine" revealed, double these bonuses.'
+  tags: []
+  related_cards:
+    - d188fa4daa4846e69b72ea6e238f66da
+- name: Boss-Rate Sack
+  db_uuid: 718cdab0ffc149f88ccb066cdda599f6
+  srgpc_url: https://www.srgpc.net/competitor-santa-boss/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: 'Your Finish Rolls are +1 for each card you have in play with "Wave" in the name.
+
+    If you have at least 3 cards in play with "Boss" in the name, your opponent gets 1 fewer Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - d188fa4daa4846e69b72ea6e238f66da
+- name: Stocking Sabotage
+  db_uuid: 809a500f0bdf4c57b112ffc5720618c2
+  srgpc_url: https://www.srgpc.net/competitor-santa-boss/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +1 to Submission
+
+    If your opponent does not have a Follow Up in play, this card cannot be stopped by Follow Ups.'
+  tags: []
+  related_cards:
+    - d188fa4daa4846e69b72ea6e238f66da
+- name: Sarnai Buyantu
+  db_uuid: 176aee12650846319ade3981b8b57bab
+  srgpc_url: https://www.srgpc.net/cards/competitors/sarnai-buyantu/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 9
+  agility: 6
+  strike: 5
+  submission: 7
+  grapple: 10
+  card_text: 'During your turn:
+
+    When you hit a card, you may flip 1 card: If the flipped card is the same move type as the card hit, your next Turn Roll is +2.'
+  tags: []
+  related_finishes:
+    - 47bc972128744848ac9460f144924c24
+    - e24e0b234ecd48628e9becbf6d94771a
+    - 787f9089e8f94c35bb39fae2854b0462
+- name: The Golden Horde
+  db_uuid: 47bc972128744848ac9460f144924c24
+  srgpc_url: https://www.srgpc.net/cards/competitors/sarnai-buyantu/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Strike
+
+    Put any number of Strikes from your discard pile on top of your deck; your opponent buries 1 card in their hand for each card put on top of your deck.'
+  tags: []
+  related_cards:
+    - 176aee12650846319ade3981b8b57bab
+- name: Turandot
+  db_uuid: e24e0b234ecd48628e9becbf6d94771a
+  srgpc_url: https://www.srgpc.net/cards/competitors/sarnai-buyantu/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +3 to Agility
+
+    Put 1 card from your discard pile on top of your deck.
+
+    Bury 1 card in your discard pile.
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 176aee12650846319ade3981b8b57bab
+- name: Khutulun's Mount
+  db_uuid: 787f9089e8f94c35bb39fae2854b0462
+  srgpc_url: https://www.srgpc.net/cards/competitors/sarnai-buyantu/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +1 to Technique
+
+    +2 to Submission
+
+    When this card is in your discard pile, and you flip a card for your Gimmick: If it is the same move type as the card hit, add the flipped card to your hand.'
+  tags: []
+  related_cards:
+    - 176aee12650846319ade3981b8b57bab
+- name: Walton County Triad
+  db_uuid: 2febaa2be68a4ae69c386a356c8059f2
+  srgpc_url: https://www.srgpc.net/competitor-walton-country-triad/
+  card_type: TrioCompetitorCard
+  power: 30
+  technique: 15
+  agility: 21
+  strike: 27
+  submission: 24
+  grapple: 18
+  card_text: When you hit a Strike, draw 2 cards. You have no maximum handsize.
+  tags: []
+- name: Young, Smart, And Financially Stable
+  db_uuid: 3962a653574a4b79a88407bb6829cc55
+  srgpc_url: https://www.srgpc.net/competitor-young-smart-and-financially-stable/
+  card_type: TornadoCompetitorCard
+  power: 14
+  technique: 16
+  agility: 20
+  strike: 12
+  submission: 18
+  grapple: 10
+  card_text: 'When you roll Submission: Look at the bottom 3 cards of your deck; you may reveal 1 Submission and add it to your hand, randomly bury the others.
+
+    After you shuffle your deck: Put 1 non-finish from your discard pile on top of your deck.'
+  tags: []
+  related_finishes:
+    - 6d5bc760bba54851811ca0a37b4795df
+    - 832789e5bb1c4e64adb1378ee960dc3c
+    - 474c0b1785aa46eda8cd7fb02c911739
+- name: Who's Slow Now, P?
+  db_uuid: 6d5bc760bba54851811ca0a37b4795df
+  srgpc_url: https://www.srgpc.net/competitor-young-smart-and-financially-stable/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: Your Finish Roll is plus the difference of your Agility and your opponent's Agility (Max +5).
+  tags: []
+  related_cards:
+    - 3962a653574a4b79a88407bb6829cc55
+- name: Soup Betrayal
+  db_uuid: 832789e5bb1c4e64adb1378ee960dc3c
+  srgpc_url: https://www.srgpc.net/competitor-young-smart-and-financially-stable/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +3 to Strike
+
+    +1 to Submission
+
+    If your opponent has no stops in play, double these bonuses.'
+  tags: []
+  related_cards:
+    - 3962a653574a4b79a88407bb6829cc55
+- name: Too Broke To Speak
+  db_uuid: 474c0b1785aa46eda8cd7fb02c911739
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/competitor-young-smart-and-financially-stable/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +2 to Technique
+
+    +6 to Grapple
+
+    If this card is revealed for your gimmick, you may shuffle all Submissions from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 3962a653574a4b79a88407bb6829cc55

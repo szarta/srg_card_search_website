@@ -83964,7 +83964,7 @@
   tags: []
   related_cards:
     - 44c958d3b8e740c8b9e58530de84673e
-- name: X Kittens
+- name: X-Kittens
   db_uuid: bc241b85fa3b4b86a7e5aec17ab685c4
   srg_url: https://supershowthegame.com/product/x-kittens/
   srgpc_url: https://www.srgpc.net/cards/competitors/x-kittens/
@@ -83977,6 +83977,10 @@
   grapple: 16
   card_text: When your opponent increases their turn roll, add 1 card from your discard pile to your hand, if that card had "Cat" or "Pineapple" in the name, draw 1 card.
   tags: []
+  related_finishes:
+    - 9db578fc677e4c479216d9ec7dca73fb
+    - 6ef61552918f4b5fb2d411f930b1391f
+    - 100c04b3930f4f3aaaa478da18a75575
   wants_keywords:
     - Cat
     - Pineapple
@@ -99512,3 +99516,54 @@
   related_cards:
     - b4842c45d6e24964bced1e7e2216debb
   alt_art_of: 94e14839fb4c4e31aab8a4bc278d1807
+- name: Neuter-Izer
+  db_uuid: 9db578fc677e4c479216d9ec7dca73fb
+  srgpc_url: https://www.srgpc.net/cards/competitors/x-kittens/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to Power
+
+    +9 to Strike
+
+    -1 to your other skills.
+
+    Your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - bc241b85fa3b4b86a7e5aec17ab685c4
+- name: Overhead Pspsps-Plex
+  db_uuid: 6ef61552918f4b5fb2d411f930b1391f
+  srgpc_url: https://www.srgpc.net/cards/competitors/x-kittens/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    +3 to Technique
+
+    +1 to Grapple
+
+    Draw 2 cards.
+
+    If you have "Drawin'' Dimes" or "Listen Up, Jack!" in play, double these bonuses.'
+  tags: []
+  related_cards:
+    - bc241b85fa3b4b86a7e5aec17ab685c4
+- name: Catastrophe
+  db_uuid: 100c04b3930f4f3aaaa478da18a75575
+  srgpc_url: https://www.srgpc.net/cards/competitors/x-kittens/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Submission
+
+    Your Power and Strike skills are +2 for each card in play with "Ladder" in the name.
+
+    If stopped, your opponent reveals their hand and discards all Strike cards.'
+  tags: []
+  related_cards:
+    - bc241b85fa3b4b86a7e5aec17ab685c4

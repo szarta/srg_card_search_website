@@ -158,6 +158,9 @@ class Matcher:
         m = HINTED.match(name)
         if not cands and m:
             cands = self._named(norm(m.group(1)))
+        if not cands and "," in name:  # "Matt Cardona, The Complete"
+            head, _, tail = name.partition(",")
+            cands = self._named(norm(f"{tail} {head}"))
         if len(cands) == 1:
             return cands[0], "name", cands
         if len(cands) > 1 and m:

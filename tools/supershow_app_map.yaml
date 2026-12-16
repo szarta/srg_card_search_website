@@ -1,0 +1,9 @@
+# Supershow App export name -> cards.yaml db_uuid, for tools/supershow_app.py.
+#
+# The app names competitors its own way ("Ace Austin", "Agatha Mai (roll
+# sub)"). Pin a row here once Brandon has confirmed which card it is; a pinned
+# row skips every matching rule. Use null for an app row with no card of ours
+# (a "~Competitor Missing~" placeholder, a card we don't carry yet).
+#
+# "Sage the Wiccan Witch (pick up potion/spell on power)": 3cd9c71b9bc0435f9ac5e341ee1905e9
+{}

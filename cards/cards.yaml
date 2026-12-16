@@ -67912,14 +67912,13 @@
   related_cards:
     - ee1179b3778240f09d9cd167420d9e1f
   related_finishes:
-    - 2b02699126e24231992f676db15290c5
-    - 8be49c901dd348b8a4f3df749ae5e1d7
-    - 808ba25516244898996d93ca33500c35
-    - 0b1099b9116c465bb003708c3524877f
-    - ff2a915ef87046cfa33cbd4561b68c73
+    - a892e514cd65476a8cfc531d4b37d560
+    - 9c255e12ceff42f4850ba21ec759dba4
+    - 7ecd582ceed0414f8f5d8499344b1fed
 - name: Sage The Wiccan Witch (V3)
   db_uuid: 3cd9c71b9bc0435f9ac5e341ee1905e9
   card_type: SingleCompetitorCard
+  division: Intergalactic
   power: 10
   technique: 5
   agility: 7
@@ -67945,7 +67944,6 @@
   card_text: Flip 4 cards, then add 3 cards from your discard pile to your hand.
   tags: []
   related_cards:
-    - a378da2c21714848b68236126756ca50
     - 04ee2101e644473f9327c2333d8183c8
     - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - ee1179b3778240f09d9cd167420d9e1f
@@ -67961,7 +67959,6 @@
     Flip 4 cards, then add 3 cards from your discard pile to your hand.'
   tags: []
   related_cards:
-    - a378da2c21714848b68236126756ca50
     - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
@@ -67978,7 +67975,6 @@
     When this card is flipped, your opponent buries 1 card in their hand.'
   tags: []
   related_cards:
-    - a378da2c21714848b68236126756ca50
     - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
@@ -67997,7 +67993,6 @@
     When this card is flipped, your opponent buries 1 card in their hand.'
   tags: []
   related_cards:
-    - a378da2c21714848b68236126756ca50
     - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
@@ -68015,11 +68010,54 @@
     You may shuffle your hand into the deck and draw the same number of cards.'
   tags: []
   related_cards:
-    - a378da2c21714848b68236126756ca50
     - 3cd9c71b9bc0435f9ac5e341ee1905e9
     - 04ee2101e644473f9327c2333d8183c8
     - ee1179b3778240f09d9cd167420d9e1f
     - 4113ec43d646463d9a610b57e58cfe33
+- name: The Seven Wonders (Iku-Zo)
+  db_uuid: a892e514cd65476a8cfc531d4b37d560
+  srgpc_url: https://www.srgpc.net/cards/competitors/sage-the-wiccan-witch-iku-zo/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Grapple
+
+    Flip 4 cards, then add 3 cards from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - a378da2c21714848b68236126756ca50
+- name: The Book Of Spells (Iku-Zo)
+  db_uuid: 9c255e12ceff42f4850ba21ec759dba4
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/sage-the-wiccan-witch-iku-zo/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    +2 to Strike
+
+    When this card is flipped, your opponent buries 1 card in their hand.'
+  tags: []
+  related_cards:
+    - a378da2c21714848b68236126756ca50
+- name: The Witch's Brew (Iku-Zo)
+  db_uuid: 7ecd582ceed0414f8f5d8499344b1fed
+  srgpc_url: https://www.srgpc.net/cards/competitors/sage-the-wiccan-witch-iku-zo/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Technique
+
+    +2 to Agility
+
+    You may shuffle your hand into your deck and draw the same number of cards.'
+  tags: []
+  related_cards:
+    - a378da2c21714848b68236126756ca50
 - name: Sam LeMule
   db_uuid: 65d69cb7f158408d94b44b307d969cde
   srgpc_url: https://www.srgpc.net/cards/competitors/sam-lemule/

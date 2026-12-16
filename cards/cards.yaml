@@ -51673,7 +51673,6 @@
   related_cards:
     - 7333bd77424b441891340c35244b2b11
     - 6b9d7c1228594225b3f26e68ec5c2fc6
-    - b4842c45d6e24964bced1e7e2216debb
 - name: Photo Finish (V1)
   db_uuid: 03bdd58874854746882e0a6b30f9fe06
   card_type: MainDeckCard
@@ -61160,7 +61159,6 @@
   tags: []
   related_cards:
     - 314f46dc83ca48b29e58ee500a0f4344
-    - b4842c45d6e24964bced1e7e2216debb
 - name: The Mortician (V1)
   db_uuid: cfc8e0da7777443d9f5530324b665a90
   card_type: SingleCompetitorCard
@@ -83038,8 +83036,8 @@
     - 314f46dc83ca48b29e58ee500a0f4344
     - 7333bd77424b441891340c35244b2b11
   related_finishes:
-    - 70f48c9c5f7e4b69827e1b734400e755
-    - 94e14839fb4c4e31aab8a4bc278d1807
+    - 2f83ccb1ed90413ca7f3ff2247383352
+    - 1513403665684beeb003e9fe4a32727c
     - 187ccfd679f049cc94fca059387e448b
 - name: Getting A Leg Up
   db_uuid: 187ccfd679f049cc94fca059387e448b
@@ -99486,3 +99484,31 @@
     - caf514310b2a453cbd9fbe7a3affc12d
     - b1c536d936c143d7b31a0ce0490f8bd9
   alt_art_of: 396bd59faaae43bd97f8948161d777d6
+- name: Grab The Reins (V1) (ALT-1)
+  db_uuid: 2f83ccb1ed90413ca7f3ff2247383352
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-paddock/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +2 to Grapple
+
+    Your opponent buries cards in their discard pile equal to the Crowd Meter +1.'
+  tags: []
+  related_cards:
+    - b4842c45d6e24964bced1e7e2216debb
+  alt_art_of: 70f48c9c5f7e4b69827e1b734400e755
+- name: Pogo Leg Choke (ALT-1)
+  db_uuid: 1513403665684beeb003e9fe4a32727c
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-paddock/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your opponent's 1st and 2nd Breakout rolls are -1 for each Skill Requirement card they have in their discard pile +1.
+  tags: []
+  related_cards:
+    - b4842c45d6e24964bced1e7e2216debb
+  alt_art_of: 94e14839fb4c4e31aab8a4bc278d1807

@@ -462,6 +462,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
           onChange={(e) => setQuery(e.target.value)}
           className="field basis-full sm:basis-auto flex-1 min-w-0 text-base"
           enterKeyHint="search"
+          aria-describedby="q-help"
         />
         <button type="submit" className="btn btn-primary flex-1 sm:flex-none">
           Search
@@ -476,6 +477,9 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
           Filters{activeFilters ? ` (${activeFilters})` : ""}
         </button>
       </div>
+      <p id="q-help" className="text-xs text-subtle mt-2">
+        Narrow it with <code>in-title:slam</code>, <code>in-text:"draw 2"</code> or <code>tag:"old school"</code>; combine as many as you like.
+      </p>
 
       {/* Filters: always shown from md up; folded behind the button on phones */}
       <div

@@ -118,6 +118,8 @@ function decode(fields, rows) {
       card.name.toLowerCase(),
       (card.card_text || "").toLowerCase(),
       card.tags.join(" ").toLowerCase(),
+      (card.errata_text || "").toLowerCase(),
+      card.tags.map((t) => t.toLowerCase()),
     ]);
   }
   return { cards, byUuid, bySlug, slugOf, byNorm, text };
@@ -147,6 +149,35 @@ function requirementsMatch(card, want) {
 // GET /cards. `params` is a URLSearchParams (or plain object) with the
 // backend's query names: q, card_type, atk_type, play_order,
 // deck_card_number_min/max, is_banned, release_set, division, power…technique,
+// The search box's operators: in-title:word, in-text:word and tag:word, or a
+// quoted phrase (in-text:"draw 2 cards", tag:"old school"). Each must match
+// (tag: matches part of any one tag); whatever is left is
+// matched as one phrase against name, rules text and tags, as before.
+// in-text also looks in errata, which replaces the printed text.
+const OPERATOR = /\b(in-title|in-text|tag):(?:"([^"]*)"?|(\S+))/gi;
+const HAY = { name: 0, text: 1, tags: 2, errata: 3, tagList: 4 };
+
+export function parseQuery(raw) {
+  const ops = [];
+  const rest = (raw || "").replace(OPERATOR, (_, op, quoted, word) => {
+    const value = (quoted ?? word ?? "").trim().toLowerCase();
+    const field = { "in-title": "title", "in-text": "text", tag: "tag" }[op.toLowerCase()];
+    if (value) ops.push({ field, value });
+    return " ";
+  });
+  const free = rest.replace(/\s+/g, " ").trim().toLowerCase();
+  return { free: free || null, ops };
+}
+
+function matchesQuery(hay, { free, ops }) {
+  if (free !== null && ![hay[HAY.name], hay[HAY.text], hay[HAY.tags]].some((h) => h.includes(free))) return false;
+  return ops.every(({ field, value }) => {
+    if (field === "title") return hay[HAY.name].includes(value);
+    if (field === "tag") return hay[HAY.tagList].some((t) => t.includes(value));
+    return hay[HAY.text].includes(value) || hay[HAY.errata].includes(value);
+  });
+}
+
 // power_op…, has_requirements, limit, offset, sort_order.
 export async function searchCards(params) {
   const p = params instanceof URLSearchParams ? params : new URLSearchParams(params);
@@ -156,7 +187,7 @@ export async function searchCards(params) {
   };
   const { cards, text } = await loadCardIndex();
 
-  const q = get("q")?.toLowerCase() ?? null;
+  const q = get("q") === null ? null : parseQuery(get("q"));
   const cardType = get("card_type");
   const atkType = ATK_TYPES.has(get("atk_type")) ? get("atk_type") : null;
   const playOrder = PLAY_ORDERS.has(get("play_order")) ? get("play_order") : null;
@@ -180,7 +211,7 @@ export async function searchCards(params) {
     const t = c.card_type;
     if (!typeOk(t)) return false;
     // common filters (_apply_common_filters)
-    if (q !== null && !text.get(c.db_uuid).some((h) => h.includes(q))) return false;
+    if (q !== null && !matchesQuery(text.get(c.db_uuid), q)) return false;
     if (banned !== null && c.is_banned !== banned) return false;
     if (releaseSet !== null && c.release_set !== releaseSet) return false;
     if (!requirementsMatch(c, hasReq)) return false;

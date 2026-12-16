@@ -79127,10 +79127,11 @@
   card_text: 'When you hit a card with "Cat", "Scratch", "Run", "Stomp", "Charge", or "Charging" in the name: Draw 1 card, bury 1 card in your opponent''s discard pile, and your next turn roll is +2.'
   tags: []
   related_finishes:
-    - 42f4864306d740f58efb4ea9fc35818f
+    - e013e264fed647cbb5e714521c0c338f
     - 0907130733b24e94b8124000d36a84e2
-    - 207f2b7ed58a4b92946205eb394e4f55
+    - 036acef3a36e4637999264e844bac958
     - 597a60a5834e44499eb312f0112e9605
+    - 6e93795eb78b4e7f95aa99cdb3f75dde
   wants_keywords:
     - Cat
     - Scratch
@@ -79151,7 +79152,6 @@
     If you have at least 2 cards with "Charge", "Charging", or "Run" in the name in play, your opponent gets 1 breakout roll this turn.'
   tags: []
   related_cards:
-    - c81420517af242c78e431d4daa0cd7ca
     - 834c8775accf428380910277cbe27413
   wants_keywords:
     - Charge
@@ -79184,7 +79184,6 @@
   card_text: Your Finish rolls are +1 for each other card you have in play with "Stomp" in the name.
   tags: []
   related_cards:
-    - c81420517af242c78e431d4daa0cd7ca
     - 834c8775accf428380910277cbe27413
   wants_keywords:
     - Stomp
@@ -89763,12 +89762,12 @@
     - Super Lucha
   related_cards:
     - 44a083f3214148959e40c125bb5eb7b2
-- name: The Cat's Cradle
+- name: The Cat's Cradle (El Gato Shinobi)
   db_uuid: a40200cdc8314d3b9f89b94c743459ba
   card_type: MainDeckCard
-  atk_type: Grapple
+  atk_type: Submission
   play_order: Finish
-  deck_card_number: 29
+  deck_card_number: 30
   card_text: '+2 to Power
 
     +2 to Technique
@@ -89781,9 +89780,9 @@
 - name: Shadow Purriken Jutsu
   db_uuid: 2b6614ab899e4d23b960541fea2cc1da
   card_type: MainDeckCard
-  atk_type: Submission
+  atk_type: Grapple
   play_order: Finish
-  deck_card_number: 30
+  deck_card_number: 29
   card_text: '+2 to Power
 
     +3 to Submission
@@ -99639,3 +99638,51 @@
     - b3d0a1dcf7eb4879b98056d2fc7b0ae9
     - d9a4d476808c4f43bd536ab181a3c275
     - 1ea91ed2c91747f7806571a25debc498
+- name: The Shining Spear (ALT-1)
+  db_uuid: e013e264fed647cbb5e714521c0c338f
+  srgpc_url: https://www.srgpc.net/cards/competitors/kitty-corn/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Strike
+
+    If you have at least 2 cards with "Charge", "Charging", or "Run" in the name in play, your opponent gets 1 breakout roll this turn.'
+  tags: []
+  related_cards:
+    - c81420517af242c78e431d4daa0cd7ca
+  alt_art_of: 42f4864306d740f58efb4ea9fc35818f
+  wants_keywords:
+    - Charge
+    - Charging
+    - Run
+- name: Stompie Stomp Hooves (ALT-1)
+  db_uuid: 036acef3a36e4637999264e844bac958
+  srgpc_url: https://www.srgpc.net/cards/competitors/kitty-corn/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your Finish rolls are +1 for each other card you have in play with "Stomp" in the name.
+  tags: []
+  related_cards:
+    - c81420517af242c78e431d4daa0cd7ca
+  alt_art_of: 207f2b7ed58a4b92946205eb394e4f55
+  wants_keywords:
+    - Stomp
+- name: The Cat's Cradle (Kitty Corn)
+  db_uuid: 6e93795eb78b4e7f95aa99cdb3f75dde
+  srgpc_url: https://www.srgpc.net/cards/competitors/kitty-corn/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Power
+
+    +6 to Submission
+
+    If either player broke out last turn, this card is also a lead.'
+  tags: []
+  related_cards:
+    - c81420517af242c78e431d4daa0cd7ca
+  help_wanted: 'Card number #30 is a guess from its position; the text is from srgpc only. Need a photo of the card.'

@@ -70351,6 +70351,7 @@
     - d8daf9788cef4fd99edd43d23c0b4c82
     - 052f3107fc894070bd6cbdab7d52549f
     - cc97ddd2f6964da9be0038fee59d6132
+    - d243d5dd68b746eba617695db228bf28
 - name: The SRG Boss (V2)
   db_uuid: 40ab70187ff14a7f8989d2b248d63b94
   srg_url: https://supershowthegame.com/product/the-srg-boss/
@@ -70373,6 +70374,7 @@
     - d8daf9788cef4fd99edd43d23c0b4c82
     - 052f3107fc894070bd6cbdab7d52549f
     - cc97ddd2f6964da9be0038fee59d6132
+    - d243d5dd68b746eba617695db228bf28
 - name: The SRG Boss (V3)
   db_uuid: 99cde573585c4f14a5f96ba210488578
   card_type: SingleCompetitorCard
@@ -70393,6 +70395,7 @@
     - d8daf9788cef4fd99edd43d23c0b4c82
     - 052f3107fc894070bd6cbdab7d52549f
     - cc97ddd2f6964da9be0038fee59d6132
+    - d243d5dd68b746eba617695db228bf28
 - name: The SRG Boss (V4)
   db_uuid: 4e660d98fc8d4aadbe5ec367a0ef272e
   card_type: SingleCompetitorCard
@@ -70413,6 +70416,7 @@
     - d8daf9788cef4fd99edd43d23c0b4c82
     - 052f3107fc894070bd6cbdab7d52549f
     - cc97ddd2f6964da9be0038fee59d6132
+    - d243d5dd68b746eba617695db228bf28
   wants_keywords:
     - Boss
     - Chop
@@ -82239,6 +82243,7 @@
     - 052f3107fc894070bd6cbdab7d52549f
 - name: Boss-Rate Beatdown
   db_uuid: 44cb89f64a234337a7897fad2983fdc2
+  srg_url: https://supershowthegame.com/product/founding-fathers/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -82247,6 +82252,7 @@
   tags: []
 - name: Power-Mad Toss (Founding Fathers)
   db_uuid: d8daf9788cef4fd99edd43d23c0b4c82
+  srg_url: https://supershowthegame.com/product/founding-fathers/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -84199,6 +84205,8 @@
 
     Look at the top 3 cards of your deck, add 2 to your hand and shuffle the other into your deck.'
   tags: []
+  related_finishes:
+    - b40b4cd2742f402d9f9fd10cb3913807
   wants_keywords:
     - Rolling
 - name: Star Spangled Slammers
@@ -99333,3 +99341,34 @@
   related_cards:
     - 323e4ac05b4a4492b4530097511d113f
   alt_art_of: 1b9c4c4abe2141edb86cb543267ba004
+- name: Power-Mad Toss (The SRG Boss)
+  db_uuid: d243d5dd68b746eba617695db228bf28
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-srg-boss-old/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    Your opponent flips 1 card.
+
+    Draw 1 card. Bury 1 card in your opponent''s discard pile.
+
+    When you have "Gut Wrench" in play, triple these bonuses.'
+  tags: []
+  related_cards:
+    - 5bb1291d12d94245872efd166cdd72fc
+    - 40ab70187ff14a7f8989d2b248d63b94
+    - 99cde573585c4f14a5f96ba210488578
+    - 4e660d98fc8d4aadbe5ec367a0ef272e
+- name: Boss-Rate Beatdown (SRG Universe)
+  db_uuid: b40b4cd2742f402d9f9fd10cb3913807
+  srgpc_url: https://www.srgpc.net/cards/competitors/srg-universe/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: Your Finish Rolls are + triple the Crowd Meter.
+  tags: []
+  related_cards:
+    - e6db65933cde485eaa9c848bc29140ba

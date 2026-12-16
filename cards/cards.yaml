@@ -70297,6 +70297,9 @@
     - 4906c1a70d344f00919269174eaba87e
     - 4171d7464914421e9c36a381ed559aa1
     - 0cf6579fa92548cc9b5a6690659c5425
+    - bef5c15c9f2c47f397d0cd6394a7a21a
+    - eb140deda4ec41fcacc1e56ae0300ac3
+    - 8c03fb5aa08148ef8a5fe4f9908d2126
 - name: Bonk!
   db_uuid: a1020ad6031c4ab0849e02fe2c9c558f
   card_type: MainDeckCard
@@ -81721,6 +81724,9 @@
     - db05fb380de241edb0874bb05d0eaaf3
     - 7556c430502e411ea7f95b7c1b1e5c72
     - c84c0691d3684cfdb9af91a2506369d3
+    - bef5c15c9f2c47f397d0cd6394a7a21a
+    - eb140deda4ec41fcacc1e56ae0300ac3
+    - 8c03fb5aa08148ef8a5fe4f9908d2126
   wants_keywords:
     - Fire
     - Hammer
@@ -99942,3 +99948,55 @@
   related_cards:
     - 330b2b0143044d47b08f54881ff6d293
   alt_art_of: 4cbdb4a7a01f45048f46ee0fcf3ac1ec
+- name: Bonk! (ALT-1)
+  db_uuid: bef5c15c9f2c47f397d0cd6394a7a21a
+  srgpc_url: https://www.srgpc.net/cards/competitors/split/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Submission
+
+    +2 to Grapple
+
+    Look at the bottom 4 cards of your deck, add one to your hand and randomly bury the others.'
+  tags: []
+  related_cards:
+    - 3f3f8b5b536443bb8552f182a2bf9fa0
+    - 627444f08925427b973a23be26369043
+  alt_art_of: a1020ad6031c4ab0849e02fe2c9c558f
+- name: Why So Serious?!? (ALT-1)
+  db_uuid: eb140deda4ec41fcacc1e56ae0300ac3
+  srgpc_url: https://www.srgpc.net/cards/competitors/split/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Submission
+
+    +1 to Grapple
+
+    Reveal the bottom card of your deck, if it is a Strike, your opponent''s 1st and 2nd breakout rolls are -1.'
+  tags: []
+  related_cards:
+    - 3f3f8b5b536443bb8552f182a2bf9fa0
+    - 627444f08925427b973a23be26369043
+  alt_art_of: 0cf6579fa92548cc9b5a6690659c5425
+- name: Made In Fire
+  db_uuid: 8c03fb5aa08148ef8a5fe4f9908d2126
+  srgpc_url: https://www.srgpc.net/cards/competitors/split/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +1 to Submission
+
+    Ignore "During your Turn Roll" in your Gimmick. If your opponent breaks out, put 1 Lead with "Fire" or "Hammer" in the name from your discard pile into play. If you rolled Power for your Turn Roll, and it was 11 or greater, double these bonuses.'
+  tags: []
+  related_cards:
+    - 3f3f8b5b536443bb8552f182a2bf9fa0
+    - 627444f08925427b973a23be26369043

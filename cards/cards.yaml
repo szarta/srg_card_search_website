@@ -68266,6 +68266,7 @@
     - 20c146c8c0854329807a89143269a8fb
 - name: Sami Callihan (WR)
   db_uuid: 6cb70ff083db4b25a3d4f5cafccf3d68
+  srg_url: https://supershowthegame.com/product/wrestling-revolver-3-competitor-cards/
   card_type: SingleCompetitorCard
   division: World Championship
   power: 7
@@ -68279,8 +68280,16 @@
     Your opponent does not draw for your card effects or you do not bury or discard cards from your hand for your own card effects.'
   tags:
     - Wrestling Revolver
+  related_finishes:
+    - 24ad1db62d0a4a1baac63d319e5535c2
+    - adc3e50f68b14007a1c515a4cee1ecc3
+    - 3125863d98d547aead29c85e427c7660
+    - 4457a14e23624cacaa3c82705198ed84
+    - 709929cbd01a4a199ee59f9ed77c5b50
+    - 491b141b5aa44d9b80b89a47800ea6cd
 - name: Jessica Havok (WR)
   db_uuid: 9b57a29878da4cd7bf0a2bf261a553fa
+  srg_url: https://supershowthegame.com/product/wrestling-revolver-3-competitor-cards/
   card_type: SingleCompetitorCard
   division: Global
   power: 10
@@ -68292,6 +68301,13 @@
   card_text: 'When your opponent stops your card: Reveal the top card of your opponent''s deck. If it is a Stop, you may discard it. If not, you may bury it.'
   tags:
     - Wrestling Revolver
+  related_finishes:
+    - 24ad1db62d0a4a1baac63d319e5535c2
+    - adc3e50f68b14007a1c515a4cee1ecc3
+    - 3125863d98d547aead29c85e427c7660
+    - 4457a14e23624cacaa3c82705198ed84
+    - 709929cbd01a4a199ee59f9ed77c5b50
+    - 491b141b5aa44d9b80b89a47800ea6cd
 - name: Jessica Havok (V2)
   db_uuid: ae9ab6e586984fd18f0cd6864809b467
   card_type: SingleCompetitorCard
@@ -93388,6 +93404,7 @@
     - 046b4763c6b34f79aadd93e0e36412f9
 - name: Knee Of Glory
   db_uuid: 24ad1db62d0a4a1baac63d319e5535c2
+  srg_url: https://supershowthegame.com/product/bde/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -93398,6 +93415,11 @@
 
     +2 to Strike'
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: BDE (V1)
   db_uuid: 9250669c660241358c53355906796a66
   srg_url: https://supershowthegame.com/product/bde/
@@ -93412,8 +93434,16 @@
   card_text: Cards in your discard pile are randomly buried.
   tags:
     - Wrestling Revolver
+  related_finishes:
+    - 24ad1db62d0a4a1baac63d319e5535c2
+    - adc3e50f68b14007a1c515a4cee1ecc3
+    - 3125863d98d547aead29c85e427c7660
+    - 4457a14e23624cacaa3c82705198ed84
+    - 709929cbd01a4a199ee59f9ed77c5b50
+    - 491b141b5aa44d9b80b89a47800ea6cd
 - name: BDE (V2)
   db_uuid: 4a9ae4770c874bbfb1a190482a004ea3
+  srg_url: https://supershowthegame.com/product/wrestling-revolver-3-competitor-cards/
   card_type: SingleCompetitorCard
   division: Global
   power: 6
@@ -93425,6 +93455,13 @@
   card_text: 'When you roll Submission: Draw 1 card for each move type you have in play (Strike, Grapple, and Submission).'
   tags:
     - Wrestling Revolver
+  related_finishes:
+    - 24ad1db62d0a4a1baac63d319e5535c2
+    - adc3e50f68b14007a1c515a4cee1ecc3
+    - 3125863d98d547aead29c85e427c7660
+    - 4457a14e23624cacaa3c82705198ed84
+    - 709929cbd01a4a199ee59f9ed77c5b50
+    - 491b141b5aa44d9b80b89a47800ea6cd
 - name: Dr. Sleep
   db_uuid: 9bd2e6dfb6ae481caeb05659c5d734f5
   srgpc_url: https://www.srgpc.net/cards/competitors/dr-sleep/
@@ -93514,6 +93551,11 @@
 
     Your opponent''s Technique is -2.'
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: Face Down Ass Up
   db_uuid: 709929cbd01a4a199ee59f9ed77c5b50
   card_type: MainDeckCard
@@ -93524,6 +93566,11 @@
 
     If your opponent breaks out: you may discard 1 card from your hand to put this card into play.'
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: The Butt Chug
   db_uuid: 491b141b5aa44d9b80b89a47800ea6cd
   card_type: MainDeckCard
@@ -93536,8 +93583,14 @@
 
     Draw up to 3 cards and discard the same number of cards; your next turn roll is +1 for each card drawn.'
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: Viral Cutter
   db_uuid: adc3e50f68b14007a1c515a4cee1ecc3
+  srg_url: https://supershowthegame.com/product/bde/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -93550,14 +93603,25 @@
 
     If the Crowd Meter is 5 or greater, this card is also a Lead.'
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: Viral Moment
   db_uuid: 3125863d98d547aead29c85e427c7660
+  srg_url: https://supershowthegame.com/product/bde/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
   card_text: If your opponent breaks out, the Crowd Meter is +4.
   tags: []
+  related_cards:
+    - 9250669c660241358c53355906796a66
+    - 4a9ae4770c874bbfb1a190482a004ea3
+    - 9b57a29878da4cd7bf0a2bf261a553fa
+    - 6cb70ff083db4b25a3d4f5cafccf3d68
 - name: Aurora, Ace Of The Air
   db_uuid: 118a839bd2574376acc5489f6ef6e9c3
   srgpc_url: https://www.srgpc.net/competitor-aurora-ace-of-the-air/

@@ -96,6 +96,9 @@ export function SiteFooter() {
           <h2>About</h2>
           <ul>
             <li>
+              <a href="/browse/help-wanted">Help wanted: missing cards</a>
+            </li>
+            <li>
               <a href="/privacy">Privacy policy</a>
             </li>
             <li>

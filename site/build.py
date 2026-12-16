@@ -13,6 +13,7 @@ writes a self-contained tree that any plain file server can host:
   data/index.json             pointer to the current index file + counts
   data/cards/manifest.json    full card export manifest (decks node polls this)
   browse/<type>.html          browse pages per card type
+  browse/help-wanted.html     cards missing a picture or finishes (served at /browse/help-wanted)
   sitemap.xml
   api/cards/manifest.json     mobile: DB manifest   (served at /api/cards/manifest)
   api/cards/srg_cards_mobile.db  mobile: SQLite DB  (served at /api/cards/database)
@@ -673,6 +674,77 @@ def write_browse_pages(w: Writer, env: Environment, cards, slugs) -> None:
         )
 
 
+# Where the help-wanted page asks people to send photos.
+HELP_CONTACT = (
+    "Send photos or corrections to Brandon Arrendondo in a Facebook message, or post "
+    'them in the <a href="https://www.facebook.com/groups/824706107919586/" '
+    'rel="noopener">Supershow Facebook group</a>.'
+)
+FINISH_SET = {28: "Strike", 29: "Grapple", 30: "Submission"}
+
+
+def missing_finishes(c: dict, by_uuid: dict) -> str | None:
+    """What a single competitor lacks of #28 Strike, #29 Grapple, #30 Submission."""
+    nums = {
+        by_uuid[u].get("deck_card_number")
+        for u in c.get("related_finishes") or []
+        if u in by_uuid
+    }
+    gaps = [f"#{n} {a}" for n, a in FINISH_SET.items() if n not in nums]
+    if not gaps:
+        return None
+    return "no finishes" if len(gaps) == 3 else "no " + ", ".join(gaps)
+
+
+def write_help_wanted(
+    w: Writer, env: Environment, cards, by_uuid, slugs, images: Path
+) -> None:
+    """A public list of the gaps in the card data, so players can fill them."""
+
+    def row(c, note=""):
+        return {"name": c["name"], "slug": slugs[c["db_uuid"]], "note": note}
+
+    finishes = [
+        row(c, gap)
+        for c in cards
+        if c["card_type"] == "SingleCompetitorCard"
+        and (gap := missing_finishes(c, by_uuid))
+    ]
+    no_image = [
+        row(c, TYPE_LABELS.get(c["card_type"], c["card_type"]))
+        for c in cards
+        if not (
+            images / "fullsize" / c["db_uuid"][:2] / f"{c['db_uuid']}.webp"
+        ).exists()
+    ]
+    sections = [
+        {
+            "anchor": "finishes",
+            "short": "Finishes",
+            "title": "Competitors missing finishes",
+            "blurb": "Each single competitor has a #28 Strike, #29 Grapple and #30 Submission "
+            "finish. Our data doesn't list these ones' finishes yet.",
+            "rows": sorted(finishes, key=lambda r: r["name"].lower()),
+        },
+        {
+            "anchor": "pictures",
+            "short": "Pictures",
+            "title": "Cards with no picture",
+            "blurb": "We have these cards' details, but no image of the card.",
+            "rows": sorted(no_image, key=lambda r: r["name"].lower()),
+        },
+    ]
+    w.write(
+        "browse/help-wanted.html",
+        env.get_template("help_wanted.html").render(
+            sections=sections,
+            total=len({r["slug"] for s in sections for r in s["rows"]}),
+            contact=HELP_CONTACT,
+            active="",
+        ),
+    )
+
+
 def write_error_pages(w: Writer, env: Environment) -> None:
     """httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
 
@@ -776,6 +848,7 @@ def main() -> None:
     write_search_index(w, cards, slugs)
     write_card_export(w, args.out, cards, slugs)
     write_browse_pages(w, env, cards, slugs)
+    write_help_wanted(w, env, cards, by_uuid, slugs, args.images)
     write_error_pages(w, env)
     w.write(
         "sitemap.xml",

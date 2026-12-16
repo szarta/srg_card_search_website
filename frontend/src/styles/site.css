@@ -565,3 +565,8 @@ details.more[open] summary { margin-bottom: 0.75rem; }
 .browse-group { margin-bottom: 2.5rem; scroll-margin-top: 72px; }
 .browse-group h2 { display: flex; align-items: baseline; gap: 0.6rem; }
 .browse-group h2 small { font: 400 0.9rem var(--font-body); color: var(--subtle); }
+
+/* Help wanted page (site/templates/help_wanted.html) */
+.help-list { list-style: none; padding: 0; columns: 18rem; column-gap: 2rem; }
+.help-list li { break-inside: avoid; padding: 0.2rem 0; }
+.help-list__note { color: var(--subtle); font-size: 0.85rem; }

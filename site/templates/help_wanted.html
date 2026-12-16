@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Help wanted: missing card details | SRG Supershow Card Search{% endblock %}
+{% block head %}
+<link rel="canonical" href="https://get-diced.com/browse/help-wanted">
+<meta name="description" content="SRG Supershow cards get-diced.com is missing a picture or finishes for. Have one of these cards? A photo helps fill the gap.">
+{% endblock %}
+{% block body %}
+<p class="eyebrow">Help wanted · {{ "{:,}".format(total) }} cards</p>
+<h1>Missing card details</h1>
+<p>No single source has every SRG Supershow card: srgpc.net, the official site, the Supershow Scoring app and our own collection each have gaps. These are the cards we can't yet show in full. If you have one of them, a clear photo of the front lets us confirm its text and add its picture.</p>
+<p>{{ contact|safe }}</p>
+<nav class="jump" aria-label="Jump to">
+  {% for s in sections %}<a href="#{{ s.anchor }}">{{ s.short }}</a>{% endfor %}
+</nav>
+{% for s in sections %}
+<section class="browse-group" id="{{ s.anchor }}">
+  <h2>{{ s.title }} <small>{{ s.rows|length }}</small></h2>
+  <p>{{ s.blurb }}</p>
+  <ul class="help-list">
+    {% for r in s.rows %}<li><a href="/card/{{ r.slug }}">{{ r.name }}</a>{% if r.note %} <span class="help-list__note">{{ r.note }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+{% endblock %}

@@ -85610,10 +85610,62 @@
 
     Your opponent cannot double the number in their cards.'
   tags: []
+  related_finishes:
+    - 29bca79675b94aeb90bc944861f0e4c6
+    - 79aaf6231fc04622b3360cffa5d1a93b
+    - 4da9b3b1377d4d5eb2c196acdfba952c
   wants_keywords:
     - Roundhouse
     - Sweep
     - Takedown
+- name: Wax On, Wax Off
+  db_uuid: 29bca79675b94aeb90bc944861f0e4c6
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-weapons/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Agility
+
+    +2 to Strike
+
+    Switch Gimmicks with your opponent until the end of the turn.'
+  tags: []
+  related_cards:
+    - 30a00ffc9f644b08ae1f0fceea017a61
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Sand The Floor
+  db_uuid: 79aaf6231fc04622b3360cffa5d1a93b
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-weapons/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Power
+
+    +4 to Grapple
+
+    If your opponent has 4 or more cards in their hand, they randomly bury cards in their hand until they have 3 cards in their hand.'
+  tags: []
+  related_cards:
+    - 30a00ffc9f644b08ae1f0fceea017a61
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Guillodeans
+  db_uuid: 4da9b3b1377d4d5eb2c196acdfba952c
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-weapons/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Technique
+
+    +4 to Submission
+
+    Stop any Finish Strike with a Spotlight.'
+  tags: []
+  related_cards:
+    - 30a00ffc9f644b08ae1f0fceea017a61
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: Tiki Twins
   db_uuid: 48eb92f2a252455b8891e2b77900dab9
   srgpc_url: https://www.srgpc.net/cards/competitors/tiki-twins/
@@ -85683,6 +85735,57 @@
 
     When your opponent hits a Submission, you may discard 1 card from your hand to blank its text.'
   tags: []
+  related_finishes:
+    - 2abe5037e6c0420faae9d50b949e0a5c
+    - 2815e613ab4544fa97adc7433a211128
+    - fee759a44b4c4a0993ff600186d6fcba
+- name: Veg-O-Mixer
+  db_uuid: 2abe5037e6c0420faae9d50b949e0a5c
+  srgpc_url: https://www.srgpc.net/cards/competitors/transatlantic-express/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to your skills.
+
+    Each player discards 4 cards from their hand. Shuffle 2 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 290a487c9b5942918a22b35fbdd5c691
+- name: Spears Of Destiny
+  db_uuid: 2815e613ab4544fa97adc7433a211128
+  srgpc_url: https://www.srgpc.net/cards/competitors/transatlantic-express/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    +5 to Grapple
+
+    Your opponent''s Gimmick is blank.
+
+    Draw 2 cards.'
+  tags: []
+  related_cards:
+    - 290a487c9b5942918a22b35fbdd5c691
+- name: Across The Pond
+  db_uuid: fee759a44b4c4a0993ff600186d6fcba
+  srgpc_url: https://www.srgpc.net/cards/competitors/transatlantic-express/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+7 to Technique
+
+    +4 to Submission
+
+    If stopped, choose up to 3 cards your opponent has in play and discard them, then choose up to 3 cards you have in play and discard them.'
+  tags: []
+  related_cards:
+    - 290a487c9b5942918a22b35fbdd5c691
 - name: Treaty Of Friendship
   db_uuid: 4bec5b03e06b4edcb2e38a185d4542db
   srgpc_url: https://www.srgpc.net/cards/competitors/treaty-of-friendship/
@@ -85695,6 +85798,57 @@
   grapple: 16
   card_text: Your Power is +2 during turn rolls.
   tags: []
+  related_finishes:
+    - 32e553219e9a4e8fada3dafa2e3d9adf
+    - 1417a9bcbcbf47778498e3d6100e70bd
+    - 6a87369aef3847f0962b6308462e8ae0
+- name: The Berlin Wall
+  db_uuid: 32e553219e9a4e8fada3dafa2e3d9adf
+  srgpc_url: https://www.srgpc.net/cards/competitors/treaty-of-friendship/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +3 to Strike
+
+    If you rolled Power or Submission for your Turn Roll, double these bonuses.'
+  tags: []
+  related_cards:
+    - 4bec5b03e06b4edcb2e38a185d4542db
+- name: The Iron Curtian
+  db_uuid: 1417a9bcbcbf47778498e3d6100e70bd
+  srgpc_url: https://www.srgpc.net/cards/competitors/treaty-of-friendship/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Agility
+
+    +2 to Grapple
+
+    Your opponent''s maximum handsize is -5.'
+  tags: []
+  related_cards:
+    - 4bec5b03e06b4edcb2e38a185d4542db
+- name: The Arms Race
+  db_uuid: 6a87369aef3847f0962b6308462e8ae0
+  srgpc_url: https://www.srgpc.net/cards/competitors/treaty-of-friendship/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +4 to Technique
+
+    +1 to Grapple
+
+    Draw 1 card for each card you have in play with "Arm" in the name.'
+  tags: []
+  related_cards:
+    - 4bec5b03e06b4edcb2e38a185d4542db
 - name: Two Dudes With Baattitude
   db_uuid: c43b670b486e40c09954b5ab6760cf51
   srg_url: https://supershowthegame.com/product/two-dudes-with-baattitude/
@@ -85708,11 +85862,29 @@
   grapple: 14
   card_text: When you hit a card with "Kick", "Boot", "Sheep", or "Drop" in the name, bury a card in either player's discard pile and your next turn roll is +2.
   tags: []
+  related_finishes:
+    - 9807914b78234e95956800c501440815
   wants_keywords:
     - Kick
     - Boot
     - Sheep
     - Drop
+- name: Abandon Sheep!
+  db_uuid: 9807914b78234e95956800c501440815
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/two-dudes-with-baattitude/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+5 to Technique
+
+    +5 to Submission
+
+    When this card is in your discard pile, your opponent cannot move Finish cards from their discard pile to their hand.'
+  tags: []
+  related_cards:
+    - c43b670b486e40c09954b5ab6760cf51
 - name: Union Safety Reps
   db_uuid: 56d2caa296fc4cf1bf3aa14ddfe3bc31
   srgpc_url: https://www.srgpc.net/competitor/union-safety-reps/
@@ -85806,6 +85978,21 @@
 
     Your Eddy Fury or Al13n Invader Finish rolls are + the Crowd Meter.'
   tags: []
+  related_finishes:
+    - a6aa892051da4252b010becf31da801e
+- name: Death By Elbows
+  db_uuid: a6aa892051da4252b010becf31da801e
+  srgpc_url: https://www.srgpc.net/cards/competitors/vegas-invaders/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'Your skills are +2 for each other card you have in play with "Elbow" in the name.
+
+    When your opponent has 0 cards in play, this card cannot be stopped.'
+  tags: []
+  related_cards:
+    - ff886063363b4e9495163aac12552d20
 - name: Welcome To Wonderland
   db_uuid: 44c958d3b8e740c8b9e58530de84673e
   srg_url: https://supershowthegame.com/product/welcome-to-wonderland/
@@ -85887,6 +86074,54 @@
 
     When your opponent rolls Strike for their turn roll, your turn roll is +2.'
   tags: []
+  related_finishes:
+    - c76a82fed2724697a6c69c366b57b07e
+    - e5bff3b2ef8a428b9c5c09f497079711
+    - ef98c4ff00a3438aa99164574ca607a2
+- name: Pop & Paint Express
+  db_uuid: c76a82fed2724697a6c69c366b57b07e
+  srgpc_url: https://www.srgpc.net/cards/competitors/twisted-aggression/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Agility for each card in your hand.
+
+    +2 to Strike.'
+  tags: []
+  related_cards:
+    - 76d756e117e84bf283cd98a70b7a2098
+- name: Flex Appeal
+  db_uuid: e5bff3b2ef8a428b9c5c09f497079711
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/twisted-aggression/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Agility
+
+    +2 to Grapple
+
+    When this card is in your discard pile and you and your opponent roll Power for your Turn Roll, you may shuffle this card into your deck.'
+  tags: []
+  related_cards:
+    - 76d756e117e84bf283cd98a70b7a2098
+- name: Total Khaos
+  db_uuid: ef98c4ff00a3438aa99164574ca607a2
+  srgpc_url: https://www.srgpc.net/cards/competitors/twisted-aggression/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    Each player shuffles their hand and discard pile into their deck, then adds the top 10 cards of their deck to their hand.
+
+    Each player randomly discards 4 cards from their hand.'
+  tags: []
+  related_cards:
+    - 76d756e117e84bf283cd98a70b7a2098
 - name: Morada de La Llama
   db_uuid: e9069d90b6094a44b2e831a0baea6133
   srg_url: https://supershowthegame.com/product/morada-de-la-llama/
@@ -87109,6 +87344,59 @@
   grapple: 30
   card_text: At the start of the match, unblank your skill cards.  Your skills are considered 3 higher than your opponent's for your card effects.  When a player would draw any number of cards, both player's draw instead.
   tags: []
+  related_finishes:
+    - 7830c04d1a8f4d62861809408eefd796
+    - 5fa853ba284248c7a2f8a0e707409b3e
+    - bf69778314004fbba2393e5db1e64edf
+- name: Goku Goku No Shotgun!
+  db_uuid: 7830c04d1a8f4d62861809408eefd796
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/warlords-of-the-sea/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+10 to Power
+
+    +3 to Strike
+
+    When this card is in your discard pile, the player with the lowest Turn Roll wins the Turn Roll.'
+  tags: []
+  related_cards:
+    - cabf020eb091401fa5e705bcd00feadf
+- name: Fuwa-Fuwa No Bear Hug
+  db_uuid: 5fa853ba284248c7a2f8a0e707409b3e
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/warlords-of-the-sea/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Agility
+
+    +8 to Strike
+
+    When this card is in your discard pile, triple the numbers in your Entrance card.'
+  tags: []
+  related_cards:
+    - cabf020eb091401fa5e705bcd00feadf
+- name: Shin Gera Gera No Shanghai
+  db_uuid: bf69778314004fbba2393e5db1e64edf
+  srgpc_url: https://www.srgpc.net/cards/competitors/warlords-of-the-sea/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+9 to Power
+
+    +3 to Technique
+
+    +6 to Strike
+
+    Discard all cards your opponent has in play and copy the text of one of the discarded cards until the end of the turn.'
+  tags: []
+  related_cards:
+    - cabf020eb091401fa5e705bcd00feadf
 - name: Just Business
   db_uuid: 2d3a5ba6dec64071a6881680c832569b
   srg_url: https://supershowthegame.com/product/just-business/
@@ -92963,6 +93251,56 @@
 
     When your opponent stops your card, your next turn roll is +3.'
   tags: []
+  related_finishes:
+    - 1bd936a73a10405196263f732bfdee59
+    - a298e134e0b3433b84283a4993359c06
+    - 41340db176b2499baed866fbda744933
+- name: Kicks And Sticks
+  db_uuid: 1bd936a73a10405196263f732bfdee59
+  srgpc_url: https://www.srgpc.net/cards/competitors/zen-garden/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Technique
+
+    +4 to Agility
+
+    Your Finish Roll is +1 for each card you have in play with "Kendo Stick" in the name.'
+  tags: []
+  related_cards:
+    - 2af7f890ad5e4583b0da619ffb97905e
+- name: Twist And Shout
+  db_uuid: a298e134e0b3433b84283a4993359c06
+  srgpc_url: https://www.srgpc.net/cards/competitors/zen-garden/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Power
+
+    +2 to Submission
+
+    Your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 2af7f890ad5e4583b0da619ffb97905e
+- name: Make A Wish
+  db_uuid: 41340db176b2499baed866fbda744933
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/zen-garden/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'If your opponent has more stops in play than you, their 1st Breakout Roll is -4.
+
+    If your opponent has more cards in play than you, their 2nd Breakout Roll is -4.
+
+    If this card is flipped, add it to your hand.'
+  tags: []
+  related_cards:
+    - 2af7f890ad5e4583b0da619ffb97905e
 - name: Zonda & Ginn The Heavy
   db_uuid: bbc1bb0cc4c44517be749b6e93c3945e
   srgpc_url: https://www.srgpc.net/cards/competitors/zonda-ginn-the-heavy/

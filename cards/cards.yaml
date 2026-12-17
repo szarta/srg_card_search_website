@@ -77877,6 +77877,58 @@
 
     When your opponent rolls their printed 12 skill, their next turn roll is -2.'
   tags: []
+  related_finishes:
+    - de3412c6d4d94c7ebf985177ee1ab71f
+    - 3d630ed0b50240d9858dda10d3cc8689
+    - 90c8c2e296e046b9bd9d61da4049cb5b
+- name: Il Colpo Mezano
+  db_uuid: de3412c6d4d94c7ebf985177ee1ab71f
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/duo-decimal-system/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +6 to Agility
+
+    +4 to Submission
+
+    When this card is in your discard pile and your opponent rolls their printed 12 skill, draw 1 card.'
+  tags: []
+  related_cards:
+    - fcf6365c9f444981bdfff76f7cf8385b
+- name: The Line Driver
+  db_uuid: 3d630ed0b50240d9858dda10d3cc8689
+  srgpc_url: https://www.srgpc.net/cards/competitors/duo-decimal-system/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    +2 to Technique
+
+    Your opponent''s next Breakout Roll and next Turn Roll are -4.'
+  tags: []
+  related_cards:
+    - fcf6365c9f444981bdfff76f7cf8385b
+- name: The Duo Decimation
+  db_uuid: 90c8c2e296e046b9bd9d61da4049cb5b
+  srgpc_url: https://www.srgpc.net/cards/competitors/duo-decimal-system/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+7 to Submission
+
+    +5 to Grapple
+
+    Search your deck for up to 2 cards and put them in your discard pile, shuffle your deck.'
+  tags: []
+  related_cards:
+    - fcf6365c9f444981bdfff76f7cf8385b
 - name: Dylon
   db_uuid: fcaef71cfd7342628ffc1485d1957aaf
   srg_url: https://supershowthegame.com/product/dylon/
@@ -78400,9 +78452,64 @@
 
     Your Breakout rolls are +1.'
   tags: []
+  related_finishes:
+    - 592870079cf949f69512ba2d4a30f771
+    - 5e553fc5272b4c209ba28c55e1955c67
+    - ee9a5fd78f284c708688aed9ea6e67a0
   wants_keywords:
     - Super
     - Sun
+- name: El Super Sundown Smash
+  db_uuid: 592870079cf949f69512ba2d4a30f771
+  srgpc_url: https://www.srgpc.net/cards/competitors/el-super-suns/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+8 to Agility
+
+    +1 to Strike
+
+    Flip 2 cards. Shuffle 4 cards from your discard pile into your deck.
+
+    Draw 2 cards.'
+  tags: []
+  related_cards:
+    - a9c1a3fa78c24971ab755caa21ff04f7
+- name: El Super Sunset Slam
+  db_uuid: 5e553fc5272b4c209ba28c55e1955c67
+  srgpc_url: https://www.srgpc.net/cards/competitors/el-super-suns/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +6 to Technique
+
+    +6 to Grapple
+
+    Your opponent buries 2 cards in their hand.'
+  tags: []
+  related_cards:
+    - a9c1a3fa78c24971ab755caa21ff04f7
+- name: El Super Eclipse
+  db_uuid: ee9a5fd78f284c708688aed9ea6e67a0
+  srgpc_url: https://www.srgpc.net/cards/competitors/el-super-suns/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +6 to Technique
+
+    +3 to Submission
+
+    If your opponent breaks out, shuffle this card back into your deck.'
+  tags: []
+  related_cards:
+    - a9c1a3fa78c24971ab755caa21ff04f7
 - name: Emphaseizing
   db_uuid: 86f21ee3774440079127137fb8247cca
   srgpc_url: https://www.srgpc.net/competitor/emphaseizing/
@@ -78506,6 +78613,58 @@
   grapple: 12
   card_text: When you roll Agility or Strike for your turn roll, draw 1 card.
   tags: []
+  related_finishes:
+    - 7dc31ee6670c4cfdbf425ba9dd8dcd17
+    - e79109f44e7f4b0dbf419db09c3e3f78
+    - c23eb16a2cdc4ee1bf6ed84998b0b505
+- name: Allegedly
+  db_uuid: 7dc31ee6670c4cfdbf425ba9dd8dcd17
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/ferda-boys/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Technique
+
+    +6 to Agility
+
+    When this card is in your discard pile and your opponent is Dangerous Alliance, their Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 8c3167cde90842a5973d7cc7e001452b
+- name: End Of The Laneway
+  db_uuid: e79109f44e7f4b0dbf419db09c3e3f78
+  srgpc_url: https://www.srgpc.net/cards/competitors/ferda-boys/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Submission
+
+    +6 to Grapple
+
+    Shuffle 2 cards from your discard pile into your deck.
+
+    Draw 2 cards.'
+  tags: []
+  related_cards:
+    - 8c3167cde90842a5973d7cc7e001452b
+- name: Pitter Patter
+  db_uuid: c23eb16a2cdc4ee1bf6ed84998b0b505
+  srgpc_url: https://www.srgpc.net/cards/competitors/ferda-boys/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Agility
+
+    Your opponent gets 2 Breakout Rolls this turn.
+
+    If the Crowd Meter is 3 or greater, your opponent gets 1 Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - 8c3167cde90842a5973d7cc7e001452b
 - name: Fae Dragon
   db_uuid: c37902890fa44033ad8ca1412ba9ae3d
   srg_url: https://supershowthegame.com/product/fae-dragon/
@@ -78598,10 +78757,58 @@
   grapple: 30
   card_text: 'Your cards with "Steel", "Power", and "Buster" in the name have the added text: "Draw 2 cards, then each player buries one card in their hand." If you have 3 or more cards with "Steel", "Power", or "Buster" in the name in play, your opponent randomly buries that card.'
   tags: []
+  related_finishes:
+    - c28f3eccaba84ffb81b6f1af88d27e9e
+    - d4eeccd2a17f4c35a14c7f29e1f9dcb5
+    - 38b4a6a846614dd4a06216f877199c7f
   wants_keywords:
     - Steel
     - Power
     - Buster
+- name: It All Ends The Same
+  db_uuid: c28f3eccaba84ffb81b6f1af88d27e9e
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/firing-squad/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'Your Technique and Agility are +3 for each card you have in play with "Steel," "Power," and "Buster" in the name.
+
+    When this card is in your discard pile and the Crowd Meter increases, you may add this card to your hand.'
+  tags: []
+  related_cards:
+    - 3d7de5897b71403f9fc33d89d0c20a2c
+- name: Beast Bomb (Firing Squad)
+  db_uuid: d4eeccd2a17f4c35a14c7f29e1f9dcb5
+  srgpc_url: https://www.srgpc.net/cards/competitors/firing-squad/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    +1 to Grapple
+
+    If your opponent''s Power is less than 10, double these bonuses.'
+  tags: []
+  related_cards:
+    - 3d7de5897b71403f9fc33d89d0c20a2c
+- name: Steel City Lock (Firing Squad)
+  db_uuid: 38b4a6a846614dd4a06216f877199c7f
+  srgpc_url: https://www.srgpc.net/cards/competitors/firing-squad/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +2 to Submission
+
+    If you have 4 cards with "Steel" in the name in play, your opponent gets 2 Breakout Rolls this turn.'
+  tags: []
+  related_cards:
+    - 3d7de5897b71403f9fc33d89d0c20a2c
 - name: First Family Of Khaos
   db_uuid: 5a1916022d9146cd91bcfe7cfe675be3
   srgpc_url: https://www.srgpc.net/cards/competitors/first-family-of-khaos/
@@ -78616,6 +78823,56 @@
 
     When your opponent rolls Technique for their turn roll, bury 2 cards in your discard pile.'
   tags: []
+  related_finishes:
+    - 8119d224c3544c80b4baea2649a45cde
+    - 9fee46aa61bc4ce7859494995ac2ea48
+    - fb4349d8b09d43b7a7d8c6b63ea64c30
+- name: Hand Of Khaos
+  db_uuid: 8119d224c3544c80b4baea2649a45cde
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/first-family-of-khaos/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Submission
+
+    +2 to Grapple
+
+    If this card is flipped for your Gimmick, bury 2 other cards in your discard pile.'
+  tags: []
+  related_cards:
+    - 5a1916022d9146cd91bcfe7cfe675be3
+- name: Joke's On You (First Family Of Khaos)
+  db_uuid: 9fee46aa61bc4ce7859494995ac2ea48
+  srgpc_url: https://www.srgpc.net/cards/competitors/first-family-of-khaos/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Power
+
+    +2 to Submission
+
+    Look at the top 2 cards of your deck, add 1 to your hand and flip the other. Bury 2 cards in your discard pile.'
+  tags: []
+  related_cards:
+    - 5a1916022d9146cd91bcfe7cfe675be3
+- name: Make 'Em Smile... Twice!
+  db_uuid: fb4349d8b09d43b7a7d8c6b63ea64c30
+  srgpc_url: https://www.srgpc.net/cards/competitors/first-family-of-khaos/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'Once per turn:
+
+    You may re-roll your Finish Roll.
+
+    You may force your opponent to re-roll their Breakout Roll.'
+  tags: []
+  related_cards:
+    - 5a1916022d9146cd91bcfe7cfe675be3
 - name: Five Star Mayhem
   db_uuid: 4eecca4ae9e949e5a6f7c251f028b712
   srg_url: https://supershowthegame.com/product/five-star-mayhem/
@@ -78677,6 +78934,63 @@
 
     When you roll Power for your turn roll, your next turn roll is +3.'
   tags: []
+  related_finishes:
+    - 8a187f05879c42508672bd651e708d14
+    - 9319dfcba5ea43b1b190e4902e9756d5
+    - f2017a5123b5460aa1ffa472a48b4f24
+- name: Flippin' Drill Claw Driver
+  db_uuid: 8a187f05879c42508672bd651e708d14
+  srgpc_url: https://www.srgpc.net/cards/competitors/flippin-machines/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Technique
+
+    +1 to Agility
+
+    +3 to Grapple
+
+    Discard up to 3 cards from your hand, your opponent discards twice as many cards from their hand.'
+  tags: []
+  related_cards:
+    - bb327fc13b4641ecbacc3ced2e7a1559
+- name: Flippin' F'n 5
+  db_uuid: 9319dfcba5ea43b1b190e4902e9756d5
+  srgpc_url: https://www.srgpc.net/cards/competitors/flippin-machines/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Grapple
+
+    Flip 5 cards.
+
+    Shuffle 5 cards from your discard pile into your deck.
+
+    Draw 5 cards.'
+  tags: []
+  related_cards:
+    - bb327fc13b4641ecbacc3ced2e7a1559
+- name: Machine Suplexes
+  db_uuid: f2017a5123b5460aa1ffa472a48b4f24
+  srgpc_url: https://www.srgpc.net/cards/competitors/flippin-machines/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Power
+
+    +3 to Technique
+
+    +3 to Submission
+
+    +3 to Grapple
+
+    If your opponent breaks out, add this card to your hand.'
+  tags: []
+  related_cards:
+    - bb327fc13b4641ecbacc3ced2e7a1559
 - name: Fulton And Sami
   db_uuid: 00710134fbfb4cb7bf6375d61920ea10
   srgpc_url: https://www.srgpc.net/cards/competitors/fulton-and-sami/
@@ -78689,6 +79003,59 @@
   grapple: 20
   card_text: Your Breakout rolls are +1 for each card your opponent has in play (Max 6).
   tags: []
+  related_finishes:
+    - acfa79d18eb44ae78041c36f77c33607
+    - 7703cc8206ee43fb92fb22f7d76c6230
+    - 6d71e696a3254cb4bdaf1a472cd82550
+- name: Ohio Valley Death Shot
+  db_uuid: acfa79d18eb44ae78041c36f77c33607
+  srgpc_url: https://www.srgpc.net/cards/competitors/fulton-and-sami/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Technique
+
+    +1 to Strike
+
+    +2 to Submission
+
+    Look at your opponent''s hand, they bury all Strike cards and randomly bury their discard pile.'
+  tags: []
+  related_cards:
+    - 00710134fbfb4cb7bf6375d61920ea10
+- name: The Buddy Cutter
+  db_uuid: 7703cc8206ee43fb92fb22f7d76c6230
+  srgpc_url: https://www.srgpc.net/cards/competitors/fulton-and-sami/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +6 to Agility
+
+    Your opponent''s maximum handsize is -4 until the end of the turn.
+
+    Shuffle 2 cards from your discard pile into your deck. Draw 2 cards.'
+  tags: []
+  related_cards:
+    - 00710134fbfb4cb7bf6375d61920ea10
+- name: Death By Horses
+  db_uuid: 6d71e696a3254cb4bdaf1a472cd82550
+  srgpc_url: https://www.srgpc.net/cards/competitors/fulton-and-sami/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Power
+
+    +4 to Submission
+
+    Your opponent''s maximum handsize is halved until the end of the turn.'
+  tags: []
+  related_cards:
+    - 00710134fbfb4cb7bf6375d61920ea10
 - name: Gia de los Muertos (V2)
   db_uuid: 1c2aa28e1b764df69acbf7a80c5f5c87
   card_type: SingleCompetitorCard
@@ -78908,6 +79275,56 @@
 
     When your opponent discards any number of cards, they do so randomly.'
   tags: []
+  related_finishes:
+    - b3a04c3fe053425d95f0b38bed86912b
+    - 9c820ffb9365472ca709efda09fc59cb
+    - ec53fdb9a0ca4b2c82687fff668243f2
+- name: They Didn't Make It
+  db_uuid: b3a04c3fe053425d95f0b38bed86912b
+  srgpc_url: https://www.srgpc.net/cards/competitors/hallow-kingdom/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Agility
+
+    +2 to Strike
+
+    If stopped, your opponent''s maximum handsize is -2 until the end of the turn.'
+  tags: []
+  related_cards:
+    - dddf89532ce0478780e4c01eab85ab1c
+  help_wanted: We have no picture of this card; its text is from srgpc only.
+- name: Armageddon Bomb
+  db_uuid: 9c820ffb9365472ca709efda09fc59cb
+  srgpc_url: https://www.srgpc.net/cards/competitors/hallow-kingdom/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Agility
+
+    +6 to Grapple
+
+    Your opponent discards 2 cards from their hand.'
+  tags: []
+  related_cards:
+    - dddf89532ce0478780e4c01eab85ab1c
+- name: Luna Eclipse (Hallow Kingdom)
+  db_uuid: ec53fdb9a0ca4b2c82687fff668243f2
+  srgpc_url: https://www.srgpc.net/cards/competitors/hallow-kingdom/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Submission
+
+    Your opponent''s Gimmick is blank.
+
+    Bury 2 cards in any player''s discard pile.'
+  tags: []
+  related_cards:
+    - dddf89532ce0478780e4c01eab85ab1c
 - name: The Herb Business
   db_uuid: 7546ca441a39497abee09ad54475fa15
   srgpc_url: https://www.srgpc.net/competitor/the-herb-business/
@@ -82874,6 +83291,57 @@
 
     "Blast Into the Light Tubes" is also #16.'
   tags: []
+  related_finishes:
+    - 87f3f9f8ebe042239c81d571188116c8
+    - 654fc2786ec74e8683a37e3dd3286cee
+    - c29e0d91143743adb98928a2be4be847
+- name: South Philly Light Show
+  db_uuid: 87f3f9f8ebe042239c81d571188116c8
+  srgpc_url: https://www.srgpc.net/cards/competitors/filthadelphia/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +2 to Strike
+
+    Double these bonuses for each "Blast Into The Light Tubes" you have in play.'
+  tags: []
+  related_cards:
+    - 5f19defcd3c748128aeda00aa30b087b
+- name: Think Fast, Idiot!
+  db_uuid: 654fc2786ec74e8683a37e3dd3286cee
+  srgpc_url: https://www.srgpc.net/cards/competitors/filthadelphia/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Technique
+
+    +2 to Submission
+
+    When the Crowd Meter is 1, this card is also a Follow Up.
+
+    When the Crowd Meter is 2 or greater, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - 5f19defcd3c748128aeda00aa30b087b
+- name: On Our Worst Behavior
+  db_uuid: c29e0d91143743adb98928a2be4be847
+  srgpc_url: https://www.srgpc.net/cards/competitors/filthadelphia/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +1 to Grapple
+
+    Draw 3 cards or shuffle 2 cards from your discard pile into your deck and draw 1 card.'
+  tags: []
+  related_cards:
+    - 5f19defcd3c748128aeda00aa30b087b
 - name: Maidens Of The Storm
   db_uuid: 4d0b8f6efea8405a8af21eb7c39df825
   srg_url: https://supershowthegame.com/product/maidens-of-the-storm/
@@ -90987,8 +91455,64 @@
   grapple: 14
   card_text: Double the numbers in your cards with "Double" in the name.
   tags: []
+  related_finishes:
+    - 295a45a6977446729bbf689e1e3d25c0
+    - 5e0cd68d7f694addb8581b610c81f263
+    - 8c9cab4b50f447c9af093ba5dec8a37e
   wants_keywords:
     - Double
+- name: If You Don't Choose Silence, We Choose Violence!
+  db_uuid: 295a45a6977446729bbf689e1e3d25c0
+  srgpc_url: https://www.srgpc.net/competitor/grim-cringe/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Strike
+
+    +4 to Submission
+
+    +3 to Grapple
+
+    Your opponent buries 1 card in their hand for each card they have in play.'
+  tags: []
+  related_cards:
+    - c5e0e30eaa8c4377ad21355b5ca0f607
+  help_wanted: We have no picture of this card; its text is from srgpc only.
+- name: Double Swinging Cutter
+  db_uuid: 5e0cd68d7f694addb8581b610c81f263
+  srgpc_url: https://www.srgpc.net/competitor/grim-cringe/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Agility
+
+    +2 to Grapple
+
+    If "Flying Cutter" is in your discard pile, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - c5e0e30eaa8c4377ad21355b5ca0f607
+  help_wanted: We have no picture of this card; its text is from srgpc only.
+- name: Wolf's Milk Chug
+  db_uuid: 8c9cab4b50f447c9af093ba5dec8a37e
+  srgpc_url: https://www.srgpc.net/competitor/grim-cringe/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +4 to Submission
+
+    If stopped, unblank your Gimmick.'
+  tags: []
+  related_cards:
+    - c5e0e30eaa8c4377ad21355b5ca0f607
+  help_wanted: We have no picture of this card; its text is from srgpc only.
 - name: The Hex Boys
   db_uuid: d292034e67704a56a803bc27a34714ad
   srgpc_url: https://www.srgpc.net/competitor/the-hex-boys/

@@ -261,6 +261,10 @@
     - fd05369cc86241898b47a1846d2d13e7
     - 813b7639865341f7bca992dbf6931f76
     - a175f29cdf774861b4d762e749e093d9
+    - 7071d5d64d9b40d0898d566a7ba8f4a3
+    - 1705cacca2b840b1b761a4397e291462
+    - 29927a4da9604679ba1d60484a58bc60
+    - 0ac2ff003d9c49388ed876670c8c8e95
 - name: The Rising Sun (V2)
   db_uuid: fdbfeaf54aef4033bcced0dc0f98e9bf
   card_type: SingleCompetitorCard
@@ -278,6 +282,115 @@
     - fd05369cc86241898b47a1846d2d13e7
     - 813b7639865341f7bca992dbf6931f76
     - a175f29cdf774861b4d762e749e093d9
+    - 7071d5d64d9b40d0898d566a7ba8f4a3
+    - 1705cacca2b840b1b761a4397e291462
+    - 29927a4da9604679ba1d60484a58bc60
+    - 0ac2ff003d9c49388ed876670c8c8e95
+- name: The Rising Sun (V1) (ALT-1)
+  db_uuid: 0a0f259cd82e4cd789b88e56c5cb78c9
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: SingleCompetitorCard
+  division: World Championship
+  power: 5
+  technique: 9
+  agility: 7
+  strike: 8
+  submission: 10
+  grapple: 6
+  card_text: Whenever you roll Technique, draw 1 card.
+  tags: []
+  related_finishes:
+    - fd05369cc86241898b47a1846d2d13e7
+    - 813b7639865341f7bca992dbf6931f76
+    - a175f29cdf774861b4d762e749e093d9
+    - 7071d5d64d9b40d0898d566a7ba8f4a3
+    - 1705cacca2b840b1b761a4397e291462
+    - 29927a4da9604679ba1d60484a58bc60
+    - 0ac2ff003d9c49388ed876670c8c8e95
+  alt_art_of: 83a18825be1b4a83bcbc1392a5bcb585
+- name: The Rising Sun (V1) (ALT-2)
+  db_uuid: fb5b2c4601214da296b3b635767e1314
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: SingleCompetitorCard
+  division: World Championship
+  power: 5
+  technique: 9
+  agility: 7
+  strike: 8
+  submission: 10
+  grapple: 6
+  card_text: Whenever you roll Technique, draw 1 card.
+  tags: []
+  related_finishes:
+    - fd05369cc86241898b47a1846d2d13e7
+    - 813b7639865341f7bca992dbf6931f76
+    - a175f29cdf774861b4d762e749e093d9
+    - 7071d5d64d9b40d0898d566a7ba8f4a3
+    - 1705cacca2b840b1b761a4397e291462
+    - 29927a4da9604679ba1d60484a58bc60
+    - 0ac2ff003d9c49388ed876670c8c8e95
+  alt_art_of: 83a18825be1b4a83bcbc1392a5bcb585
+- name: The Rising Sun (Chibi)
+  db_uuid: d2f3a96772554d1ab5dc63b165344562
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 5
+  technique: 9
+  agility: 7
+  strike: 8
+  submission: 10
+  grapple: 6
+  card_text: When you have more Submissions in play than your opponent, your Power, Grapple, and Submission Skills are +1 during your turn and turn rolls.
+  tags: []
+  related_finishes:
+    - fedd8e8ba6ed47f98c775cf81b6587d1
+    - 529b5f9922564540b25710e686bd2bd4
+    - 97849a4c75f44e0fba4fbdd9f9d6ee44
+- name: Solar Flare
+  db_uuid: fedd8e8ba6ed47f98c775cf81b6587d1
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Strike
+
+    When you have 3 Lead Submissions in play or 8 Submissions in your discard pile, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - d2f3a96772554d1ab5dc63b165344562
+- name: Super Sunbeam Suplex
+  db_uuid: 529b5f9922564540b25710e686bd2bd4
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +2 to Grapple
+
+    Add 1 Submission from your discard pile to your hand or draw 2 cards.'
+  tags: []
+  related_cards:
+    - d2f3a96772554d1ab5dc63b165344562
+- name: Solar Eclipse
+  db_uuid: 97849a4c75f44e0fba4fbdd9f9d6ee44
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +1 to Grapple
+
+    When this card is in your discard pile, you are considered to have a Submission in play for your effects.'
+  tags: []
+  related_cards:
+    - d2f3a96772554d1ab5dc63b165344562
 - name: The Sundown
   db_uuid: fd05369cc86241898b47a1846d2d13e7
   srg_url: https://supershowthegame.com/product/the-rising-sun/
@@ -294,6 +407,27 @@
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
     - fdbfeaf54aef4033bcced0dc0f98e9bf
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+- name: The Sundown (ALT-1)
+  db_uuid: 1705cacca2b840b1b761a4397e291462
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Agility
+
+    +1 to Strike
+
+    Flip 2 cards, shuffle 2 cards from your discard pile into your deck.  Draw 2 cards'
+  tags: []
+  related_cards:
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+    - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
+  alt_art_of: fd05369cc86241898b47a1846d2d13e7
 - name: The Sunset Suplex
   db_uuid: 813b7639865341f7bca992dbf6931f76
   srg_url: https://supershowthegame.com/product/the-rising-sun/
@@ -310,6 +444,27 @@
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
     - fdbfeaf54aef4033bcced0dc0f98e9bf
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+- name: The Sunset Suplex (ALT-1)
+  db_uuid: 29927a4da9604679ba1d60484a58bc60
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +1 to Technique
+
+    +3 to Grapple'
+  tags: []
+  related_cards:
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+    - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
+  alt_art_of: 813b7639865341f7bca992dbf6931f76
 - name: Circle Of The Sun
   db_uuid: a175f29cdf774861b4d762e749e093d9
   srg_url: https://supershowthegame.com/product/the-rising-sun/
@@ -322,6 +477,39 @@
   related_cards:
     - 83a18825be1b4a83bcbc1392a5bcb585
     - fdbfeaf54aef4033bcced0dc0f98e9bf
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+- name: Circle Of The Sun (ALT-1)
+  db_uuid: 0ac2ff003d9c49388ed876670c8c8e95
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your opponent gets 1 breakout roll this turn.
+  tags: []
+  related_cards:
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
+    - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
+  alt_art_of: a175f29cdf774861b4d762e749e093d9
+- name: The Kamikaze
+  db_uuid: 7071d5d64d9b40d0898d566a7ba8f4a3
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-rising-sun/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Strike and Agility
+
+    Each player buries 2 cards in their hand.'
+  tags: []
+  related_cards:
+    - 83a18825be1b4a83bcbc1392a5bcb585
+    - fdbfeaf54aef4033bcced0dc0f98e9bf
+    - 0a0f259cd82e4cd789b88e56c5cb78c9
+    - fb5b2c4601214da296b3b635767e1314
 - name: Cleanse Piledriver
   db_uuid: 130caabed2a3440b9ff1013d1520459f
   card_type: MainDeckCard
@@ -825,6 +1013,13 @@
   grapple: 10
   card_text: 'When you roll Agility for your turn roll: flip 2 cards or add 1 card from your discard pile to your hand.'
   tags: []
+  related_finishes:
+    - 0bf8b12f88e741c8a772eaa84907f5b9
+    - bc0996058a224c84b9ec922e3cdd7ccf
+    - d76b3a128b3c43a7b1929a4e27eff816
+    - 83c6e0940bda433fb7fb5890b347eb8c
+    - 940845533093491e80106116c45d4df8
+    - bcfd8647a932431bbbfd4af323ea5b01
 - name: 4 Leaf Flynn (V1)
   db_uuid: 30ca8593f4e84ea3b5d8c45c0779e3f3
   card_type: SingleCompetitorCard
@@ -861,6 +1056,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: Finnegan's Wake
   db_uuid: bc0996058a224c84b9ec922e3cdd7ccf
   srg_url: https://supershowthegame.com/product/4-leaf-flynn/
@@ -873,6 +1069,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: The Lucky Clover
   db_uuid: d76b3a128b3c43a7b1929a4e27eff816
   srg_url: https://supershowthegame.com/product/4-leaf-flynn/
@@ -889,6 +1086,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: 4 Leaf Flynn (V2)
   db_uuid: fee2912bede943978d3d1ab2401a6e38
   srg_url: https://supershowthegame.com/product/4-leaf-flynn-2/
@@ -923,6 +1121,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: Dublin Down
   db_uuid: 940845533093491e80106116c45d4df8
   srg_url: https://supershowthegame.com/product/4-leaf-flynn-2/
@@ -937,6 +1136,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: The 4 Leaf Clover
   db_uuid: bcfd8647a932431bbbfd4af323ea5b01
   srg_url: https://supershowthegame.com/product/4-leaf-flynn-2/
@@ -955,6 +1155,7 @@
   related_cards:
     - 30ca8593f4e84ea3b5d8c45c0779e3f3
     - fee2912bede943978d3d1ab2401a6e38
+    - 5bf284e2d59b41168a6e94f33a195091
 - name: Abigail Fairy In Training
   db_uuid: c0bfb96bd9054080960a0ecbaeb13e64
   srg_url: https://supershowthegame.com/product/abigail-fairy-in-training/
@@ -42047,6 +42248,7 @@
     - d4d377c0fb1749449bf2437424b7b977
     - 52344a7efe4e4de4a783e860e384a546
     - d9691f0c50c94186abfffb99b59d4211
+    - 710a639d612f4978956e46915b824895
 - name: Brock Smith (V2)
   db_uuid: 8b89fe0295184f92a159339ac164756b
   srg_url: https://supershowthegame.com/product/brock-smith/
@@ -42069,6 +42271,24 @@
     - d4d377c0fb1749449bf2437424b7b977
     - 52344a7efe4e4de4a783e860e384a546
     - d9691f0c50c94186abfffb99b59d4211
+    - 710a639d612f4978956e46915b824895
+- name: Shooting Brockstar Press
+  db_uuid: 710a639d612f4978956e46915b824895
+  srgpc_url: https://www.srgpc.net/cards/competitors/brock-smith/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Agility
+
+    +2 to Strike
+
+    If your Technique is greater than your opponent''s Technique, or you rolled Technique for your Turn Roll, double these bonuses.'
+  tags: []
+  related_cards:
+    - 0640ec286ebd4c409d6b0fa17ab5711e
+    - 8b89fe0295184f92a159339ac164756b
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: Death By Brock-oli
   db_uuid: 83ffdb669a5a43fab2ac836ec50aa947
   srg_url: https://supershowthegame.com/product/the-g-o-a-t-brock-smith/
@@ -61455,7 +61675,9 @@
     - de2645bac75943c0a44e00661bbb7203
     - eefa2035d974414188ead1db0e51ad9d
     - a470ad71edc6470e9b90d0c97449dd8f
-- name: The Cremation
+    - 24692af57213473d957a04fdd6c3f2ee
+    - a0d52fdc7a4a44069ab1e8feab2d89b9
+- name: The Cremation (V1)
   db_uuid: d384c42aa9e24b669292ed2034ebd1ea
   spotlight: true
   card_type: MainDeckCard
@@ -61471,6 +61693,25 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
+- name: The Cremation (V2)
+  db_uuid: 24692af57213473d957a04fdd6c3f2ee
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-mortician/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Agility
+
+    +2 to Strike
+
+    When this card is in your discard pile, cards in your opponent''s discard pile have blank text.'
+  tags: []
+  related_cards:
+    - cfc8e0da7777443d9f5530324b665a90
+    - 94098185bbab40a193461c89ab56ddce
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: The Kiss Of Death (V1)
   db_uuid: de2645bac75943c0a44e00661bbb7203
   card_type: MainDeckCard
@@ -61488,6 +61729,7 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: The Kiss Of Death (V2)
   db_uuid: a470ad71edc6470e9b90d0c97449dd8f
   card_type: MainDeckCard
@@ -61505,7 +61747,8 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
-- name: The Last Breath (The Mortician)
+    - be5448d1e35649bc9a4b8b90a5bb1707
+- name: The Last Breath (The Mortician) (V1)
   db_uuid: eefa2035d974414188ead1db0e51ad9d
   card_type: MainDeckCard
   atk_type: Submission
@@ -61518,6 +61761,22 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
+- name: The Last Breath (The Mortician) (V2)
+  db_uuid: a0d52fdc7a4a44069ab1e8feab2d89b9
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-mortician/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    Look at your opponent''s hand, choose 3 cards and shuffle them into their deck.'
+  tags: []
+  related_cards:
+    - cfc8e0da7777443d9f5530324b665a90
+    - 94098185bbab40a193461c89ab56ddce
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: The Mortician (V2)
   db_uuid: 94098185bbab40a193461c89ab56ddce
   card_type: SingleCompetitorCard
@@ -61538,6 +61797,31 @@
     - de2645bac75943c0a44e00661bbb7203
     - eefa2035d974414188ead1db0e51ad9d
     - a470ad71edc6470e9b90d0c97449dd8f
+    - 24692af57213473d957a04fdd6c3f2ee
+    - a0d52fdc7a4a44069ab1e8feab2d89b9
+- name: The Mortician (V3)
+  db_uuid: be5448d1e35649bc9a4b8b90a5bb1707
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-mortician/
+  card_type: SingleCompetitorCard
+  division: Hardcore
+  power: 8
+  technique: 5
+  agility: 6
+  strike: 7
+  submission: 10
+  grapple: 9
+  card_text: Your opponent's first 3 turn rolls are -3.
+  tags: []
+  related_finishes:
+    - 1c2bac5be4f142ccb153902d4518f5fe
+    - 984c0dd4b3ea436d97e3c86e71b1a03e
+    - 9a371227a92a4bd99d3bae5582b01461
+    - d384c42aa9e24b669292ed2034ebd1ea
+    - de2645bac75943c0a44e00661bbb7203
+    - eefa2035d974414188ead1db0e51ad9d
+    - a470ad71edc6470e9b90d0c97449dd8f
+    - 24692af57213473d957a04fdd6c3f2ee
+    - a0d52fdc7a4a44069ab1e8feab2d89b9
 - name: Death's Doorstep
   db_uuid: 1c2bac5be4f142ccb153902d4518f5fe
   card_type: MainDeckCard
@@ -61553,6 +61837,7 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: The Autopsy
   db_uuid: 984c0dd4b3ea436d97e3c86e71b1a03e
   card_type: MainDeckCard
@@ -61568,6 +61853,7 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: The Embalmment
   db_uuid: 9a371227a92a4bd99d3bae5582b01461
   card_type: MainDeckCard
@@ -61585,6 +61871,7 @@
   related_cards:
     - 94098185bbab40a193461c89ab56ddce
     - cfc8e0da7777443d9f5530324b665a90
+    - be5448d1e35649bc9a4b8b90a5bb1707
 - name: Jurassic Juggernaut
   db_uuid: 6956220082814555af99c5fe19c96635
   srgpc_url: https://www.srgpc.net/competitor/jurassic-juggernaut/
@@ -64576,8 +64863,9 @@
   tags: []
   related_cards:
     - eaa66b2581dd44f0980eaebc34dbfbf5
-- name: The Polverizer (V1)
+- name: The Polverizer (Banned)
   db_uuid: 3734dc0ab3994d058db9bee9d9923277
+  is_banned: true
   srg_url: https://supershowthegame.com/product/the-polverizer/
   srgpc_url: https://www.srgpc.net/cards/competitors/the-polverizer/
   card_type: SingleCompetitorCard
@@ -64613,6 +64901,7 @@
   tags: []
   related_cards:
     - 3734dc0ab3994d058db9bee9d9923277
+    - 9494b4b5640b4b6083c40fe69c8ae2cb
 - name: Polverizer Suplex
   db_uuid: 416257a365fa4c16a1b4335ccb7e94d0
   spotlight: true
@@ -64628,6 +64917,7 @@
   tags: []
   related_cards:
     - 3734dc0ab3994d058db9bee9d9923277
+    - 9494b4b5640b4b6083c40fe69c8ae2cb
   wants_keywords:
     - Suplex
 - name: Sweet And Sour Souplex
@@ -64644,6 +64934,7 @@
   tags: []
   related_cards:
     - 3734dc0ab3994d058db9bee9d9923277
+    - 9494b4b5640b4b6083c40fe69c8ae2cb
 - name: I Can Do This All Day!
   db_uuid: 55d8cc93a74c4963ac8cf458c07e6d26
   spotlight: true
@@ -64659,6 +64950,7 @@
   tags: []
   related_cards:
     - 3734dc0ab3994d058db9bee9d9923277
+    - 9494b4b5640b4b6083c40fe69c8ae2cb
 - name: The Polverizer (V2)
   db_uuid: 9494b4b5640b4b6083c40fe69c8ae2cb
   card_type: SingleCompetitorCard
@@ -64671,6 +64963,11 @@
   grapple: 9
   card_text: 'During your 1st breakout Roll: You may discard 3 cards from your hand and your breakout roll is +3. If you discarded any cards with "Suplex" in the name, your breakout roll is +1 more.'
   tags: []
+  related_finishes:
+    - 5ed042aea25a492eb73b7fe5d9b078b0
+    - 416257a365fa4c16a1b4335ccb7e94d0
+    - a7c8cc3c98df4cfca3c3c8c6b348060f
+    - 55d8cc93a74c4963ac8cf458c07e6d26
   wants_keywords:
     - Suplex
 - name: The PPLZ Casual
@@ -68824,7 +69121,7 @@
     - fabf327a45a34adf96134a0e29318479
     - f2015adf22e347dc99bbfa1bb59ab373
     - 8fdf933b857e445daaf7fbfbc3955a5e
-- name: Scott Prime (V1)
+- name: Scott Prime (V2)
   db_uuid: 504e8e4759024076b094608d6b8172a6
   srgpc_url: https://www.srgpc.net/cards/competitors/scott-prime/
   card_type: SingleCompetitorCard
@@ -68846,8 +69143,9 @@
     - 50ea91b703fb48f3acf9fb1167bf4644
     - 7992fbf3c6ec4352b58c7e7556f8a1a6
     - 4e883a63fcf0423f981af027260c3156
-- name: Scott Prime (V2)
+- name: Scott Prime (Banned)
   db_uuid: fe3b3d76b2334b528c57bd0375ea82cd
+  is_banned: true
   card_type: SingleCompetitorCard
   division: Underworld
   power: 7

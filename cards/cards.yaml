@@ -38081,6 +38081,55 @@
 
     4 or more lines of text, shuffle 2 cards from your discard pile into your deck.'
   tags: []
+  related_finishes:
+    - bccdabab0a764875a7e39d2c00a547cc
+    - a31c055694214573b9fea5bf4301df91
+    - ce2dae57b5fa4a57bb3a7ac0434f2120
+- name: Lexical Lariat
+  db_uuid: bccdabab0a764875a7e39d2c00a547cc
+  srgpc_url: https://www.srgpc.net/cards/competitors/wall-of-text/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Grapple
+
+    +4 to Strike
+
+    If you have 16 or more lines of text in play, +4 to Power and Agility.'
+  tags: []
+  related_cards:
+    - 77774b264ba34ecbb589cc298394d739
+- name: Pontificating Piledriver
+  db_uuid: a31c055694214573b9fea5bf4301df91
+  srgpc_url: https://www.srgpc.net/cards/competitors/wall-of-text/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +3 to Strike
+
+    If the Crowd Meter is 2 or greater and you have more lines of text in play than your opponent, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - 77774b264ba34ecbb589cc298394d739
+- name: Debilitating Diatribe
+  db_uuid: ce2dae57b5fa4a57bb3a7ac0434f2120
+  srgpc_url: https://www.srgpc.net/cards/competitors/wall-of-text/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+5 to Power
+
+    +3 to Grapple
+
+    Add 2 cards with 4 or more lines of text from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 77774b264ba34ecbb589cc298394d739
 - name: Anarchy's Son (V1)
   db_uuid: 77ebbb073d5d453c8a1d3c5fc552897e
   srg_url: https://supershowthegame.com/product/anarchys-son/
@@ -76003,6 +76052,7 @@
   db_uuid: a14e23bd862b4d4dacf331650e937063
   card_type: TrioCompetitorCard
   tags: []
+  help_wanted: 'No srgpc page: we don''t know its stats, Gimmick, logos or finishes.'
 - name: 3 Kings (V1)
   db_uuid: ecffea75651e437f83990a613663b785
   srg_url: https://supershowthegame.com/product/3-kings/
@@ -83414,6 +83464,9 @@
 
     If this is a Trios match, double these bonuses.'
   tags: []
+  related_cards:
+    - dd9c19e211af423fb22f621910a75393
+    - aa44eea7934c4711ab2cdaadd0f795d9
 - name: Are You Pondering What I'm Pondering?
   db_uuid: 0147e2da59ca40d3892481b5d51d02e0
   card_type: MainDeckCard
@@ -83424,6 +83477,9 @@
 
     Each player reveals 1 card in their hand; if both players reveal a card of the same move type, your skill of that move type is +4.'
   tags: []
+  related_cards:
+    - dd9c19e211af423fb22f621910a75393
+    - aa44eea7934c4711ab2cdaadd0f795d9
 - name: What Are We Going To Do Tonight?
   db_uuid: ed7aa7aeedd7489fbe8b7b3dc0ad6ae1
   card_type: MainDeckCard
@@ -83436,6 +83492,9 @@
 
     If stopped or hit, search your deck or discard pile for "Try to Take Over the World!" and add it to your hand.'
   tags: []
+  related_cards:
+    - dd9c19e211af423fb22f621910a75393
+    - aa44eea7934c4711ab2cdaadd0f795d9
 - name: Aegis & Augury
   db_uuid: e497746359bc43f7b455e20233eaa6d1
   srg_url: https://supershowthegame.com/product/aegis-augury/
@@ -83901,6 +83960,24 @@
 
     If you discarded a card you had in play, draw 1 card.'
   tags: []
+  related_finishes:
+    - 6b60776b460346f99338b8276a42d306
+- name: Chamomila Iced Knee
+  db_uuid: 6b60776b460346f99338b8276a42d306
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/polka-dot-tea-party/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Power
+
+    +4 to Technique
+
+    When this card is in your discard pile and you roll Agility, add the top card of your deck to your hand.'
+  tags: []
+  related_cards:
+    - 9cc63c837d2a41338981b66cc52ed3d9
 - name: Protectors Of The Light
   db_uuid: fa0211f0ce5542198f9bac23f3e017b7
   srg_url: https://supershowthegame.com/product/protectors-of-the-light/
@@ -83945,6 +84022,7 @@
 
     When you bump, your next turn roll is +3.'
   tags: []
+  help_wanted: 'No srgpc page: we don''t know which logos it prints or whether it has finishes of its own.'
 - name: Ri Ry's
   db_uuid: c6eeabec32fa4541bbe732341a4f9426
   srg_url: https://supershowthegame.com/product/ry-rys/
@@ -84527,10 +84605,60 @@
   grapple: 10
   card_text: If you lose a turn roll, your next turn roll is +1 for each card you have in play with "Sheep", "Cult", or "Flock" in the name (Max +4).
   tags: []
+  related_finishes:
+    - 5741606e2c954e69b8906d337bfaa3a2
+    - bdb25ba0019b403fb6c65fc6474f6c0e
+    - d062f213aed94a3f9486597e5b0ab9c5
+  help_wanted: Its card prints two more competitor logos that we haven't identified yet.
   wants_keywords:
     - Sheep
     - Cult
     - Flock
+- name: Baptism By Fire
+  db_uuid: 5741606e2c954e69b8906d337bfaa3a2
+  srgpc_url: https://www.srgpc.net/competitors/the-good-shepards/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Agility
+
+    +5 to Grapple
+
+    Add 1 card you have in play with "Sheep" in the name to your hand.'
+  tags: []
+  related_cards:
+    - 96606b2cae624bfea648f97c972932ed
+- name: Sheep Of The Cloth
+  db_uuid: bdb25ba0019b403fb6c65fc6474f6c0e
+  srgpc_url: https://www.srgpc.net/competitors/the-good-shepards/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +3 to Strike
+
+    +4 to Grapple'
+  tags: []
+  related_cards:
+    - 96606b2cae624bfea648f97c972932ed
+- name: No One Expects The Sheepish Inquisition
+  db_uuid: d062f213aed94a3f9486597e5b0ab9c5
+  srgpc_url: https://www.srgpc.net/competitors/the-good-shepards/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Strike
+
+    +4 to Submission
+
+    If your opponent breaks out, replace any words in "" in their Gimmick and Finishes with "Sheep" until the Crowd Meter increases.'
+  tags: []
+  related_cards:
+    - 96606b2cae624bfea648f97c972932ed
 - name: The Money Makers
   db_uuid: d70874fdf31049e7a996f0464698c8ce
   srg_url: https://supershowthegame.com/product/the-money-makers/
@@ -84765,6 +84893,10 @@
 
     Your maximum handsize is +2 for each card you have in play with "Sheep" or "Hype" in the name.'
   tags: []
+  related_finishes:
+    - 8336f8a3ad9f4d019518c997068243d4
+    - d38b8c6605a44e4a9185c22fbc2fb990
+    - a5425a48d42d4e8e9fc1f8cff51979ec
   wants_keywords:
     - Sheep
     - Hype
@@ -84781,6 +84913,10 @@
 
     Your maximum handsize is +2 for each card you have in play with "Sheep" or "Hype" in the name.'
   tags: []
+  related_finishes:
+    - 8336f8a3ad9f4d019518c997068243d4
+    - d38b8c6605a44e4a9185c22fbc2fb990
+    - a5425a48d42d4e8e9fc1f8cff51979ec
   wants_keywords:
     - Sheep
     - Hype
@@ -84805,7 +84941,23 @@
     - 6f56ef5603264edb8f8739befbf73d0f
     - 8336f8a3ad9f4d019518c997068243d4
     - d38b8c6605a44e4a9185c22fbc2fb990
-- name: The Sheeples Elbow
+    - a5425a48d42d4e8e9fc1f8cff51979ec
+- name: Counting Sheep
+  db_uuid: a5425a48d42d4e8e9fc1f8cff51979ec
+  srgpc_url: https://www.srgpc.net/cards/competitors/new-wool-order/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'Flip 5 cards. Your Power and Technique are +2 for each Stop flipped.
+
+    Shuffle 5 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - cf3c4cd74b744e8e956b7425bd0b8e7c
+    - f471e5cfe73b42c1824744df15eccfd4
+    - 3802b52979fd4fb68a5b900d00189a42
+- name: The Sheeples Elbow (New Wool Order Trio)
   db_uuid: 6f56ef5603264edb8f8739befbf73d0f
   card_type: MainDeckCard
   atk_type: Strike
@@ -84825,6 +84977,7 @@
 - name: Shear Destruction
   db_uuid: 8336f8a3ad9f4d019518c997068243d4
   spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/new-wool-order/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -84839,8 +84992,11 @@
   tags: []
   related_cards:
     - 3802b52979fd4fb68a5b900d00189a42
+    - cf3c4cd74b744e8e956b7425bd0b8e7c
+    - f471e5cfe73b42c1824744df15eccfd4
 - name: Sheep Shooter Party
   db_uuid: d38b8c6605a44e4a9185c22fbc2fb990
+  srgpc_url: https://www.srgpc.net/cards/competitors/new-wool-order/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -84853,6 +85009,8 @@
   tags: []
   related_cards:
     - 3802b52979fd4fb68a5b900d00189a42
+    - cf3c4cd74b744e8e956b7425bd0b8e7c
+    - f471e5cfe73b42c1824744df15eccfd4
 - name: Ninja Firebirds
   db_uuid: 4f05f98ff74b4be49e53e2092c28a90a
   srgpc_url: https://www.srgpc.net/competitor-ninja-firebirds/
@@ -85068,6 +85226,27 @@
 
     You are considered your own Tag Team partner for your card effects.'
   tags: []
+  related_finishes:
+    - c971bafe38c74556b1d0d80ba3a2db6a
+- name: The Sheeples Elbow (Sheeple's Champions)
+  db_uuid: c971bafe38c74556b1d0d80ba3a2db6a
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheeples-champions/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to Power
+
+    +4 to Agility
+
+    +2 to Strike
+
+    Stop "Double Death Drop", "School Boy", or "Backslide".'
+  tags: []
+  related_cards:
+    - 4770295279d8477583d6aca000622131
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+  is_stop: true
 - name: Sierra Nevada & Sher Pa
   db_uuid: da2a54ef4c734bbfb264faf803cf786d
   card_type: TornadoCompetitorCard
@@ -86559,9 +86738,9 @@
     - df45462a2b1d4fa6b098d52858848f3b
     - f22cb4df56ae49fb9429f58055d15b66
     - 142e85dc05264c7d9e0e9be3d8cdd523
-- name: The Coven
-  db_uuid: eb5da999d11a4098b4b432f124c53067
-  srg_url: https://supershowthegame.com/product/coven-trio/
+- name: The Coven (V1)
+  db_uuid: 7bd867ad05c548908b62c553490ef426
+  srgpc_url: https://www.srgpc.net/cards/competitors/coven/
   card_type: TrioCompetitorCard
   power: 30
   technique: 15
@@ -86577,6 +86756,78 @@
 
     Grapple: Look at the top 3 cards of your opponent''s deck and discard 1 of them, bury the others randomly.'
   tags: []
+  related_finishes:
+    - d599484d874a4c419d17be8f05fd05f3
+    - 4090cdacddd84d3d95b3e64656ce535d
+    - a6e4f73f1ffb4caa91ecde2011c82680
+- name: The Coven (V2)
+  db_uuid: eb5da999d11a4098b4b432f124c53067
+  srg_url: https://supershowthegame.com/product/coven-trio/
+  srgpc_url: https://www.srgpc.net/cards/competitors/coven/
+  card_type: TrioCompetitorCard
+  power: 30
+  technique: 15
+  agility: 18
+  strike: 27
+  submission: 24
+  grapple: 21
+  card_text: 'During your turn when you hit a
+
+    Strike: Bury 3 cards in any player''s discard pile.
+
+    Submission: Your opponent discards 1 random card from their hand.
+
+    Grapple: Look at the top 3 cards of your opponent''s deck and discard 1 of them, bury the others randomly.'
+  tags: []
+  related_finishes:
+    - d599484d874a4c419d17be8f05fd05f3
+    - 4090cdacddd84d3d95b3e64656ce535d
+    - a6e4f73f1ffb4caa91ecde2011c82680
+- name: Light's End
+  db_uuid: d599484d874a4c419d17be8f05fd05f3
+  srgpc_url: https://www.srgpc.net/cards/competitors/coven/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'The Crowd Meter is +2.
+
+    Your Finish Rolls are + the Crowd Meter.'
+  tags: []
+  related_cards:
+    - 7bd867ad05c548908b62c553490ef426
+    - eb5da999d11a4098b4b432f124c53067
+- name: Blood Oath 5.5.5
+  db_uuid: 4090cdacddd84d3d95b3e64656ce535d
+  srgpc_url: https://www.srgpc.net/cards/competitors/coven/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Strike
+
+    +8 to Grapple'
+  tags: []
+  related_cards:
+    - 7bd867ad05c548908b62c553490ef426
+    - eb5da999d11a4098b4b432f124c53067
+- name: The Sacrifice
+  db_uuid: a6e4f73f1ffb4caa91ecde2011c82680
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/coven/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Technique
+
+    +3 to Agility
+
+    When this card is in your discard pile and your opponent is not a Trio, their Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 7bd867ad05c548908b62c553490ef426
+    - eb5da999d11a4098b4b432f124c53067
 - name: The Elite
   db_uuid: eb0bfdfa24d74cd6b9ff1267ede82460
   srgpc_url: https://www.srgpc.net/cards/competitors/the-elite/
@@ -87315,6 +87566,10 @@
   grapple: 27
   card_text: When your opponent stops your card, you may re-roll your next turn roll. When you reveal any number of cards, you may switch 1 of the revealed cards with 1 non-Finish in your discard pile.
   tags: []
+  related_finishes:
+    - f1cfca41c66f4211b42fdd975985ac91
+    - 0147e2da59ca40d3892481b5d51d02e0
+    - ed7aa7aeedd7489fbe8b7b3dc0ad6ae1
 - name: Ursus The Wrestling Bear
   db_uuid: e8769aea5b0c46d1868cd483fb8181a1
   srgpc_url: https://www.srgpc.net/cards/competitors/ursus-the-wrestling-bear/

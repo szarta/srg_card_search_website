@@ -40613,6 +40613,9 @@
     - d851688448d743b887504d08fb4d843b
     - 29a0cf0aa2c6461293cb11049dc5fbff
     - 79728c0583d748cc8946cac114bb86da
+    - 33bb8feb7fd44f1dacbdcfa9db5fd41b
+    - fff7f0bf3d1a4106832082a09364756c
+    - 1276810b39a0426f844897ad2dfc422a
 - name: EDM (V2)
   db_uuid: 301b0594bba440d6a7fe7d669724f050
   card_type: SingleCompetitorCard
@@ -40631,7 +40634,10 @@
     - d851688448d743b887504d08fb4d843b
     - 29a0cf0aa2c6461293cb11049dc5fbff
     - 79728c0583d748cc8946cac114bb86da
-- name: The Dub Step
+    - 33bb8feb7fd44f1dacbdcfa9db5fd41b
+    - fff7f0bf3d1a4106832082a09364756c
+    - 1276810b39a0426f844897ad2dfc422a
+- name: The Dub Step (V1)
   db_uuid: 37e09229ff264057aa229e88053cc49d
   card_type: MainDeckCard
   atk_type: Strike
@@ -46608,6 +46614,57 @@
     - d851688448d743b887504d08fb4d843b
     - 29a0cf0aa2c6461293cb11049dc5fbff
     - 79728c0583d748cc8946cac114bb86da
+    - 33bb8feb7fd44f1dacbdcfa9db5fd41b
+    - fff7f0bf3d1a4106832082a09364756c
+    - 1276810b39a0426f844897ad2dfc422a
+- name: The Dub Step (V2)
+  db_uuid: 33bb8feb7fd44f1dacbdcfa9db5fd41b
+  srgpc_url: https://www.srgpc.net/cards/competitors/edm/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Strike
+
+    Your opponent randomly buries 2 cards in their hand.'
+  tags: []
+  related_cards:
+    - a9b14669549e4cae8ac0f5ceb1b63aef
+    - 301b0594bba440d6a7fe7d669724f050
+    - 4546e97dd60b4490a4d69f62c2bdaea5
+- name: Demon Of Your Dreams
+  db_uuid: fff7f0bf3d1a4106832082a09364756c
+  srgpc_url: https://www.srgpc.net/cards/competitors/edm/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Grapple
+
+    You may randomly discard 3 cards from your hand; the Crowd Meter is +1 for each card discarded with "Microphone" in the name (Max +2).'
+  tags: []
+  related_cards:
+    - a9b14669549e4cae8ac0f5ceb1b63aef
+    - 301b0594bba440d6a7fe7d669724f050
+    - 4546e97dd60b4490a4d69f62c2bdaea5
+- name: Dress With A Smile
+  db_uuid: 1276810b39a0426f844897ad2dfc422a
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/edm/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +1 to Technique
+
+    When this card is in your discard pile, and your opponent rolls 10 or 11 for their Turn Roll, you may add this card to your hand.'
+  tags: []
+  related_cards:
+    - a9b14669549e4cae8ac0f5ceb1b63aef
+    - 301b0594bba440d6a7fe7d669724f050
+    - 4546e97dd60b4490a4d69f62c2bdaea5
 - name: El Llama Enmascarada Senior
   db_uuid: 65dcddf9188847138f8777529436efb9
   srgpc_url: https://www.srgpc.net/cards/competitors/el-llama-enmascarada-senior/
@@ -79337,6 +79394,7 @@
   grapple: 15
   card_text: Reveal 3 Stops in your hand and randomly bury them to stop any card.
   tags: []
+  help_wanted: 'Its own finish The Hot Box (+4 to Technique, +20 to Grapple; reveal cards from the bottom of your deck until you reveal a card without a stop (Max 6): +1 to Power for each card revealed, add up to 3 of those cards to your hand and shuffle the others into your deck) is missing: we have no picture and no card number.'
 - name: Happy Birthday
   db_uuid: 9f402e03c6e44855aaf490e131750e20
   srgpc_url: https://www.srgpc.net/cards/competitors/happy-birthday/
@@ -84123,6 +84181,54 @@
   grapple: 20
   card_text: Your opponent cannot move cards from their discard pile to their hand.
   tags: []
+  related_finishes:
+    - aad45b6caffe4be9926255f5e8f32974
+    - b927a9c4f21c4b96bb3e5c32e0e9b641
+    - c9250e339e3d45e9a0d4eea62cfe1fba
+- name: Sweep-A-Roo
+  db_uuid: aad45b6caffe4be9926255f5e8f32974
+  srgpc_url: https://www.srgpc.net/cards/competitors/street-cleaners/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Agility
+
+    +1 to Strike
+
+    If stopped, you may shuffle this card into your deck.'
+  tags: []
+  related_cards:
+    - 20df40b0fc0840fcb0732c4335920230
+- name: Street Sweep
+  db_uuid: b927a9c4f21c4b96bb3e5c32e0e9b641
+  srgpc_url: https://www.srgpc.net/cards/competitors/street-cleaners/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    +3 to Technique
+
+    Add any number of cards with "Sweep" in the name from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 20df40b0fc0840fcb0732c4335920230
+- name: Cleaning Up The L.F.F.
+  db_uuid: c9250e339e3d45e9a0d4eea62cfe1fba
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/street-cleaners/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Submission
+
+    When this card is in your discard pile and you have fewer cards in your hand than your opponent, your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 20df40b0fc0840fcb0732c4335920230
 - name: Sweet Innuendos (V1)
   db_uuid: b3d8e9b2e4344e28b02bd7c2303ebbc0
   srgpc_url: https://www.srgpc.net/cards/competitors/sweet-innuendos/
@@ -85005,6 +85111,54 @@
 
     During your turn: When you hit a Submission, your opponent discards 1 card in their hand.'
   tags: []
+  related_finishes:
+    - 29bcb2bd91e5470289bf1d7fdc79203f
+    - b9dfeb25b5554176a5a02c483595571e
+    - 94a277b7ba7c4055a3e80ba4eb1ee438
+- name: Cloak And Dagger
+  db_uuid: 29bcb2bd91e5470289bf1d7fdc79203f
+  srgpc_url: https://www.srgpc.net/cards/competitors/sisters-in-blood/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +4 to Agility
+
+    If stopped, reveal the top 4 cards of your deck, add 2 of them to your hand and flip the others.'
+  tags: []
+  related_cards:
+    - f069c46bb17c4b7590605a36fe1d95e8
+- name: The Eye Of Ra
+  db_uuid: b9dfeb25b5554176a5a02c483595571e
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/sisters-in-blood/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Grapple
+
+    When this card is in your discard pile, ignore the "During your turn" text in your Gimmick.'
+  tags: []
+  related_cards:
+    - f069c46bb17c4b7590605a36fe1d95e8
+- name: Vital Essence
+  db_uuid: 94a277b7ba7c4055a3e80ba4eb1ee438
+  srgpc_url: https://www.srgpc.net/cards/competitors/sisters-in-blood/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+8 to Technique
+
+    +2 to Submission
+
+    Shuffle 4 cards from your discard pile into your deck or add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - f069c46bb17c4b7590605a36fe1d95e8
 - name: Sky Riders
   db_uuid: ee6675f4cf794c988ca2250b33230d55
   srgpc_url: https://www.srgpc.net/competitor/sky-riders/
@@ -85148,6 +85302,21 @@
   grapple: 20
   card_text: 'When you and your opponent roll the same skill for your turn roll: Shuffle 2 cards from your discard pile into your deck, then you may have both players shuffle their hand into their deck and add the top 5 cards of their deck to their hand.'
   tags: []
+  related_finishes:
+    - e05ac6917b1b477cbfd36c75202dbe44
+- name: The Wooden Spoon & The Leather Strap
+  db_uuid: e05ac6917b1b477cbfd36c75202dbe44
+  srgpc_url: https://www.srgpc.net/competitors/the-battaglias/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to Strike
+
+    +4 to Submission'
+  tags: []
+  related_cards:
+    - b45ca74d3fd04937b5c01617c505fa4e
 - name: The Gold Standard (Tornado)
   db_uuid: 5135a9227c71449b935a0590408dcc27
   card_type: TornadoCompetitorCard
@@ -85185,8 +85354,61 @@
   grapple: 20
   card_text: 'When you roll Grapple for your turn roll: Draw 1 card for each card you have in play with "Show" in the name +2.'
   tags: []
+  related_finishes:
+    - 9e299e9673514fe3b78e45128821e101
+    - 291ed6943f65409d8a96c29460cf7a8c
+    - be771ce5afef404a896e4cd3687ce226
   wants_keywords:
     - Show
+- name: The Ring Of Fire
+  db_uuid: 9e299e9673514fe3b78e45128821e101
+  srgpc_url: https://www.srgpc.net/competitors/the-mane-event/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+8 to Technique
+
+    +1 to Agility
+
+    +1 to Strike
+
+    Shuffle any number of cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 0c8095b995654ff5bbb531c30489c44a
+- name: The Grand Finale (The Mane Event)
+  db_uuid: 291ed6943f65409d8a96c29460cf7a8c
+  srgpc_url: https://www.srgpc.net/competitors/the-mane-event/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +2 to Agility
+
+    +1 to Grapple
+
+    Your Finish Roll is +2 for each 16+ Tag Team Skill Requirement card you have in play.'
+  tags: []
+  related_cards:
+    - 0c8095b995654ff5bbb531c30489c44a
+- name: Throwing Knife
+  db_uuid: be771ce5afef404a896e4cd3687ce226
+  srgpc_url: https://www.srgpc.net/competitors/the-mane-event/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Strike
+
+    If you rolled Grapple for your Turn Roll, you may play this card as if it were a Follow Up.
+
+    Your opponent discards cards from their hand equal to half your Submission skill (rounded down).'
+  tags: []
+  related_cards:
+    - 0c8095b995654ff5bbb531c30489c44a
 - name: The Philly Cheese Cannolis
   db_uuid: 9fc086238afd47b88bfddcd7f6ba2d88
   srg_url: https://supershowthegame.com/product/the-philly-cheese-cannolis/
@@ -85231,7 +85453,7 @@
   grapple: 16
   card_text: When your opponent stops your card, you may bury 1 card your opponent has in play.
   tags: []
-- name: The Unseelie
+- name: The Unseelie (V1)
   db_uuid: 56b7735967e4401a9c7953e6b8e20c9a
   srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie
   card_type: TornadoCompetitorCard
@@ -85243,6 +85465,120 @@
   grapple: 10
   card_text: 'When you hit a card on your turn: You may switch it with a card in your hand with the same card and move type.'
   tags: []
+  related_finishes:
+    - dee1d9314fcc4d5f8e7a93581d2a5b60
+    - dbf98aaa14994ab0939a3c741405ffdd
+    - b51642cb16f849679e61674c1527b6da
+- name: The Unseelie (V2)
+  db_uuid: 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie
+  card_type: TornadoCompetitorCard
+  power: 20
+  technique: 12
+  agility: 16
+  strike: 18
+  submission: 14
+  grapple: 10
+  card_text: 'Once during your turn:
+
+    When you hit a card with "Kendo Stick" in the name, you may play an additional card with "Bone," "Dead," or "Tomb" in the name or draw 2 cards. The Crowd Meter is considered 0 for your Stops with "Kendo Stick" in the name.'
+  tags: []
+  related_finishes:
+    - dee1d9314fcc4d5f8e7a93581d2a5b60
+    - dbf98aaa14994ab0939a3c741405ffdd
+    - b51642cb16f849679e61674c1527b6da
+    - 05e404ec4c23461d913ea2eec1b7aa3d
+    - 7ba0e7be396f4b86bb853bdfad0eb765
+    - 1a4136a8a75048fb9276fdeb9f2eeb51
+- name: Kendo Stick Cavalier
+  db_uuid: 05e404ec4c23461d913ea2eec1b7aa3d
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Technique
+
+    +1 to Strike
+
+    If you have more cards in play with "Kendo Stick" in the name than your opponent, double these bonuses.'
+  tags: []
+  related_cards:
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+- name: Nonagesimus
+  db_uuid: 7ba0e7be396f4b86bb853bdfad0eb765
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+9 to Grapple
+
+    If your opponent rolls 10 for their next Breakout Roll, their next Breakout Roll is -6.'
+  tags: []
+  related_cards:
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+- name: The Locked Tomb
+  db_uuid: 1a4136a8a75048fb9276fdeb9f2eeb51
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Submission
+
+    +4 to Grapple
+
+    If you hit another card this turn, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+- name: Faerie Circle
+  db_uuid: dee1d9314fcc4d5f8e7a93581d2a5b60
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: If you have a Grapple, Submission, and another Strike in play, your opponent gets 1 Breakout Roll this turn.
+  tags: []
+  related_cards:
+    - 56b7735967e4401a9c7953e6b8e20c9a
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+- name: Faerie Rade
+  db_uuid: dbf98aaa14994ab0939a3c741405ffdd
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +4 to Grapple
+
+    If you do not have a Follow Up in play, double these bonuses.'
+  tags: []
+  related_cards:
+    - 56b7735967e4401a9c7953e6b8e20c9a
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
+- name: The Curse Of Habetrot
+  db_uuid: b51642cb16f849679e61674c1527b6da
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +1 to Agility
+
+    +4 to Submission
+
+    Your opponent draws 2 cards. For each card they did not draw, their Breakout Rolls are -1.'
+  tags: []
+  related_cards:
+    - 56b7735967e4401a9c7953e6b8e20c9a
+    - 00cbb58ee77a494d9a7eb8b7a7c0c9e5
 - name: The Wait 4 Its
   db_uuid: 171a595136014934b7b7a69990cb9e5f
   srg_url: https://supershowthegame.com/product/the-wait-for-it-files/
@@ -86118,6 +86454,60 @@
 
     During your turn: Replace "1" with "2" in the text of your cards.'
   tags: []
+  related_finishes:
+    - 32ab6800452647f9a47a51cb5875954a
+    - db5cad2743f04618b59fca12767a6b34
+    - 8225a1760ef146ad9247547ac010402c
+- name: Beatstick Beatdown (The First Triumvirate)
+  db_uuid: 32ab6800452647f9a47a51cb5875954a
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-first-triumvirate/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Technique
+
+    +4 to Submission
+
+    If you have "Surprise Attack" in play, your opponent gets 1 fewer Breakout Roll this turn. If stopped, you lose the match via Disqualification.'
+  tags: []
+  related_cards:
+    - d16073414ba74786afc2653391d61667
+- name: The 50/50 (The First Triumvirate)
+  db_uuid: db5cad2743f04618b59fca12767a6b34
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-first-triumvirate/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '-3 to Technique
+
+    -2 to Agility
+
+    +1 to Strike
+
+    +4 to Grapple
+
+    If the Crowd Meter is 4 or greater, stop any Finish Submission.'
+  tags: []
+  related_cards:
+    - d16073414ba74786afc2653391d61667
+  is_stop: true
+- name: You Won't Beat Me! (The First Triumvirate)
+  db_uuid: 8225a1760ef146ad9247547ac010402c
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-first-triumvirate/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Agility
+
+    +2 to Grapple
+
+    If you broke out last turn, this card is also a Lead.'
+  tags: []
+  related_cards:
+    - d16073414ba74786afc2653391d61667
 - name: The Good The Bad And The Whiskey
   db_uuid: 3cc05805288f4e449952b5d86889671f
   srg_url: https://supershowthegame.com/product/the-good-the-bad-and-the-whiskey/
@@ -86214,6 +86604,10 @@
     - 3e393847dd0940018f4921d4b6dd9c3a
     - ed9f1e55e6094478bf87e93f209347a4
     - def74dd5530540ce8a9e903bc10fd620
+  related_finishes:
+    - d662ff94de5d49f4a10a36c81d1f2804
+    - 14312d57f74d4f4f9b48982612fbd0a9
+    - b11d01ca96e14943accb58d2a508222b
 - name: The Higher Class (V2)
   db_uuid: e18ebfba1579417aaea354b0c4168969
   srg_url: https://supershowthegame.com/product/the-higher-class-v2/
@@ -86234,6 +86628,56 @@
     - c3a4f97f97024dc7aba6e6321cf47bd2
     - c4a11e2c1cc1428c82d6c46a4f1f3646
     - def74dd5530540ce8a9e903bc10fd620
+  related_finishes:
+    - d662ff94de5d49f4a10a36c81d1f2804
+    - 14312d57f74d4f4f9b48982612fbd0a9
+    - b11d01ca96e14943accb58d2a508222b
+- name: Baa-Nomenal Forearm (The Higher Class)
+  db_uuid: d662ff94de5d49f4a10a36c81d1f2804
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-higher-class/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to your lowest skill
+
+    Add 1 Lead and 1 Follow Up from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 1d9dad26329f45f9927bc4137f903f82
+    - e18ebfba1579417aaea354b0c4168969
+- name: Peasant Cutter
+  db_uuid: 14312d57f74d4f4f9b48982612fbd0a9
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-higher-class/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Agility
+
+    +15 to Grapple
+
+    Shuffle 5 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 1d9dad26329f45f9927bc4137f903f82
+    - e18ebfba1579417aaea354b0c4168969
+- name: 5:02 To Grumpsville
+  db_uuid: b11d01ca96e14943accb58d2a508222b
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-higher-class/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+12 to Agility
+
+    +9 to Submission
+
+    Your opponent adds 1 card from their discard pile to their hand.'
+  tags: []
+  related_cards:
+    - 1d9dad26329f45f9927bc4137f903f82
+    - e18ebfba1579417aaea354b0c4168969
 - name: The Line
   db_uuid: 766bda5233b642a3aa2714637e68de62
   srg_url: https://supershowthegame.com/product/the-line/
@@ -86250,6 +86694,60 @@
     When you stop a card: Add 1 card from your discard pile to your hand.'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - 8c02a2fa0f74420a938b1efa70795238
+    - 31b462d71da74d21b2e605b871fc7461
+    - 696968640074472db74e26c6e9638020
+- name: The Streamline
+  db_uuid: 8c02a2fa0f74420a938b1efa70795238
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-line/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Power
+
+    +7 to Agility
+
+    +9 to Submission
+
+    If the Crowd Meter is 3 or greater, your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 766bda5233b642a3aa2714637e68de62
+- name: The Flatline
+  db_uuid: 31b462d71da74d21b2e605b871fc7461
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-line/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+7 to Power
+
+    +3 to Technique
+
+    +6 to Agility
+
+    When your opponent hits a Submission, you may discard this card from your hand to blank its text.'
+  tags: []
+  related_cards:
+    - 766bda5233b642a3aa2714637e68de62
+- name: Don't Cross The Line
+  db_uuid: 696968640074472db74e26c6e9638020
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-line/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+9 to Agility
+
+    +1 to Strike
+
+    +10 to Submission'
+  tags: []
+  related_cards:
+    - 766bda5233b642a3aa2714637e68de62
 - name: The Low Rollers
   db_uuid: d04c3aed8aea4fc6a34812eba6a33d6c
   srg_url: https://supershowthegame.com/product/the-low-rollers/
@@ -86265,6 +86763,55 @@
 
     Shuffle 2 cards from your discard pile into your deck and draw 2 cards, or you may re-roll your turn roll.'
   tags: []
+  related_finishes:
+    - eeadbddf08f94f7181afb90fe8556c90
+    - b3213ff8727e4a1a8b10442c39554e15
+    - 9f124d0479194fa285fe73000b067d64
+- name: The Party Trick (The Low Rollers)
+  db_uuid: eeadbddf08f94f7181afb90fe8556c90
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-low-rollers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +2 to Strike
+
+    Draw 1 card for each card you have in play with "Hype," "Crowd," or "Taunt" in the name.'
+  tags: []
+  related_cards:
+    - d04c3aed8aea4fc6a34812eba6a33d6c
+- name: Take Out The Trash (The Low Rollers)
+  db_uuid: b3213ff8727e4a1a8b10442c39554e15
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-low-rollers/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +2 to Technique
+
+    Shuffle 5 cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - d04c3aed8aea4fc6a34812eba6a33d6c
+- name: I Scream, You Scream! (The Low Rollers)
+  db_uuid: 9f124d0479194fa285fe73000b067d64
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-low-rollers/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Submission
+
+    +4 to Grapple
+
+    If you didn''t yell "THAT''S RIGHT BABY," this card has blank text.'
+  tags: []
+  related_cards:
+    - d04c3aed8aea4fc6a34812eba6a33d6c
 - name: The Pride
   db_uuid: 70ddbc429bef42f1ba9fe1aebb85975e
   srgpc_url: https://www.srgpc.net/cards/competitors/the-pride/
@@ -86277,9 +86824,58 @@
   grapple: 27
   card_text: 'Your cards with "Lariat" or "Clothesline" in the name have the added text: "Your Breakout rolls are +3 (Max +9). If stopped: Put 1 Lead or Follow Up with "Lariat" or "Clothesline" in the name from your discard pile on top of your deck, and your next turn roll is +3.'
   tags: []
+  related_finishes:
+    - c01a4a5ece78408b8bc25ef1e2428e34
+    - 742d2cac589d4b3b97b936f3a876654f
+    - 87b2bd4399ed448dbc9cb59ee9e6909a
   wants_keywords:
     - Lariat
     - Clothesline
+- name: Donkey Lariat (The Pride)
+  db_uuid: c01a4a5ece78408b8bc25ef1e2428e34
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-pride/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    Flip 4 cards.
+
+    Add 2 cards with "Lariat" or "Clothesline" in the name from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 70ddbc429bef42f1ba9fe1aebb85975e
+- name: Waititi Bomb (The Pride)
+  db_uuid: 742d2cac589d4b3b97b936f3a876654f
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-pride/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +2 to Grapple
+
+    If the Crowd Meter is 3 or greater, the Crowd Meter is +1.'
+  tags: []
+  related_cards:
+    - 70ddbc429bef42f1ba9fe1aebb85975e
+- name: The Short Fuse (The Pride)
+  db_uuid: 87b2bd4399ed448dbc9cb59ee9e6909a
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-pride/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +2 to Submission
+
+    If stopped, shuffle up to 3 Submission cards from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 70ddbc429bef42f1ba9fe1aebb85975e
 - name: The Refinery (V2)
   db_uuid: 9edef0ec73e447d1be954b29e0840295
   srgpc_url: https://www.srgpc.net/competitor-the-refinery/
@@ -86383,10 +86979,64 @@
     If you lose a turn roll, your next turn roll is +2 for each card you have in play with "Sheep", "Cult", or "Flock" in the name (Max +6).'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - c5fc3c1f8682490bbd35e4617154f66b
+    - 9c6a46cda0d84c339373fd206917eaa1
+    - 81d7460d9fd34b1a939e21f1a026c6d0
   wants_keywords:
     - Sheep
     - Cult
     - Flock
+- name: '...Spoil The Flock'
+  db_uuid: c5fc3c1f8682490bbd35e4617154f66b
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-sheepish-inquisition/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Technique
+
+    +7 to Agility
+
+    +3 to Strike
+
+    Add 1 card you have in play with "Sheep" in the name to your hand.'
+  tags: []
+  related_cards:
+    - f65df52d4a1c487d964cfff2ffccd179
+- name: Culture Shock
+  db_uuid: 9c6a46cda0d84c339373fd206917eaa1
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-sheepish-inquisition/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Submission
+
+    +8 to Grapple
+
+    Unblank your Gimmick.
+
+    When this card is in your discard pile, your Gimmick cannot be blanked.'
+  tags: []
+  related_cards:
+    - f65df52d4a1c487d964cfff2ffccd179
+- name: Lead The Sheep
+  db_uuid: 81d7460d9fd34b1a939e21f1a026c6d0
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-sheepish-inquisition/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Submission
+
+    +13 to Grapple
+
+    Search your deck or discard pile for "...Spoil The Flock" and add it to your hand.'
+  tags: []
+  related_cards:
+    - f65df52d4a1c487d964cfff2ffccd179
 - name: The Ultra Cosmic Crusaders
   db_uuid: f48240eef9e4433489c6bdd307c494ee
   srgpc_url: https://www.srgpc.net/cards/competitors/the-ultra-cosmic-crusaders/

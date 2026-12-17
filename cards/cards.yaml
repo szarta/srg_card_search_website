@@ -30209,6 +30209,7 @@
 
     For your turn rolls: Shuffle 3 cards from your discard pile into your deck, draw 3 cards, flip 2 cards, add 2 cards from your discard pile to your hand and your next turn roll is +4.'
   tags: []
+  help_wanted: Its card prints two more competitor logos that we haven't identified yet.
 - name: Santa Belle And Mr. Lawse
   db_uuid: 258b2a4961234253aab9f481e1a5391b
   srgpc_url: https://www.srgpc.net/cards/competitors/santa-belle-and-mr-lawse/
@@ -37831,6 +37832,13 @@
 
     Your Submissions with "Hold" in the name have the added text "Your opponent''s next roll is -3."'
   tags: []
+  related_finishes:
+    - b55e96f7095048109c4240bddcc6d007
+    - 967de33cbcc44f14ac29e783a9e1a091
+    - 880d29dc71274d3193214a49b75fd7ce
+    - c554a9f5de5948d8aaa54c6d1e425cd7
+    - 5e21d631d575463391a02226bc3ace23
+    - 73d77e93636a422f8cba1d91cb181895
   wants_keywords:
     - Hold
 - name: Freak Show (V2)
@@ -37846,8 +37854,109 @@
 
     Your Submissions with "Hold" in the name have the added text "Your opponent''s next roll is -3"'
   tags: []
+  related_finishes:
+    - b55e96f7095048109c4240bddcc6d007
+    - 967de33cbcc44f14ac29e783a9e1a091
+    - 880d29dc71274d3193214a49b75fd7ce
+    - c554a9f5de5948d8aaa54c6d1e425cd7
+    - 5e21d631d575463391a02226bc3ace23
+    - 73d77e93636a422f8cba1d91cb181895
   wants_keywords:
     - Hold
+- name: The Joy Buzzer
+  db_uuid: b55e96f7095048109c4240bddcc6d007
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+10 to Agility
+
+    +6 to Strike'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
+- name: Big Top Drops (V1)
+  db_uuid: 967de33cbcc44f14ac29e783a9e1a091
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    Flip 4 cards.
+
+    Take 2 cards from your discard pile and add them to your hand.'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
+- name: Clown Stomps (V1)
+  db_uuid: 880d29dc71274d3193214a49b75fd7ce
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Submission
+
+    +6 to Strike
+
+    All of your opponents'' Gimmicks are blank.'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
+- name: Joy Buzzer
+  db_uuid: c554a9f5de5948d8aaa54c6d1e425cd7
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+10 to Agility
+
+    +9 to Strike'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
+- name: Big Top Drops (V2)
+  db_uuid: 5e21d631d575463391a02226bc3ace23
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Power
+
+    +1 to Grapple
+
+    Flip 4 cards.
+
+    Add 2 cards from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
+- name: Clown Stomps (V2)
+  db_uuid: 73d77e93636a422f8cba1d91cb181895
+  srgpc_url: https://www.srgpc.net/cards/competitors/freak-show/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+7 to Strike
+
+    +3 to Grapple
+
+    Blank your opponent''s Gimmick.'
+  tags: []
+  related_cards:
+    - 43d7ce2d37734096a657e5133cf614c1
+    - e71495473c384a3d9c61ad1b753b3184
 - name: Brawl Duke
   db_uuid: 1b723c8c63d9400a800261a8cd79719d
   srgpc_url: https://www.srgpc.net/competitor-brawl-duke/
@@ -77526,6 +77635,7 @@
     - a7a30ad1f15a42d284713f8dbf749e9d
     - d6f34158e77e4f25a4e92c747f81e6a4
     - 2e753d89e9034943b97fdaaaba415109
+  help_wanted: Its card prints competitor logos that we haven't identified yet.
   wants_keywords:
     - Swing
     - Flip
@@ -83993,6 +84103,57 @@
 
     Replace "12" with "24" in the text of your "It''s High Noon" card.'
   tags: []
+  related_finishes:
+    - 060d5bddabd54cd98458aaaeee0e0d88
+    - 094c69c1cbee422e9e0d7380ffef2926
+    - 9a101951ec22494c9813d57bc69f87ea
+- name: The Mission Trip
+  db_uuid: 060d5bddabd54cd98458aaaeee0e0d88
+  srgpc_url: https://www.srgpc.net/competitor-protectors-of-the-light/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Agility
+
+    +1 to Strike
+
+    Draw 2 cards.
+
+    Your opponent discards 2 cards from their hand.
+
+    If you rolled Agility for your turn roll, double these bonuses.'
+  tags: []
+  related_cards:
+    - fa0211f0ce5542198f9bac23f3e017b7
+- name: Best Team Ever
+  db_uuid: 094c69c1cbee422e9e0d7380ffef2926
+  srgpc_url: https://www.srgpc.net/competitor-protectors-of-the-light/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: 'Your Finish Roll is +1 for each other card you have in play with "Team" in the text.
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - fa0211f0ce5542198f9bac23f3e017b7
+- name: Tytan - Brimer Express
+  db_uuid: 9a101951ec22494c9813d57bc69f87ea
+  srgpc_url: https://www.srgpc.net/competitor-protectors-of-the-light/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +3 to Grapple
+
+    Shuffle any number of cards with "Team" in the text from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - fa0211f0ce5542198f9bac23f3e017b7
 - name: Red Wire Judgement
   db_uuid: 74be2c3c017e4fd595e98ebffe15114a
   srg_url: https://supershowthegame.com/product/red-wire-judgment/
@@ -84006,6 +84167,7 @@
   grapple: 18
   card_text: When you have two or more cards of the same type (Strike, Submission, or Grapple) in play, your opponent's skill of that type is -2 during turn rolls.
   tags: []
+  help_wanted: Its card prints The Judge's logo and one more competitor logo that we haven't identified yet.
 - name: Revolution
   db_uuid: e750df4ee6c74bc8813b669282ec4939
   srg_url: https://supershowthegame.com/product/revolution/
@@ -84098,6 +84260,55 @@
 
     Your Breakout rolls are +1 for each Grapple your opponent has in play (Max +3).'
   tags: []
+  related_finishes:
+    - 5639bb25fc9e49bca4d4f6e5bfe55e07
+    - b9d37f411b524490acf865f22e4915c2
+    - e1d940228b0a4af7a748f12834bc81d4
+  help_wanted: Its card prints two more competitor logos that we haven't identified yet.
+- name: Timber
+  db_uuid: 5639bb25fc9e49bca4d4f6e5bfe55e07
+  srgpc_url: https://www.srgpc.net/cards/competitors/sawyer-brothers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+6 to Technique
+
+    +4 to Strike
+
+    Choose odd or even. Your opponent reveals their hand and buries all card numbers of the chosen type.'
+  tags: []
+  related_cards:
+    - 0ba954f018f54023915c05f20eebb494
+- name: Welcome To The Sawmill
+  db_uuid: b9d37f411b524490acf865f22e4915c2
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/sawyer-brothers/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: 'Your opponent''s 1st and 2nd Breakout Rolls are -1 for each card you have in play with "Fall" or "Chop" in the name.
+
+    When this card is in your discard pile and your opponent has no Grapples in play, your Finish Rolls are +1.'
+  tags: []
+  related_cards:
+    - 0ba954f018f54023915c05f20eebb494
+- name: Choke Setter
+  db_uuid: e1d940228b0a4af7a748f12834bc81d4
+  srgpc_url: https://www.srgpc.net/cards/competitors/sawyer-brothers/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Strike
+
+    +2 to Submission
+
+    Your opponent buries 2 cards in their hand, then your opponent randomly buries 2 cards in their hand.'
+  tags: []
+  related_cards:
+    - 0ba954f018f54023915c05f20eebb494
 - name: Sheep Fighters
   db_uuid: e5583de66810401599271447ca1559e9
   srg_url: https://supershowthegame.com/product/sheep-fighters/
@@ -84427,6 +84638,59 @@
 
     When you hit a Submission, shuffle 1 card from your discard pile into your deck.'
   tags: []
+  related_finishes:
+    - 42dc34afbab846c3a215ee69f019a4a7
+    - 297413074bc14f82be23307bea080f39
+    - a1acc5e6ce7540eeb40fe2088e1843c9
+- name: Finnish Strikes
+  db_uuid: 42dc34afbab846c3a215ee69f019a4a7
+  srgpc_url: https://www.srgpc.net/cards/competitors/tassa-tuossa/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Agility
+
+    +5 to Strike
+
+    When this card is in your discard pile, the Crowd Meter is considered +2 for your card effects.'
+  tags: []
+  related_cards:
+    - 288faa0fcb6f4c46b1fcb50e4abecf13
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Finnish Grapple
+  db_uuid: 297413074bc14f82be23307bea080f39
+  srgpc_url: https://www.srgpc.net/cards/competitors/tassa-tuossa/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    +2 to Grapple
+
+    Draw cards equal to the Crowd Meter.'
+  tags: []
+  related_cards:
+    - 288faa0fcb6f4c46b1fcb50e4abecf13
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Finnish Submission
+  db_uuid: a1acc5e6ce7540eeb40fe2088e1843c9
+  srgpc_url: https://www.srgpc.net/cards/competitors/tassa-tuossa/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    Stop any Finish Strike with a Spotlight.
+
+    Your opponent buries cards in their hand equal to the Crowd Meter +1.'
+  tags: []
+  related_cards:
+    - 288faa0fcb6f4c46b1fcb50e4abecf13
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+  is_stop: true
 - name: Venus & Terra
   db_uuid: 3e4eb8fcccbd4b418c2166e7d101301f
   srg_url: https://supershowthegame.com/product/pre-order-exclusive-terra-venus-tornado-tag/
@@ -84821,6 +85085,50 @@
   grapple: 16
   card_text: During your opponent's turn they must have 2 Leads in play to play a Follow Up and 2 Follow Ups in play to play a Finish.  After a breakout, choose cards in your opponent's discard pile equal to the Crowd Meter and put them into play.
   tags: []
+  related_finishes:
+    - 6453710db27943118b7b05aa96382eeb
+    - 6e88cd6470484c8b9136ca1c30efb98c
+    - 56aead2040354e6e81602cd16519e2ea
+- name: Marrinete Kick
+  db_uuid: 6453710db27943118b7b05aa96382eeb
+  srgpc_url: https://www.srgpc.net/cards/competitors/monster-asylum/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Strike
+
+    Discard 3 cards. Shuffle 3 cards from your discard pile into your deck. Draw 3 cards.'
+  tags: []
+  related_cards:
+    - cacdc3a017954906ba8afdae95f823cf
+- name: Return To The Island
+  db_uuid: 6e88cd6470484c8b9136ca1c30efb98c
+  srgpc_url: https://www.srgpc.net/cards/competitors/monster-asylum/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Grapple
+
+    Bury 3 cards in your opponent''s discard pile.'
+  tags: []
+  related_cards:
+    - cacdc3a017954906ba8afdae95f823cf
+- name: The Straight Jacket
+  db_uuid: 56aead2040354e6e81602cd16519e2ea
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/monster-asylum/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    When this card is in your discard pile and you would draw, you may instead draw the bottom card of your deck.'
+  tags: []
+  related_cards:
+    - cacdc3a017954906ba8afdae95f823cf
 - name: Naval Academy
   db_uuid: 098d8224cc37415c8b4becea6a4227f4
   srgpc_url: https://www.srgpc.net/cards/competitors/naval-academy/
@@ -85354,6 +85662,61 @@
 
     When you roll Power, your Technique and Strike are +3 during the next turn roll.'
   tags: []
+  related_finishes:
+    - 42aa59e8f9f24ebd983fbdd113d9a4e9
+    - 3485e6a98b4849f2b3e1693bbfb842ee
+    - 121e2ea5bde346bb94cf0b8020389bce
+- name: The Chicken Block!
+  db_uuid: 42aa59e8f9f24ebd983fbdd113d9a4e9
+  srgpc_url: https://www.srgpc.net/competitor/sky-riders/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Power
+
+    +3 to Technique
+
+    +2 to Strike
+
+    Stop any Grapple with "Bat," "Bird," "Hammer," "Hog," or "Stick" in the name.'
+  tags: []
+  related_cards:
+    - ee6675f4cf794c988ca2250b33230d55
+    - d292034e67704a56a803bc27a34714ad
+  is_stop: true
+- name: The Guardian King D
+  db_uuid: 3485e6a98b4849f2b3e1693bbfb842ee
+  srgpc_url: https://www.srgpc.net/competitor/sky-riders/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+5 to Technique
+
+    +2 to Grapple
+
+    When this card is in your discard pile: If you rolled Power for your last 2 turn rolls, add this card to your hand.'
+  tags: []
+  related_cards:
+    - ee6675f4cf794c988ca2250b33230d55
+    - d292034e67704a56a803bc27a34714ad
+- name: Ankle Lock T-Bag
+  db_uuid: 121e2ea5bde346bb94cf0b8020389bce
+  srgpc_url: https://www.srgpc.net/competitor/sky-riders/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Technique
+
+    +2 to Submission
+
+    Your opponent''s 1st and 2nd Breakout Rolls are -1 for each card you have in play with "Kiss," "Ball," or "Bag" in play.'
+  tags: []
+  related_cards:
+    - ee6675f4cf794c988ca2250b33230d55
+    - d292034e67704a56a803bc27a34714ad
 - name: SRG Spirit
   db_uuid: d9201d212a9a4f179bfa88d53e0e2efc
   srgpc_url: https://www.srgpc.net/cards/competitors/srg-spirit/
@@ -85620,6 +85983,56 @@
   grapple: 14
   card_text: When you roll Power or Strike for your turn roll, draw 1 card or your opponent's Gimmick is immediately blank until the end of the next turn roll.
   tags: []
+  related_finishes:
+    - 15a893b6b53d473eab78454d8806b256
+    - c5d16d49e1ed4383ac5444281612ef20
+    - 1fe21206039e44159fd189502558b561
+- name: Beep Boop
+  db_uuid: 15a893b6b53d473eab78454d8806b256
+  srgpc_url: https://www.srgpc.net/competitors/the-soulesweavers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Power
+
+    +6 to Strike
+
+    The next time you would roll a Breakout Roll, you get 1 additional Breakout Roll.'
+  tags: []
+  related_cards:
+    - ed4fefe3bc48470abca295e19ca61100
+- name: Oh Noes
+  db_uuid: c5d16d49e1ed4383ac5444281612ef20
+  srgpc_url: https://www.srgpc.net/competitors/the-soulesweavers/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Submission
+
+    +3 to Grapple
+
+    Shuffle 1 other card you have in play into your deck.'
+  tags: []
+  related_cards:
+    - ed4fefe3bc48470abca295e19ca61100
+- name: Chunky Dragon Screw
+  db_uuid: 1fe21206039e44159fd189502558b561
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/competitors/the-soulesweavers/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +2 to Strike
+
+    When this is discarded from your hand or flipped: If your next roll is a Turn or Breakout Roll, it is +2.'
+  tags: []
+  related_cards:
+    - ed4fefe3bc48470abca295e19ca61100
 - name: The Ugly Ducklings
   db_uuid: 28f356657fcb49e1989be54606518982
   srgpc_url: https://www.srgpc.net/cards/competitors/the-ugly-ducklings/
@@ -85632,6 +86045,56 @@
   grapple: 16
   card_text: When your opponent stops your card, you may bury 1 card your opponent has in play.
   tags: []
+  related_finishes:
+    - cfb0643997fa47da90bfae5b4f47a909
+    - 148655da57c949d5ae7a656047053efc
+    - 91c0cdbabe134005a1fb9e41c7a486e9
+- name: The Launchpad McQuack
+  db_uuid: cfb0643997fa47da90bfae5b4f47a909
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-ugly-ducklings/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Strike
+
+    +2 to Grapple
+
+    When this card is in your discard pile and you roll Technique for your Turn Roll, you may bury 3 cards in your hand to add 1 The Ugly Ducklings Finish to your hand.'
+  tags: []
+  related_cards:
+    - 28f356657fcb49e1989be54606518982
+- name: The Flying V
+  db_uuid: 148655da57c949d5ae7a656047053efc
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-ugly-ducklings/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    Choose 3 cards in your hand, your opponent randomly chooses 1 of those cards and reveals it, if it is a The Ugly Ducklings Finish, your Finish Roll is +4.'
+  tags: []
+  related_cards:
+    - 28f356657fcb49e1989be54606518982
+- name: Ducks Fly Together
+  db_uuid: 91c0cdbabe134005a1fb9e41c7a486e9
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-ugly-ducklings/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Strike
+
+    +2 to Submission
+
+    +2 to Grapple
+
+    Search your deck or discard pile for "The Flying V" and add it to your hand.'
+  tags: []
+  related_cards:
+    - 28f356657fcb49e1989be54606518982
 - name: The Unseelie (V1)
   db_uuid: 56b7735967e4401a9c7953e6b8e20c9a
   srgpc_url: https://www.srgpc.net/cards/competitors/the-unseelie
@@ -85858,6 +86321,59 @@
   card_text: Double the numbers in the text of your Strike & Grapple cards.
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - 6f38ee2e37894ce7bb0f0c104c46b326
+    - 8e964ca8e9dc43598c040c8b7b2ab438
+    - 124c89de6e1944018f8fc1621432b05f
+- name: The Wrath Of Pele
+  db_uuid: 6f38ee2e37894ce7bb0f0c104c46b326
+  srgpc_url: https://www.srgpc.net/cards/competitors/tiki-twins/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Strike
+
+    +1 to Technique
+
+    Draw 1 card. Your opponent buries 1 card in their hand. When the Crowd Meter is 1 or greater, double these bonuses.'
+  tags: []
+  related_cards:
+    - 48eb92f2a252455b8891e2b77900dab9
+- name: The Bora Bora Bomb
+  db_uuid: 8e964ca8e9dc43598c040c8b7b2ab438
+  srgpc_url: https://www.srgpc.net/cards/competitors/tiki-twins/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +1 to Grapple
+
+    Search your opponent''s deck for 1 card, put it in their discard pile.
+
+    Bury 1 card in your opponent''s discard pile.'
+  tags: []
+  related_cards:
+    - 48eb92f2a252455b8891e2b77900dab9
+- name: Maui's Fish Hook
+  db_uuid: 124c89de6e1944018f8fc1621432b05f
+  srgpc_url: https://www.srgpc.net/cards/competitors/tiki-twins/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +6 to Submission
+
+    Search your deck for 1 card and put it on top of your shuffled deck.
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 48eb92f2a252455b8891e2b77900dab9
 - name: Time Travel Extraordinaires
   db_uuid: 8c57d96fbf76423384286e0604c7aff7
   srgpc_url: https://www.srgpc.net/cards/competitors/time-travel-extraordinaires/
@@ -86239,6 +86755,61 @@
 
     Your cards named Superkick are also considered #17 and #18.'
   tags: []
+  related_finishes:
+    - 83c32474774d417eb86542f628361814
+    - cac38354ba4a4482b17be71c47790c81
+    - 12a587a8c76d489a80cf23becac6940f
+- name: More Bang For Your Buck
+  db_uuid: 83c32474774d417eb86542f628361814
+  srgpc_url: https://www.srgpc.net/cards/competitors/young-bucks/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Grapple
+
+    +1 to Agility
+
+    Flip 1 card.
+
+    Flip 1 card.
+
+    Flip 1 card.'
+  tags: []
+  related_cards:
+    - df327e182b1e45e68befa76d52371699
+- name: The Meltzer Driver
+  db_uuid: cac38354ba4a4482b17be71c47790c81
+  srgpc_url: https://www.srgpc.net/cards/competitors/young-bucks/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Power
+
+    +4 to Technique
+
+    +2 to Grapple
+
+    +1 to Agility
+
+    Flip 1 card. Draw 1 card.'
+  tags: []
+  related_cards:
+    - df327e182b1e45e68befa76d52371699
+- name: Superkick Execution
+  db_uuid: 12a587a8c76d489a80cf23becac6940f
+  srgpc_url: https://www.srgpc.net/cards/competitors/young-bucks/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+7 to Submission
+
+    Each time your opponent rolls for a Breakout Roll, flip 1 card.'
+  tags: []
+  related_cards:
+    - df327e182b1e45e68befa76d52371699
 - name: Twisted Aggression
   db_uuid: 76d756e117e84bf283cd98a70b7a2098
   srgpc_url: https://www.srgpc.net/cards/competitors/twisted-aggression/
@@ -87586,6 +88157,56 @@
 
     Your "Bear Hug" is also a Finish.'
   tags: []
+  related_finishes:
+    - 023bcbd073a04aa890956bf261bd5bb1
+    - e8773ef58b8f4e8d86df0019957dada0
+    - 989dc4380c2a463897b00e2d7deb6886
+- name: Charging Muzzle Strike
+  db_uuid: 023bcbd073a04aa890956bf261bd5bb1
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/ursus-the-wrestling-bear/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Strike
+
+    +3 to Agility for each Strike you have in play.
+
+    When this card is in your discard pile and the Crowd Meter increases, you may add it to your hand.'
+  tags: []
+  related_cards:
+    - e8769aea5b0c46d1868cd483fb8181a1
+- name: Smokey Mountain Driver
+  db_uuid: e8773ef58b8f4e8d86df0019957dada0
+  srgpc_url: https://www.srgpc.net/cards/competitors/ursus-the-wrestling-bear/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Strike
+
+    +5 to Grapple
+
+    Bury up to 4 cards in your discard pile. Look at the top 4 cards of your deck, add 1 to your hand, and randomly bury the others.'
+  tags: []
+  related_cards:
+    - e8769aea5b0c46d1868cd483fb8181a1
+- name: Hibernation Time
+  db_uuid: 989dc4380c2a463897b00e2d7deb6886
+  srgpc_url: https://www.srgpc.net/cards/competitors/ursus-the-wrestling-bear/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+9 to Technique
+
+    +6 to Submission
+
+    Draw 1 card for each card you have in play with "Takedown" in the name.'
+  tags: []
+  related_cards:
+    - e8769aea5b0c46d1868cd483fb8181a1
 - name: Warlords Of The Sea
   db_uuid: cabf020eb091401fa5e705bcd00feadf
   srg_url: https://supershowthegame.com/product/warlords-of-the-sea/
@@ -93441,12 +94062,39 @@
   grapple: 18
   card_text: 'When you hit a card with "Witch", "Potion", "Spell", "Magic", or "Cringe" in the name, choose 1: Shuffle 1 Finish from your discard pile into your deck or your next turn roll is +4.'
   tags: []
+  related_finishes:
+    - adc4179222e643138a8406617c01203d
+    - 42aa59e8f9f24ebd983fbdd113d9a4e9
+    - 3485e6a98b4849f2b3e1693bbfb842ee
+    - 121e2ea5bde346bb94cf0b8020389bce
   wants_keywords:
     - Witch
     - Potion
     - Spell
     - Magic
     - Cringe
+- name: The Hex Boys Bash!
+  db_uuid: adc4179222e643138a8406617c01203d
+  srgpc_url: https://www.srgpc.net/competitor/the-hex-boys/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Power
+
+    +3 to Technique
+
+    +2 to Strike
+
+    Draw 1 card.
+
+    Add 1 card from your discard pile to your hand.
+
+    If you rolled Agility for your turn roll of the previous turn roll, double these bonuses.'
+  tags: []
+  related_cards:
+    - d292034e67704a56a803bc27a34714ad
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: The Phenomenal Beast Chris Angels & Dylon
   db_uuid: cdfcc221281a4eafa0a1fa723f7d311e
   card_type: TornadoCompetitorCard
@@ -95483,7 +96131,8 @@
   submission: 14
   grapple: 20
   card_text: 'When you and your target roll the same skill for your turn roll: Draw 2 cards and your target discard 1 card from their hand.'
-  tags: []
+  tags:
+    - TNA
   related_finishes:
     - 4950669e815b4050be2c9d4b7f44b64a
     - 3d1ac61e0d5e4feb95139fb797a5e7de
@@ -99844,7 +100493,8 @@
   submission: 10
   grapple: 20
   card_text: When you roll Strike, Grapple, or Submission, add 1 Finish of that move type from your discard pile to your hand.
-  tags: []
+  tags:
+    - TNA
   related_finishes:
     - d4e8a43b7a2445248edc2085c3c6cb48
     - 52cf43c4cba7424483dbf75e1b12499d
@@ -100275,6 +100925,7 @@
     - 3b15f46ddc49439183afdcd4d82ee38a
     - 75c7c65787604c7dab13b3448311cf3e
     - caab6bd8c7194e04b0c06ee5d70a7b8b
+  help_wanted: Its card prints competitor logos that we haven't identified yet.
 - name: Double Superkick
   db_uuid: 3b15f46ddc49439183afdcd4d82ee38a
   card_type: MainDeckCard
@@ -101514,6 +102165,22 @@
 
     When you roll Power for your turn roll: add 1 card from your discard pile to your hand.'
   tags: []
+  related_finishes:
+    - 017d2aff90ac418589585757cf0c3966
+- name: Wolverine!
+  db_uuid: 017d2aff90ac418589585757cf0c3966
+  srgpc_url: https://www.srgpc.net/competitor-national-champs/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Power
+
+    If you have cards in play with "Bulldog," "Tide," and "Wolverine" in the name, your opponent gets 2 fewer Breakout Rolls this turn.'
+  tags: []
+  related_cards:
+    - e55f954eca824842a0bf7f9fbd90ae62
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: Grim Steel
   db_uuid: 909bc2dbd32c42e3bb06177eb37a618e
   srgpc_url: https://www.srgpc.net/competitor-grim-steel/
@@ -102097,7 +102764,43 @@
   grapple: 18
   card_text: When you hit a Strike, draw 2 cards. You have no maximum handsize.
   tags: []
-  help_wanted: 'Missing finishes: srgpc lists The Gratisphere and J''ai Vaincu without card numbers or pictures, and no third.'
+  related_finishes:
+    - c910c6723fbc4a6fa7e9d1b9b87edd0e
+    - 50a402ba3935458da12d76ec2cb1ee91
+- name: The Gratisphere
+  db_uuid: c910c6723fbc4a6fa7e9d1b9b87edd0e
+  srgpc_url: https://www.srgpc.net/competitor-walton-country-triad/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Technique
+
+    +3 to Agility
+
+    +4 to Strike
+
+    Bury cards in your opponent''s discard pile equal to your finish roll; the chosen cards are buried randomly.'
+  tags: []
+  related_cards:
+    - 2febaa2be68a4ae69c386a356c8059f2
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: J'ai Vaincu
+  db_uuid: 50a402ba3935458da12d76ec2cb1ee91
+  srgpc_url: https://www.srgpc.net/competitor-walton-country-triad/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: 'This card is also a Finish Strike.
+
+    This card will only be stopped by 2 stops.
+
+    Your Agility is +1 for each card in your hand.'
+  tags: []
+  related_cards:
+    - 2febaa2be68a4ae69c386a356c8059f2
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: Young, Smart, And Financially Stable
   db_uuid: 3962a653574a4b79a88407bb6829cc55
   srgpc_url: https://www.srgpc.net/competitor-young-smart-and-financially-stable/

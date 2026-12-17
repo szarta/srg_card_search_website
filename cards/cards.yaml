@@ -79577,6 +79577,10 @@
     When you roll Agility: You may add 1 card from your discard  pile to your hand and your opponent draws 2 cards.'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - 19f2728ceb7b4f7a9ef8e83136b28114
+    - ba7b9de152974af481d65ae04ab1b9bd
+    - c460b977a881430b98d1ba9972f97402
 - name: Immortal Brick Brothers (V2)
   db_uuid: 2de6760a624f4802aebb40c4c235c706
   card_type: TornadoCompetitorCard
@@ -79591,6 +79595,65 @@
     When you roll Agility: You may bury 2 cards in your hand to add 1 card from your discard pile to your hand.'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - 19f2728ceb7b4f7a9ef8e83136b28114
+    - ba7b9de152974af481d65ae04ab1b9bd
+    - c460b977a881430b98d1ba9972f97402
+- name: Armenian-American Connection
+  db_uuid: 19f2728ceb7b4f7a9ef8e83136b28114
+  srgpc_url: https://www.srgpc.net/cards/competitors/immortal-brick-brothers/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +3 to Agility
+
+    +3 to Strike
+
+    Shuffle 1 card from your discard pile into your deck and draw 1 card.'
+  tags: []
+  related_cards:
+    - 70775bc9b92d426384939fcde17c2883
+    - 2de6760a624f4802aebb40c4c235c706
+- name: The Brick Foundation
+  db_uuid: ba7b9de152974af481d65ae04ab1b9bd
+  srgpc_url: https://www.srgpc.net/cards/competitors/immortal-brick-brothers/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +2 to Strike
+
+    +4 to Grapple
+
+    Your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - 70775bc9b92d426384939fcde17c2883
+    - 2de6760a624f4802aebb40c4c235c706
+- name: Brothers For Life
+  db_uuid: c460b977a881430b98d1ba9972f97402
+  srgpc_url: https://www.srgpc.net/cards/competitors/immortal-brick-brothers/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +4 to Grapple
+
+    Stop any Finish Strike that cannot be stopped.
+
+    If the Crowd Meter is 4 or greater, stop any Finish Strike.'
+  tags: []
+  related_cards:
+    - 70775bc9b92d426384939fcde17c2883
+    - 2de6760a624f4802aebb40c4c235c706
+  is_stop: true
 - name: Impact
   db_uuid: 52b85a8fd80843099a633da09f475cd8
   srg_url: https://supershowthegame.com/product/impact/
@@ -79605,8 +79668,57 @@
   card_text: 'Your cards with "Impact" in the name have the added text: "Add 1 non Finish card and 1 Finish card from your discard pile to your hand.'
   tags:
     - Faction Wars Hall of Fame
+  related_finishes:
+    - 3a907a2add93475ea4947f821e2b0018
+    - 0d224dc1d6a44163b35c5ea384fb1854
+    - ea6ff79bcf554f6ba238037c3428bc70
   wants_keywords:
     - Impact
+- name: Impact Maker (Impact)
+  db_uuid: 3a907a2add93475ea4947f821e2b0018
+  srgpc_url: https://www.srgpc.net/cards/competitors/impact/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    Flip 2 cards. Add 1 Grapple from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 52b85a8fd80843099a633da09f475cd8
+- name: Impact Bomb (Impact)
+  db_uuid: 0d224dc1d6a44163b35c5ea384fb1854
+  srgpc_url: https://www.srgpc.net/cards/competitors/impact/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Agility
+
+    +6 to Grapple
+
+    Add 3 Submissions you have in play to your hand.'
+  tags: []
+  related_cards:
+    - 52b85a8fd80843099a633da09f475cd8
+- name: Driven By Impact (Impact)
+  db_uuid: ea6ff79bcf554f6ba238037c3428bc70
+  srgpc_url: https://www.srgpc.net/cards/competitors/impact/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    +2 to Grapple
+
+    Draw 1 card or your opponent buries 1 card in their hand.'
+  tags: []
+  related_cards:
+    - 52b85a8fd80843099a633da09f475cd8
 - name: Isaac
   db_uuid: e5d58cd478394fe0882ce3e1b410041e
   srgpc_url: https://www.srgpc.net/competitor/isaac/
@@ -79799,6 +79911,7 @@
     - 87b26269da2d464da1bbf43c3f7b2d32
 - name: Kabuki Kabloow
   db_uuid: 711c8f31d1f448a2afba2bfc60f227ed
+  is_banned: true
   srgpc_url: https://www.srgpc.net/cards/competitors/kabuki-kabloow/
   card_type: TornadoCompetitorCard
   power: 12
@@ -79888,6 +80001,86 @@
 
     Your opponent flips 1 card, then bury 1 card in any player''s discard pile.'
   tags: []
+  related_finishes:
+    - eb5f57616cdd48d4be5e5f2a17ef728c
+    - d5e0f718f8f44afb95b15a5eea0ba116
+    - 4b0e69b226c64941969729637005db17
+    - 3dd923bd2d36480eb15305364a7dd44a
+    - 95952796d385490b80cf47f0f00d084c
+- name: Boss-Raaaaaa-teeeeee Chop!!! (Kings Of Crime)
+  db_uuid: eb5f57616cdd48d4be5e5f2a17ef728c
+  srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power, Agility, and Strike for each card you have in play with "Boss" in the name.
+
+    Draw 2 cards for each card you have in play with "Chop" in the name.'
+  tags: []
+  related_cards:
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+- name: Last Laugh (Kings Of Crime)
+  db_uuid: d5e0f718f8f44afb95b15a5eea0ba116
+  srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +1 to Grapple
+
+    If this card is stopped, choose 1: Put this card into play, add 1 Finish in play to your hand, or add 1 other Finish from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+- name: The Boss-Rate Shakedown
+  db_uuid: 4b0e69b226c64941969729637005db17
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +4 to Grapple
+
+    When this card is in your discard pile: If your opponent ends their turn without playing a card, shuffle this and 1 other card into your deck.'
+  tags: []
+  related_cards:
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+- name: Turn That Frown Upside Down (Kings Of Crime)
+  db_uuid: 3dd923bd2d36480eb15305364a7dd44a
+  srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Technique
+
+    +1 to Submission
+
+    If this card is stopped, you may put it into play.
+
+    If you have fewer cards in your hand than your opponent, draw cards until you have the same number of cards in hand.'
+  tags: []
+  related_cards:
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+- name: The Offer (Kings Of Crime)
+  db_uuid: 95952796d385490b80cf47f0f00d084c
+  srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Power
+
+    If stopped, your opponent''s Gimmick is blank until the Crowd Meter increases.'
+  tags: []
+  related_cards:
+    - 7485c8e2dbb5471c8deb31d50fc42f56
 - name: Kitty Corn
   db_uuid: c81420517af242c78e431d4daa0cd7ca
   srg_url: https://supershowthegame.com/product/kitty-corn-2/
@@ -81911,9 +82104,68 @@
   grapple: 7
   card_text: Your opponent's cards with "Size" or "Bark" in the name have blank text.
   tags: []
+  related_finishes:
+    - 0b5da8bcdd6e44509af73db62a1c388b
+    - d2bcb979e9c440daa80f4a2a36d08c88
+    - 5e81ed1547824749baa242059bdbc4b0
   wants_keywords:
     - Size
     - Bark
+- name: Scrapper Dapper!
+  db_uuid: 0b5da8bcdd6e44509af73db62a1c388b
+  srgpc_url: https://www.srgpc.net/cards/competitors/scruffy-ariel/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Agility
+
+    If you are a tag team, +8 to Power.
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - d159fc362f2c49e2b730c3806319e5f5
+    - 7cd009b1562e402ca7b089a02c58bef5
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Movin' And Groovin'
+  db_uuid: d2bcb979e9c440daa80f4a2a36d08c88
+  srgpc_url: https://www.srgpc.net/cards/competitors/scruffy-ariel/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +1 to Grapple
+
+    The next time you roll Agility, draw 1 card.
+
+    If you are a tag team, triple these bonuses.'
+  tags: []
+  related_cards:
+    - d159fc362f2c49e2b730c3806319e5f5
+    - 7cd009b1562e402ca7b089a02c58bef5
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Treat Monster
+  db_uuid: 5e81ed1547824749baa242059bdbc4b0
+  srgpc_url: https://www.srgpc.net/cards/competitors/scruffy-ariel/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Power
+
+    +2 to Submission
+
+    Shuffle 2 cards from your discard pile into your deck.
+
+    If you are a tag team, double these bonuses.'
+  tags: []
+  related_cards:
+    - d159fc362f2c49e2b730c3806319e5f5
+    - 7cd009b1562e402ca7b089a02c58bef5
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
 - name: Soto The Goato
   db_uuid: a165b1a7bd3e43958eee8a319ef94074
   srg_url: https://supershowthegame.com/product/soto-the-goato/
@@ -83355,6 +83607,27 @@
   grapple: 10
   card_text: When your opponent hits a Grapple, copy its text, then blank it until the end of the turn.
   tags: []
+  related_finishes:
+    - af14b39f793a4d81a9ca1d7e3de5586e
+- name: Ragna-Rocked!
+  db_uuid: af14b39f793a4d81a9ca1d7e3de5586e
+  srgpc_url: https://www.srgpc.net/cards/competitors/maidens-of-the-storm/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Power
+
+    +2 to Technique
+
+    +4 to Grapple
+
+    Your opponent''s Gimmick is blank.
+
+    Shuffle up to 2 cards in any player''s discard pile into their deck.'
+  tags: []
+  related_cards:
+    - 4d0b8f6efea8405a8af21eb7c39df825
 - name: Manicotti Marinara
   db_uuid: 822f5546471347c6b67d0d3367caf406
   srg_url: https://supershowthegame.com/product/manicotti-marinara-competitor-only-2/
@@ -83413,6 +83686,54 @@
 
     When you bump: If you did not bump on the last turn roll, your opponent discards 1 card from their hand instead of drawing.'
   tags: []
+  related_finishes:
+    - 6cf5ee76ee7c4149b21710a418d6996d
+    - 9a5d091f6c1946f28da795f8533eeeea
+    - d0a3beb0c9e4483ca43709db490146fd
+- name: Get Inc'd
+  db_uuid: 6cf5ee76ee7c4149b21710a418d6996d
+  srgpc_url: https://www.srgpc.net/cards/competitors/mcpeak-inc/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Strike
+
+    Your opponent discards cards from their hand equal to the number of cards in your hand.'
+  tags: []
+  related_cards:
+    - 5f0edc20765d4a3d9dc4ed76236e6935
+- name: Inc-redible Bulldog
+  db_uuid: 9a5d091f6c1946f28da795f8533eeeea
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/mcpeak-inc/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+6 to Agility
+
+    +4 to Submission
+
+    When the Crowd Meter is 1 or greater, your opponent discards randomly for your Gimmick during Turn Rolls.'
+  tags: []
+  related_cards:
+    - 5f0edc20765d4a3d9dc4ed76236e6935
+- name: Inc Lock
+  db_uuid: d0a3beb0c9e4483ca43709db490146fd
+  srgpc_url: https://www.srgpc.net/cards/competitors/mcpeak-inc/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    +3 to Grapple
+
+    Randomly discard half your hand (rounded down), your opponent gets 1 Breakout Roll this turn.'
+  tags: []
+  related_cards:
+    - 5f0edc20765d4a3d9dc4ed76236e6935
 - name: Neptune & Jupiter
   db_uuid: d76c884dbf444e21868a3f5e502c7226
   srg_url: https://supershowthegame.com/product/pre-order-exclusive-neptune-jupiter-tornado-tag/
@@ -83441,6 +83762,60 @@
   grapple: 12
   card_text: If your Technique skill is greater than your opponent's Technique skill, your opponent plays with their hand revealed.  If not, when you lose a turn roll by 3 or more, your next turn roll is +1.
   tags: []
+  related_finishes:
+    - 1243d8a7301b45ab908a5a830b950600
+    - d12bdb1794d747099ba2a6d2813a1d74
+    - 84a9f1b69dd14ce187c13fd5fcde2023
+- name: Black Mask And Gasoline
+  db_uuid: 1243d8a7301b45ab908a5a830b950600
+  srgpc_url: https://www.srgpc.net/cards/competitors/nowhere-generation/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +2 to Strike
+
+    +4 to Grapple
+
+    Add 1 card from your discard pile to your hand.'
+  tags: []
+  related_cards:
+    - d8531d49575b4f23b4fb93c1cd60ac9a
+- name: Paper Wings
+  db_uuid: d12bdb1794d747099ba2a6d2813a1d74
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/nowhere-generation/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Agility
+
+    +2 to Strike
+
+    +4 to Grapple
+
+    When this card is in your discard pile and the Crowd Meter is 3 or greater, your Technique is +1.'
+  tags: []
+  related_cards:
+    - d8531d49575b4f23b4fb93c1cd60ac9a
+- name: The Sufferer & The Witness
+  db_uuid: 84a9f1b69dd14ce187c13fd5fcde2023
+  srgpc_url: https://www.srgpc.net/cards/competitors/nowhere-generation/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Strike
+
+    +5 to Submission
+
+    Choose Strike, Submission, or Grapple. Look at your opponent''s hand, choose 1 card of the chosen type and discard it.'
+  tags: []
+  related_cards:
+    - d8531d49575b4f23b4fb93c1cd60ac9a
 - name: Obi Law And Princess Belle
   db_uuid: b5074eb22b6543a99924ea7157365933
   srg_url: https://supershowthegame.com/product/obi-law-and-princess-belle/
@@ -83525,6 +83900,53 @@
   grapple: 12
   card_text: If you rolled Strike, Submission, or Grapple for your turn roll, your opponent's cards of that move type are blank during this turn.
   tags: []
+  related_finishes:
+    - 7036f7d61d9c43908d8858c4837efc4a
+    - db07bd4511d04e6aa338a7ed54d27730
+    - 4351476108cc45fd9568af57e6b5c547
+- name: Ry's! And Fall
+  db_uuid: 7036f7d61d9c43908d8858c4837efc4a
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/ri-rys/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Grapple
+
+    Once per turn:
+
+    When this card is in your discard pile and you roll Power, Technique, or Agility for your Turn Roll:
+
+    You may discard 1 card from your hand to re-roll your Turn Roll.'
+  tags: []
+  related_cards:
+    - c6eeabec32fa4541bbe732341a4f9426
+- name: The Rizz Cut-Hair
+  db_uuid: db07bd4511d04e6aa338a7ed54d27730
+  srgpc_url: https://www.srgpc.net/cards/competitors/ri-rys/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: Your Strike, Submission, and Grapple skills are +2 for each card you have in play with "Hair" in the name. When the Crowd Meter is 3 or greater, your opponent's Gimmick is blank.
+  tags: []
+  related_cards:
+    - c6eeabec32fa4541bbe732341a4f9426
+- name: When O And A Powers Combine
+  db_uuid: 4351476108cc45fd9568af57e6b5c547
+  srgpc_url: https://www.srgpc.net/cards/competitors/ri-rys/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Submission
+
+    If your opponent has another Strike in play, stop any Finish Strike with blank text.'
+  tags: []
+  related_cards:
+    - c6eeabec32fa4541bbe732341a4f9426
+  is_stop: true
 - name: Sawyer Brothers
   db_uuid: 0ba954f018f54023915c05f20eebb494
   srg_url: https://supershowthegame.com/product/sawyer-brothers/
@@ -83557,6 +83979,60 @@
 
     You may look at the top 3 cards of your deck. Flip 1, bury 1, and put the other back on top.'
   tags: []
+  related_finishes:
+    - 276d877b75cf4f0ea5f28c70bde70c42
+    - 172fa39e7b6a4977acd1a5498d26a0c7
+    - 819fc42d552546049784a55eff55d282
+- name: Go To Sheep
+  db_uuid: 276d877b75cf4f0ea5f28c70bde70c42
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-fighters/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +4 to Technique
+
+    +4 to Strike
+
+    If your opponent breaks out, the Crowd Meter is +1.'
+  tags: []
+  related_cards:
+    - e5583de66810401599271447ca1559e9
+- name: Bought The Farm
+  db_uuid: 172fa39e7b6a4977acd1a5498d26a0c7
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-fighters/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Power
+
+    +4 to Technique
+
+    +2 to Agility
+
+    If your Power is greater than your opponent''s Power, they get one Breakout Roll.'
+  tags: []
+  related_cards:
+    - e5583de66810401599271447ca1559e9
+- name: Rack 'Em Up
+  db_uuid: 819fc42d552546049784a55eff55d282
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-fighters/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Technique
+
+    +1 to Grapple
+
+    When this card is in your discard pile and you roll Power for your Turn Roll, you may bury this card and your Turn Roll is +3.'
+  tags: []
+  related_cards:
+    - e5583de66810401599271447ca1559e9
 - name: Sheep Shooters
   db_uuid: e6f92092bf264401a8cb0e075afddb9f
   srg_url: https://supershowthegame.com/product/sheep-shooters/
@@ -83570,6 +84046,55 @@
   grapple: 14
   card_text: 'When you roll Power: Discard 1 card your opponent has in play and then you may look at the top 3 cards of your deck, flip 1, bury 1, and put the other back on top.'
   tags: []
+  related_finishes:
+    - e91b2e3b6f42433abad73574ef9a57fe
+    - f73a973ed1d6460ea27ddce8fa0df7c6
+    - 3127cd35a5704d758bafcc79f142b816
+- name: Look Alive, Sunshine (Sheep Shooters)
+  db_uuid: e91b2e3b6f42433abad73574ef9a57fe
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-shooters/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    If the Crowd Meter is 3 or greater, this card is also a Follow Up.'
+  tags: []
+  related_cards:
+    - e6f92092bf264401a8cb0e075afddb9f
+- name: Beast Bomb (Sheep Shooters)
+  db_uuid: f73a973ed1d6460ea27ddce8fa0df7c6
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-shooters/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    +1 to Grapple
+
+    If your opponent''s Power is less than 20, double these bonuses.'
+  tags: []
+  related_cards:
+    - e6f92092bf264401a8cb0e075afddb9f
+- name: Steel City Lock (Sheep Shooters)
+  db_uuid: 3127cd35a5704d758bafcc79f142b816
+  srgpc_url: https://www.srgpc.net/cards/competitors/sheep-shooters/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +2 to Submission
+
+    If you have 4 cards with "Steel" in the name in play, your opponent gets 2 Breakout Rolls this turn.'
+  tags: []
+  related_cards:
+    - e6f92092bf264401a8cb0e075afddb9f
 - name: Sovereignty
   db_uuid: 8c765b7ff3a74128ba913acf84a616f9
   srg_url: https://supershowthegame.com/product/sovereignty/
@@ -84076,6 +84601,51 @@
 
     When you roll Agility for your turn roll, draw the bottom card of your deck.'
   tags: []
+  related_finishes:
+    - eefc04022ca44824a8f76b2cabdcfd86
+    - 0ad974a803d5430f8bdfc6d0629d097e
+    - b62013680bd84a79b17eaf65ee9bb74d
+- name: Buzz The Tower
+  db_uuid: eefc04022ca44824a8f76b2cabdcfd86
+  srgpc_url: https://www.srgpc.net/cards/competitors/naval-academy/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Technique
+
+    +6 to Strike
+
+    Shuffle up to 5 cards with "Sky," "Fly," "Soar," or "Sea" in the name from your discard pile into your deck.'
+  tags: []
+  related_cards:
+    - 098d8224cc37415c8b4becea6a4227f4
+- name: By Sky And By Sea
+  db_uuid: 0ad974a803d5430f8bdfc6d0629d097e
+  srgpc_url: https://www.srgpc.net/cards/competitors/naval-academy/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+4 to Power
+
+    +4 to Submission
+
+    Bury 1 card in your opponent''s discard pile for each card you have in play with "Sky," "Fly," "Sea," or "Soar" in the name.'
+  tags: []
+  related_cards:
+    - 098d8224cc37415c8b4becea6a4227f4
+- name: Danger Zone (Naval Academy)
+  db_uuid: b62013680bd84a79b17eaf65ee9bb74d
+  srgpc_url: https://www.srgpc.net/cards/competitors/naval-academy/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your Finish Roll is +1 for each card you have in play with "Sky," "Fly," "Sea," or "Soar" in the name (Max +6).
+  tags: []
+  related_cards:
+    - 098d8224cc37415c8b4becea6a4227f4
 - name: New Wool Order (Tornado V1)
   db_uuid: cf3c4cd74b744e8e956b7425bd0b8e7c
   card_type: TornadoCompetitorCard
@@ -84255,6 +84825,37 @@
 
     Your 3rd breakout roll is +3.'
   tags: []
+  related_finishes:
+    - d3b8b9c0bba24a13a4618275959cb898
+    - d8d659b382854433a5753c4fee456e66
+- name: Fates Fury (Oracle And The Beast)
+  db_uuid: d3b8b9c0bba24a13a4618275959cb898
+  srgpc_url: https://www.srgpc.net/cards/competitors/oracle-and-the-beast/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Grapple
+
+    Your opponent randomly buries cards in their hand until they have 3 cards in hand.'
+  tags: []
+  related_cards:
+    - 144d166fb1cc4b9f9d9f053b66c28d3f
+- name: Cemetery Drive (Oracle And The Beast)
+  db_uuid: d8d659b382854433a5753c4fee456e66
+  srgpc_url: https://www.srgpc.net/cards/competitors/oracle-and-the-beast/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    +2 to Grapple'
+  tags: []
+  related_cards:
+    - 144d166fb1cc4b9f9d9f053b66c28d3f
 - name: Pang & Shui
   db_uuid: e9b4ece447124afc9484f175f72073a4
   srgpc_url: https://www.srgpc.net/cards/competitors/pang-shui/
@@ -84300,6 +84901,9 @@
     - 02dd473655fa42ed8d708c0c17528aa5
     - 07a0f2dac4a24e929db728a777f435c4
     - 1adf7bd57f8a4e46a5f4461ed9faacaa
+    - 0b5da8bcdd6e44509af73db62a1c388b
+    - d2bcb979e9c440daa80f4a2a36d08c88
+    - 5e81ed1547824749baa242059bdbc4b0
 - name: Pupper Up
   db_uuid: 02dd473655fa42ed8d708c0c17528aa5
   srg_url: https://supershowthegame.com/product/scruffy-ariel-lipstick/
@@ -84435,6 +85039,24 @@
 
     Draw cards equal to double the Crowd Meter.'
   tags: []
+  related_finishes:
+    - 88cbb73bbdf5457289d259d51feecc32
+- name: Show Me Your Spirit
+  db_uuid: 88cbb73bbdf5457289d259d51feecc32
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/srg-spirit/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Power
+
+    +2 to Agility
+
+    When this card is in your discard pile, and there are no cards in play: Your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - d9201d212a9a4f179bfa88d53e0e2efc
 - name: Storage Warriors
   db_uuid: 8a9bef4a979a4d31b05a7f15411c0055
   srgpc_url: https://www.srgpc.net/cards/competitors/storage-warriors/
@@ -84963,6 +85585,58 @@
 
     Triple the numbers in the text of your "Shining Cheetah" card.'
   tags: []
+  related_finishes:
+    - 7c4e51fb7c5e4a0288b597a1dc71e8f2
+    - 78f6813916574fbe9abca776c9a1520a
+    - 82c46bec9db3499abb1388a1e352985b
+- name: Shining Cheetah (MWO)
+  db_uuid: 7c4e51fb7c5e4a0288b597a1dc71e8f2
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/mwo/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Technique
+
+    +2 to Strike
+
+    During your turn, when this card is in your discard pile and your Agility is 11 or greater, you may shuffle it into your deck.'
+  tags: []
+  related_cards:
+    - 68695487535e43dc838285123f1b120c
+- name: Ichi, Ni, San (MWO)
+  db_uuid: 78f6813916574fbe9abca776c9a1520a
+  srgpc_url: https://www.srgpc.net/cards/competitors/mwo/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Power
+
+    +2 to Technique
+
+    +1 to Strike'
+  tags: []
+  related_cards:
+    - 68695487535e43dc838285123f1b120c
+- name: Maul And Mangle (MWO)
+  db_uuid: 82c46bec9db3499abb1388a1e352985b
+  srgpc_url: https://www.srgpc.net/cards/competitors/mwo/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Power
+
+    +2 to Submission
+
+    If your opponent''s Agility is 9 or less, +3 Power and +3 Submission instead.'
+  tags: []
+  related_cards:
+    - 68695487535e43dc838285123f1b120c
 - name: Newman's Henchmen (Kickstarter)
   db_uuid: 666536238d51453381fc0f4394b29e34
   srgpc_url: https://www.srgpc.net/cards/competitors/newmans-henchmen/
@@ -85066,6 +85740,55 @@
   grapple: 24
   card_text: When you lose a turn roll, draw 1 card and your next turn roll is +2.
   tags: []
+  related_finishes:
+    - e6efb1d0280941a2932ba5d313ba0830
+    - ed4ccf0a6ea540cf887df73aa65179d5
+    - 6c3a1c1cc33a4a7297d6e70c826c13b4
+- name: Proof Stamp
+  db_uuid: e6efb1d0280941a2932ba5d313ba0830
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/proving-ground/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+5 to Strike
+
+    +2 to Grapple
+
+    When this card is in your discard pile and you have 13 or more cards in your hand, your opponent''s Gimmick is blank.'
+  tags: []
+  related_cards:
+    - d565085ca1b04cebbc9aa18e6d9840c6
+- name: Sacred Ashes (Proving Ground)
+  db_uuid: ed4ccf0a6ea540cf887df73aa65179d5
+  spotlight: true
+  srgpc_url: https://www.srgpc.net/cards/competitors/proving-ground/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +2 to Strike
+
+    When this card is in your discard pile, and your opponent(s) win(s) 2 Turn Rolls in a row, you may add it to your hand.'
+  tags: []
+  related_cards:
+    - d565085ca1b04cebbc9aa18e6d9840c6
+- name: Rings Of Fire (Proving Ground)
+  db_uuid: 6c3a1c1cc33a4a7297d6e70c826c13b4
+  srgpc_url: https://www.srgpc.net/cards/competitors/proving-ground/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Submission
+
+    When the Crowd Meter is 3 or greater and your Turn Roll was at 2 least greater than your opponent''s, this card cannot be stopped.'
+  tags: []
+  related_cards:
+    - d565085ca1b04cebbc9aa18e6d9840c6
 - name: Shovel Club
   db_uuid: 9e6ce3f2e2af4005a7b9f246f32b310c
   srg_url: https://supershowthegame.com/product/shovel-club/

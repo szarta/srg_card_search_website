@@ -11,7 +11,7 @@ data or secrets in anything you commit.
 
 | Path | What it is | Read before changing it |
 |---|---|---|
-| `cards/cards.yaml` | all card data | `docs/decisions/0002`, `0005`, `0006` |
+| `cards/cards.yaml`, `cards/logos.yaml` | all card data; logos decide finish links | `docs/decisions/0002`, `0005`, `0006`, `0010` |
 | `site/build.py`, `mobile/create_mobile_db.py` | the build and the mobile DB | `docs/mobile-sync-contract.md` |
 | `tasks.py` | build, check, deploy | `docs/decisions/0008` (image upload rules) |
 | `frontend/` | the SPA | `docs/decisions/0001` (no server-side features) |
@@ -25,6 +25,9 @@ Docs index: `docs/README.md`. Commands: `docs/development.md`.
   `invoke validate`; change card data only when Brandon asks for that change.
   Rewrite the file only through `cards_yaml.normalize_entries` +
   `write_yaml`, so the diff holds only the intended change.
+- **Finish links come from logos.** Set a card's `logos` (new ids go in
+  `cards/logos.yaml`), then `invoke logos --apply`; never edit
+  `related_finishes` by hand.
 - **Never change or reuse a `db_uuid`.** Apps, decks and shared lists hold
   them.
 - **The mobile contract is frozen.** Don't add, drop or rename `cards`

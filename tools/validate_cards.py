@@ -267,6 +267,15 @@ def validate_cards_yaml(yaml_path):
         if i % 500 == 0:
             print(f"  Validated {i}/{len(cards)} cards...")
 
+    # Logos decide the finish links (docs/decisions/0010): once cards/logos.yaml
+    # exists, an unknown logo or a link the logos don't back stops the build.
+    reg = Path(yaml_path).with_name("logos.yaml")
+    if reg.exists():
+        sys.path.insert(0, str(Path(yaml_path).resolve().parent))
+        import card_logos
+
+        errors += card_logos.problems(cards, card_logos.load_registry(reg))
+
     if errors:
         print(f"\n❌ VALIDATION FAILED: {len(errors)} error(s) found\n")
         for error in errors:

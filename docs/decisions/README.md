@@ -20,3 +20,4 @@ the reason, and where it stops. The title is the rule.
 | [0007](0007-card-image-sources.md) | srgpc.net images may fill gaps; clean scans replace them |
 | [0008](0008-deploys-never-delete-images.md) | Deploys never delete or overwrite newer images on the host |
 | [0009](0009-alternate-arts-are-cards.md) | An alternate art is its own card, marked with `alt_art_of` |
+| [0010](0010-logos-decide-finish-links.md) | Logos decide which finishes a competitor can use |

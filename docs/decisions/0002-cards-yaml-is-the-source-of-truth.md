@@ -40,3 +40,10 @@ through. Apps, decks, shared lists and saved links all store `db_uuid`s.
 
 - 0005: how data problems found in `cards.yaml` are handled.
 - 0006: the naming rule for the `name` field.
+
+## Update
+
+2026-12-17: card data also includes `cards/logos.yaml`, the names of the logo
+ids that cards list in their `logos` field. `related_finishes` follow from
+those logos and are rewritten by `invoke logos --apply`, not edited by hand
+([0010](0010-logos-decide-finish-links.md)).

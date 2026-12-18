@@ -20,6 +20,7 @@ are, see [architecture](architecture.md); for why they are that way, see
 | Path | What it is | Read before changing it |
 |---|---|---|
 | `cards/cards.yaml` | all card data | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md), [0006](decisions/0006-card-name-capitals.md) |
+| `cards/logos.yaml`, `cards/card_logos.py` | logo ids and names; the logo checks and `invoke logos` | [0010](decisions/0010-logos-decide-finish-links.md) |
 | `cards/cards_yaml.py` | reads and writes `cards.yaml` (key order, formatting, new `db_uuid`s); the only way to rewrite it | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md) |
 | `cards/images/` | card images, not in git | [0008](decisions/0008-deploys-never-delete-images.md) |
 | `site/` | `build.py` (cards.yaml → `site/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
@@ -37,10 +38,11 @@ gives the options.
 | Task | What it does |
 |---|---|
 | `invoke uuids` | Give new cards a `db_uuid` and normalise `cards.yaml` in place. Commit the result. |
+| `invoke logos` | Lists competitors whose finish links differ from their logos. `--apply` rewrites `related_finishes` from the logos; commit the result. |
 | `invoke pull-images` | Dry run: lists images the host has that this machine lacks or has older. `--apply` copies them (keeping their modification times); never deletes or overwrites a newer local image. |
 | `invoke images --src DIR` | Convert source images to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
 | `invoke spa` | Build the SPA into `frontend/dist`. |
-| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid` or a bad field) → `spa` → `site/build.py` into `site/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
+| `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid`, a bad field, or finish links that differ from the logos) → `spa` → `site/build.py` into `site/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
 | `invoke validate` | Data report for fixing by hand. Changes nothing. `--only images,capitals,…`, `--out FILE`. |
 | `invoke check` | Check `site/out` against the mobile sync contract. |
 | `invoke deploy` | Dry run: prints every step. |

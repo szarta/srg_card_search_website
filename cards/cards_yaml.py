@@ -38,6 +38,7 @@ KEY_ORDER = [
     "tags",
     "weapon_line",
     "requirements",
+    "logos",
     "related_cards",
     "related_finishes",
     "alt_art_of",

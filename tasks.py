@@ -4,6 +4,7 @@ get-diced publish workflow. How-to: docs/development.md; why: docs/decisions/.
 Everything is built on this machine; the public host only receives files.
 
     invoke uuids                           # new cards get db_uuids (cards.yaml, in place)
+    invoke logos [--apply]                 # finish links vs. logos; --apply rewrites them
     invoke images --src ~/scans/new        # scans -> fullsize/thumbnails/mobile
     invoke build                           # cards.yaml + SPA -> site/out
     invoke check                           # mobile-contract checks on the output
@@ -74,6 +75,15 @@ def uuids(c):
     helpers (cards/cards_yaml.py), no Postgres. The new UUIDs exist only
     in the rewritten cards.yaml, so commit it before deploying."""
     c.run(f"{PY} cards/cards_yaml.py {CARDS}", pty=False)
+
+
+@task(help={"apply": "rewrite the finish links in cards.yaml from the logos"})
+def logos(c, apply=False):
+    """Report where finish links differ from the logos (docs/decisions/0010).
+
+    --apply rewrites related_finishes and the competitor back-links in
+    cards.yaml from each card's `logos`. Commit the result."""
+    c.run(f"{PY} cards/card_logos.py {CARDS}" + (" --apply" if apply else ""), pty=False)
 
 
 @task(help={"src": "folder of new scans", "dry_run": "print actions only"})

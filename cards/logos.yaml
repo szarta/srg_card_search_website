@@ -1,0 +1,1029 @@
+# Logos printed on competitor and finish cards (docs/decisions/0010).
+# A competitor can use every finish that shares a logo with it: cards.yaml lists
+# each card's `logos`, and `invoke logos --apply` rewrites the finish links from them.
+# An id is permanent once a card uses it; rename only the display name.
+
+# A competitor with one of these tags must also list the tag's logo.
+tags:
+  Scallywag Logo: scallywag
+  TNA: tna
+  Wrestling Revolver: wrestling-revolver
+
+# id: display name
+logos:
+  12-grapple-matt: 12 Grapple Matt
+  2-cats-2-purrious: 2 Cats 2 Purrious
+  3-nephews: 3 Nephews
+  4-leaf-flynn: 4 Leaf Flynn
+  64-bit-casey: 64 Bit Casey
+  8-bit-eric: 8 Bit Eric
+  a-corn-the-book-dragon: A-Corn The Book Dragon
+  abigail-fairy-in-training: Abigail Fairy In Training
+  ac-underlords: AC Underlords
+  ace-diamond: Ace Diamond
+  ach: ACH
+  adam-page: Adam Page
+  adam-priest: Adam Priest
+  aegis-augury: Aegis & Augury
+  agatha-mai: Agatha Mai
+  aj-styles: AJ Styles
+  akira-takeda: Akira Takeda
+  al13n-invader-v1: Al13n Invader (V1)
+  al13n-invader-v2: Al13n Invader (V2)
+  alanna-antoinette: Alanna Antoinette
+  alex-hammerstone: Alex Hammerstone
+  alex-kane: Alex Kane
+  alexander-slamilton: Alexander Slamilton
+  alexander-slamilton-hardercore: Alexander Slamilton Hardercore
+  alpaca-protection-agency: Alpaca Protection Agency
+  alton-black: Alton Black
+  amazing-red: Amazing Red
+  amber-nova: Amber Nova
+  amos-the-iron-worker: Amos The Iron Worker
+  amos-the-iron-worker-v3: Amos The Iron Worker (V3)
+  anarchys-son: Anarchy's Son
+  anastasia-morningstar: Anastasia Morningstar
+  andreas-fiesta: Andreas Fiesta
+  anika-alnamira: Anika al'Namira
+  antagonist: ANTagonist
+  anthony-gangone-the-one-above-all: Anthony Gangone, The One Above All
+  anthony-gangone-the-rogue: Anthony Gangone, The Rogue
+  arcade-addict-aaron: Arcade Addict Aaron
+  arfox: ARFox
+  ariel-lipstick: Ariel Lipstick
+  ariel-lipstick-scrappers: Ariel Lipstick & Scrappers
+  art-the-seal: Art The Seal
+  asia: Asia
+  aurora-ace-of-the-air: Aurora, Ace Of The Air
+  baanomenal-one: Baanomenal One
+  baanomenal-son-nikola-mai: Baanomenal Son Nikola Mai
+  baby-brick: Baby Brick
+  baby-chaos: Baby Chaos
+  backpack-man: Backpack Man
+  bad-billy-bagpipes: Bad Billy Bagpipes
+  bad-boy-ref: Bad Boy Ref
+  bael: Bael
+  bak-hurten: Bak Hurten
+  bandersnatch: Bandersnatch
+  bath-time-booker: Bath Time Booker
+  beach-bums: Beach Bums
+  beatstick-brandon: Beatstick Brandon
+  beef-mode: Beef Mode
+  belinda: Belinda
+  belinda-nemesis: Belinda & Nemesis
+  beverly-hills-booker: Beverly Hills Booker
+  big-bad-bobby-d: Big Bad Bobby D
+  big-daddy-boughter: Big Daddy Boughter
+  big-game-leroy: Big Game Leroy
+  big-jim-bias: Big Jim Bias
+  big-match-pete-v1: Big Match Pete (V1)
+  big-match-pete-v2: Big Match Pete (V2)
+  big-rig-daddy-dig: Big Rig Daddy Dig
+  bjorn-the-norseman: Bjorn The Norseman
+  black-lipstick: Black Lipstick
+  black-scorpion-x: Black Scorpion X
+  blackstar: Blackstar
+  blue-dragon: Blue Dragon
+  blue-eyed-fiends: Blue Eyed Fiends
+  blue-line-beast: Blue Line Beast
+  bobby-ohio: Bobby Ohio
+  bobby-orlando: Bobby Orlando
+  bookermania: Bookermania
+  bootleggers-club: Bootleggers Club
+  born-better-cwc: Born Better CWC
+  boss-lady-bella: Boss Lady Bella
+  boss-sage: Boss & Sage
+  boy-howdy: Boy Howdy
+  brain-power: Brain Power
+  brain-trust: Brain Trust
+  brawl-duke: Brawl Duke
+  brent-oakley: Brent Oakley
+  brett-the-metal-head: Brett The Metal Head
+  brian-cage-v1: Brian Cage (V1)
+  brian-cage-v2: Brian Cage (V2)
+  brian-myers: Brian Myers
+  brian-wait-4-it-schmidt: Brian Wait_4_It Schmidt
+  brimelight: Brimelight
+  brimstone: Brimstone
+  brock-smith-v1: Brock Smith (V1)
+  brock-smith-v2: Brock Smith (V2)
+  brony-coven: Brony Coven
+  bronzeberg: Bronzeberg
+  brother-dan: Brother Dan
+  bruiser-beans: Bruiser Beans
+  brumeister: Brumeister
+  brutus-bison: Brutus Bison
+  bugvseveryone: BugVsEveryone
+  byrd: Byrd
+  cabana-man-dan: Cabana Man Dan
+  cactus-sac: Cactus Sac
+  caleb-konley: Caleb Konley
+  callamaty: CaLLAMAty
+  candice-lerae: Candice LeRae
+  candy-mam: Candy MaM
+  candyman-dan: Candyman Dan
+  captain-c-j-sparra: Captain C.J. Sparra
+  captain-connie: Captain Connie
+  captain-el-shoes: Captain El Shoes
+  captain-kiddo: Captain Kiddo
+  captain-rustbelt: Captain Rustbelt
+  cassandra: Cassandra
+  catalyst-wrestling: Catalyst Wrestling
+  caveman: Caveman
+  chainsaw-jimmy: Chainsaw Jimmy
+  chair-extraordinaire-shawn-spears: Chair Extraordinaire Shawn Spears
+  chamomile-t: Chamomile T
+  charlie-tiger: Charlie Tiger
+  cheetah: Cheetah
+  cherie-von-danish: Cherie Von Danish
+  cherry-glamazon: Cherry Glamazon
+  cheshire: Cheshire
+  chester-the-jester: Chester The Jester
+  chester-the-jester-old-school: Chester The Jester (Old School)
+  chibi: Chibi
+  chicken-riders: Chicken Riders
+  chief-coffey: Chief Coffey
+  chris-bey: Chris Bey
+  chris-bey-greatest-story-ever-told: Chris Bey (Greatest Story Ever Told)
+  chronus: Chronus
+  chugganomics: Chugganomics
+  citizen-x: Citizen X
+  clv: CLV
+  cmc: CMC
+  cock-a-doodle-dick-thunderlips: Cock-a-Doodle Dick Thunderlips
+  colby-corino: Colby Corino
+  colby-w-cram: Colby W Cram
+  collin-the-chrononaut: Collin The Chrononaut
+  colossal-mike-law: Colossal Mike Law
+  colt-cabana-v1: Colt Cabana (V1)
+  colt-cabana-v2: Colt Cabana (V2)
+  combat-chris: Combat Chris
+  commissioner-myers: Commissioner Myers
+  copy-kat: Copy Kat
+  corrugated-cardboard-villain: Corrugated Cardboard Villain
+  cq-the-specialist: CQ The Specialist
+  cringe-t: Cringe T
+  crypto-currency: Crypto Currency
+  cuddy-warrior: Cuddy Warrior
+  d1: D1
+  d2-new: D2 (new)
+  d2-original: D2 (original)
+  d3: D3
+  daisy-rider: Daisy Rider
+  damien: Damien
+  dangerous-alliance: Dangerous Alliance
+  dangerous-dillon-bias: Dangerous Dillon Bias
+  danhausen: Danhausen
+  danny-limelight: Danny Limelight
+  darius-carter: Darius Carter
+  dark-prince: Dark Prince
+  dastardly-dick-thunderlips: Dastardly Dick Thunderlips
+  davey-richards: Davey Richards
+  david-starr-v1: David Starr (V1)
+  david-starr-v2: David Starr (V2)
+  dayna-might: Dayna Might
+  dayna-might-old-school: Dayna Might (Old School)
+  deathmatch-king-matt-cardona: Deathmatch King Matt Cardona
+  defector: Defector
+  deputy-dango: Deputy Dango
+  deranged-monarch: Deranged Monarch
+  derby-dames: Derby Dames
+  derek-neal: Derek Neal
+  des-the-destroyer: Des The Destroyer
+  devils-reject-g-p-s: Devil's Reject G.P.S.
+  diabolik: Diabolik
+  diamond-danny-g: Diamond Danny G
+  dick-thunderlips: Dick Thunderlips
+  dickie-finesse: Dickie Finesse
+  dirty-eddy: Dirty Eddy
+  dirty-jerz: Dirty Jerz
+  dive-bar-bard: Dive Bar Bard
+  dizzy-derailed: Dizzy Derailed
+  dj-outlaw: DJ Outlaw
+  doc-gallows: Doc Gallows
+  doctor-dick-thunderlips: Doctor Dick Thunderlips
+  double-the-fun: Double The Fun
+  double-vision: Double Vision
+  dough-nation-v1: Dough Nation (V1)
+  dough-nation-v2: Dough Nation (V2)
+  downriver-drew: Downriver Drew
+  dr-emily-booker: Dr. Emily Booker
+  dr-jake-hill: Dr. Jake Hill
+  dr-pauliwood: Dr. Pauliwood
+  draculeena-calliope: Draculeena & Calliope
+  drago-nightmare: Drago Nightmare
+  dread-pirate-tech-support: Dread Pirate Tech Support
+  drew-gulak: Drew Gulak
+  drin: Drin
+  drunken-master: Drunken Master
+  dub-o: Dub O
+  duff-martin: Duff Martin
+  dump-sanders: Dump Sanders
+  duo-decimal-system: Duo Decimal System
+  dylon: Dylon
+  eager-engineer: Eager Engineer
+  ec3-v1: EC3 (V1)
+  ec3-v2: EC3 (V2)
+  eddy-fury: Eddy Fury
+  edm: EDM
+  effy: Effy
+  el-beekeeper: El Beekeeper
+  el-blanco-diablo: El Blanco Diablo
+  el-campeon-de-las-llamas: El Campeon de las Llamas
+  el-cerebro: El Cerebro
+  el-frenetico: El Frenetico
+  el-ganso-ruso: El Ganso Ruso
+  el-gato-shinobi: El Gato Shinobi
+  el-gato-sombrio: El Gato Sombrio
+  el-hombre-cybernetico: El Hombre Cybernetico
+  el-jabroni: El Jabroni
+  el-leon-de-lahore: El Leon de Lahore
+  el-llama-enmascarada-senior: El Llama Enmascarada Senior
+  el-matador: El Matador
+  el-phantasmo: El Phantasmo
+  el-pinguino: El Pinguino
+  el-pollo-enmascarada: El Pollo Enmascarada
+  el-roy-majestico-jr: El Roy Majestico Jr.
+  el-scorpio: El Scorpio
+  el-scorpio-old-school: El Scorpio (Old School)
+  el-super-hombre: El Super Hombre
+  el-super-hombre-super-lucha: El Super Hombre (Super Lucha)
+  el-super-suns: El Super Suns
+  el-toro-guapo: El Toro Guapo
+  elayna-black: Elayna Black
+  eleeta: Eleeta
+  ellis-taylor: Ellis Taylor
+  ember-wolf: Ember Wolf
+  emo-foxworthy: Emo Foxworthy
+  emo-mam: Emo MaM
+  emphaseizing: Emphaseizing
+  eric-jayden: Eric Jayden
+  eva-firecat: Eva FireCat
+  evee-laveaux: Evee Laveaux
+  everybuddy: Everybuddy
+  everyones-enemy: Everyone's Enemy
+  everyones-enemy-v2: Everyone's Enemy (V2)
+  evil-ed-the-cheesehead-v1: Evil Ed The Cheesehead (V1)
+  evil-ed-the-cheesehead-v2: Evil Ed The Cheesehead (V2)
+  fae-dragon: Fae Dragon
+  fashion-popos: Fashion PoPos
+  fast-hands-cam: Fast Hands Cam
+  father-light: Father Light
+  fauxtista-v1: Fauxtista (V1)
+  fauxtista-v2: Fauxtista (V2)
+  ferda-boys: Ferda Boys
+  filthadelphia: Filthadelphia
+  final-form-dick-thunderlips: Final Form Dick Thunderlips
+  finland: Finland
+  fire-flash: Fire Flash
+  firestarter: Firestarter
+  firing-squad: Firing Squad
+  first-family-of-khaos: First Family Of Khaos
+  five-star-mayhem: Five Star Mayhem
+  flame-fighter: Flame Fighter
+  flip-gordon: Flip Gordon
+  flippin-machines: Flippin' Machines
+  flora-mother-of-llamas: Flora Mother Of Llamas
+  florida-man: Florida Man
+  flyboy: Flyboy
+  fortress: Fortress
+  fox-assassin-v1: Fox Assassin (V1)
+  fox-assassin-v2: Fox Assassin (V2
+  foxworthy-v1: Foxworthy (V1)
+  foxworthy-v2: Foxworthy (V2)
+  franklin-turtle-clark: Franklin "Turtle" Clark
+  freak-show: Freak Show
+  freedom-belle-iku-zo: Freedom Belle - Iku Zo
+  frequent-agent: Frequent Agent
+  frequent-flyer: Frequent Flyer
+  fuhgeddaboutit: Fuhgeddaboutit!
+  fulton-and-sami: Fulton And Sami
+  funtime-bob: Funtime Bob
+  furon-steel-fire-calamity: 'Furon: Steel Fire Calamity'
+  gabby-forza: Gabby Forza
+  gabby-ortiz: Gabby Ortiz
+  gangrel: Gangrel
+  gdd: GDD
+  general-lee-wong: General Lee Wong
+  ggp: GGP
+  gia-de-los-muertos: Gia de los Muertos
+  gia-de-los-muertos-super-lucha: Gia de los Muertos (Super Lucha)
+  gideon-guts-v1: Gideon Guts (V1)
+  gideon-guts-v2: Gideon Guts (V2)
+  ginn-the-heavy: Ginn The Heavy
+  girthquake: Girthquake
+  gm-john-calace: General Manager John Calace
+  gm-mam: GM MaM
+  god-of-madness: God Of Madness
+  gogawa: Gogawa
+  gogo: GoGo
+  goldlust: Goldlust
+  goodnight-express: Goodnight Express
+  grand-master-payne: Grand Master Payne
+  grande-gallo: Grande Gallo
+  grey-matter: Grey Matter
+  grim-cringe: Grim Cringe
+  grim-librarian: Grim Librarian
+  grim-thoughts: Grim Thoughts
+  gropar-the-great-and-powerful: Gropar The Great And Powerful
+  grumpy-appreciation-society: Grumpy Appreciation Society
+  guardians-of-the-gates: Guardians Of The Gates
+  hailey-stevens: Hailey Stevens
+  hallow-king: Hallow King
+  hallow-kingdom: Hallow Kingdom
+  hamish-macdeath: Hamish MacDeath
+  hank-the-tank-jack-of-all-trades-plant-based-bruiser: Hank The Tank / Jack Of All Trades / Plant Based Bruiser
+  harrietta-the-bearded-diva: Harrietta The Bearded Diva
+  harvey-luster: Harvey Luster
+  haultain-the-paladin: Haultain The Paladin
+  heartache-kid-mr-l-f-f: Heartache Kid Mr. L.F.F.
+  helen: Helen
+  hex: Hex
+  high-water: High Water
+  hiroshi-tanahashi: Hiroshi Tanahashi
+  history-making-matt-pineapple: History Making Matt Pineapple
+  hobbzilla: Hobbzilla
+  hold-the-line-harry: Hold The Line Harry
+  hollywood: Hollywood
+  homicide: Homicide
+  hornet: Hornet
+  hot-rod: Hot Rod
+  hue-manatee: Hue Manatee
+  human-resources: Human Resources
+  hunk-homeland: Hunk Homeland
+  huracan-gonzalez: Huracán Gonzalez
+  immortal-brick-brothers: Immortal Brick Brothers
+  impact: Impact
+  indi-hartwell: Indi Hartwell
+  invisible-man-v1: Invisible Man (V1)
+  invisible-man-v2: Invisible Man (V2)
+  isaac: Isaac
+  italian-bombada: Italian Bombada
+  ivelisse-la-sicaria: Ivelisse "La Sicaria"
+  j-flash: J-Flash
+  j-tagas: J Tagas
+  j-train-v1: J Train (V1)
+  j-train-v2: J Train (V2)
+  jackie-big-foot: Jackie Big Foot
+  jacob-fatu: Jacob Fatu
+  jacque-ee: Jacque EE
+  jake-the-doc: Jake The Doc
+  jamie-senegal: Jamie Senegal
+  jax-pet-of-the-year: Jax, Pet Of The Year
+  jay-lyon: Jay Lyon
+  jay-white: Jay White
+  jean-constance: Jean Constance
+  jean-dre-the-gigantic-grenoble: Jean Dre The Gigantic Grenoble
+  jebediah-the-amish-assassin: Jebediah The Amish Assassin
+  jeff-hardy: Jeff Hardy
+  jeff-the-skywalker: Jeff The Skywalker
+  jerk-of-cirque: Jerk Of Cirque
+  jessica-havok: Jessica Havok
+  jessica-havok-wr: Jessica Havok (WR)
+  jessica-siren: Jessica Siren
+  jesxe: Jesxe
+  jigsaw: Jigsaw
+  jinni: Jinni
+  joe-hendry: Joe Hendry
+  joe-the-liaison: Joe The Liaison
+  joey-janela: Joey Janela
+  joey-ryan: Joey Ryan
+  johan-sibelius: Johan Sibelius
+  johnny-el-dorado: Johnny El Dorado
+  johnny-gargano: Johnny Gargano
+  johnny-korea: Johnny Korea
+  johnny-north-korea: Johnny North Korea
+  johnny-supershow: Johnny Supershow
+  johnny-t: Johnny T
+  jokerfish: Jokerfish
+  jordan-oliver-v1: Jordan Oliver (V1)
+  jordan-oliver-v2: Jordan Oliver (V2)
+  jose-the-cook: Jose The Cook
+  joseph-ritchie: Joseph Ritchie
+  joulupukki: Joulupukki
+  jp-warhorse: JP Warhorse
+  jpl: JPL
+  jt-dunn: JT Dunn
+  jupiter: Jupiter
+  jurassic-juggernaut: Jurassic Juggernaut
+  just-business: Just Business
+  just-doug: Just Doug
+  just-raine: Just Raine
+  k7-sniper: K7 Sniper
+  kaily-sweet-pea-perre: Kaily Sweet Pea Perre
+  kaiser-wolf: Kaiser Wolf
+  kaleb-with-a-k: Kaleb With A K
+  kameha-kahn: Kameha Kahn
+  katy-kitty-v1: Katy Kitty (V1)
+  katy-kitty-v2: Katy Kitty (V2)
+  kazuchika-okada: Kazuchika Okada
+  ken-broadway: Ken Broadway
+  kenny-omega: Kenny Omega
+  kenpo-kenny: Kenpo Kenny
+  kenta: Kenta
+  kenzie-paige: Kenzie Paige
+  kheezy-mckheezy: Kheezy McKheezy
+  khloe-mai: Khloe Mai
+  kid-fresh: Kid Fresh
+  kid-thunder: Kid Thunder
+  killer-kelly: Killer Kelly
+  king-bjorn: King Bjorn
+  king-brian-cage: King Brian Cage
+  king-carcosa: King Carcosa
+  king-greatness: King Greatness
+  king-grumpy-thunder-jr: King Grumpy Thunder Jr.
+  king-hyena: King Hyena
+  king-kold: King Kold
+  king-kong-dundy: King Kong Dundy
+  king-of-new-york: King Of New York
+  king-of-strikes: King Of Strikes
+  king-pink: King Pink
+  king-the-refueler: King The Refueler
+  kings-of-crime: Kings Of Crime
+  kitty-corn: Kitty Corn
+  ko-princess: KO Princess
+  koby-the-kid: Koby The Kid
+  kota-ibushi: Kota Ibushi
+  krampus: Krampus
+  krule: Krule
+  krule-wr: Krule (WR)
+  kung-fu-donnie-janela: Kung Fu Donnie Janela
+  l-a-park: L.A. Park
+  l-e-d-v1: L.E.D. (V1)
+  l-e-d-v2: L.E.D. (V2
+  l-e-o-the-law: L.E.O. The Law
+  la-fenix: La Fenix
+  la-fenix-super-lucha: La Fenix (Super Lucha)
+  lady-baa-baa: Lady Baa Baa
+  lady-outlaw: Lady Outlaw
+  lauren-santiago: Lauren Santiago
+  law-paw-connection: Law & Paw Connection
+  lawman-nick: Lawman Nick
+  le-guillotine: Le Guillotine
+  le-penguin: Le Penguin
+  leader-of-the-armenian-army: Leader Of The Armenian Army
+  leader-of-the-black-sheep-v1: Leader Of The Black Sheep (V1)
+  leader-of-the-black-sheep-v2: Leader Of The Black Sheep (V2)
+  leader-of-the-postal-nation: Leader Of The Postal Nation
+  league-of-extraordinary-grapplers: League Of Extraordinary Grapplers
+  lemmy-adam: Lemmy Adam
+  leo-sparrow: Leo Sparrow
+  leon-slater: Leon Slater
+  lexi-the-punk-rock-pixie: Lexi The Punk Rock Pixie
+  liger: Liger
+  lil-g: Lil G
+  lily-mai-v1: Lily Mai (V1)
+  lily-mai-v2: Lily Mai (V2)
+  lio-rush: Lio Rush
+  lissa-langnatt: Lissa Langnatt
+  little-guido: Little Guido
+  lobo-suicida: Lobo Suicida
+  loeb-the-collector: Loeb The Collector
+  lone-bear-and-cub: Lone Bear And Cub
+  lones: Lones
+  lonestar: Lonestar
+  long-balls-larry: Long Balls Larry
+  lord-garruth: Lord Garruth
+  lord-graves: Lord Graves
+  lord-of-the-dance: Lord Of The Dance
+  lord-thompson: Lord Thompson
+  lorenzo-manicotti: Lorenzo Manicotti
+  loudmouth-leo-larynx: Loudmouth Leo Larynx
+  luchamaniacal-uberstar: Luchamaniacal Überstar
+  lucky-cat-neko: Lucky Cat Neko
+  lukewarm-stephen-houston: Lukewarm Stephen Houston
+  luna-hallows: Luna Hallows
+  lunatic-ginge: Lunatic Ginge
+  lux-dazzlewing: Lux Dazzlewing
+  lycan: Lycan
+  machine-gun-karl-anderson: Machine Gun Karl Anderson
+  macho-manny: Macho Manny
+  mack-a-tack: Mack-a-Tack
+  mad-custodian: Mad Custodian
+  madman-fulton: Madman Fulton
+  maestro: Maestro
+  mai-girls: Mai Girls
+  mai-girls-trio: Mai Girls (Trio)
+  maidens-of-the-storm: Maidens Of The Storm
+  main-event-brett: Main Event Brett
+  mallory-the-destroyer: Mallory The Destroyer
+  man-from-tomorrow: Man From Tomorrow
+  mangia: Mangia
+  maria-marinara: Maria Marinara
+  mark-fn-perre: Mark F'n Perre
+  mark-the-shark-v1: Mark The Shark (V1)
+  mark-the-shark-v2: Mark The Shark (V2)
+  mars: Mars
+  marty-scurll: Marty Scurll
+  masked-beetle: Masked Beetle
+  master-cringe: Master Cringe
+  master-dosmodious: Master Dosmodious
+  mastermind: Mastermind
+  math-guy: Math Guy
+  matt-cardona: Matt Cardona
+  matt-nelan: Matt Nelan
+  matt-riddle: Matt Riddle
+  matt-stevens: Matt Stevens
+  matt-travis: Matt Travis
+  matthaias-son-of-zeus: Matthaias Son Of Zeus
+  matty-bar1: Matty Bar1
+  maul: Maul
+  maverick-jones: Maverick Jones
+  mayhem: Mayhem
+  mayor-of-the-chain-gang: Mayor Of The Chain Gang
+  mcpeak-inc: McPeak Inc
+  medieval-prankster: Medieval Prankster
+  meeples-champion-v1: Meeple's Champion (V1)
+  meeples-champion-v2: Meeple's Champion (V2)
+  memes-dealer: Memes Dealer
+  memic: Memic
+  mercury: Mercury
+  merlin-von-berlin: Merlin von Berlin
+  meta: Meta
+  mic-riot: Mic Riot
+  midas-black: Midas Black
+  mighty-marcel: Mighty Marcel
+  mike-d: Mike D
+  mike-santana: Mike Santana
+  mike-verna-v1: Mike Verna (V1)
+  mike-verna-v2: Mike Verna (V2)
+  mila-mai-v1: Mila Mai (V1)
+  mila-mai-v2: Dr. Mila Mai
+  mimic: Mimic
+  misfit: Misfit
+  miss-fury: Miss Fury
+  miss-super-nova: Miss Super Nova
+  mister-coldfinger: Mister Coldfinger
+  mistress-of-mayhem-j-k-brawling: Mistress Of Mayhem J.K. Brawling
+  mofa: Mofa
+  mombada: Mombada
+  monster-asylum: Monster Asylum
+  moonstar: Moonstar
+  moose: Moose
+  moth-man: Moth Man
+  moxie: Moxie
+  mr-a1derful: Mr. A1derful
+  mr-c-v1: Mr. C (V1)
+  mr-c-v2: Mr. C (V2)
+  mr-hyde: Mr. Hyde
+  mr-pinata: Mr. Piñata
+  mr-poppintwist: Mr. Poppintwist
+  mr-rumble: Mr. Rumble
+  mr-snap-v1: Mr. Snap (V1)
+  mr-snap-v2: Mr. Snap (V2)
+  mr-soleil: Mr. Soleil
+  mr-sunday-night-ron-rumble: Mr. Sunday Night Ron Rumble
+  mrs-apocalypse: Mrs. Apocalypse
+  mrs-bum-lovely-mone: Mrs. Bum, Lovely Mone
+  mrs-marigold: Mrs. Marigold
+  mrs-weapon: Mrs. Weapon
+  ms-flawless: Ms. Flawless
+  ms-satisfaction: Ms. Satisfaction
+  ms-southern-belle: Ms. Southern Belle
+  ms-tierious: Ms. Tierious
+  muchacho-man: Muchacho Man!
+  mvp-most-valuable-polverino: MVP (Most Valuable Polverino)
+  mwo: MWO
+  myron-reed: Myron Reed
+  nadja-mai: Nadja Mai
+  nanouk: Nanouk
+  nat-castle: Nat Castle
+  national-champs: National Champs
+  naval-academy: Naval Academy
+  neptune: Neptune
+  new-face-of-chaos: New Face Of Chaos
+  new-jack: New Jack
+  new-wool-order-tornado: New Wool Order (Tornado)
+  new-wool-order-trio: New Wool Order (Trio)
+  newmans-henchmen: Newman's Henchmen
+  nic-nemeth: Nic Nemeth
+  nick-nemesis: Nick Nemesis
+  night-terror: Night Terror
+  nightmare-king: Nightmare King
+  ninja-firebirds: Ninja Firebirds
+  ninja-hummingbird: Ninja Hummingbird
+  ninja-hummingbird-super-lucha: Ninja Hummingbird (Super Lucha)
+  nirab-woken-dragon-god: Nirab Woken Dragon God
+  noah-the-boa: Noah The Boa
+  novakane: Novakane
+  nowhere-generation: Nowhere Generation
+  numer01: Numer01
+  ny-phenom: NY Phenom
+  obi-law-and-princess-belle: Obi Law And Princess Belle
+  officer-breezus: Officer Breezus
+  ollie: Ollie
+  oracle-and-the-beast: Oracle And The Beast
+  orchestra-red: Orchestra Red
+  original-trash-chief: Original Trash Chief
+  oshay-edwards: O'Shay Edwards
+  over-giver: Over Giver
+  overdog: Overdog
+  paiger-rager: Paiger Rager
+  pang: Pang
+  pat-the-thinker: Pat The Thinker
+  patient-zero-shawn-grubaugh: Patient Zero Shawn Grubaugh
+  pauly-the-pidgeon-piccone: Pauly 'The Pidgeon' Piccone
+  pedro-valiant: Pedro Valiant
+  peppermint-t: Peppermint T
+  perfect10n-shawn-spears: Perfect10n Shawn Spears
+  peter-lionheart: Peter Lionheart
+  phenomenal-wiseman: Phenomenal Wiseman
+  piglet: Piglet
+  pixel: Pixel
+  player-of-the-era: Player Of The Era
+  pluto: Pluto
+  poco-loco: Poco Loco
+  polands-prince: Poland's Prince
+  polkadot-tea-party: Polkadot Tea Party
+  poppa-wheelie: Poppa Wheelie
+  possum-king: Possum King
+  practisite-v1: Practisite (V1)
+  practisite-v2: Practisite (V2)
+  presidential-gal-al: Presidential Gal Al
+  press-1-p: 'Press #1 P'
+  pretty-boy-snow: Pretty Boy Snow
+  pretty-hair-piercer: Pretty Hair Piercer
+  pretzel-wizard: Pretzel Wizard
+  pride: Pride
+  primalotta: Primalotta
+  prince-of-gts: Prince Of GTS
+  princess-of-the-crypt: Princess Of The Crypt
+  protectors-of-the-light: Protectors Of The Light
+  proving-ground: Proving Ground
+  quadruple-h: Quadruple H
+  queen-of-cupcakes-penelope-mai: Queen Of Cupcakes Penelope Mai
+  queen-of-rock: Queen Of Rock
+  rage: Rage
+  rahz-el-dazzel: Rahz El Dazzel
+  rainbow-girl: Rainbow Girl
+  rambo-apocalypse: Rambo Apocalypse
+  rampaige: Rampaige
+  random-guy: Random Guy
+  ranger-dangerfield: Ranger Dangerfield
+  rara-perre: RaRa Perre
+  raven: Raven
+  raygr-dragon-god: Ray'gr Dragon God
+  razzle-dazzle-tux: Razzle Dazzle & Tux
+  real-american-hero: Real American Hero
+  real-beater: Real Beater
+  red-wire-judgement: Red Wire Judgement
+  ref-dave: Ref Dave
+  rekt-khaos: Rekt Khaos
+  reverend-good-brain: Reverend Good Brain
+  reverend-robert-torn: Reverend Robert Torn
+  rey-zerblade: Rey Zerblade
+  rhino: Rhino
+  ri-rys: Ri Ry's
+  ricky-riot-v1: Ricky Riot (V1)
+  ricky-riot-v2: Ricky Riot (V2)
+  ricochet: Ricochet
+  riggs-simmons-v1: Riggs Simmons (V1)
+  riggs-simmons-v2: Riggs Simmons (V2)
+  right-angle: Right Angle
+  right-hand-men: Right Hand Men
+  ring-admiral-grumpy-thunder: Ring Admiral Grumpy Thunder
+  ring-leader: Ring Leader
+  rj-bombshell-v1: RJ Bombshell (V1)
+  rj-bombshell-v2: RJ Bombshell (V2)
+  rob-graves: Rob Graves
+  robbie-g: Robbie G
+  robert-the-brain-dunn: Robert 'The Brain' Dunn
+  rock-newman: Rock Newman
+  rockstar-joey-sins: Rockstar Joey Sins
+  rolling-outlaw: Rolling Outlaw
+  romeo-3000: Romeo 3000
+  rookie-pitt: Rookie Pitt
+  root-beer-guy: Root Beer Guy
+  rosa: Rosa
+  rowdy-ron: Rowdy Ron
+  ruby-renegade: Ruby Renegade
+  rudy: Rudy
+  runtime-terror-v1: Runtime Terror (V1)
+  runtime-terror-v2: Runtime Terror (V2)
+  rvd: RVD
+  ryan: Ryan
+  ryton: Ryton
+  sabu: Sabu
+  sage: Sage
+  sage-the-wiccan-witch-iku-zo: Sage The Wiccan Witch (Iku Zo)
+  sam-lemule: Sam LeMule
+  sam-stanton: Sam Stanton
+  sami-callihan-death-machine: Sami Callihan "Death Machine"
+  sami-callihan-wr: Sami Callihan (WR)
+  sami-the-draw-callihan: Sami "The Draw" Callihan
+  sancta: Sancta
+  santa-belle-and-mr-lawse: Santa Belle And Mr. Lawse
+  santa-boss: Santa Boss
+  santa-calace: Santa Calace
+  santas-little-helper: Santa's Little Helper
+  sarnai-buyantu: Sarnai Buyantu
+  sawyer-brothers: Sawyer Brothers
+  scallywag: Scallywag
+  scarlett-graves-v1: Scarlett Graves (V1)
+  scarlett-graves-v2: Scarlett Graves (V2)
+  scott-prime: Scott Prime
+  scrappers: Scrappers
+  scrapyard-cat: Scrapyard Cat
+  scruffy-ariel-lipstick: Scruffy & Ariel Lipstick
+  sgt-yoga: Sgt. Yoga
+  shade: Shade
+  shadow-phoenix: Shadow Phoenix
+  shaggy-shark: Shaggy Shark
+  shane-hurricane-helms: Shane 'Hurricane' Helms
+  shane-strickland: Shane Strickland
+  shane-tilton: Shane Tilton
+  shattered-split: Shattered Split
+  shea-mccoy: Shea McCoy
+  sheep-fighters: Sheep Fighters
+  sheep-of-the-era: Sheep Of The Era
+  sheep-shooters: Sheep Shooters
+  sheeples-champion: Sheeple's Champion
+  shieldmaiden: Shieldmaiden
+  shovel-club: Shovel Club
+  shui: Shui
+  sierra-nevada: Sierra Nevada
+  silent-j: Silent J
+  silva: Silva
+  simple-chuck: Simple Chuck
+  sire: Sire
+  sister-sledgehammer: Sister Sledgehammer
+  sisters-in-blood: Sisters In Blood
+  sjw: SJW
+  sky-riders: Sky Riders
+  slash-gordon: Slash Gordon
+  slime-girl: Slime Girl
+  smart-mark-sterling: Smart Mark Sterling
+  smiley: Smiley!
+  smiley-back-stats: Smiley! (Back Stats)
+  smoke-master: Smoke Master
+  snake-pitt: Snake Pitt
+  snake-pitt-super-lucha: Snake Pitt (Super Lucha)
+  soborno: Soborno
+  sofa-king-eddy-fury: Sofa King Eddy Fury
+  soratonin: Soratonin
+  soto-the-goato: Soto The Goato
+  southern-states-pro: Southern States Pro
+  specialties-4-hire-jeffrey-alan: Specialties 4 Hire Jeffrey Alan
+  spite: Spite
+  split: Split
+  srg-boss: The SRG Boss
+  srg-mom: SRG Mom
+  srg-spirit: SRG Spirit
+  srg-universe: SRG Universe
+  st-macho: St. Macho
+  star-destroyers: Star Destroyers
+  steel-wool: Steel Wool
+  steve-gibki: Steve Gibki
+  steve-slambrose: Steve Slambrose
+  sticky-the-salamander-sailboat: Sticky "The Salamander" Sailboat
+  storage-warriors: Storage Warriors
+  street-cleaners: Street Cleaners
+  stung: Stung
+  style-o: Style-O
+  sugar-plum: Sugar Plum
+  supersonica: Supersonica
+  swaggy-d: Swaggy D
+  swaggy-d-tornado: Swaggy D (Tornado)
+  sweet-innuendos: Sweet Innuendos
+  swim-4-it: Swim 4 It
+  swim-files: Swim Files
+  swoggle: Swoggle
+  syn: Syn
+  syzygy: Syzygy
+  syzygy-back-stats: Syzygy (Back Stats)
+  tassa-tuossa: Tassa & Tuossa
+  team-valiant: Team Valiant
+  terra: Terra
+  terror-skull: Terror Skull
+  tetsuya-naito: Tetsuya Naito
+  texas-juggernaut: Texas Juggernaut
+  the-above-average-warrior: The Above Average Warrior
+  the-angler-v1: The Angler (V1)
+  the-angler-v2: The Angler (V2)
+  the-back-stretch: The Back Stretch
+  the-battaglias: The Battaglias
+  the-beast-michael-kerr: The Beast Michael Kerr
+  the-big-guy: The Big Guy
+  the-big-guy-v3: The Big Guy (V3)
+  the-big-shot: The Big Shot
+  the-big-three: The Big Three
+  the-biggest-man-in-the-land: The Biggest Man In The Land
+  the-black-patriot: The Black Patriot
+  the-boatswains-mate-spencer-vance: The Boatswain's Mate Spencer Vance
+  the-boricua-badass-jeremy-rodriguez: The Boricua Badass Jeremy Rodriguez
+  the-bosss-favorite-tag-team: The Boss's Favorite Tag Team
+  the-brain-still-standing-v1: The Brain Still Standing (V1)
+  the-brain-still-standing-v2: The Brain Still Standing (V2)
+  the-bull: The Bull
+  the-cannoli: The Cannoli
+  the-centipede: The Centipede
+  the-chosen-one: The Chosen One
+  the-collector-sean-loeb: The Collector Sean Loeb
+  the-complete-matt-cardona: The Complete Matt Cardona
+  the-consigilere: The Consigilere
+  the-corner-office: The Corner Office
+  the-coven: The Coven
+  the-cyclone: The Cyclone
+  the-dangerous-flower: The Dangerous Flower
+  the-devils-advocate-v1: The Devil's Advocate (V1)
+  the-devils-advocate-v2: The Devil's Advocate (V2)
+  the-director-of-operations: The Director Of Operations
+  the-duke: The Duke
+  the-dweeb: The Dweeb
+  the-east-end-enforcer: The East End Enforcer
+  the-elite: The Elite
+  the-empress: The Empress
+  the-end: The End
+  the-enforcer: The Enforcer
+  the-face: The Face
+  the-family: The Family
+  the-fireball: The Fireball
+  the-first-triumvirate: The First Triumvirate
+  the-franchise: The Franchise
+  the-gold-standard: The Gold Standard
+  the-good-brothers: The Good Brothers
+  the-good-shepherds: The Good Shepherds
+  the-good-the-bad-and-the-whiskey: The Good The Bad And The Whiskey
+  the-great-oniman: The Great Oniman
+  the-great-outdoors: The Great Outdoors
+  the-grump: The Grump
+  the-hardys: The Hardys
+  the-harlequin-queen: The Harlequin Queen
+  the-heartbreaker: The Heartbreaker
+  the-herb-business: The Herb Business
+  the-hex-boys: The Hex Boys
+  the-high-roller: The High Roller
+  the-higher-class: The Higher Class
+  the-huntress-angel-lynn: The Huntress Angel Lynn
+  the-hypnotist-hanz-mesmer: The Hypnotist Hanz Mesmer
+  the-immortal-warrior: The Immortal Warrior
+  the-iron-sultan: The Iron Sultan
+  the-judge: The Judge
+  the-king-of-cosplay-mikal-mosley: The King Of Cosplay Mikal Mosley
+  the-king-of-strings: The King Of Strings
+  the-latin-lover-swindle-heat: The Latin Lover Swindle Heat
+  the-line: The Line
+  the-living-weapon-michael-deans: The Living Weapon Michael Deans
+  the-low-rollers: The Low Rollers
+  the-macho-squatcho: The Macho Squatcho
+  the-mad-hatter: The Mad Hatter
+  the-mad-one: The Mad One
+  the-magnificient-mr-rey: The Magnificient Mr. Rey
+  the-man-from-i-t: The Man From I.T.
+  the-mane-event: The Mane Event
+  the-mark-geoff-bravo: The Mark Geoff Bravo
+  the-masked-llama: The Masked Llama
+  the-master-chef-l-m-p: The Master Chef L.M.P.
+  the-master-strategist: The Master Strategist
+  the-matador: The Matador
+  the-meeples-unholy-union: The Meeple's Unholy Union
+  the-mercenary-flip-gordon: The Mercenary Flip Gordon
+  the-mercinator: The Mercinator
+  the-monarch-aiko-sugiyama: The Monarch Aiko Sugiyama
+  the-money-makers: The Money Makers
+  the-mortician: The Mortician
+  the-mouth-of-southeast-michigan: The Mouth Of Southeast Michigan
+  the-nacho-guy: The Nacho Guy
+  the-nemeths: The Nemeths
+  the-next-supreme: The Next Supreme
+  the-ol-skull-and-bones: The Ol' Skull And Bones
+  the-oracle: The Oracle
+  the-other-steve: The "Other" Steve
+  the-paddock: The Paddock
+  the-pain-artist-davinci-wade: The Pain Artist DaVinci Wade
+  the-perfect-assistant: The Perfect Assistant
+  the-phantasm: The Phantasm
+  the-phenomenal-beast-chris-angels: The Phenomenal Beast Chris Angels
+  the-phil-birch: THE Phil Birch
+  the-phoenix-ev-fresh: The Phoenix EV Fresh
+  the-polverizer: The Polverizer
+  the-pplz-casual: The PPLZ Casual
+  the-pride: The Pride
+  the-prince-of-fashion: The Prince Of Fashion
+  the-prizefighter: The Prizefighter
+  the-professor-matthew-smith: The Professor Matthew Smith
+  the-psychiatrist-luna-bellatrix: The Psychiatrist Luna Bellatrix
+  the-queen-of-cheer-adrianna-dee: The Queen Of Cheer Adrianna Dee
+  the-refinery: The Refinery
+  the-rising-sun: The Rising Sun
+  the-roach-noel-torres-jr: The Roach Noel Torres Jr.
+  the-ronin-kira-himura: The Ronin Kira Himura
+  the-salty-sailor: The Salty Sailor
+  the-screaming-danshee: The Screaming Danshee
+  the-sheepish-inquisition: The Sheepish Inquisition
+  the-sheeples-champions: The Sheeple's Champions
+  the-shogun: The Shogun
+  the-shooter-boys: The Shooter Boys
+  the-silver-marvel: The Silver Marvel
+  the-silver-marvel-back-stats: The Silver Marvel (Back Stats)
+  the-soulesweavers: The Soulesweavers
+  the-starbreaker: The Starbreaker
+  the-stone: The Stone
+  the-swolverine: The Swolverine
+  the-tartan-terror: The Tartan Terror
+  the-true-survivor: The True Survivor
+  the-ugly-ducklings: The Ugly Ducklings
+  the-ultimate-phighter: The Ultimate Phighter
+  the-uncaged-beast: The Uncaged Beast
+  the-underhoss: The Underhoss
+  the-unseelie-v1: The Unseelie (V1)
+  the-unseelie-v2: The Unseelie (V2)
+  the-wall-of-text: The Wall Of Text
+  the-wanted-man-nic-nemeth: The Wanted Man Nic Nemeth
+  the-weapons: The Weapons
+  the-winning-ticket: The Winning Ticket
+  the-witchs-apprentice: The Witch's Apprentice
+  the-wolf-guardian: The Wolf Guardian
+  the-wreck: The Wreck
+  the-xecutioner: The Xecutioner
+  theo-the-greek-neo-v1: Theo The Greek Neo (V1)
+  theo-the-greek-neo-v2: Theo The Greek Neo (V2)
+  think-tank: Think Tank
+  thinky-and-the-brain: Thinky And The Brain
+  tiki-twins: Tiki Twins
+  time-travel-extraordinaires: Time Travel Extraordinaires
+  titan: Titan
+  titan-of-the-northeast: Titan Of The Northeast
+  tj-marconi: TJ Marconi
+  tj-marconi-public-enemy-1: 'TJ Marconi Public Enemy #1'
+  tna: TNA Wrestling
+  tomato-tomato-jr: Tomato Tomato Jr.
+  tommy-stillwell: Tommy Stillwell
+  tortured-vigilante: Tortured Vigilante
+  transatlantic-express: Transatlantic Express
+  transcendence: Transcendence
+  trashman: Trashman
+  treaty-of-friendship: Treaty Of Friendship
+  trent: Trent?
+  trey-miguel: Trey Miguel
+  true-american-guy-gregory-patrick-scott: True American Guy Gregory Patrick Scott
+  tva-commissioner-drew-madsen: TVA Commissioner Drew Madsen
+  twisted-aggression: Twisted Aggression
+  two-dudes-with-baattitude: Two Dudes With Baattitude
+  tyler-chaos: Tyler Chaos
+  tytan: Tytan
+  ultimate-grump: Ultimate Grump
+  ultra-dracula: Ultra Dracula
+  uncle-awesome-v1: Uncle Awesome (V1)
+  uncle-awesome-v2: Uncle Awesome (V2)
+  uncle-bradley: Uncle Bradley
+  unicorn-princess: Unicorn Princess
+  union-management: Union Management
+  union-safety-reps: Union Safety Reps
+  unique: Unique
+  uranus: Uranus
+  ursus-the-wrestling-bear: Ursus The Wrestling Bear
+  vacation-commissioner: Vacation Commissioner
+  vampire-hunter-foreman: Vampire Hunter Foreman
+  vampyr-bastet: Vampyr Bastet
+  vampyr-sehkmet-v1: Vampyr Sehkmet (V1)
+  vampyr-sehkmet-v2: Vampyr Sehkmet (V2
+  vanilla-gorilla: Vanilla Gorilla
+  varius: Varius
+  vegas-invaders: Vegas Invaders
+  velvet-assassin-indy-hunter: Velvet Assassin Indy Hunter
+  velvet-assassin-v1: Velvet Assassin (V1)
+  velvet-assassin-v2: Velvet Assassin (V2)
+  venus: Venus
+  vicious-demons-of-the-north: Vicious Demons Of The North
+  vick-the-brick: Vick The Brick
+  vik-vik-dedoom: Vik Vik DeDoom
+  viral: Viral
+  void-v1: Void (V1)
+  void-v2: Void (V2)
+  wait-for-it-chopper: Wait For It Chopper
+  wait-for-it-hopper: Wait For It Hopper
+  walton-county-triad: Walton County Triad
+  warehouse: Warehouse
+  warlords-of-the-sea: Warlords Of The Sea
+  welcome-to-wonderland: Welcome To Wonderland
+  wendigo: Wendigo
+  whippo-whip: Whippo Whip
+  white-lily-v1: White Lily (V1)
+  white-lily-v2: White Lily (V2)
+  will-ospreay: Will Ospreay
+  wiser-wizard: Wiser Wizard
+  witch-hunter-general: Witch Hunter General
+  wooly-bully: Wooly Bully
+  wrench-monkey: Wrench Monkey
+  wrestling-revolver: Wrestling Revolver
+  x-kittens: X Kittens
+  xhidden-threatx: xHidden Threatx
+  xia-brookside: Xia Brookside
+  xroyce-v1: xROYCE (V1)
+  xroyce-v2: xROYCE (V2)
+  yamatohama: YamatoHama
+  yaz-mean: Yaz Mean
+  yeva-lionheart: Yeva Lionheart
+  young-bucks: Young Bucks
+  young-meeple: Young Meeple
+  young-smart-and-financially-stable: Young, Smart, And Financially Stable
+  youngstar-brian: Youngstar Brian
+  zach-the-highest-one: Zach The Highest One
+  zack-sabre-jr-v1: Zack Sabre Jr. (V1)
+  zack-sabre-jr-v2: Zack Sabre Jr. (V2)
+  zen-garden: Zen Garden
+  zero-win-champion: Zero Win Champion
+  zoey-skye: Zoey Skye
+  zombie: Zombie
+  zonda: Zonda

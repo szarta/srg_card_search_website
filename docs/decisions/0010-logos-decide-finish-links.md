@@ -76,3 +76,12 @@ answers are the data this record builds on.
   links, not the logos.
 - [0009](0009-alternate-arts-are-cards.md): different logos make a version,
   not an alternate art.
+
+## Update
+
+2026-12-17: a finish prints at most one logo (Brandon). The six finishes the
+first pass gave two logos each print one: Lily Mai's three print the V1 fox
+mask, and Scrappers' three print Scruffy & Ariel Lipstick's. Lily Mai (V2) and
+Scrappers print those logos on the competitor card, so they keep the
+finishes. `tools/validate_cards.py` now stops a build on a finish with more
+than one logo.

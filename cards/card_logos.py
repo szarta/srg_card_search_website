@@ -119,7 +119,7 @@ def apply(cards: list[dict]) -> int:
 
 def problems(cards: list[dict], registry: dict) -> list[str]:
     """Everything that stops a build: unknown logo ids, competitors or
-    finishes without logos, logos on other cards, a tag whose logo is missing,
+    finishes without logos, a finish with more than one, logos on other cards, a tag whose logo is missing,
     and links that the logos don't back."""
     known = registry["logos"]
     tags = registry["tags"]
@@ -144,6 +144,8 @@ def problems(cards: list[dict], registry: dict) -> list[str]:
         elif is_finish(c):
             if not logos and LOGOLESS_TAG not in (c.get("tags") or []):
                 errs.append(f"{where}: a finish needs logos (or the '{LOGOLESS_TAG}' tag)")
+            if len(logos) > 1:
+                errs.append(f"{where}: a finish prints at most one logo")
         elif logos:
             errs.append(f"{where}: only competitors and finishes carry logos")
     for c, gain, lose in drift(cards):

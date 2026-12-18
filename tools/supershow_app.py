@@ -196,6 +196,8 @@ def division_lines(results):
         a = r.get("Division")
         if not c or a in TEAM_DIVISIONS or c["card_type"] != "SingleCompetitorCard":
             continue
+        if c.get("is_banned"):  # banned competitors have no division
+            continue
         line = f"`{c['db_uuid']}` {c['name']}: {{}} · app: {r['Name']} ({how})"
         if not c.get("division"):
             fill.append(line.format(f"→ {a}"))
@@ -218,7 +220,11 @@ def version_lines(results, matched):
     fill, split = [], []
     for rows, cs in groups.values():
         divs = {r.get("Division") for r in rows} - TEAM_DIVISIONS
-        singles = [c for c in cs.values() if c["card_type"] == "SingleCompetitorCard"]
+        singles = [
+            c
+            for c in cs.values()
+            if c["card_type"] == "SingleCompetitorCard" and not c.get("is_banned")
+        ]
         if len(divs) == 1:
             d = divs.pop()
             fill += [

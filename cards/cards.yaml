@@ -38350,7 +38350,6 @@
   is_banned: true
   srgpc_url: https://www.srgpc.net/2020-vision-the-gold-standard/
   card_type: SingleCompetitorCard
-  division: United States
   power: 5
   technique: 10
   agility: 7
@@ -71698,7 +71697,6 @@
   srg_url: https://supershowthegame.com/product/the-polverizer/
   srgpc_url: https://www.srgpc.net/cards/competitors/the-polverizer/
   card_type: SingleCompetitorCard
-  division: United States
   power: 8
   technique: 10
   agility: 6
@@ -76799,7 +76797,6 @@
   db_uuid: fe3b3d76b2334b528c57bd0375ea82cd
   is_banned: true
   card_type: SingleCompetitorCard
-  division: Underworld
   power: 7
   technique: 6
   agility: 5
@@ -106345,6 +106342,7 @@
   srg_url: https://supershowthegame.com/product/j-train-new/
   srgpc_url: https://www.srgpc.net/cards/competitors/j-train-new/
   card_type: SingleCompetitorCard
+  division: United States
   power: 10
   technique: 7
   agility: 9
@@ -106410,26 +106408,6 @@
     - j-train-v2
   related_cards:
     - 0c01c7f11c0741ae98266aa13d262763
-- name: Lil G
-  db_uuid: c27d16f7227346f7ba58b6cf926557c4
-  srg_url: https://supershowthegame.com/product/lil-g/
-  srgpc_url: https://www.srgpc.net/competitor/lil-g/
-  card_type: SingleCompetitorCard
-  division: United States
-  power: 5
-  technique: 10
-  agility: 9
-  strike: 8
-  submission: 7
-  grapple: 6
-  card_text: When you roll Technique, your Power is +1 until after you roll Power.
-  tags: []
-  logos:
-    - lil-g
-  related_finishes:
-    - 6a3a038e311e4bf1b1af4812ad6f673a
-    - a4076a453ec74f0bb98b699a3db86ebf
-    - dc51f95820c0408da7d88bad603e8611
 - name: GS3
   db_uuid: 6a3a038e311e4bf1b1af4812ad6f673a
   card_type: MainDeckCard
@@ -106447,7 +106425,6 @@
   logos:
     - lil-g
   related_cards:
-    - c27d16f7227346f7ba58b6cf926557c4
     - 496ad29ce2d1416396e74a12026172b2
 - name: The 11-17
   db_uuid: a4076a453ec74f0bb98b699a3db86ebf
@@ -106466,7 +106443,6 @@
   logos:
     - lil-g
   related_cards:
-    - c27d16f7227346f7ba58b6cf926557c4
     - 496ad29ce2d1416396e74a12026172b2
 - name: Tril-O-G
   db_uuid: dc51f95820c0408da7d88bad603e8611
@@ -106485,7 +106461,6 @@
   logos:
     - lil-g
   related_cards:
-    - c27d16f7227346f7ba58b6cf926557c4
     - 496ad29ce2d1416396e74a12026172b2
 - name: Death Drop (V2)
   db_uuid: 14e0925ccb0846e0bcd9e5e78df956dd

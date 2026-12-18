@@ -33402,11 +33402,11 @@
   card_type: SingleCompetitorCard
   division: Hardcore
   power: 10
-  technique: 7
+  technique: 8
   agility: 5
   strike: 9
   submission: 6
-  grapple: 8
+  grapple: 7
   card_text: When "Kendo Stick" would be discarded from your hand, flipped, or buried, you may instead add it to your hand.
   tags: []
   logos:
@@ -44286,6 +44286,7 @@
 - name: Bjorn The Norseman (V2)
   db_uuid: b3d0a1dcf7eb4879b98056d2fc7b0ae9
   card_type: SingleCompetitorCard
+  division: United States
   power: 8
   technique: 5
   agility: 9
@@ -53440,7 +53441,7 @@
 - name: Foxworthy (V3)
   db_uuid: f2a6fa1ed1cb46a49f1fa65e19190a4c
   card_type: SingleCompetitorCard
-  division: United States
+  division: Hardcore
   power: 8
   technique: 5
   agility: 6
@@ -53972,6 +53973,7 @@
     - 05b615c9b8d04c27bd885554930bbbd1
     - 513410876cee4349b7958ea10442a644
     - 83c20a0096834cce9a0ce4890323cee2
+  help_wanted: We have no picture of this card and its text isn't verified. Is it a separate card or a correction of Funtime Bob (V2), and which division is it in?
   wants_keywords:
     - Chug
 - name: Now Say Goodnight
@@ -62150,6 +62152,7 @@
   db_uuid: e2bac1fd8d714ca8a1864b32dc79cb04
   srgpc_url: https://www.srgpc.net/competitor/lily-mai-v2/
   card_type: SingleCompetitorCard
+  division: United States
   power: 6
   technique: 8
   agility: 5
@@ -117966,3 +117969,87 @@
   requirements:
     - min_power: 8
   is_stop: true
+- name: Vanilla Gorilla (Super Lucha)
+  db_uuid: f408f83a2cb04974862078fb652f7689
+  srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
+  card_type: SingleCompetitorCard
+  division: Super Lucha
+  power: 8
+  technique: 5
+  agility: 10
+  strike: 9
+  submission: 6
+  grapple: 7
+  card_text: 'During your turn roll:
+
+    When you roll Technique, discard 1 card from your hand.
+
+    When you roll Agility, draw 2 cards.'
+  tags:
+    - Super Lucha
+  logos:
+    - vanilla-gorilla-super-lucha
+  related_finishes:
+    - 1ef35ac4ec5a41679a0c0f08b98e3efe
+    - e6bd8d3de68a469f854081120f03c1c2
+    - 3d63dbe10a06492994bb8d121c529ac2
+  help_wanted: We have no picture of this card; its text is from srgpc only.
+- name: Ape Attack!
+  db_uuid: 1ef35ac4ec5a41679a0c0f08b98e3efe
+  srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +1 to Strike
+
+    Your opponent randomly discards cards from their hand until they discard a card with an even number: draw 1 for each card discarded.'
+  tags:
+    - Super Lucha
+  logos:
+    - vanilla-gorilla-super-lucha
+  related_cards:
+    - f408f83a2cb04974862078fb652f7689
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Kong Crush!
+  db_uuid: e6bd8d3de68a469f854081120f03c1c2
+  srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Technique
+
+    +2 to Submission
+
+    +2 to Grapple
+
+    Shuffle cards from your discard pile into your deck equal to your turn roll.'
+  tags:
+    - Super Lucha
+  logos:
+    - vanilla-gorilla-super-lucha
+  related_cards:
+    - f408f83a2cb04974862078fb652f7689
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Vegetation Frustration!
+  db_uuid: 3d63dbe10a06492994bb8d121c529ac2
+  srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Technique
+
+    +3 to Submission
+
+    If you rolled Submission for your Turn Roll, your Finish Roll is +1.'
+  tags:
+    - Super Lucha
+  logos:
+    - vanilla-gorilla-super-lucha
+  related_cards:
+    - f408f83a2cb04974862078fb652f7689
+  help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.

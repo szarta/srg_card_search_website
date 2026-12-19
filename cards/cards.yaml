@@ -7765,7 +7765,9 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
-  card_text: Each player flips 1 card or stop any Submission.
+  card_text: 'Stop any Submission with a Spotlight.
+
+    You may bury 1 Spotlight in your opponent''s discard pile.'
   tags: []
   text_lines_count: 3
   is_stop: true
@@ -11679,7 +11681,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 8
-  card_text: Flip 2 cards for each Lead you have in play.
+  card_text: Flip 2 cards or take 1 Follow Up from your discard pile and add it to your hand.
   tags:
     - Old School Wave 1
   text_lines_count: 3
@@ -14702,12 +14704,14 @@
     - Old School Wave 3
 - name: All You Can Eat Ribs And Pork Chops
   db_uuid: c112eebe9d0b4c9d96ee72dabaf3aa1d
+  srg_url: https://supershowthegame.com/product/12-all-you-can-eat-ribs-and-pork-chops/
   srgpc_url: https://www.srgpc.net/cards/12/all-you-can-eat-ribs-and-pork-chops/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 12
   card_text: If you have another Lead in play, draw the bottom card of your deck.
+  errata_text: 'Misprinted as a Follow Up. This card is a Lead Submission, like all other #12s.'
   tags: []
 - name: Arm Breaker (V1)
   db_uuid: 9bf01f85fd744ec8bc12f21d8603b947
@@ -15651,7 +15655,6 @@
   is_stop: true
 - name: Flying Body Press (V1)
   db_uuid: 350c43e697de4f799d0e277874198773
-  srgpc_url: https://www.srgpc.net/cards/13/flying-body-press/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -15662,6 +15665,7 @@
   tags: []
 - name: Flying Body Press (V2)
   db_uuid: 26ff9e71d8714374a79e7b00ebd3f838
+  srgpc_url: https://www.srgpc.net/cards/13/flying-body-press/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -16391,9 +16395,9 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Your opponent flips 1 card.
+  card_text: 'Each player flips 1 card.
 
-    You may bury 1 card in your opponent''s discard pile.'
+    You may bury 1 card in each player''s discard pile.'
   tags: []
 - name: Back Body Drop (V1)
   db_uuid: 22b2cb6c22eb4e18a8cac46620f64593
@@ -16402,9 +16406,9 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Each player flips 1 card.
+  card_text: 'Your opponent flips 1 card.
 
-    You may bury 1 card in each player''s discard pile.'
+    You may bury 1 card in your opponent''s discard pile.'
   tags: []
 - name: Sheep, Kneel Before My Big American Sledgehammer
   db_uuid: dfc0ec76bf344acf9cde547f1c36c04b
@@ -19745,7 +19749,9 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 17
-  card_text: If you have another Follow Up in play, add 1 Finish from your discard pile to your hand.
+  card_text: 'Your opponent flips 2 cards for each other Follow Up you have in play.
+
+    Bury 2 cards in your opponent''s discard pile for each other Follow Up you have in play.'
   tags: []
 - name: Steel Chain-Assisted Headlock Takedown
   db_uuid: 2ea28ed71ea441cfa44395c77ffd5c9a
@@ -28779,7 +28785,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: Look at your opponent's hand, they bury all Lead cards.
+  card_text: '+3 to Grapple
+
+    +3 to Power
+
+    Look at your opponent''s hand, they bury all Lead cards.'
   tags: []
   logos:
     - aj-styles
@@ -30022,9 +30032,9 @@
   srg_url: https://supershowthegame.com/product/the-angler/
   srgpc_url: https://www.srgpc.net/cards/competitors/the-angler
   card_type: MainDeckCard
-  atk_type: Submission
+  atk_type: Grapple
   play_order: Finish
-  deck_card_number: 30
+  deck_card_number: 29
   card_text: '+3 to Grapple
 
     Shuffle up to 5 Strikes from your discard pile into your deck and draw the same number of cards.'
@@ -31414,7 +31424,9 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: Look at your opponent's hand, choose 1 Strike, 1 Submission, 1 Grapple and bury them.
+  card_text: '+3 to Strike
+
+    Look at your opponent''s hand, choose 1 Strike, 1 Submission, 1 Grapple and bury them.'
   tags: []
   logos:
     - dj-outlaw
@@ -32050,7 +32062,7 @@
 
     +3 to Submission
 
-    If your opponent ended their turn without play a card, this card is also a Lead.'
+    If your opponent ended their last turn without playing a card, this card is also a Lead.'
   tags: []
   logos:
     - style-o
@@ -34658,7 +34670,9 @@
   deck_card_number: 28
   card_text: '+1 to Power
 
-    +2 to Strike'
+    +2 to Strike
+
+    If this card is discarded for your Gimmick, draw 2 cards.'
   tags: []
   logos:
     - dough-nation-v2
@@ -36600,6 +36614,7 @@
     +1 to Strike
 
     Switch Gimmicks with your opponent for the rest of the match.'
+  errata_text: The card image is a misprint. Switch Gimmicks with your opponent for the rest of the match.
   tags: []
   logos:
     - doctor-dick-thunderlips
@@ -37212,7 +37227,9 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: 'If you have a Lead Submission in play this card is also a Follow Up.
+  card_text: '+2 to Strike
+
+    If you have a Lead Submission in play this card is also a Follow Up.
 
     The next 2 cards your opponent hits have blank text.'
   tags: []
@@ -37437,7 +37454,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: When this card is flipped, your opponent buries 1 card in their hand and you shuffle up to 3 other cards from your discard pile into your deck.
+  card_text: '+2 to Technique
+
+    +2 to Agility
+
+    When this card is flipped, your opponent buries 1 card in their hand and you shuffle up to 3 other cards from your discard pile into your deck.'
   tags: []
   logos:
     - lady-baa-baa
@@ -47145,7 +47166,9 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: Your Finish rolls are +1 for each card you have in play with "Disqualification" in the text (Max +2).
+  card_text: 'Your Finish rolls are +1 for each card you have in play with "Disqualification" in the text (Max +2).
+
+    If stopped, you lose the match via disqualification.'
   tags: []
   logos:
     - cheshire
@@ -50451,7 +50474,11 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: Your opponent randomly discards 1 card from their hand for each Finish they have in their discard pile +1.
+  card_text: '+4 to Power
+
+    +1 to Submission
+
+    Your opponent randomly discards 1 card from their hand for each Finish they have in their discard pile +1.'
   tags: []
   logos:
     - the-dweeb
@@ -55924,9 +55951,9 @@
 - name: Psychocidal (Hold The Line Harry)
   db_uuid: 5844d5e03b2b4462b9e845cc347c427b
   card_type: MainDeckCard
-  atk_type: Submission
+  atk_type: Grapple
   play_order: Finish
-  deck_card_number: 30
+  deck_card_number: 29
   card_text: '+2 to Power
 
     +2 to Grapple
@@ -63593,11 +63620,11 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: '+1 to Power
+  card_text: '+3 to Submission
 
-    +3 to Submission
+    +1 to Power
 
-    You may discard a card from your hand to blank the text of a Strike played until the end of the turn.'
+    You may discard this card from your hand to blank the text of a Strike.'
   tags: []
   logos:
     - lunatic-ginge
@@ -63611,11 +63638,11 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: '+3 to Submission
+  card_text: '+1 to Power
 
-    +1 to Power
+    +3 to Submission
 
-    You may discard this card from your hand to blank the text of a Strike.'
+    You may discard this card from your hand to blank the text of a Strike played until the end of the turn.'
   tags: []
   logos:
     - lunatic-ginge
@@ -64137,7 +64164,13 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: ''
+  card_text: '+1 to Agility
+
+    +1 to Technique
+
+    +2 to Submission
+
+    If your Power is greater than your opponent''s Power, double these bonuses.'
   tags: []
   logos:
     - the-magnificient-mr-rey
@@ -64575,7 +64608,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: When the Crowd Meter is 2 or greater this card is also a Follow Up.
+  card_text: '+2 to Power
+
+    +2 to Agility
+
+    When the Crowd Meter is 2 or greater this card is also a Follow Up.'
   tags: []
   logos:
     - the-mark-geoff-bravo
@@ -73784,11 +73821,11 @@
   deck_card_number: 29
   card_text: '+1 to Power
 
-    +1 to Technique
+    +1 to Strike
 
-    +2 to Strike
+    +2 to Submission
 
-    +2 to Submission'
+    +2 to Grapple'
   tags: []
   logos:
     - nirab-woken-dragon-god
@@ -73803,7 +73840,9 @@
   deck_card_number: 30
   card_text: '+2 to Power
 
-    +3 to Submission
+    +2 to Submission
+
+    +1 to Grapple
 
     Draw the bottom card of your deck.
 
@@ -79981,7 +80020,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: If your opponent rolled Technique for their turn roll, this card is also a Follow Up.
+  card_text: '+2 to Agility
+
+    +1 to Grapple
+
+    If your opponent rolled Technique for their turn roll, this card is also a Follow Up.'
   tags: []
   logos:
     - tetsuya-naito
@@ -83539,7 +83582,13 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: ''
+  card_text: '+1 to Power
+
+    +2 to Strike
+
+    When this card is in your discard pile and your turn roll is at least 3 less than your opponent''s, you may add it to your hand.
+
+    If stopped, you lose the match via disqualification.'
   tags: []
   logos:
     - xroyce-v1
@@ -84040,7 +84089,9 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: If stopped, choose 2 cards in your discard pile.  Add 1 to your hand and bury the other.
+  card_text: 'If stopped, choose 2 cards in your discard pile.  Add 1 to your hand and bury the other.
+
+    When this card is in your discard pile and you roll Power for your turn roll, you may put this card on top of your deck.'
   tags: []
   logos:
     - zero-win-champion
@@ -84828,7 +84879,7 @@
   deck_card_number: 29
   card_text: '+1 to Power
 
-    +3 to Grapple
+    +2 to Grapple
 
     Add 1 card from your discard pile to your hand.'
   tags: []
@@ -90011,7 +90062,7 @@
   deck_card_number: 29
   card_text: '+2 to Agility
 
-    +2 to Strike
+    +4 to Strike
 
     +4 to Grapple
 
@@ -106231,7 +106282,7 @@
 
     +1 to Submission
 
-    When you have 2 cards with "Microphone" in play, this card is considered to have your Competitor logo.'
+    When you have 2 cards with "Microphone" in the name in play, this card is considered to have your Competitor logo.'
   tags:
     - Logoless
   weapon_line:
@@ -112766,9 +112817,9 @@
 - name: Full Mounted Choke Hold
   db_uuid: 3bf76d23cafa4f228b3340ba9d5cb004
   card_type: MainDeckCard
-  atk_type: Grapple
+  atk_type: Submission
   play_order: Finish
-  deck_card_number: 29
+  deck_card_number: 30
   card_text: 'When the card Body Scissors is in play this card cannot be stopped.
 
     Look at your opponent''s hand, choose 1 Follow Up and bury it.'

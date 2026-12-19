@@ -15535,7 +15535,7 @@
     Draw 1 card then bury 1 card in your hand.'
   tags: []
   is_stop: true
-- name: Corner Slingshot (Agility)
+- name: Corner Slingshot (Technique)
   db_uuid: 2faf498a93224155b250b76c5fdaaf6a
   srgpc_url: https://www.srgpc.net/cards/13/corner-slingshot/
   card_type: MainDeckCard
@@ -15545,7 +15545,7 @@
   card_text: You may add 1 other card you have in play to your hand.
   tags: []
   requirements:
-    - min_agility: 8
+    - min_technique: 8
 - name: Cosmic Sheep Elbow
   db_uuid: b6ccd22bb6c849b8a97eb06439da3c8d
   srgpc_url: https://www.srgpc.net/cards/13/cosmic-sheep-elbow/
@@ -20366,7 +20366,7 @@
   deck_card_number: 18
   card_text: If you have another Follow Up in play, choose 1 card your opponent has in play and discard it.
   tags: []
-- name: Pasture Bedtime (Agility)
+- name: Pasture Bedtime (Technique)
   db_uuid: c0ae3aadac0d484faa56658714b65491
   srgpc_url: https://www.srgpc.net/cards/18/pasture-bedtime/
   card_type: MainDeckCard
@@ -20378,7 +20378,7 @@
     If you have another Follow Up in play and this is a Steel Cage match, this card is also a Finish.'
   tags: []
   requirements:
-    - min_agility: 8
+    - min_technique: 8
 - name: Peg Leg Shanghai
   db_uuid: 4742bc528df74d14902420fc4b8a1c1c
   srgpc_url: https://www.srgpc.net/cards/18/peg-leg-shanghai/

@@ -12,6 +12,8 @@ Facts (from Brandon):
   skills ("If your Technique skill is greater than your Submission skill"),
   e.g. Llama Lock: Submission exactly 8, Technique higher (9 or 10). Scales like
   any other requirement: exactly 16 in Tornado, 24 in Trios.
+- **Entrances don't scale**: one with requirements can't be used in Tornado or
+  Trios at all.
 - **Key stops**: The Seven Seals, Al13n Invasion and Beg for Mercy, some of the
   strongest stops; each also wants a second stat at 8+ (its stop compares that
   stat with the opponent's).
@@ -137,6 +139,7 @@ def classify(card) -> dict | None:
         "kind": "skill",
         "key_stop": key_stop_stat(card),
         "compares": cs[0] if cs else None,
+        "entrance": card.get("card_type") == "EntranceCard",
     }
     vals = sorted(v for _, v in reqs)
     if vals == [9, 10]:
@@ -166,8 +169,10 @@ def archetype(comp) -> tuple[str, str, str] | None:
 
 def can_run(comp, info) -> bool:
     """Whether the competitor meets the card's scaled requirements (Equal 8:
-    that skill exactly 8, the other higher)."""
+    that skill exactly 8, the other higher). Entrances are singles-only."""
     s = scale_of(comp)
+    if info.get("entrance") and s != 1:
+        return False
     for stat, v in info["reqs"]:
         have = comp.get(stat)
         if have is None:

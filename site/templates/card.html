@@ -91,6 +91,9 @@
         <li><a href="/card/{{ r.slug }}"><span class="finish-tag">{% if r.num is not none %}#{{ r.num }}{% endif %}{% if r.atk %} {{ r.atk }}{% endif %}</span><span class="finish-name">{{ r.name }}</span>{{ marks(r) }}</a></li>{% endfor %}
       </ul></section>{% endif %}
     {% if related_cards %}<section class="card-section"><h2>Related cards</h2><ul class="link-list">{% for r in related_cards %}<li><a href="/card/{{ r.slug }}">{{ r.name }}{{ marks(r) }}</a></li>{% endfor %}</ul></section>{% endif %}
+    {% if c.get('artist') or c.get('art_year') %}
+    <p class="note art-credit">{% if c.get('artist') %}{{ "Photo" if c.get('art_photo') else "Illustrated" }} by <a href="/?query={{ ('artist:"' ~ c.artist ~ '"')|urlencode }}">{{ c.artist }}</a>{% endif %}{% if c.get('artist') and c.get('art_year') %} · {% endif %}{% if c.get('art_year') %}© {{ c.art_year }}{% endif %}</p>
+    {% endif %}
     {% if c.get('srg_url') or c.get('srgpc_url') %}
     <p class="external">
       {% if c.get('srg_url') %}<a class="btn" href="{{ c.srg_url }}" rel="noopener">Official page ↗</a>{% endif %}

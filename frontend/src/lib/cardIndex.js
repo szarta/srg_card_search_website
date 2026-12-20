@@ -59,6 +59,38 @@ export function loadCardIndex() {
   return loading;
 }
 
+// How each card key is read from an index row: [key, column, kind]. Kinds:
+// "value" (missing -> null), "flag" (0/1 -> boolean), "list" (missing -> []),
+// "none" (always null or [] here; stats and relations are filled in later).
+// Same keys and order as safe_serialize_card(include_relationships=False).
+const CARD_KEYS = [
+  ["db_uuid", "uuid", "value"], ["name", "name", "value"], ["card_type", "type", "value"],
+  ["atk_type", "atk_type", "value"], ["play_order", "play_order", "value"],
+  ["deck_card_number", "deck_no", "value"], ["is_banned", "banned", "flag"],
+  ["spotlight", "spotlight", "flag"], ["card_text", "text", "value"],
+  ["errata_text", "errata", "value"], ["tags", "tags", "list"],
+  ["requirements", "requirements", "list"], ["comments", "comments", "value"],
+  ["srg_url", "srg_url", "value"], ["srgpc_url", "srgpc_url", "value"],
+  ["release_set", "release_set", "value"], ["artist", "artist", "value"],
+  ["art_year", "art_year", "value"], ["art_photo", "art_photo", "flag"],
+  ["power"], ["agility"], ["strike"], ["submission"], ["grapple"], ["technique"],
+  ["division", "division", "value"], ["related_cards", null, "list"], ["related_finishes", null, "list"],
+];
+const READ = {
+  value: (v) => v ?? null,
+  flag: (v) => !!v,
+  list: (v) => v || [],
+};
+
+// Lowercased haystacks the search box matches against (see HAY).
+function haystacks(card) {
+  const lower = (v) => (v || "").toLowerCase();
+  return [
+    lower(card.name), lower(card.card_text), lower(card.tags.join(" ")),
+    lower(card.errata_text), card.tags.map(lower), lower(card.artist),
+  ];
+}
+
 function decode(fields, rows) {
   const col = (name) => {
     const i = fields.findIndex((f) => f === name || f.startsWith(`${name}(`));
@@ -66,63 +98,32 @@ function decode(fields, rows) {
     return i;
   };
   const statOrder = fields[col("stats")].replace(/^stats\(|\)$/g, "").split(",");
-  const C = {};
-  for (const name of [
-    "uuid", "name", "slug", "type", "text", "tags", "stats", "division", "deck_no",
-    "atk_type", "play_order", "banned", "requirements", "release_set", "errata",
-    "related_cards", "related_finishes", "srg_url", "srgpc_url", "comments", "spotlight",
-  ]) C[name] = col(name);
+  const at = Object.fromEntries(CARD_KEYS.filter(([, c]) => c).map(([, c]) => [c, col(c)]));
+  for (const c of ["slug", "stats", "related_cards", "related_finishes"]) at[c] = col(c);
 
-  const cards = [];
-  const byUuid = new Map();
-  const bySlug = new Map();
-  const slugOf = new Map();
-  const byNorm = new Map();
-  const text = new Map(); // uuid -> lowercased search haystacks
+  const index = { cards: [], byUuid: new Map(), bySlug: new Map(), slugOf: new Map(), byNorm: new Map(), text: new Map() };
   for (const r of rows) {
-    const stats = r[C.stats];
-    // Same keys and order as safe_serialize_card(include_relationships=False).
-    const card = {
-      db_uuid: r[C.uuid],
-      name: r[C.name],
-      card_type: r[C.type],
-      atk_type: r[C.atk_type] ?? null,
-      play_order: r[C.play_order] ?? null,
-      deck_card_number: r[C.deck_no] ?? null,
-      is_banned: !!r[C.banned],
-      spotlight: !!r[C.spotlight],
-      card_text: r[C.text] ?? null,
-      errata_text: r[C.errata] ?? null,
-      tags: r[C.tags] || [],
-      requirements: r[C.requirements] || [],
-      comments: r[C.comments] ?? null,
-      srg_url: r[C.srg_url] ?? null,
-      srgpc_url: r[C.srgpc_url] ?? null,
-      release_set: r[C.release_set] ?? null,
-      power: null, agility: null, strike: null, submission: null, grapple: null, technique: null,
-      division: r[C.division] ?? null,
-      related_cards: [],
-      related_finishes: [],
-    };
-    if (stats) statOrder.forEach((s, i) => { card[s] = stats[i] ?? null; });
-    cards.push(card);
-    byUuid.set(card.db_uuid, { card, related: r[C.related_cards] || [], finishes: r[C.related_finishes] || [] });
-    bySlug.set(r[C.slug], card);
-    slugOf.set(card.db_uuid, r[C.slug]);
-    const norm = normalizeForMatching(card.name);
-    if (norm) {
-      if (!byNorm.has(norm)) byNorm.set(norm, []);
-      byNorm.get(norm).push(card);
-    }
-    text.set(card.db_uuid, [
-      card.name.toLowerCase(),
-      (card.card_text || "").toLowerCase(),
-      card.tags.join(" ").toLowerCase(),
-      (card.errata_text || "").toLowerCase(),
-      card.tags.map((t) => t.toLowerCase()),
-    ]);
+    const card = Object.fromEntries(
+      CARD_KEYS.map(([key, c, kind]) => [key, c ? READ[kind](r[at[c]]) : READ[kind || "value"](undefined)]),
+    );
+    (r[at.stats] || []).forEach((v, i) => { card[statOrder[i]] = v ?? null; });
+    add(index, card, r[at.slug], r[at.related_cards], r[at.related_finishes]);
   }
-  return { cards, byUuid, bySlug, slugOf, byNorm, text };
+  return index;
+}
+
+// File one decoded card under every lookup the pages use.
+function add(index, card, slug, related, finishes) {
+  index.cards.push(card);
+  index.byUuid.set(card.db_uuid, { card, related: related || [], finishes: finishes || [] });
+  index.bySlug.set(slug, card);
+  index.slugOf.set(card.db_uuid, slug);
+  const norm = normalizeForMatching(card.name);
+  if (norm) {
+    if (!index.byNorm.has(norm)) index.byNorm.set(norm, []);
+    index.byNorm.get(norm).push(card);
+  }
+  index.text.set(card.db_uuid, haystacks(card));
 }
 
 // Port of normalize_for_matching: lowercase, drop punctuation, collapse spaces.
@@ -149,19 +150,20 @@ function requirementsMatch(card, want) {
 // GET /cards. `params` is a URLSearchParams (or plain object) with the
 // backend's query names: q, card_type, atk_type, play_order,
 // deck_card_number_min/max, is_banned, release_set, division, power…technique,
-// The search box's operators: in-title:word, in-text:word and tag:word, or a
-// quoted phrase (in-text:"draw 2 cards", tag:"old school"). Each must match
-// (tag: matches part of any one tag); whatever is left is
+// The search box's operators: in-title:word, in-text:word, tag:word and
+// artist:word, or a quoted phrase (in-text:"draw 2 cards", tag:"old school",
+// artist:"juan pablo"). Each must match (tag: matches part of any one tag;
+// artist: part of the credited artist); whatever is left is
 // matched as one phrase against name, rules text and tags, as before.
 // in-text also looks in errata, which replaces the printed text.
-const OPERATOR = /\b(in-title|in-text|tag):(?:"([^"]*)"?|(\S+))/gi;
-const HAY = { name: 0, text: 1, tags: 2, errata: 3, tagList: 4 };
+const OPERATOR = /\b(in-title|in-text|tag|artist):(?:"([^"]*)"?|(\S+))/gi;
+const HAY = { name: 0, text: 1, tags: 2, errata: 3, tagList: 4, artist: 5 };
 
 export function parseQuery(raw) {
   const ops = [];
   const rest = (raw || "").replace(OPERATOR, (_, op, quoted, word) => {
     const value = (quoted ?? word ?? "").trim().toLowerCase();
-    const field = { "in-title": "title", "in-text": "text", tag: "tag" }[op.toLowerCase()];
+    const field = { "in-title": "title", "in-text": "text", tag: "tag", artist: "artist" }[op.toLowerCase()];
     if (value) ops.push({ field, value });
     return " ";
   });
@@ -174,6 +176,7 @@ function matchesQuery(hay, { free, ops }) {
   return ops.every(({ field, value }) => {
     if (field === "title") return hay[HAY.name].includes(value);
     if (field === "tag") return hay[HAY.tagList].some((t) => t.includes(value));
+    if (field === "artist") return hay[HAY.artist].includes(value);
     return hay[HAY.text].includes(value) || hay[HAY.errata].includes(value);
   });
 }
@@ -181,79 +184,93 @@ function matchesQuery(hay, { free, ops }) {
 // power_op…, has_requirements, limit, offset, sort_order.
 export async function searchCards(params) {
   const p = params instanceof URLSearchParams ? params : new URLSearchParams(params);
+  const f = readFilters(p);
+  const { cards, text } = await loadCardIndex();
+  const items = cards.filter(
+    (c) => typeOk(c, f) && commonOk(c, f, text) && categoryOk(c, f),
+  );
+  items.sort(p.get("sort_order") === "desc" ? (a, b) => compareCards(b, a) : compareCards);
+
+  const limit = Math.max(1, toInt(p.get("limit")) ?? 20);
+  const offset = Math.max(0, toInt(p.get("offset")) ?? 0);
+  return {
+    total_count: items.length,
+    items: items.slice(offset, offset + limit).map((c) => ({ ...c, tags: [...c.tags] })),
+  };
+}
+
+// The query parameters as filters; empty values mean "no filter".
+function readFilters(p) {
   const get = (k) => {
     const v = p.get(k);
     return v === null || v === "" ? null : v;
   };
-  const { cards, text } = await loadCardIndex();
-
-  const q = get("q") === null ? null : parseQuery(get("q"));
-  const cardType = get("card_type");
-  const atkType = ATK_TYPES.has(get("atk_type")) ? get("atk_type") : null;
-  const playOrder = PLAY_ORDERS.has(get("play_order")) ? get("play_order") : null;
-  const deckMin = toInt(get("deck_card_number_min"));
-  const deckMax = toInt(get("deck_card_number_max"));
-  const bannedRaw = get("is_banned");
-  const banned = bannedRaw === null ? null : ["true", "1", "yes", "on"].includes(bannedRaw.toLowerCase());
-  const releaseSet = get("release_set");
-  const divisions = (get("division") || "").split(",").map((d) => d.trim()).filter(Boolean);
-  const statFilters = STATS
-    .map((s) => [s, toInt(get(s)), STAT_OPS[get(`${s}_op`) || "eq"] || STAT_OPS.eq])
-    .filter(([, v]) => v !== null);
-  const hasReq = get("has_requirements");
-
-  const typeOk = (t) => {
-    if (cardType === null) return t in CATEGORY_ORDER;
-    return t === cardType;
+  const banned = get("is_banned");
+  const q = get("q");
+  return {
+    q: q === null ? null : parseQuery(q),
+    cardType: get("card_type"),
+    atkType: ATK_TYPES.has(get("atk_type")) ? get("atk_type") : null,
+    playOrder: PLAY_ORDERS.has(get("play_order")) ? get("play_order") : null,
+    deckMin: toInt(get("deck_card_number_min")),
+    deckMax: toInt(get("deck_card_number_max")),
+    banned: banned === null ? null : ["true", "1", "yes", "on"].includes(banned.toLowerCase()),
+    releaseSet: get("release_set"),
+    divisions: (get("division") || "").split(",").map((d) => d.trim()).filter(Boolean),
+    statFilters: STATS
+      .map((s) => [s, toInt(get(s)), STAT_OPS[get(`${s}_op`) || "eq"] || STAT_OPS.eq])
+      .filter(([, v]) => v !== null),
+    hasReq: get("has_requirements"),
   };
+}
 
-  const items = cards.filter((c) => {
-    const t = c.card_type;
-    if (!typeOk(t)) return false;
-    // common filters (_apply_common_filters)
-    if (q !== null && !matchesQuery(text.get(c.db_uuid), q)) return false;
-    if (banned !== null && c.is_banned !== banned) return false;
-    if (releaseSet !== null && c.release_set !== releaseSet) return false;
-    if (!requirementsMatch(c, hasReq)) return false;
-    // per-category filters; other categories ignore them, as the backend does
-    if (t === SINGLE || TORNADO_TRIO.has(t)) {
-      if (divisions.length && !divisions.includes(c.division)) return false;
-      for (const [s, v, op] of statFilters) {
-        if (c[s] === null || !op(c[s], v)) return false; // SQL NULL never matches
-      }
-    } else if (t === MAIN) {
-      if (atkType && c.atk_type !== atkType) return false;
-      if (playOrder && c.play_order !== playOrder) return false;
-      if (deckMin !== null && !(c.deck_card_number !== null && c.deck_card_number >= deckMin)) return false;
-      if (deckMax !== null && !(c.deck_card_number !== null && c.deck_card_number <= deckMax)) return false;
-    } else if (!OTHER.has(t)) {
-      return false;
-    }
-    return true;
-  });
+function typeOk(c, f) {
+  return f.cardType === null ? c.card_type in CATEGORY_ORDER : c.card_type === f.cardType;
+}
 
+// Filters every card type shares (_apply_common_filters).
+function commonOk(c, f, text) {
+  if (f.q !== null && !matchesQuery(text.get(c.db_uuid), f.q)) return false;
+  if (f.banned !== null && c.is_banned !== f.banned) return false;
+  if (f.releaseSet !== null && c.release_set !== f.releaseSet) return false;
+  return requirementsMatch(c, f.hasReq);
+}
+
+// Per-category filters; other categories ignore them, as the backend does.
+function categoryOk(c, f) {
+  const t = c.card_type;
+  if (t === SINGLE || TORNADO_TRIO.has(t)) return competitorOk(c, f);
+  if (t === MAIN) return mainOk(c, f);
+  return OTHER.has(t);
+}
+
+function competitorOk(c, f) {
+  if (f.divisions.length && !f.divisions.includes(c.division)) return false;
+  // SQL NULL never matches
+  return f.statFilters.every(([s, v, op]) => c[s] !== null && op(c[s], v));
+}
+
+function mainOk(c, f) {
+  if (f.atkType && c.atk_type !== f.atkType) return false;
+  if (f.playOrder && c.play_order !== f.playOrder) return false;
+  const n = c.deck_card_number;
+  if (f.deckMin !== null && !(n !== null && n >= f.deckMin)) return false;
+  return f.deckMax === null || (n !== null && n <= f.deckMax);
+}
+
+// Category, then deck number for main deck cards, then name.
+function compareCards(a, b) {
   const key = (c) => [
     CATEGORY_ORDER[c.card_type] ?? 999,
     c.card_type === MAIN ? (c.deck_card_number ?? 9999) : 0,
     (c.name || "").toLowerCase(),
   ];
-  const cmp = (a, b) => {
-    const ka = key(a);
-    const kb = key(b);
-    for (let i = 0; i < 3; i++) {
-      if (ka[i] < kb[i]) return -1;
-      if (ka[i] > kb[i]) return 1;
-    }
-    return 0;
-  };
-  items.sort(get("sort_order") === "desc" ? (a, b) => cmp(b, a) : cmp);
-
-  const limit = Math.max(1, toInt(get("limit")) ?? 20);
-  const offset = Math.max(0, toInt(get("offset")) ?? 0);
-  return {
-    total_count: items.length,
-    items: items.slice(offset, offset + limit).map((c) => ({ ...c, tags: [...c.tags] })),
-  };
+  const ka = key(a);
+  const kb = key(b);
+  for (let i = 0; i < 3; i++) {
+    if (ka[i] !== kb[i]) return ka[i] < kb[i] ? -1 : 1;
+  }
+  return 0;
 }
 
 // A card with its related cards/finishes filled in, as by-uuids and

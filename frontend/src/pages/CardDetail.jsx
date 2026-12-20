@@ -132,6 +132,24 @@ function InfoRow({ label, show = true, children }) {
   );
 }
 
+// "Illustrated by Lada · 2018", from the copyright line on this card's image.
+// The artist links to a search for their other cards.
+function ArtCredit({ card }) {
+  const search = `/?query=${encodeURIComponent(`artist:"${card.artist}"`)}`;
+  return (
+    <>
+      {card.artist && (
+        <>
+          {card.art_photo ? "Photo by " : "Illustrated by "}
+          <Link to={search} className="text-cyan-300 hover:underline">{card.artist}</Link>
+        </>
+      )}
+      {card.artist && card.art_year ? " · " : ""}
+      {card.art_year && `© ${card.art_year}`}
+    </>
+  );
+}
+
 // Basic card attributes table.
 function CardInfoTable({ card, isCompetitor, stats }) {
   return (
@@ -171,6 +189,9 @@ function CardInfoTable({ card, isCompetitor, stats }) {
               </td>
             </tr>
           )}
+          <InfoRow label="Art" show={!!(card.artist || card.art_year)}>
+            <ArtCredit card={card} />
+          </InfoRow>
           <InfoRow label="Banned" show={!!card.is_banned}>Yes</InfoRow>
           <InfoRow label="Division" show={!!card.division}>{card.division}</InfoRow>
           {card.card_text && (

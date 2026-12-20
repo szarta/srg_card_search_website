@@ -478,7 +478,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
         </button>
       </div>
       <p id="q-help" className="text-xs text-subtle mt-2">
-        Narrow it with <code>in-title:slam</code>, <code>in-text:"draw 2"</code> or <code>tag:"old school"</code>; combine as many as you like.
+        Narrow it with <code>in-title:slam</code>, <code>in-text:"draw 2"</code> or <code>tag:"old school"</code>, or find an illustrator's work with <code>artist:"juan pablo"</code>; combine as many as you like.
       </p>
 
       {/* Filters: always shown from md up; folded behind the button on phones */}

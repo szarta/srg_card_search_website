@@ -158,6 +158,27 @@ def validate_alt_art(card, index, by_uuid):
         )
 
 
+def validate_art_credit(card, index):
+    """artist, art_year and art_photo copy the copyright line printed on this
+    card's image (docs/decisions/0011): who made the art, and the year."""
+    where = f"Card #{index} ({card['name']})"
+    artist, year, photo = (
+        card.get("artist"),
+        card.get("art_year"),
+        card.get("art_photo"),
+    )
+    if artist is not None and (not isinstance(artist, str) or not artist.strip()):
+        raise ValidationError(f"{where}: artist must be a non-empty string")
+    if year is not None and (
+        isinstance(year, bool) or not isinstance(year, int) or not 2010 <= year <= 2100
+    ):
+        raise ValidationError(f"{where}: art_year must be a year, got {year!r}")
+    if photo is not None and (photo is not True or artist is None):
+        raise ValidationError(
+            f"{where}: art_photo is true or absent, and needs an artist"
+        )
+
+
 def validate_help_wanted(card, index):
     """help_wanted is a short note on what the data is missing, shown on the
     public help wanted page (site/build.py)."""
@@ -259,6 +280,7 @@ def validate_cards_yaml(yaml_path):
             validate_references(card, i, all_uuids)
             validate_alt_art(card, i, by_uuid)
             validate_help_wanted(card, i)
+            validate_art_credit(card, i)
 
         except ValidationError as e:
             errors.append(str(e))

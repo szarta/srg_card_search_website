@@ -43,6 +43,10 @@ An alternate art (same text and stats, new art) is a new card with
 `alt_art_of: <main card's db_uuid>`; see
 [decision 0009](../decisions/0009-alternate-arts-are-cards.md).
 
+Give a new standard-frame card the credit printed on its image:
+`artist: <name>` and `art_year: <year>` (plus `art_photo: true` for "Photo
+By"); see [decision 0011](../decisions/0011-art-credits-come-from-the-image.md).
+
 When a card is known to be incomplete (a finish nobody has recorded, an
 alternate art with no picture), give it `help_wanted: <what's missing>`. The
 public help wanted page (`/browse/help-wanted`) lists it, so players who own

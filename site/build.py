@@ -171,6 +171,9 @@ def api_card(c: dict, by_uuid: dict, depth: int = 0) -> dict:
         "srg_url": c.get("srg_url"),
         "srgpc_url": c.get("srgpc_url"),
         "release_set": c.get("release_set"),
+        "artist": c.get("artist"),
+        "art_year": c.get("art_year"),
+        "art_photo": bool(c.get("art_photo", False)),
         **{s: c.get(s) for s in STATS},
         "division": c.get("division"),
         "related_cards": [],
@@ -211,13 +214,17 @@ def index_row(c: dict, slug: str) -> list:
         c.get("srgpc_url"),
         c.get("comments"),
         1 if c.get("spotlight") else 0,
+        c.get("artist"),
+        c.get("art_year"),
+        1 if c.get("art_photo") else 0,
     ]
 
 
 INDEX_FIELDS = (
     "uuid name slug type text tags stats(power,technique,agility,strike,submission,grapple) "
     "division deck_no atk_type play_order banned requirements release_set errata "
-    "related_cards related_finishes srg_url srgpc_url comments spotlight"
+    "related_cards related_finishes srg_url srgpc_url comments spotlight "
+    "artist art_year art_photo"
 ).split()
 
 

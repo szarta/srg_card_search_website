@@ -45,10 +45,11 @@
     {% if skill and skill.card %}{% set i = skill.card %}{% set L = skill.label %}
     <section class="card-section"><h2>Skill requirement</h2>
       <ul class="req-list">{% for st, v in i.reqs %}
-        <li><span class="req-stat">{{ L(st) }}</span> <span class="req-val">{{ v }}</span>{% if i.kind == "equal8" %}{% elif v <= 10 %} <span class="req-scaled">Tornado {{ v * 2 }} · Trios {{ v * 3 }}</span>{% else %} <span class="req-scaled">Tornado/Trios</span>{% endif %}</li>{% endfor %}
+        <li><span class="req-stat">{{ L(st) }}</span> <span class="req-val">{{ v }}</span>{% if i.entrance %} <span class="req-scaled">Singles only</span>{% elif v <= 10 %} <span class="req-scaled">Tornado {{ v * 2 }} · Trios {{ v * 3 }}</span>{% else %} <span class="req-scaled">Tornado/Trios</span>{% endif %}</li>{% endfor %}
       </ul>
-      {% if i.kind == "iku_zo" %}<p><strong>Iku Zo</strong>{% if i.archetype %} for <strong>{{ i.archetype }}</strong> competitors{% endif %}: {{ L(i.reqs[0][0]) }} 10 and {{ L(i.reqs[1][0]) }} 9 (Tornado and Trio competitors at 2× and 3×).</p>
-      {% elif i.kind == "equal8" %}<p><strong>Equal 8</strong>: needs {{ L(i.reqs[0][0]) }} of exactly 8 and {{ L(i.high) }} higher (9 or 10). Singles only: not legal in Tornado or Trios.</p>{% endif %}
+      {% if i.kind == "iku_zo" %}<p><strong>Iku Zo</strong>{% if i.archetype %} for <strong>{{ i.archetype }}</strong> competitors{% endif %}: {{ L(i.reqs[0][0]) }} 10 and {{ L(i.reqs[1][0]) }} 9{% if not i.entrance %} (Tornado and Trio competitors at 2× and 3×){% endif %}.</p>
+      {% elif i.kind == "equal8" %}<p><strong>Equal 8</strong>: needs {{ L(i.reqs[0][0]) }} of exactly 8 and {{ L(i.high) }} higher (9 or 10). Tornado needs exactly 16, Trios exactly 24.</p>{% endif %}
+      {% if i.entrance %}<p>Entrances don't scale: this one can't be used in Tornado or Trios.</p>{% endif %}
       {% if i.compares %}<p>{% if i.key_stop %}<strong>Key stop</strong>, one of the strongest stops. {% endif %}Its stop compares your {{ L(i.compares) }} with your opponent's, so it's only realistic with {{ L(i.compares) }} {{ compare_min }} or more (Tornado {{ compare_min * 2 }}, Trios {{ compare_min * 3 }}): {{ skill.compare_ok }} of the {{ skill.count }} competitors who can run it have that.</p>{% endif %}
       {% if skill.competitors is defined %}
       <details class="more"><summary>{{ skill.count }} competitor{{ "s" if skill.count != 1 }} can run it</summary>

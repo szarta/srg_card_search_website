@@ -13322,6 +13322,17 @@
   card_text: Your opponent randomly buries 1 card in their hand.
   tags: []
   text_lines_count: 2
+- name: You've Been Naughty (Submission) (ALT-1)
+  db_uuid: 83c51d2bbfdb499e89f5b4af72cd65ec
+  srgpc_url: https://www.srgpc.net/cards/9/youve-been-naughty/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Your opponent randomly buries 1 card in their hand.
+  tags: []
+  alt_art_of: 69294cf1fc414d418efdb6dedf54251b
+  text_lines_count: 2
 - name: Air Drop
   db_uuid: c925bfe817994286ae9b47e650483840
   srgpc_url: https://www.srgpc.net/cards/10/air-drop/
@@ -37336,6 +37347,30 @@
     - d367737408c444288d1db75d80857023
     - f2090e8e2e1c4225a550b04d2f67f381
     - 1ea2d3c8e74447e998d0b3f7f1ba24e7
+- name: Lady Baa Baa (V2) (ALT-1)
+  db_uuid: 10c267194ec244c491f5cfb41ded2942
+  srgpc_url: https://www.srgpc.net/cards/competitors/lady-baa-baa/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 7
+  agility: 5
+  strike: 6
+  submission: 9
+  grapple: 10
+  card_text: When you hit a Grapple, draw 1 card.
+  tags: []
+  logos:
+    - lady-baa-baa
+  related_finishes:
+    - 41311f5b28b148a488ae8e5512e500aa
+    - 70a6b730a6344d6a8a739111d56a4e60
+    - e6fc667d4cf9420d88e2e6d763a5f778
+    - 6c0f5c453cf542cc8c8f3e449617d8aa
+    - d367737408c444288d1db75d80857023
+    - f2090e8e2e1c4225a550b04d2f67f381
+    - 1ea2d3c8e74447e998d0b3f7f1ba24e7
+  alt_art_of: 9f7dc2e4f7ac49e882a24a302edf11cf
 - name: Lady Baa Baa (V1)
   db_uuid: 4dc9406afb1d4653ad5f425c11f08895
   srg_url: https://supershowthegame.com/product/lady-baa-baaog-orange/
@@ -37381,6 +37416,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: Kneel Before The Sheep Queen
   db_uuid: 70a6b730a6344d6a8a739111d56a4e60
   spotlight: true
@@ -37401,6 +37437,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: Ewe-Decator (Lady Baa Baa V2)
   db_uuid: e6fc667d4cf9420d88e2e6d763a5f778
   card_type: MainDeckCard
@@ -37420,6 +37457,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: The Glass Slipper (V1)
   db_uuid: 6c0f5c453cf542cc8c8f3e449617d8aa
   card_type: MainDeckCard
@@ -37441,6 +37479,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: Beauty Killer
   db_uuid: d367737408c444288d1db75d80857023
   spotlight: true
@@ -37461,6 +37500,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: The Rack Of Lamb
   db_uuid: f2090e8e2e1c4225a550b04d2f67f381
   card_type: MainDeckCard
@@ -37482,6 +37522,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
   wants_keywords:
     - Knee
     - Leg
@@ -37504,6 +37545,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
+    - 10c267194ec244c491f5cfb41ded2942
 - name: Pauly 'The Pidgeon' Piccone
   db_uuid: b67cbc591a314259b7d96010d8c2fe26
   srgpc_url: https://www.srgpc.net/cards/competitors/pauly-the-pigeon-piccone/

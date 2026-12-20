@@ -137,21 +137,19 @@ YamlDumper.add_representer(list, represent_list)
 
 
 def write_yaml(data: list[dict], path: str):
-    try:
-        with open(path, "w") as f:
-            yaml.dump(
-                data,
-                f,
-                Dumper=YamlDumper,
-                default_flow_style=False,
-                sort_keys=False,
-                allow_unicode=True,
-                width=1000,  # Prevent unwanted line wrapping
-                indent=2,
-            )
-        print(f"[SUCCESS] Wrote augmented YAML to {path}")
-    except Exception as err:
-        print(f"[ERROR] YAML write failed: {err}")
+    """Write the cards. A failure raises, and leaves the old file untouched."""
+    text = yaml.dump(
+        data,
+        Dumper=YamlDumper,
+        default_flow_style=False,
+        sort_keys=False,
+        allow_unicode=True,
+        width=1000,  # Prevent unwanted line wrapping
+        indent=2,
+    )
+    with open(path, "w") as f:
+        f.write(text)
+    print(f"[SUCCESS] Wrote augmented YAML to {path}")
 
 
 def prepare(path: str) -> list[str]:

@@ -22,18 +22,20 @@ mobile WebP files for one or more cards, and ships them.
 ### Step 1: Stage the source images
 
 Put them in an empty folder, each named exactly as its card's `name` in
-`cards.yaml` (for example `Powerbomb (Power).jpg`). The converter matches
-filenames to card names and falls back to a fuzzy match, so an exact name
-keeps it from picking a similarly named card.
+`cards.yaml` (for example `Powerbomb (Power).jpg`). Case and punctuation don't
+matter. A file whose name isn't a card's is skipped, with the nearest name
+shown; a new card has to be in `cards.yaml` first
+(`tools/add_card.py` adds a main deck card and its image together).
 
 ### Step 2: Dry run
 
     python tools/convert_images.py --yaml cards/cards.yaml \
       --src <folder> --out cards/images \
-      --thumb-height 200 --cutoff 0.86 --dry-run
+      --dry-run
 
-Each file should print `[OK] … match='<card name>' (1.00)`, and the summary
-`Unmatched: 0`.
+Add `--replace` when the cards already have an image: without it they are
+skipped. Each file should print `[OK] … match='<card name>' (1.00)`, and the
+summary `Skipped: 0`.
 
 ### Step 3: Convert
 

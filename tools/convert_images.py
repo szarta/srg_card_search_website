@@ -2,9 +2,13 @@
 """
 Convert source images to WebP fullsize + thumbnails, named by YAML db_uuid.
 
-- Map filenames -> card names -> YAML db_uuid (exact slug match, then fuzzy).
+- Map filenames -> card names -> YAML db_uuid. The name must match exactly
+  (ignoring case and punctuation); a near match is only suggested, unless
+  --fuzzy accepts it.
 - Write outputs to OUT/fullsize/xx/{uuid}.webp and OUT/thumbnails/xx/{uuid}.webp
-- Convert only if missing or source is newer.
+- A card that already has an image keeps it, unless --replace is given (then
+  it is converted if the source is newer).
+- Exits 1 if any source was skipped.
 - Never deletes source files.
 
 Deps: pip install pillow pyyaml rapidfuzz
@@ -71,6 +75,16 @@ def parse_args() -> argparse.Namespace:
         type=float,
         default=0.86,
         help="Fuzzy match cutoff (0-1, default 0.86)",
+    )
+    ap.add_argument(
+        "--fuzzy",
+        action="store_true",
+        help="Accept near matches above --cutoff (look at a --dry-run first)",
+    )
+    ap.add_argument(
+        "--replace",
+        action="store_true",
+        help="Replace images of cards that already have one, if the source is newer",
     )
     ap.add_argument(
         "--strip-leading-num",
@@ -255,92 +269,72 @@ def convert_one(src: Path, out: Path, shard: str, uuid: str, args) -> List[str]:
     return action
 
 
+def handle(src: Path, slug_index, names, args) -> Tuple[str, List[str]]:
+    """Convert one source image, or say why not: (message, report row).
+
+    The row is source, guess, matched name, uuid, score, action."""
+    guess = filename_to_guess(src, strip_leading_num=args.strip_leading_num)
+    card, score, name = match_card(guess, slug_index, names, cutoff=args.cutoff)
+
+    def skip(reason: str, why: str, uuid: str = "") -> Tuple[str, List[str]]:
+        row = [str(src), guess, name, uuid, f"{score:.2f}", reason]
+        return f"[SKIP] {src.name}: {why}", row
+
+    if not card:
+        return skip("NO_MATCH", f"no card is named '{guess}'")
+    if score < 1 and not args.fuzzy:
+        return skip(
+            "NOT_EXACT",
+            f"no card is named '{guess}'; nearest is '{name}' ({score:.2f}). "
+            "Rename the file, or add the card first.",
+        )
+    uuid = str(card["db_uuid"]).strip()
+    shard = uuid[:2]
+    if not args.replace and (args.out / "fullsize" / shard / f"{uuid}.webp").exists():
+        return skip("HAS_IMAGE", f"'{name}' already has an image; use --replace", uuid)
+
+    action = "+".join(convert_one(src, args.out, shard, uuid, args))
+    action = action or "SKIP_UP_TO_DATE"
+    return (
+        f"[OK] {src.name} -> {shard}/{uuid}.webp | match='{name}' ({score:.2f}) | {action}",
+        [str(src), guess, name, uuid, f"{score:.2f}", action],
+    )
+
+
 def main() -> None:
     args = parse_args()
-
     if not args.yaml.is_file():
-        print(f"ERROR: YAML not found: {args.yaml}", file=sys.stderr)
-        sys.exit(2)
+        sys.exit(f"ERROR: YAML not found: {args.yaml}")
     if not args.src.is_dir():
-        print(f"ERROR: src not a directory: {args.src}", file=sys.stderr)
-        sys.exit(2)
+        sys.exit(f"ERROR: src not a directory: {args.src}")
 
-    cards = load_cards(args.yaml)
-    slug_index, names = build_indices(cards)
-
-    images = [
+    slug_index, names = build_indices(load_cards(args.yaml))
+    images = sorted(
         p for p in args.src.rglob("*") if p.is_file() and p.suffix.lower() in IMG_EXTS
-    ]
-    images.sort()
-
-    out_full_root = args.out / "fullsize"
-    out_thumb_root = args.out / "thumbnails"
-    out_mobile_root = args.out / "mobile"
-    out_full_root.mkdir(parents=True, exist_ok=True)
-    out_thumb_root.mkdir(parents=True, exist_ok=True)
-    out_mobile_root.mkdir(parents=True, exist_ok=True)
-
-    if args.report:
-        args.report.parent.mkdir(parents=True, exist_ok=True)
-
-    mapped = 0
-    skipped = 0
-    converted = 0
-
-    report_rows: List[List[str]] = []
-    if args.report:
-        report_rows.append(
-            ["source", "guess", "matched_name", "uuid", "score", "action"]
-        )
-
+    )
+    rows, skipped = [], 0
     for src in images:
-        guess = filename_to_guess(src, strip_leading_num=args.strip_leading_num)
-        card, score, mname = match_card(guess, slug_index, names, cutoff=args.cutoff)
-
-        if not card:
-            print(f"[SKIP] No match: {src.name} | guess='{guess}' score={score:.2f}")
-            skipped += 1
-            if args.report:
-                report_rows.append(
-                    [str(src), guess, mname, "", f"{score:.2f}", "NO_MATCH"]
-                )
-            continue
-
-        uuid = str(card["db_uuid"]).strip()
-        if not uuid:
-            print(f"[SKIP] Match has no db_uuid: {mname}")
-            skipped += 1
-            if args.report:
-                report_rows.append(
-                    [str(src), guess, mname, "", f"{score:.2f}", "NO_UUID"]
-                )
-            continue
-
-        shard = uuid[:2]
-        action = convert_one(src, args.out, shard, uuid, args)
-        converted += len(action)
-
-        mapped += 1
-        act = "+".join(action) if action else "SKIP_UP_TO_DATE"
-        print(
-            f"[OK] {src.name} -> {shard}/{uuid}.webp | match='{mname}' ({score:.2f}) | {act}"
-        )
-
-        if args.report:
-            report_rows.append([str(src), guess, mname, uuid, f"{score:.2f}", act])
+        message, row = handle(src, slug_index, names, args)
+        print(message)
+        rows.append(row)
+        skipped += message.startswith("[SKIP]")
 
     print("\nSummary:")
     print(f"  Considered:      {len(images)}")
-    print(f"  Mapped:          {mapped}")
-    print(f"  Converted files: {converted}")
-    print(f"  Unmatched:       {skipped}")
+    print(f"  Mapped:          {len(images) - skipped}")
+    print(f"  Skipped:         {skipped}")
     print(f"  Output root:     {args.out}")
 
     if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
         with args.report.open("w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
-            w.writerows(report_rows)
+            w.writerow(["source", "guess", "matched_name", "uuid", "score", "action"])
+            w.writerows(rows)
         print(f"  Report:          {args.report}")
+
+    if skipped:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

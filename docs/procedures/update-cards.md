@@ -25,6 +25,15 @@ Edit `cards/cards.yaml`, then run `invoke uuids`. New cards get a
 so doing it now keeps the deploy from finding `cards.yaml` changed). `git diff`
 should show only your change plus any key moves.
 
+For one new main deck card with a picture, `tools/add_card.py` does this step
+and the image together (`--help` lists the fields; `--dry-run` first):
+
+    ~/data/srg_venv/bin/python tools/add_card.py --name "Powerbomb" --number 23 \
+      --attack Grapple --order Followup --text 'Draw 1 card.' --image scan.png
+
+It refuses a name that's already taken, and only ever writes the new card's
+own images. `--set 'requirements=[{min_power: 8}]'` sets any other field.
+
 For a competitor's finishes, `cards/finishes.txt` is a blank #28 Strike,
 #29 Grapple and #30 Submission to paste into `cards.yaml` and fill in. After
 `invoke uuids` gives them their `db_uuid`s, add those to the competitor's

@@ -26,7 +26,7 @@ are, see [architecture](architecture.md); for why they are that way, see
 | `site/` | `build.py` (cards.yaml → `site/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
 | `mobile/` | `create_mobile_db.py` (the apps' SQLite schema, used by the build), `contract_diff.py` (deployment diff) | the [mobile sync contract](mobile-sync-contract.md) |
 | `frontend/` | the Vite + React SPA (search, table, Create List) | |
-| `tools/` | run by hand: `validate_cards.py` and `validate_data.py` (checks and the data report), `convert_images.py` and `prune_images.py`, `check_docs.py`, `supershow_app.py` (compares a Supershow App export, the record of origin for divisions, with `cards.yaml`; confirmed name pairings in `supershow_app_map.yaml`), older data utilities | [0005](decisions/0005-data-problems-are-reported.md), [procedures/add-card-images.md](procedures/add-card-images.md) |
+| `tools/` | run by hand: `validate_cards.py` and `validate_data.py` (checks and the data report), `add_card.py` (one new main deck card with its image), `convert_images.py` and `prune_images.py`, `check_docs.py`, `supershow_app.py` (compares a Supershow App export, the record of origin for divisions, with `cards.yaml`; confirmed name pairings in `supershow_app_map.yaml`), older data utilities | [0005](decisions/0005-data-problems-are-reported.md), [procedures/add-card-images.md](procedures/add-card-images.md) |
 | `discord_bot/` | the Discord bot; runs on the decks host, pinned to a commit | its deployment is in the decks repo and vault notes |
 | `tasks.py` | the `invoke` tasks below | |
 

@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import io
 import json
+import shlex
 import sqlite3
 import sys
 import time
@@ -83,15 +84,24 @@ def logos(c, apply=False):
 
     --apply rewrites related_finishes and the competitor back-links in
     cards.yaml from each card's `logos`. Commit the result."""
-    c.run(f"{PY} cards/card_logos.py {CARDS}" + (" --apply" if apply else ""), pty=False)
+    c.run(
+        f"{PY} cards/card_logos.py {CARDS}" + (" --apply" if apply else ""), pty=False
+    )
 
 
-@task(help={"src": "folder of new scans", "dry_run": "print actions only"})
-def images(c, src, dry_run=False):
+@task(
+    help={
+        "src": "folder of new scans, each named exactly as its card",
+        "replace": "replace images of cards that already have one",
+        "dry_run": "print actions only",
+    }
+)
+def images(c, src, replace=False, dry_run=False):
     """Convert scans to fullsize + thumbnail + mobile WebP (tools/convert_images.py)."""
     uuids(c)  # convert_images skips cards without a db_uuid
     c.run(
-        f"{PY} tools/convert_images.py --yaml {CARDS} --src {src} --out {IMAGES}"
+        f"{PY} tools/convert_images.py --yaml {CARDS} --src {shlex.quote(src)} --out {IMAGES}"
+        + (" --replace" if replace else "")
         + (" --dry-run" if dry_run else "")
     )
 

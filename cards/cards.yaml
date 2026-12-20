@@ -2508,6 +2508,7 @@
   is_stop: true
 - name: The Chain Of Torment
   db_uuid: 0bc891d14e1645cda42030c98d5441f2
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -4370,6 +4371,7 @@
 - name: El Super Slam
   db_uuid: 63034684664a4ac9ba689abb6cc2aa97
   srg_url: https://supershowthegame.com/product/el-super-hombre/
+  srgpc_url: https://www.srgpc.net/cards/competitors/el-super-hombre/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -5883,7 +5885,6 @@
     - citizen-x
   related_cards:
     - 00e44c96da69423b95a40b5d756354b4
-  is_stop: true
 - name: Colby W Cram
   db_uuid: 2b5d9774058b458c94d7a88322d0114d
   srg_url: https://supershowthegame.com/product/colby-w-cram/
@@ -6026,6 +6027,7 @@
     +3 to Submission
 
     During your opponent''s turn you may discard this card from your hand to add +1 to your breakout roll.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - combat-chris
@@ -8084,7 +8086,7 @@
   weapon_line:
     - Table
   text_lines_count: 2
-- name: Walk Through Fire
+- name: Walk Through The Fire
   db_uuid: e005bae3477845d9b798ee01412a06ed
   srgpc_url: https://www.srgpc.net/cards/2/wheelbarrow-slam/
   card_type: MainDeckCard
@@ -15602,7 +15604,6 @@
 
     When this card is in your discard pile, if your opponent stops a Strike, you may add it to your hand.'
   tags: []
-  is_stop: true
 - name: Duck 1 - Take 1 (V2)
   db_uuid: a0befa0f98384d7a891b0b6574737b36
   spotlight: true
@@ -15641,7 +15642,7 @@
   tags: []
   requirements:
     - min_agility: 8
-- name: Evasive Manuever
+- name: Evasive Maneuver
   db_uuid: 7ff25aa5dbd4499e88baf421265b613c
   srgpc_url: https://www.srgpc.net/cards/13/evasive-maneuver/
   card_type: MainDeckCard
@@ -16820,7 +16821,7 @@
   deck_card_number: 14
   card_text: Look at your opponent's hand.  Choose 1 Submission and put it on top of their deck.
   tags: []
-- name: Legendary Acknowledgement
+- name: Legendary Acknowledgment
   db_uuid: 2696dc834d5e42daa19d96942fbbdd12
   srgpc_url: https://www.srgpc.net/cards/14/legendary-acknowledgement/
   card_type: MainDeckCard
@@ -17119,7 +17120,6 @@
 
     When this card is in your discard pile and your opponent stops a Grapple, add this card to your hand.'
   tags: []
-  is_stop: true
 - name: Surprise Cutter (V2)
   db_uuid: b376e984f4674698bff5d50f2f020000
   spotlight: true
@@ -17342,7 +17342,6 @@
 
     When this card is in your discard pile and your opponent stops a Submission, add this card to your hand.'
   tags: []
-  is_stop: true
 - name: Apply Leverage (V2)
   db_uuid: e8f1b3d72942407cbd7bb16d5812b6e0
   spotlight: true
@@ -21189,7 +21188,7 @@
   tags: []
   requirements:
     - min_strike: 8
-- name: Lou Thez Press Punches
+- name: Lou Thesz Press Punches
   db_uuid: d27205ae68c54e859f896f476ca72674
   card_type: MainDeckCard
   atk_type: Strike
@@ -21636,7 +21635,6 @@
   deck_card_number: 19
   card_text: If your opponent stops this card they bury 1 card in their hand.
   tags: []
-  is_stop: true
 - name: Drop Dead Gorgeous
   db_uuid: d8de3b1ba3f240f0a30f2540185da784
   srgpc_url: https://www.srgpc.net/cards/20/drop-dead-gorgeous/
@@ -22638,7 +22636,6 @@
   deck_card_number: 21
   card_text: If your opponent stops this card, take 1 card from your discard pile and add it to your hand.
   tags: []
-  is_stop: true
 - name: Body Tangle (Submission)
   db_uuid: 190d5544bfbf4d9fb7b5614a439e970f
   srgpc_url: https://www.srgpc.net/cards/21/body-tangle/
@@ -23801,7 +23798,6 @@
 
     Your next turn roll is +2.'
   tags: []
-  is_stop: true
 - name: Fire One Across The Bow (Strike)
   db_uuid: a5b3a331d4c942a7a22a5d309b2ab7f1
   srgpc_url: https://www.srgpc.net/cards/22/fire-one-across-the-bow/
@@ -23996,7 +23992,6 @@
   deck_card_number: 22
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
-  is_stop: true
 - name: The Opening Act
   db_uuid: be03498d58ad418f9ac634f5e4f03cf3
   srgpc_url: https://www.srgpc.net/cards/22/the-opening-act/
@@ -24750,7 +24745,6 @@
 
     Your next turn roll is +2.'
   tags: []
-  is_stop: true
 - name: Flipping Flapjacks Of Fury!
   db_uuid: 26339b0e3aad42b696ef156f744a572c
   srgpc_url: https://www.srgpc.net/cards/23/flipping-flapjacks-of-fury/
@@ -24932,7 +24926,6 @@
   deck_card_number: 23
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
-  is_stop: true
 - name: Kitchen Sink (#23)
   db_uuid: f14b10b2a096450f838be90cf6388f16
   srgpc_url: https://www.srgpc.net/cards/23/kitchen-sink/
@@ -25501,7 +25494,6 @@
 
     Your next turn roll is +2.'
   tags: []
-  is_stop: true
 - name: Blindside Bombing
   db_uuid: e25f63e0e895462d9bd668e8b6e81c32
   srgpc_url: https://www.srgpc.net/cards/24/blindside-bombing/
@@ -25710,7 +25702,6 @@
   deck_card_number: 24
   card_text: If your opponent has 2 Stops in play, their Gimmick is blank.
   tags: []
-  is_stop: true
 - name: Finger Snap
   db_uuid: 97d109ed440744a597d7b1d52849b124
   srgpc_url: https://www.srgpc.net/cards/24/finger-snap/
@@ -28779,7 +28770,7 @@
   tags:
     - Logoless
   related_cards: []
-- name: Styles Cash
+- name: Styles Clash
   db_uuid: 14bcf3aca242404cb309594e2bbb2d7b
   card_type: MainDeckCard
   atk_type: Grapple
@@ -29304,7 +29295,6 @@
   related_cards:
     - f4a9e71c2fb446c192037af4278e7311
     - c5e0e30eaa8c4377ad21355b5ca0f607
-  is_stop: true
 - name: Timely Ocarina
   db_uuid: c2512e91a35e4283baf01fbbd2358d30
   card_type: MainDeckCard
@@ -30192,7 +30182,7 @@
     - anika-alnamira
   related_cards:
     - 16b331c7c2df463bad441c6166f0e15f
-- name: Call To Hectate
+- name: Call To Hecate
   db_uuid: 8d5a540e09f4463bb9be312e0d69f0e9
   card_type: MainDeckCard
   atk_type: Submission
@@ -30479,7 +30469,7 @@
     - baanomenal-son-nikola-mai
   related_cards:
     - 492abcc803d447eeb36a4406bc46bc3b
-- name: This Is Not The Best Guitar Finish In The World, No. This Is Just A Tribute.
+- name: This Is Not The Best Guitar Finish In The World, No. This Is Just A Tribute!
   db_uuid: 56e96db679274d74b7489b16a6ad9276
   srgpc_url: https://www.srgpc.net/competitors/baanomenal-son-nikola-mai/
   card_type: MainDeckCard
@@ -32995,6 +32985,7 @@
     Flip 4 cards. Bury 2 cards in your discard pile.
 
     When this card is in your discard pile and you roll Agility for your turn roll you may bury this card.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - arfox
@@ -33340,7 +33331,6 @@
   related_cards:
     - c532848bb45141a5814f044a590a80f8
     - fb9bb0244bed4be9b393fdd17778a2cb
-  is_stop: true
 - name: Big Game Leroy
   db_uuid: b9d9ab11e1104c798637faebafd14825
   srg_url: https://supershowthegame.com/product/big-game-leroy/
@@ -36164,6 +36154,7 @@
     - Terror
 - name: The Reign Of Terror (Terror Skull)
   db_uuid: a89c630968fc4efe81af1290245c19bd
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -37009,7 +37000,7 @@
     - kenpo-kenny
   related_cards:
     - e528c01c4ef1460ca9ab29abf8c95795
-- name: Horse Bite Punch
+- name: Horse Bite Pinch
   db_uuid: 47af2f48475949adbf81845d41fb3067
   card_type: MainDeckCard
   atk_type: Submission
@@ -37450,6 +37441,7 @@
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
 - name: Beauty Killer
   db_uuid: d367737408c444288d1db75d80857023
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -38876,6 +38868,7 @@
     - 7ea7597e056c450c9803bcaae977845a
 - name: All In
   db_uuid: 2e748bba9d7e411f809af291ac47984e
+  spotlight: true
   srgpc_url: https://www.srgpc.net/cards/competitors/the-high-roller/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -39078,7 +39071,7 @@
     - leader-of-the-armenian-army
   related_cards:
     - 5a74b42a67f04dc49ab389fa85990732
-- name: The Armenian Khachkah
+- name: The Armenian Khachkar
   db_uuid: 1db5ed7996d24a0aafa9106820c191e6
   spotlight: true
   card_type: MainDeckCard
@@ -39112,7 +39105,6 @@
     - leader-of-the-armenian-army
   related_cards:
     - 5a74b42a67f04dc49ab389fa85990732
-  is_stop: true
 - name: Kaiser Wolf
   db_uuid: d06978f5f81f477bb9dd27d0287c0008
   srg_url: https://supershowthegame.com/product/kaiser-wold/
@@ -40958,6 +40950,7 @@
     When this card is flipped, add it to your hand.
 
     If this card is stopped you lose the match via Disqualification.'
+  errata_text: This is a Spotlight card.
   tags:
     - Logoless
   related_cards: []
@@ -43437,7 +43430,7 @@
   related_cards:
     - c7119d9f0e1d443299252fe35743ae08
     - b220c64e3825487883e0396b0707082d
-- name: The Prickly Pear
+- name: The Prickly Pair
   db_uuid: 963a14149d934f87b12823be65acb0e4
   card_type: MainDeckCard
   atk_type: Strike
@@ -45562,6 +45555,7 @@
   card_text: '+3 to Submission
 
     When this card is in your discard pile and you lose a turn roll, you may bury 1 card in your hand and bury this card, then end the turn.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - caleb-konley
@@ -47227,7 +47221,6 @@
     - chester-the-jester
   related_cards:
     - 9ef0e6cb61584512900eb71b7aa274a1
-  is_stop: true
 - name: The Fool's Errand
   db_uuid: 606a81234dec4f7a976af74ac1bbfecc
   card_type: MainDeckCard
@@ -49501,7 +49494,7 @@
   related_cards:
     - 9f81b363d31a478a8a6bf9b903ceee15
     - 4683a1e9b5604a58b42b90904e40734e
-- name: The Judgement Hammer
+- name: The Judgment Hammer
   db_uuid: b25709afc4c04a3d87d3d3eaddd736fa
   card_type: MainDeckCard
   atk_type: Grapple
@@ -51335,6 +51328,7 @@
     - 382bd4af49e94b4a8aa63028e03fc3d9
 - name: Ground And Pound (The Enforcer)
   db_uuid: e422b5e2c5044a4a827810ef098d5be8
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -53809,6 +53803,7 @@
     - 1b487c3c031c425daae55ab6dccb42cc
 - name: The Passport Stamp
   db_uuid: 236d9c040f6949ef9d6db973d6bd882a
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -54249,7 +54244,6 @@
     - gabby-ortiz
   related_cards:
     - 0f15d434bd974b2a906aa62268028efb
-  is_stop: true
 - name: GDD (V1)
   db_uuid: 9df52313a2554e1eb4dd9e0eca8632f3
   srgpc_url: https://www.srgpc.net/cards/competitors/gdd/
@@ -55379,6 +55373,7 @@
     - 872aa32857f74dd7a014c750a7a934de
 - name: Mallet Smash
   db_uuid: 7da584d3fcd14427b0872c6c02437dfb
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -55930,7 +55925,7 @@
     - 290a487c9b5942918a22b35fbdd5c691
   wants_keywords:
     - Spear
-- name: Flanking Manuever
+- name: Flanking Maneuver
   db_uuid: 643b59bb151644838237fb78f12cd3df
   spotlight: true
   card_type: MainDeckCard
@@ -56118,6 +56113,7 @@
     - 514afe8b058d42a69b1870ba236be431
 - name: Hive Bomb
   db_uuid: b50dd2f52709478bb7a6373f4299ba52
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -57215,6 +57211,7 @@
   is_stop: true
 - name: Lullaby Of Woe
   db_uuid: 9b312da39bb34d778e436de7bdf7c757
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -57501,7 +57498,7 @@
   related_cards:
     - cea48c22a3cb4ad3ade5a8a0cbf19ac8
     - b4776c966fa84854a6af85a7178db968
-- name: The Final Blow (Lawman Nick)
+- name: The Final Bow
   db_uuid: 6eb2f60a2ca342a1b79d096e91f9efe1
   card_type: MainDeckCard
   atk_type: Grapple
@@ -58800,6 +58797,7 @@
     - Shot
 - name: Hair Spray In The Face
   db_uuid: bd93630a0e82452cbf0217d683949cf9
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -58888,7 +58886,7 @@
     - kameha-kahn
   related_cards:
     - 3f12cb9b2b344981b91ef65c8cc4d30f
-- name: High Chief Urange
+- name: High Chief Uranage
   db_uuid: 80edadbc3526405aa393d4872323117c
   card_type: MainDeckCard
   atk_type: Grapple
@@ -62174,7 +62172,6 @@
     - b25eb5160c88425cb1a8e36cb04dc9db
     - 822e8008287c4ac5828d8505e3f9f930
     - 2af7f890ad5e4583b0da619ffb97905e
-  is_stop: true
 - name: Lily Mai (V2)
   db_uuid: e2bac1fd8d714ca8a1864b32dc79cb04
   srgpc_url: https://www.srgpc.net/competitor/lily-mai-v2/
@@ -62222,6 +62219,7 @@
     - d0be7fce51f743d39353f93177981d84
 - name: Dragon's Call
   db_uuid: a55ce52801c8454aa34e606b773b7d77
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -62231,6 +62229,7 @@
     +1 to Strike
 
     When this card is in your discard pile and you hit a Follow Up, you may flip 1 card and shuffle this card into your deck.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - lio-rush
@@ -62626,7 +62625,6 @@
     - cf93b1f8e4794f98b4282c71d2e29234
     - a3dc1cd621024041800ecfc693c48b89
     - b977d5c8af7e479c938661bacbc52fa4
-  is_stop: true
 - name: Suicida Pact (V2)
   db_uuid: d98097576a584913b85979ee57cb21a5
   card_type: MainDeckCard
@@ -62685,7 +62683,6 @@
     - cf93b1f8e4794f98b4282c71d2e29234
     - a3dc1cd621024041800ecfc693c48b89
     - b977d5c8af7e479c938661bacbc52fa4
-  is_stop: true
 - name: Suicida Pact (V1)
   db_uuid: 02938b9d7074477f94f5152e880e9dca
   card_type: MainDeckCard
@@ -63616,6 +63613,7 @@
     - Suplex
 - name: Forced Into Gear (V1)
   db_uuid: 9aad4044cb3e4cbc834271b9a0440299
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -63625,6 +63623,7 @@
     +1 to Power
 
     You may discard this card from your hand to blank the text of a Strike.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - lunatic-ginge
@@ -63770,7 +63769,7 @@
     - macho-manny
   related_cards:
     - a09bc1774f984c6287207df2a01a4eee
-- name: The Sasketchewan Spinning Nerve Hold (V1)
+- name: The Saskatchewan Spinning Nerve Hold (V1)
   db_uuid: f51220f40c7248d7bb50d2a67bc67728
   spotlight: true
   card_type: MainDeckCard
@@ -63803,7 +63802,7 @@
     - macho-manny
   related_cards:
     - a09bc1774f984c6287207df2a01a4eee
-- name: The Sasketchewan Spinning Nerve Hold (V2)
+- name: The Saskatchewan Spinning Nerve Hold (V2)
   db_uuid: e5c31549c9914d599937847c821ff703
   spotlight: true
   card_type: MainDeckCard
@@ -66674,6 +66673,7 @@
     +1 to Strike
 
     When this card is in your discard pile and your opponent rolls Agility you may shuffle it into your deck.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - flip-gordon
@@ -68972,6 +68972,7 @@
     - 30a00ffc9f644b08ae1f0fceea017a61
 - name: That's My Purse
   db_uuid: 18d0b3ae2a0443f6b69489bf3b4cd471
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -69128,6 +69129,7 @@
     +2 to Grapple
 
     When this card is in your discard pile, when you roll Agility, you may shuffle it into your deck.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - ms-tierious
@@ -69371,6 +69373,7 @@
     - 9270052c62cd49d3878e4832f0442054
 - name: Neptune's Trident
   db_uuid: 42612827e75046d1b619a5e67fd8e237
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -72359,7 +72362,7 @@
     - 3ca21530f41f4a43b0063316172dba00
     - 692d5eaef3004346b5458de99691e24c
     - c6eeabec32fa4541bbe732341a4f9426
-- name: Lather, Rinse, Repeat
+- name: Lather, Rinse, And Repeat.
   db_uuid: f569e08142c643038504439fa8c256f1
   card_type: MainDeckCard
   atk_type: Strike
@@ -75445,6 +75448,7 @@
     - 76844541603c4065993d0c45c0de838b
 - name: Rowdy Lock
   db_uuid: 4ef2ef1d12924d958dc8cf6cd300de1a
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -76105,6 +76109,7 @@
   card_text: '+2 to Grapple
 
     When this card is flipped, your opponent buries 1 card in their hand.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - sage
@@ -76767,7 +76772,6 @@
   related_cards:
     - bbad60422a9c403b97980cc9efab48c1
     - 2f1fdc7ea8ff448f902d7ba425e2f167
-  is_stop: true
 - name: Grave Danger
   db_uuid: 8fdf933b857e445daaf7fbfbc3955a5e
   card_type: MainDeckCard
@@ -76785,7 +76789,6 @@
   related_cards:
     - bbad60422a9c403b97980cc9efab48c1
     - 2f1fdc7ea8ff448f902d7ba425e2f167
-  is_stop: true
 - name: Scarlett Graves (V2)
   db_uuid: 2f1fdc7ea8ff448f902d7ba425e2f167
   srgpc_url: https://www.srgpc.net/competitors/scarlett-graves-2/
@@ -77061,6 +77064,7 @@
     - 2d3873502620427d979c152bb1d53f3c
 - name: Shattered Reality
   db_uuid: 389e67beda904e198c2b44baa6cf7efe
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -77072,6 +77076,7 @@
     When this card is in your discard pile and the Crowd Meter is 3 or greater:
 
     When you use your The Screaming Danshee Gimmick, you may put any card on top of your deck instead.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - the-screaming-danshee
@@ -80379,7 +80384,6 @@
     - titan-of-the-northeast
   related_cards:
     - 0e42a47bc46d470a9c8db554bb0edf6b
-  is_stop: true
 - name: TJ Marconi
   db_uuid: e14019134fab4819bfd60e35943ce375
   srgpc_url: https://www.srgpc.net/cards/competitors/tj-marconi/
@@ -80621,7 +80625,6 @@
   related_cards:
     - cd74ed7f79184db582a82ecd92058c28
     - 5d5c4a1aff434ebb9359be5625da0fb8
-  is_stop: true
 - name: The Trash Compactor
   db_uuid: 8a6159551155457e8cd35041d144557e
   card_type: MainDeckCard
@@ -80688,6 +80691,7 @@
   card_text: '+3 to Power
 
     When this card is in your discard pile, if you drew 1 or more cards this turn, you may add this card to your hand.'
+  errata_text: This is a Spotlight card.
   tags: []
   logos:
     - trent
@@ -80886,7 +80890,7 @@
     - d3c623bf278a4dfab9b2cd802b28073e
     - 32b8eb30c084490d9c55f0300afab3f4
     - 5458d7f9d40b48d5bd69124ff8a93d87
-- name: Podium And Oppossum Pounding
+- name: Podium And Opossum Pounding
   db_uuid: d3c623bf278a4dfab9b2cd802b28073e
   card_type: MainDeckCard
   atk_type: Strike
@@ -81455,7 +81459,6 @@
   related_cards:
     - ffd691775c394d1da1bf0fbd218453d9
     - 709c072adca247edb1038f22df1be346
-  is_stop: true
 - name: Troll Nelson
   db_uuid: 48cc9654a9c74d01943f0cb1eb0d7d67
   card_type: MainDeckCard
@@ -81475,7 +81478,6 @@
   related_cards:
     - ffd691775c394d1da1bf0fbd218453d9
     - 709c072adca247edb1038f22df1be346
-  is_stop: true
 - name: The Uncaged Beast
   db_uuid: 0beebc490ed0447f9a1323c470f94454
   srg_url: https://supershowthegame.com/product/uncaged-beast/
@@ -82142,6 +82144,7 @@
     - Swing
 - name: Gorilla Warfare
   db_uuid: d30d1ac481954768a9edde8a12586221
+  spotlight: true
   srg_url: https://supershowthegame.com/product/vanilla-gorilla/
   card_type: MainDeckCard
   atk_type: Strike
@@ -82375,7 +82378,6 @@
   related_cards:
     - 81fa1f8c73a04f7e8010d951be00e4c0
     - 2de6760a624f4802aebb40c4c235c706
-  is_stop: true
 - name: Viral
   db_uuid: a35ca200648749e5be284b5904b94523
   srgpc_url: https://www.srgpc.net/cards/competitors/viral/
@@ -82866,7 +82868,7 @@
     - 4ed75f5f784c4491ba68876e871aead4
   wants_keywords:
     - Kendo Stick
-- name: Where The White Lilies Fall
+- name: When The White Lilies Fall
   db_uuid: 6112fd53210b43928b116ecc8a04194c
   card_type: MainDeckCard
   atk_type: Grapple
@@ -83578,6 +83580,7 @@
     - 8ce90a57c8a3456c87e0407099515e87
 - name: Hardcore Running Knee
   db_uuid: 6460b099bc21461f950851b77b8547b9
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -84063,7 +84066,6 @@
     - zero-win-champion
   related_cards:
     - eae7c1b5fdc14e27bafc9106566cf89c
-  is_stop: true
 - name: Rage Quit
   db_uuid: cf12cdafb5054428a64efc2ea21f5462
   card_type: MainDeckCard
@@ -84190,6 +84192,7 @@
     - 4a2fdccbca1a42489bc806840cd570b0
 - name: The Dead End
   db_uuid: 407e4118737e4f4591bfad143ac0f1e9
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -86751,6 +86754,7 @@
     - 1fa9419aea3344768c35252433357797
 - name: Quetzalcoatllama Bomb
   db_uuid: 82142f8c8e1e4367879244e2f5c003f4
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -90914,7 +90918,6 @@
     - lady-outlaw
   related_cards:
     - 7bc2886de7e34870819b0dd6536cdf8b
-  is_stop: true
 - name: Spur & Reins
   db_uuid: 125dd8e17ea14fd6ae5b3f03766c5863
   card_type: MainDeckCard
@@ -95829,6 +95832,7 @@
     - a1acc5e6ce7540eeb40fe2088e1843c9
 - name: Finnish Strikes
   db_uuid: 42dc34afbab846c3a215ee69f019a4a7
+  spotlight: true
   srgpc_url: https://www.srgpc.net/cards/competitors/tassa-tuossa/
   card_type: MainDeckCard
   atk_type: Strike
@@ -97197,6 +97201,7 @@
   is_stop: true
 - name: The Guardian King D
   db_uuid: 3485e6a98b4849f2b3e1693bbfb842ee
+  spotlight: true
   srgpc_url: https://www.srgpc.net/competitor/sky-riders/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -98903,7 +98908,7 @@
     - 666536238d51453381fc0f4394b29e34
     - 330b2b0143044d47b08f54881ff6d293
     - 45e50a736772469f940d26ffb97bf5d9
-- name: Jumping Snake Piledriver
+- name: Jumping Spike Piledriver
   db_uuid: a4e8dfa6c758437d954d0155b9464e57
   card_type: MainDeckCard
   atk_type: Grapple
@@ -99313,6 +99318,7 @@
     - 6371c23c781846bcb9146ba355bf97fd
 - name: Running Banzai Hoof Tackle
   db_uuid: ea1ad7eac33845c28f76e2fa652d32c4
+  spotlight: true
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -107263,7 +107269,6 @@
   tags:
     - Logoless
   related_cards: []
-  is_stop: true
 - name: FTL
   db_uuid: ee0defe517514f26860c5b695dbdd159
   srgpc_url: https://www.srgpc.net/cards/30/ftl/
@@ -116206,6 +116211,7 @@
     - 18897ca0528b4428bf42450295fb36ba
 - name: Death By Jelly Bean
   db_uuid: be7eceb38e1d4f7d9a29f6f2da906547
+  spotlight: true
   srgpc_url: https://www.srgpc.net/competitor-3-nephews/
   card_type: MainDeckCard
   atk_type: Submission
@@ -116385,6 +116391,7 @@
     - e55f954eca824842a0bf7f9fbd90ae62
 - name: The S&S Stretch
   db_uuid: 644947bdc6f5459b8973d5d9750f45e5
+  spotlight: true
   srgpc_url: https://www.srgpc.net/competitor-defective-plungers/
   card_type: MainDeckCard
   atk_type: Submission
@@ -116796,6 +116803,7 @@
     - 176aee12650846319ade3981b8b57bab
 - name: Khutulun's Mount
   db_uuid: 787f9089e8f94c35bb39fae2854b0462
+  spotlight: true
   srgpc_url: https://www.srgpc.net/cards/competitors/sarnai-buyantu/
   card_type: MainDeckCard
   atk_type: Submission

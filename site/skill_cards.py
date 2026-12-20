@@ -10,8 +10,8 @@ Facts (from Brandon):
   Each (10, 9) pair is a competitor archetype; see ARCHETYPES.
 - **Equal 8**: requires one stat at 8 and its text compares two of *your* own
   skills ("If your Technique skill is greater than your Submission skill"),
-  e.g. Llama Lock: Submission exactly 8, Technique higher (9 or 10). Not legal
-  in Tornado or Trios.
+  e.g. Llama Lock: Submission exactly 8, Technique higher (9 or 10). Scales like
+  any other requirement: exactly 16 in Tornado, 24 in Trios.
 - **Key stops**: The Seven Seals, Al13n Invasion and Beg for Mercy, some of the
   strongest stops; each also wants a second stat at 8+ (its stop compares that
   stat with the opponent's).
@@ -165,8 +165,8 @@ def archetype(comp) -> tuple[str, str, str] | None:
 
 
 def can_run(comp, info) -> bool:
-    """Whether the competitor meets the card's requirements (and its format
-    rules: Equal 8 is singles-only)."""
+    """Whether the competitor meets the card's scaled requirements (Equal 8:
+    that skill exactly 8, the other higher)."""
     s = scale_of(comp)
     for stat, v in info["reqs"]:
         have = comp.get(stat)
@@ -178,11 +178,9 @@ def can_run(comp, info) -> bool:
         elif have < v * s:
             return False
     if info["kind"] == "equal8":
-        if s != 1:
-            return False
         low = info["reqs"][0][0]
         hi = comp.get(info["high"])
-        return comp.get(low) == 8 and hi is not None and hi > 8
+        return comp.get(low) == 8 * s and hi is not None and hi > 8 * s
     return True
 
 

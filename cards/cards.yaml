@@ -118241,3 +118241,83 @@
     - blazedal
   related_cards:
     - 26ff1f570e96483da29403cba00cc7bc
+- name: Crime Wave
+  db_uuid: 34ebfdc467c84adf90e7e2e282732c96
+  card_type: TrioCompetitorCard
+  power: 27
+  technique: 18
+  agility: 30
+  strike: 21
+  submission: 24
+  grapple: 15
+  card_text: 'Your Gimmick cannot be blanked by Gimmicks.
+
+    Your Spotlight cards cannot be blanked or moved by your opponent''s entrance or Gimmick.
+
+    All Finishes are considered Follow Ups for your card text.
+
+    When "Apocalypse" hits, it has blank text.'
+  tags: []
+  logos:
+    - crime-wave
+  related_finishes:
+    - 9a94400e756f44109d4c324621c05f79
+    - 443b1bf428bb41e4842f0348db114689
+    - bfc9fc0f10dc4b0683a2437d827fe208
+- name: Take The Boot, Leave The Cannoli
+  db_uuid: 9a94400e756f44109d4c324621c05f79
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Power
+
+    +6 to Agility
+
+    Look at your opponent''s hand and bury all Follow Ups.
+
+    When your target would move any number of cards from any discard pile, you may reveal this card from your hand and bury it instead.'
+  tags: []
+  logos:
+    - crime-wave
+  related_cards:
+    - 34ebfdc467c84adf90e7e2e282732c96
+- name: The Showstealer
+  db_uuid: 443b1bf428bb41e4842f0348db114689
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Strike
+
+    +11 to Grapple
+
+    You may re-roll your Finish roll once for each Spotlight in play (Max Twice).
+
+    If you have 5 or fewer cards in your hand, you may discard this card from your hand to draw 4 cards.'
+  tags: []
+  logos:
+    - crime-wave
+  related_cards:
+    - 34ebfdc467c84adf90e7e2e282732c96
+- name: Sleeping With The Fishes
+  db_uuid: bfc9fc0f10dc4b0683a2437d827fe208
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+6 to Technique
+
+    +4 to Grapple
+
+    If stopped, your opponent buries 1 card in their hand equal to the Crowd Meter.
+
+    While this card is in your discard pile: If the Crowd Meter is 2 or less, both players can break out if they roll their highest skill.'
+  tags: []
+  logos:
+    - crime-wave
+  related_cards:
+    - 34ebfdc467c84adf90e7e2e282732c96

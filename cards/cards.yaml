@@ -3807,7 +3807,7 @@
     When you flip cards for "Working On The Knee", add 2 of the flipped cards to your hand.'
   tags: []
   text_lines_count: 8
-- name: You've Been Naughty (V2)
+- name: You've Been Naughty (Grapple)
   db_uuid: dff1d730397f4a4a9c21eaedac01670e
   srg_url: https://supershowthegame.com/product/08-youve-been-naughty/
   card_type: MainDeckCard
@@ -3859,10 +3859,10 @@
   card_text: Your opponent buries 1 card in their hand. Your next turn roll is +1.
   tags: []
   text_lines_count: 3
-- name: Head Crush (V1)
+- name: Head Crush (V2)
   db_uuid: 28a1382196f34df6a8a7fe881c707e86
   srg_url: https://supershowthegame.com/product/09-head-crush/
-  srgpc_url: https://www.srgpc.net/cards/9/head-crush-v2/
+  srgpc_url: https://www.srgpc.net/cards/9/head-crush/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -11606,7 +11606,7 @@
     If this is a Ring of Fire or Lumberjack match and this card is stopped, shuffle 2 cards from your discard pile into your deck.'
   tags: []
   text_lines_count: 7
-- name: You've Been Naughty (V1)
+- name: You've Been Naughty (Strike)
   db_uuid: cbf175624b4343869e2522451282979b
   srg_url: https://supershowthegame.com/product/07-youve-been-naughty/
   srgpc_url: https://www.srgpc.net/cards/7/youve-been-naughty/
@@ -12865,8 +12865,9 @@
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 3
-- name: Head Crush (V2)
+- name: Head Crush (V1)
   db_uuid: 9eb6cd7a7e3f47a798df2e9e9139623f
+  srgpc_url: https://www.srgpc.net/cards/9/head-crush-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -13289,10 +13290,10 @@
     - Old School Wave 2
     - Old School Wave 3
   text_lines_count: 5
-- name: Wrist Lock (V1)
+- name: Wrist Lock (V2)
   db_uuid: 7b85fc98888f4c2fb9e61e6f9e79897a
   srg_url: https://supershowthegame.com/product/09-wrist-lock/
-  srgpc_url: https://www.srgpc.net/cards/9/wrist-lock-v2/
+  srgpc_url: https://www.srgpc.net/cards/9/wrist-lock/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -13300,8 +13301,9 @@
   card_text: Bury 2 cards in any player's discard pile or look at your opponent's hand.
   tags: []
   text_lines_count: 3
-- name: Wrist Lock (V2)
+- name: Wrist Lock (V1)
   db_uuid: 2b4690070e294c3498eb99486fd02634
+  srgpc_url: https://www.srgpc.net/cards/9/wrist-lock-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -13309,7 +13311,7 @@
   card_text: Your opponent buries 1 card in their hand or your next turn roll is +1.
   tags: []
   text_lines_count: 3
-- name: You've Been Naughty (V3)
+- name: You've Been Naughty (Submission)
   db_uuid: 69294cf1fc414d418efdb6dedf54251b
   srg_url: https://supershowthegame.com/product/09-youve-been-naughty/
   srgpc_url: https://www.srgpc.net/cards/9/youve-been-naughty/
@@ -28838,7 +28840,7 @@
     - ccd4132dd5fe4388bc4cc5eb4c853f59
     - 0ddab80167b1434e83bdda12fba1fbf8
     - ebe693d8782848b7a90ab30ba7adcfaa
-- name: Eregantona Shi (V1)
+- name: Eregantona Shi (V2)
   db_uuid: fbad53249e304ddf9149d283f909d42b
   card_type: MainDeckCard
   atk_type: Strike
@@ -28855,7 +28857,7 @@
   related_cards:
     - cedb63b1a108434b91062c9a0bf36d03
     - a1392165fbfe4f15af9e8fb62deccbbb
-- name: Aki No Sora (V1)
+- name: Aki No Sora (V2)
   db_uuid: b4d2966ffba7402198f6ebeada63ae3e
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28870,7 +28872,7 @@
   related_cards:
     - cedb63b1a108434b91062c9a0bf36d03
     - a1392165fbfe4f15af9e8fb62deccbbb
-- name: Kowareta Yume (V1)
+- name: Kowareta Yume (V2)
   db_uuid: dcf191a8d82e47448d33c6b7e2587dcc
   card_type: MainDeckCard
   atk_type: Submission
@@ -28887,7 +28889,7 @@
   related_cards:
     - cedb63b1a108434b91062c9a0bf36d03
     - a1392165fbfe4f15af9e8fb62deccbbb
-- name: Eregantona Shi (V2)
+- name: Eregantona Shi (V1)
   db_uuid: ccd4132dd5fe4388bc4cc5eb4c853f59
   srg_url: https://supershowthegame.com/product/akira-takeda/
   card_type: MainDeckCard
@@ -28905,7 +28907,7 @@
   related_cards:
     - cedb63b1a108434b91062c9a0bf36d03
     - a1392165fbfe4f15af9e8fb62deccbbb
-- name: Aki No Sora (V2)
+- name: Aki No Sora (V1)
   db_uuid: 0ddab80167b1434e83bdda12fba1fbf8
   srg_url: https://supershowthegame.com/product/akira-takeda/
   card_type: MainDeckCard
@@ -28923,7 +28925,7 @@
   related_cards:
     - cedb63b1a108434b91062c9a0bf36d03
     - a1392165fbfe4f15af9e8fb62deccbbb
-- name: Kowareta Yume (V2)
+- name: Kowareta Yume (V1)
   db_uuid: ebe693d8782848b7a90ab30ba7adcfaa
   srg_url: https://supershowthegame.com/product/akira-takeda/
   card_type: MainDeckCard
@@ -37310,7 +37312,7 @@
   related_cards:
     - 51537506696946a2ad10662229ccd96f
     - baf61519310348b9898c5ace20a8843f
-- name: Lady Baa Baa (V1)
+- name: Lady Baa Baa (V2)
   db_uuid: 9f7dc2e4f7ac49e882a24a302edf11cf
   srg_url: https://supershowthegame.com/product/lady-baa-baa/
   srgpc_url: https://www.srgpc.net/cards/competitors/lady-baa-baa/
@@ -37334,7 +37336,7 @@
     - d367737408c444288d1db75d80857023
     - f2090e8e2e1c4225a550b04d2f67f381
     - 1ea2d3c8e74447e998d0b3f7f1ba24e7
-- name: Lady Baa Baa (V2)
+- name: Lady Baa Baa (V1)
   db_uuid: 4dc9406afb1d4653ad5f425c11f08895
   srg_url: https://supershowthegame.com/product/lady-baa-baaog-orange/
   srgpc_url: https://www.srgpc.net/cards/competitors/lady-baa-baa/
@@ -37358,7 +37360,7 @@
     - d367737408c444288d1db75d80857023
     - f2090e8e2e1c4225a550b04d2f67f381
     - 1ea2d3c8e74447e998d0b3f7f1ba24e7
-- name: The Glass Slipper (V1)
+- name: The Glass Slipper (V2)
   db_uuid: 41311f5b28b148a488ae8e5512e500aa
   card_type: MainDeckCard
   atk_type: Strike
@@ -37399,7 +37401,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
-- name: Ewe-Decator (Lady Baa Baa V1)
+- name: Ewe-Decator (Lady Baa Baa V2)
   db_uuid: e6fc667d4cf9420d88e2e6d763a5f778
   card_type: MainDeckCard
   atk_type: Submission
@@ -37418,7 +37420,7 @@
     - 4dc9406afb1d4653ad5f425c11f08895
     - cf3c4cd74b744e8e956b7425bd0b8e7c
     - f8d5d3497f7f4c7b91cc6672ab5a78b0
-- name: The Glass Slipper (V2)
+- name: The Glass Slipper (V1)
   db_uuid: 6c0f5c453cf542cc8c8f3e449617d8aa
   card_type: MainDeckCard
   atk_type: Strike
@@ -37483,7 +37485,7 @@
   wants_keywords:
     - Knee
     - Leg
-- name: Ewe-Decator (Lady Baa Baa V2)
+- name: Ewe-Decator (Lady Baa Baa V1)
   db_uuid: 1ea2d3c8e74447e998d0b3f7f1ba24e7
   card_type: MainDeckCard
   atk_type: Submission

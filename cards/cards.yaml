@@ -118069,6 +118069,23 @@
     - e6bd8d3de68a469f854081120f03c1c2
     - 3d63dbe10a06492994bb8d121c529ac2
   help_wanted: We have no picture of this card; its text is from srgpc only.
+- name: Blazedal
+  db_uuid: 26ff1f570e96483da29403cba00cc7bc
+  card_type: SingleCompetitorCard
+  power: 10
+  technique: 5
+  agility: 9
+  strike: 6
+  submission: 8
+  grapple: 7
+  card_text: 'When you roll Technique for your turn roll: Your Technique is +6 during your next turn roll.'
+  tags: []
+  logos:
+    - blazedal
+  related_finishes:
+    - e8fe5b17cb164d0baaf4482d62380f64
+    - dc84ea63ad8e418c94707a87880bad8c
+    - 583b1478ba914fe68b256969be723b7e
 - name: Ape Attack!
   db_uuid: 1ef35ac4ec5a41679a0c0f08b98e3efe
   srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
@@ -118088,6 +118105,26 @@
   related_cards:
     - f408f83a2cb04974862078fb652f7689
   help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Pyro-Patch
+  db_uuid: e8fe5b17cb164d0baaf4482d62380f64
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +4 to Strike
+
+    +1 to Submission
+
+    Discard 1 card from your hand.
+
+    Draw 2 cards.'
+  tags: []
+  logos:
+    - blazedal
+  related_cards:
+    - 26ff1f570e96483da29403cba00cc7bc
 - name: Kong Crush!
   db_uuid: e6bd8d3de68a469f854081120f03c1c2
   srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
@@ -118109,6 +118146,22 @@
   related_cards:
     - f408f83a2cb04974862078fb652f7689
   help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Feral Charge
+  db_uuid: dc84ea63ad8e418c94707a87880bad8c
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    +3 to Strike
+
+    Unless you rolled Power or Technique for your turn roll, discard 2 cards from your hand.'
+  tags: []
+  logos:
+    - blazedal
+  related_cards:
+    - 26ff1f570e96483da29403cba00cc7bc
 - name: Vegetation Frustration!
   db_uuid: 3d63dbe10a06492994bb8d121c529ac2
   srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
@@ -118128,3 +118181,19 @@
   related_cards:
     - f408f83a2cb04974862078fb652f7689
   help_wanted: We have no picture of this card; its text is from srgpc only, and its move type is taken from its number.
+- name: Umbral Howl
+  db_uuid: 583b1478ba914fe68b256969be723b7e
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: 'Your opponent''s Power is -2.
+
+    Your opponent discards 1 card from their hand.
+
+    Your opponent''s next roll is -2.'
+  tags: []
+  logos:
+    - blazedal
+  related_cards:
+    - 26ff1f570e96483da29403cba00cc7bc

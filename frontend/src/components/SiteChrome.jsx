@@ -6,6 +6,7 @@ import { useLocation } from "react-router-dom";
 const NAV = [
   { href: "/", label: "Search" },
   { href: "/browse/main-deck", label: "Browse" },
+  { href: "/rules", label: "Rules" },
   { href: "https://decks.get-diced.com/browse/", label: "Public Decks" },
   // decks.get-diced.com: sign in to build and keep decks
   { href: "https://decks.get-diced.com/decks/", label: "Manage Decks" },

@@ -14,6 +14,7 @@ writes a self-contained tree that any plain file server can host:
   data/cards/manifest.json    full card export manifest (decks node polls this)
   browse/<type>.html          browse pages per card type
   browse/help-wanted.html     known gaps, cards missing a picture or finishes (/browse/help-wanted)
+  rules/index.html, rules/<section>.html  the rules pages, from site/rules/*.md (/rules, /rules/<section>)
   sitemap.xml
   api/cards/manifest.json     mobile: DB manifest   (served at /api/cards/manifest)
   api/cards/srg_cards_mobile.db  mobile: SQLite DB  (served at /api/cards/database)
@@ -48,6 +49,7 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+import rules_pages  # noqa: E402  (site/ is on sys.path)
 import skill_cards as sk  # noqa: E402  (site/ is on sys.path)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -762,6 +764,29 @@ def write_help_wanted(
     )
 
 
+def write_rules_pages(w: Writer, env: Environment) -> list[str]:
+    """get-diced.com/rules and one page per section (site/rules_pages.py).
+    Returns the section slugs, for the sitemap."""
+    pages = rules_pages.load(ROOT / "site/rules")
+    w.write(
+        "rules/index.html",
+        env.get_template("rules_index.html").render(pages=pages, active="Rules"),
+    )
+    tpl = env.get_template("rules.html")
+    for i, page in enumerate(pages):
+        w.write(
+            f"rules/{page.slug}.html",
+            tpl.render(
+                page=page,
+                pages=pages,
+                prev=pages[i - 1] if i else None,
+                next=pages[i + 1] if i + 1 < len(pages) else None,
+                active="Rules",
+            ),
+        )
+    return [p.slug for p in pages]
+
+
 def write_error_pages(w: Writer, env: Environment) -> None:
     """httpd error documents (`errdocs "/htdocs/get-diced/current/errdocs"`).
 
@@ -839,7 +864,7 @@ def write_gzip_siblings(w: Writer, out: Path) -> None:
     for rel in sorted(w.paths):
         if re.fullmatch(
             r"data/search-index\.[0-9a-f]+\.json|assets/.+\.(js|css|wasm)"
-            r"|browse/.+\.html",
+            r"|(browse|rules)/.+\.html",
             rel,
         ):
             w.write(rel + ".gz", gzip.compress((out / rel).read_bytes(), 9, mtime=0))
@@ -866,11 +891,12 @@ def main() -> None:
     write_card_export(w, args.out, cards, slugs)
     write_browse_pages(w, env, cards, slugs)
     write_help_wanted(w, env, cards, by_uuid, slugs, args.images)
+    rules = write_rules_pages(w, env)
     write_error_pages(w, env)
     w.write(
         "sitemap.xml",
         env.get_template("sitemap.xml").render(
-            site=SITE, slugs=[slugs[c["db_uuid"]] for c in cards]
+            site=SITE, slugs=[slugs[c["db_uuid"]] for c in cards], rules=rules
         ),
     )
     t_index = time.perf_counter()

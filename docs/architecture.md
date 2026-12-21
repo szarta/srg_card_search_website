@@ -47,6 +47,7 @@ All of it comes from `site/out` (see the path list at the top of
 |---|---|---|
 | `/`, `/table`, `/create-list`, `/privacy` | browsers | the Vite SPA in `frontend/`; searches a generated index client-side |
 | `/card/<slug>`, `/browse/<type>` | browsers, crawlers | static pages from `site/templates/` with OG/JSON-LD baked in |
+| `/rules`, `/rules/<section>` | browsers, crawlers | static pages built from `site/rules/*.md`, a copy of srg_sim's rules (`invoke rules`) |
 | `/api/cards/manifest`, `/api/cards/database`, `/api/images/manifest`, `/images/mobile/…` | mobile apps | frozen: see [mobile sync contract](mobile-sync-contract.md) |
 | `/cards/<uuid>.json`, `/cards/slug/<slug>.json` | Discord bot, old third-party links | legacy JSON shapes from the old API; keep them |
 | `/data/cards/manifest.json` and its files | decks.get-diced.com | full card export |

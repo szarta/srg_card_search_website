@@ -37,6 +37,8 @@ IMAGES = ROOT / "cards/images"
 OUT = ROOT / "site/out"
 FRONTEND = ROOT / "frontend"
 LISTS_BACKUP = ROOT / "site/shared-lists-backup"  # optional, gitignored
+RULES = ROOT / "site/rules"  # copy of srg_sim's rules pages (`invoke rules`)
+RULES_SRC = ROOT.parent / "srg_sim/rules"  # sibling checkout
 
 # Host layout (OpenBSD httpd chroots to /var/www; paths below are host paths).
 H_BASE = "/var/www/htdocs/get-diced"
@@ -104,6 +106,30 @@ def images(c, src, replace=False, dry_run=False):
         + (" --replace" if replace else "")
         + (" --dry-run" if dry_run else "")
     )
+
+
+@task(help={"src": "the rules folder of an srg_sim checkout"})
+def rules(c, src=str(RULES_SRC)):
+    """Copy the rules pages from srg_sim (the source) into site/rules/.
+
+    get-diced.com/rules is built from the copy, so a build never depends on
+    another checkout. srg_sim's README.md is for its maintainers and stays
+    behind. Review the diff, then commit the copy."""
+    src_dir = Path(src)
+    pages = sorted(p for p in src_dir.glob("*.md") if p.name != "README.md")
+    if not pages:
+        sys.exit(f"--src {src_dir}: no rules pages (*.md) there")
+    RULES.mkdir(exist_ok=True)
+    names = {p.name for p in pages}
+    for old in RULES.glob("*.md"):
+        if old.name not in names:
+            old.unlink()
+            print(f"removed {old.name}")
+    for p in pages:
+        dest = RULES / p.name
+        if not dest.exists() or dest.read_bytes() != p.read_bytes():
+            dest.write_bytes(p.read_bytes())
+            print(f"copied {p.name}")
 
 
 @task

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Supershow rules and FAQ | get-diced.com{% endblock %}
+{% block head %}
+<link rel="canonical" href="https://get-diced.com/rules">
+<meta name="description" content="How to play SRG Supershow the Game: competitors, deck building, turn rolls, stops, finishes, keywords, skill cards, spectacles, multiplayer, and an FAQ of common interactions.">
+{% endblock %}
+{% block body %}
+<p class="eyebrow">Rules</p>
+<h1>Supershow rules</h1>
+<p class="rules-intro">How to play SRG Supershow the Game, gathered in one place: the boxed-set rulebook, the official site's rules, and the community's rulings on <a href="https://www.srgpc.net/rulings" rel="noopener">srgpc.net</a>, in our own words. Every rule is tagged with its <a href="/rules/sources">source</a>.</p>
+<p class="rules-intro">This complements the SRG Performance Center rather than replacing it. For one card's or one competitor's rulings, look the card up on <a href="https://www.srgpc.net/" rel="noopener">srgpc.net</a>.</p>
+<ol class="rules-index">
+  {% for p in pages %}<li><a href="/rules/{{ p.slug }}">{{ p.title }}</a><span>{{ p.summary }}</span></li>
+  {% endfor %}
+</ol>
+{% endblock %}

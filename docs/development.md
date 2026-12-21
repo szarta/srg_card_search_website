@@ -24,6 +24,7 @@ are, see [architecture](architecture.md); for why they are that way, see
 | `cards/cards_yaml.py` | reads and writes `cards.yaml` (key order, formatting, new `db_uuid`s); the only way to rewrite it | [0002](decisions/0002-cards-yaml-is-the-source-of-truth.md) |
 | `cards/images/` | card images, not in git | [0008](decisions/0008-deploys-never-delete-images.md) |
 | `site/` | `build.py` (cards.yaml → `site/out`), card/browse page templates, `skill_cards.py` | the [mobile sync contract](mobile-sync-contract.md) |
+| `site/rules/`, `site/rules_pages.py` | a copy of srg_sim's `rules/` pages, and the code that turns them into get-diced.com/rules. Edit the rules in srg_sim, then `invoke rules`; never here | srg_sim's `rules/README.md` |
 | `mobile/` | `create_mobile_db.py` (the apps' SQLite schema, used by the build), `contract_diff.py` (deployment diff) | the [mobile sync contract](mobile-sync-contract.md) |
 | `frontend/` | the Vite + React SPA (search, table, Create List) | |
 | `tools/` | run by hand: `validate_cards.py` and `validate_data.py` (checks and the data report), `add_card.py` (one new main deck card with its image), `convert_images.py` and `prune_images.py`, `check_docs.py`, `supershow_app.py` (compares a Supershow App export, the record of origin for divisions, with `cards.yaml`; confirmed name pairings in `supershow_app_map.yaml`), older data utilities | [0005](decisions/0005-data-problems-are-reported.md), [procedures/add-card-images.md](procedures/add-card-images.md) |
@@ -41,6 +42,7 @@ gives the options.
 | `invoke logos` | Lists competitors whose finish links differ from their logos. `--apply` rewrites `related_finishes` from the logos; commit the result. |
 | `invoke pull-images` | Dry run: lists images the host has that this machine lacks or has older. `--apply` copies them (keeping their modification times); never deletes or overwrites a newer local image. |
 | `invoke images --src DIR` | Convert source images to fullsize, thumbnail and mobile WebP (runs `uuids` first; `--dry-run` to preview). |
+| `invoke rules` | Copy srg_sim's rules pages (`../srg_sim/rules`, or `--src DIR`) into `site/rules/`. Review the diff and commit it; the build makes `/rules` from the copy. A new page also needs its place in `site/rules_pages.py`'s `ORDER`. |
 | `invoke spa` | Build the SPA into `frontend/dist`. |
 | `invoke build` | `uuids` → `validate_cards.py` (stops on a duplicate `db_uuid`, a bad field, or finish links that differ from the logos) → `spa` → `site/build.py` into `site/out`. `--skip-spa` reuses the last SPA build; `--skip-mobile` skips the DB and manifests. |
 | `invoke validate` | Data report for fixing by hand. Changes nothing. `--only images,capitals,…`, `--out FILE`. |

@@ -15,6 +15,7 @@ data or secrets in anything you commit.
 | `site/build.py`, `mobile/create_mobile_db.py` | the build and the mobile DB | `docs/mobile-sync-contract.md` |
 | `tasks.py` | build, check, deploy | `docs/decisions/0008` (image upload rules) |
 | `frontend/` | the SPA | `docs/decisions/0001` (no server-side features) |
+| `site/rules/` | copy of srg_sim's `rules/`, built into get-diced.com/rules | edit in srg_sim, then `invoke rules` |
 | `discord_bot/` | live on the decks host, pinned to a commit | the decks repo's docs |
 
 Docs index: `docs/README.md`. Commands: `docs/development.md`.

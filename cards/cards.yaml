@@ -2940,8 +2940,32 @@
   srg_url: https://supershowthegame.com/product/champion-of-kickstarter/
   srgpc_url: https://www.srgpc.net/cards/entrances/champion-of-kickstarter/
   card_type: EntranceCard
-  card_text: 'At the start of the match, draw 1 card, flip 1 card, and your first turn roll is +1.  Once a match:  When you have no other cards in play, your next card with "Kick" in the name cannot be sopped.'
+  card_text: 'At the start of the match, draw 1 card, flip 1 card, and your first turn roll is +1.  Once a match:  When you have no other cards in play, your next card with "Kick" in the name cannot be stopped.'
   tags: []
+  wants_keywords:
+    - Kick
+- name: Champion Of Kickstarter (ALT-1)
+  db_uuid: a32b53b7d2e241caa13b7c7cf09e335a
+  srg_url: https://supershowthegame.com/product/champion-of-kickstarter/
+  srgpc_url: https://www.srgpc.net/cards/entrances/champion-of-kickstarter/
+  card_type: EntranceCard
+  card_text: 'At the start of the match, draw 1 card, flip 1 card, and your first turn roll is +1.  Once a match:  When you have no other cards in play, your next card with "Kick" in the name cannot be stopped.'
+  artist: Val Tarroza
+  art_year: 2025
+  tags: []
+  alt_art_of: 5f98ad5465634a84b243b437cfa63d20
+  wants_keywords:
+    - Kick
+- name: Champion Of Kickstarter (ALT-2)
+  db_uuid: add066ae2558431e9051d00f4378d288
+  srg_url: https://supershowthegame.com/product/champion-of-kickstarter/
+  srgpc_url: https://www.srgpc.net/cards/entrances/champion-of-kickstarter/
+  card_type: EntranceCard
+  card_text: 'At the start of the match, draw 1 card, flip 1 card, and your first turn roll is +1.  Once a match:  When you have no other cards in play, your next card with "Kick" in the name cannot be stopped.'
+  artist: Kieran Squires
+  art_year: 2025
+  tags: []
+  alt_art_of: 5f98ad5465634a84b243b437cfa63d20
   wants_keywords:
     - Kick
 - name: The Code Of Lucha Libre
@@ -4811,6 +4835,24 @@
   requirements:
     - min_strike: 10
     - min_agility: 9
+- name: Field Of Fire (Strike, Agility) (ALT-1)
+  db_uuid: 0d8db58559814ff1aa5ee1a5264a83ab
+  srg_url: https://supershowthegame.com/product/16-field-of-fire/
+  srgpc_url: https://www.srgpc.net/cards/16/field-of-fire/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 16
+  card_text: 'Your opponent discards 1 card from their hand for each strike you have in play.
+
+    Your next turn roll is +1 for each Strike you have in play.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_strike: 10
+    - min_agility: 9
+  alt_art_of: afb62adff6df452bb855c1307f1d85d8
 - name: Unwrap Some Sling-Cheese! (Technique)
   db_uuid: 97c4cca31c864ad786827d6863d509a4
   srgpc_url: https://www.srgpc.net/cards/16/unwrap-some-sling-cheese/
@@ -10681,6 +10723,23 @@
   artist: Alina Kolesnik
   art_year: 2020
   tags: []
+  is_stop: true
+  text_lines_count: 3
+- name: Rejected! (ALT-1)
+  db_uuid: 9910f017b2b24e6e9218d5b2d18b559a
+  srg_url: https://supershowthegame.com/product/05-rejected/
+  srgpc_url: https://www.srgpc.net/cards/5/rejected/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'Stop any Follow Up Submission.
+
+    Each player randomly buries their discard pile.'
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  alt_art_of: 459b9e774de7443ea9532b03ab9d9b79
   is_stop: true
   text_lines_count: 3
 - name: Roll, Twist, Chug!
@@ -16647,6 +16706,23 @@
   requirements:
     - min_submission: 10
     - min_technique: 9
+- name: Raise The Dead (Submission, Technique) (ALT-1)
+  db_uuid: 69609a59e683423289d9591445e4fcde
+  srgpc_url: https://www.srgpc.net/cards/12/raise-the-dead/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 12
+  card_text: 'Draw 1 card for each Lead you have in play.
+
+    Add 1 card from your discard pile to your hand.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_submission: 10
+    - min_technique: 9
+  alt_art_of: 6f992635e10e4478838254efbc1d4526
 - name: Ready To Rumble
   db_uuid: 09f77610a2ec48f5ac653ffbd8c8fbc2
   srg_url: https://supershowthegame.com/product/12-ready-to-rumble/
@@ -17130,7 +17206,7 @@
   art_year: 2021
   tags: []
   is_stop: true
-- name: Corner Slingshot (Technique)
+- name: Corner Slingshot (Technique) (V1)
   db_uuid: 2faf498a93224155b250b76c5fdaaf6a
   srgpc_url: https://www.srgpc.net/cards/13/corner-slingshot/
   card_type: MainDeckCard
@@ -17140,6 +17216,18 @@
   card_text: You may add 1 other card you have in play to your hand.
   artist: Manal O
   art_year: 2019
+  tags: []
+  requirements:
+    - min_technique: 8
+- name: Corner Slingshot (Technique) (V2)
+  db_uuid: 82dad1c65b794a1787c4c0a5e0c2e1e6
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 13
+  card_text: Add up to 1 other card each player has in play to their hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   requirements:
     - min_technique: 8
@@ -18218,7 +18306,7 @@
   wants_keywords:
     - Guitar
   is_stop: true
-- name: Catch The Ropes (Agility)
+- name: Catch The Ropes (Agility) (V1)
   db_uuid: 3aebaea664064346b166bff127e16ffc
   srgpc_url: https://www.srgpc.net/cards/14/catch-the-ropes/
   card_type: MainDeckCard
@@ -18228,6 +18316,18 @@
   card_text: You may add 1 other card you have in play to your hand.
   artist: Manal O
   art_year: 2019
+  tags: []
+  requirements:
+    - min_agility: 8
+- name: Catch The Ropes (Agility) (V2)
+  db_uuid: 265b2f5c831843759bf5e84821af218e
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: Add up to 1 other card each player has in play to their hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   requirements:
     - min_agility: 8
@@ -18268,6 +18368,24 @@
   requirements:
     - min_power: 10
     - min_grapple: 9
+  is_stop: true
+- name: Colossal Smash (Power, Grapple) (ALT-1)
+  db_uuid: f93b90cabe1e4fa4a5ae0ea5261e14c8
+  srgpc_url: https://www.srgpc.net/cards/14/colossal-smash/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: 'If your Power skill is greater than or equal to your opponent''s Power skill, stop any Submission.
+
+    Discard 2 cards your opponent has in play.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_power: 10
+    - min_grapple: 9
+  alt_art_of: 481837b6748045d6a46e524d24c2824a
   is_stop: true
 - name: Corner Snake Eyes
   db_uuid: 353c577e950b40e48cde04d6198a46a3
@@ -18675,7 +18793,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'If your Grapple sklil is greater than your opponent''s Grapple skill, stop any Submission.
+  card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     Each player reveals 1 card in their hand.'
   artist: Arnav Panda
@@ -18718,7 +18836,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'If your Grapple sklil is at least 2 greater than your opponent''s Grapple skill, stop any Submission.
+  card_text: 'If your Grapple skill is at least 2 greater than your opponent''s Grapple skill, stop any Submission.
 
     Your next turn roll is +1.'
   artist: Lada
@@ -19119,6 +19237,19 @@
   artist: Michael Denoya
   art_year: 2023
   tags: []
+  is_stop: true
+- name: Wave-Breaking Kendo Stick (ALT-1)
+  db_uuid: 673143adf6334791a17c0673fcf2d84c
+  srgpc_url: https://www.srgpc.net/cards/14/wave-breaking-kendo-stick/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: Each player flips 1 card or if your Power skill is greater than your opponent's Power skill, stop any Submission.
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  alt_art_of: 9b60d08fe9914e6990c6f10d86c11d96
   is_stop: true
 - name: Sub-Atomic Drop
   db_uuid: 73d3cba0ab4f4dd987fadc17f9909c3a
@@ -19540,7 +19671,7 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 15
-  card_text: Your Technique sklil is +1 during your turn and turn rolls.
+  card_text: Your Technique skill is +1 during your turn and turn rolls.
   artist: Michael Denoya
   art_year: 2022
   tags: []
@@ -19829,7 +19960,7 @@
     - Old School Wave 1
     - Old School Wave 2
   is_stop: true
-- name: Rope Break (Power)
+- name: Rope Break (Power) (V1)
   db_uuid: 6c66c8d3e2914481bfd9f713ad147732
   srgpc_url: https://www.srgpc.net/cards/15/rope-break/
   card_type: MainDeckCard
@@ -19839,6 +19970,18 @@
   card_text: You may add 1 other card you have in play to your hand.
   artist: Arnav Panda
   art_year: 2019
+  tags: []
+  requirements:
+    - min_power: 8
+- name: Rope Break (Power) (V2)
+  db_uuid: 56479aa8496b4ab3b37ea52e2ac72372
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: Add up to 1 other card each player has in play to their hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   requirements:
     - min_power: 8
@@ -19994,7 +20137,7 @@
   deck_card_number: 15
   card_text: 'Draw 1 card.
 
-    If the Crowd Meter is 1 or greater and your Technique sklil is greater than your opponent''s Technique skill, stop any Strike.'
+    If the Crowd Meter is 1 or greater and your Technique skill is greater than your opponent''s Technique skill, stop any Strike.'
   artist: Naika
   art_year: 2023
   tags:
@@ -20234,7 +20377,7 @@
   deck_card_number: 16
   card_text: If you have another Follow Up in play, draw 1 card or add 1 Strike from your discard pile to your hand.
   tags: []
-- name: A Powerful Impact
+- name: A Powerful Impact (V1)
   db_uuid: add3a3df0dfc4f31a300804f64faaf77
   spotlight: true
   srgpc_url: https://www.srgpc.net/cards/16/a-powerful-impact/
@@ -20247,6 +20390,21 @@
     When this card is in your discard pile and you have 2 or fewer cards in your hand, you may add it to your hand.'
   artist: Chris Fowler
   art_year: 2019
+  tags: []
+- name: A Powerful Impact (V2)
+  db_uuid: 1aa4908c8c2b44b7a13a183f51b99b90
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 16
+  card_text: 'Your opponent''s next turn roll is -1 for each Follow Up you have in play.
+
+    Once per match:
+
+    When this card is in your discard pile and you have 4 or fewer cards in your hand, you may add it to your hand.'
+  artist: Lada
+  art_year: 2026
   tags: []
 - name: Enter My Ring Step To My Thunderous Sledgehammer Chop
   db_uuid: 37e2ac7a6864438ebdb7826418f11570
@@ -20544,6 +20702,20 @@
   tags: []
   requirements:
     - min_grapple: 8
+- name: Dogged Determination (Agility)
+  db_uuid: 7b5009de9f7249eb84e0879ae12cd0b2
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 16
+  card_text: 'Your Submission skill is +2 during Finish rolls.
+
+    If you have another Follow Up in play and this is a Ring of Fire match, this card is also a Finish.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_agility: 8
 - name: Double Kick
   db_uuid: 183405017a9a49ed89bd21e0efc76242
   srgpc_url: https://www.srgpc.net/cards/16/double-kick/
@@ -21426,7 +21598,7 @@
   artist: Arnav Panda
   art_year: 2020
   tags: []
-- name: Compounded Assault
+- name: Compounded Assault (V1)
   db_uuid: 7ea3dc9e2aac4c2b94ffbaa8d9538100
   spotlight: true
   srgpc_url: https://www.srgpc.net/cards/17/compounded-assault/
@@ -21439,6 +21611,21 @@
     When this card is in your discard pile and your opponent reveals a Spectacle, you may add it to your hand.'
   artist: Manal O
   art_year: 2019
+  tags: []
+- name: Compounded Assault (V2)
+  db_uuid: 72eca8ee5b9e46299992277eaff71ebd
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 17
+  card_text: 'Your opponent''s next turn roll is -1 for each Follow Up you have in play.
+
+    Once per match:
+
+    When this card is in your discard pile and you or your target reveals a Spectacle, you may add it to your hand.'
+  artist: Manal O
+  art_year: 2026
   tags: []
 - name: Cosmic Suplex
   db_uuid: daa8dddd174b41f19b9555b15562ba33
@@ -22431,7 +22618,7 @@
   artist: Alina Kolesnik
   art_year: 2018
   tags: []
-- name: Feeling Dangerous
+- name: Feeling Dangerous (V1)
   db_uuid: 70bc7806864a424fa99a21177c8d5b06
   spotlight: true
   srgpc_url: https://www.srgpc.net/cards/18/feeling-dangerous/
@@ -22444,6 +22631,21 @@
     When this card is in your discard pile and you have 11 or more cards in your hand, you may add it to your hand.'
   artist: Gary Radziak
   art_year: 2019
+  tags: []
+- name: Feeling Dangerous (V2)
+  db_uuid: 41c6e3bd7b0a417385b118dff02a23af
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: 'Your opponent''s next turn roll is -1 for each other Follow Up you have in play.
+
+    Once per match:
+
+    When this card is in your discard pile and you have 11 or more cards in your hand, you may add it to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
 - name: Figure-4 Leg Lock
   db_uuid: db40d60bfeb44e4aa95b7c1725197097
@@ -23771,11 +23973,29 @@
   deck_card_number: 19
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
-    Your opponent''''s Gimmick is blank.'
+    Your opponent''s Gimmick is blank.'
   tags: []
   requirements:
     - min_agility: 10
     - min_strike: 9
+  is_stop: true
+- name: Poison Stars (Agility, Strike) (ALT-1)
+  db_uuid: add2fd2cbb354b3f8f58cd82cb8a97a9
+  srgpc_url: https://www.srgpc.net/cards/19/poison-stars/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: 'If your opponent has another Grapple in play, stop any Grapple.
+
+    Your opponent''s Gimmick is blank.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_agility: 10
+    - min_strike: 9
+  alt_art_of: d3fc42e3a9c145749b4b2216e410dfa3
   is_stop: true
 - name: Power Punching
   db_uuid: 518c88dc8f0e4902b9342cb3b40280e7
@@ -24053,6 +24273,18 @@
   tags: []
   requirements:
     - min_strike: 8
+- name: The 718
+  db_uuid: 5a99ee32f423415cb60487fddcfef7e6
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: 'Add 1 card from your discard pile to your hand.
+
+    Your next turn roll is +2.'
+  artist: Manal O
+  art_year: 2025
+  tags: []
 - name: The 718 (Agility)
   db_uuid: d0b0c27841854f7ca8ed6b64fa01c7d4
   card_type: MainDeckCard
@@ -24764,6 +24996,18 @@
   tags: []
   requirements:
     - min_grapple: 8
+- name: Press Slam
+  db_uuid: c00035e8ecf74c0e837bd733a633e7b7
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: 'Your opponent discards 2 cards from their hand.
+
+    Your next turn roll is +2.'
+  artist: Manal O
+  art_year: 2025
+  tags: []
 - name: Press Slam (Power)
   db_uuid: 7c49b4a11b364873af1c67cd03273f64
   srgpc_url: https://www.srgpc.net/cards/20/press-slam-power/
@@ -24779,6 +25023,22 @@
   tags: []
   requirements:
     - min_power: 8
+- name: Press Slam (Power) (ALT-1)
+  db_uuid: a00ad8bed3994159a574e61f2e712017
+  srgpc_url: https://www.srgpc.net/cards/20/press-slam-power/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: 'Look at your opponent''s hand, they bury all Submission cards.
+
+    +3 to your next turn roll.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_power: 8
+  alt_art_of: 7c49b4a11b364873af1c67cd03273f64
 - name: Release German Suplex (V2)
   db_uuid: a69f7f4cd9074ac8a54b4cb6dd9e9bd5
   srgpc_url: https://www.srgpc.net/cards/20/release-german-suplex/
@@ -25507,6 +25767,18 @@
   tags: []
   requirements:
     - min_submission: 8
+- name: Full Nelson
+  db_uuid: 46e83eff5cd34500baa91066b310c56b
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 21
+  card_text: 'Draw 2 cards.
+
+    Your next turn roll is +2.'
+  artist: Manal O
+  art_year: 2025
+  tags: []
 - name: Full Nelson (Technique)
   db_uuid: 7f8f679347c3493183871867fa8cf65f
   srgpc_url: https://www.srgpc.net/cards/21/full-nelson-technique/
@@ -27003,6 +27275,21 @@
   artist: Manal O
   art_year: 2024
   tags: []
+- name: Showboat (ALT-1)
+  db_uuid: 17565fd365eb409c9927bf01b0b5b77a
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Search your deck for up to 4 cards and put them into your discard pile.
+
+    Shuffle your deck.
+
+    Draw 2 cards.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  alt_art_of: 9660c331904246c099c57b5d811b7459
 - name: Targeted Aggression
   db_uuid: be1eba150a6b41a39e438c52283fc1e6
   srgpc_url: https://www.srgpc.net/cards/22/targeted-aggression/
@@ -27457,6 +27744,20 @@
   artist: Widodo
   art_year: 2024
   tags: []
+- name: Avalanche Driver (ALT-1)
+  db_uuid: 1a7fd37df23b4e4991ab6690d018b2af
+  srgpc_url: https://www.srgpc.net/cards/23/avalanche-driver/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: 'Bury 3 cards in your discard pile.
+
+    Draw the top and the bottom card of your deck.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  alt_art_of: 8c4e28cb99dd4738885103711e97a5d2
 - name: Back From The Brink (Grapple)
   db_uuid: b3ebd706f77b49299cb2c674b1312bb0
   srgpc_url: https://www.srgpc.net/cards/23/back-from-the-brink/
@@ -27596,6 +27897,22 @@
   artist: Manal O
   art_year: 2024
   tags: []
+- name: Daredevil Slam (V2) (ALT-1)
+  db_uuid: a10f247342bc403fb407adca454bbadd
+  srgpc_url: https://www.srgpc.net/cards/23/daredevil-slam-v2/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: 'Search your deck for up to 4 cards and put them into your discard pile.
+
+    Shuffle your deck.
+
+    Draw 2 cards.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  alt_art_of: ad7d690d604d41b58679e73a0fc549c8
 - name: Death Valley Driver
   db_uuid: 3a6c39261ec745c7b6a7f191194b738b
   srgpc_url: https://www.srgpc.net/cards/23/death-valley-drop/
@@ -27632,7 +27949,7 @@
   deck_card_number: 23
   card_text: 'Add 1 Finish and 1 Grapple from your discard pile to your hand.
 
-    If your opponent moves this card from in play, add 1 Finish or 1 Grapple from your discard pile to your hand.'
+    If your opponent''s effect moves this card from play, add 1 Finish or 1 Grapple from your discard pile to your hand.'
   artist: Kieran Squires
   art_year: 2023
   tags: []
@@ -28000,7 +28317,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 23
-  card_text: 'Choose a skill: Your opponent''s sklil of that type is -1.
+  card_text: 'Choose a skill: Your opponent''s skill of that type is -1.
 
     The next time you roll that skill, draw 1 card.'
   tags: []
@@ -28158,6 +28475,22 @@
   tags: []
   weapon_line:
     - Table
+- name: Set Up The Table (ALT-1)
+  db_uuid: 0e77fbe8aeeb42abb6c5e29208bcb28f
+  srgpc_url: https://www.srgpc.net/cards/23/set-up-the-table/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: 'Flip 4 cards.  Add 1 Grapple from your discard pile to your hand.
+
+    All Finish Grapples have the added text "Your Finish rolls are +1".'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  weapon_line:
+    - Table
+  alt_art_of: dd1cdbf9a8e44ffcace7d828a13966aa
 - name: Set Up The Trash Can
   db_uuid: 2bd87f3076ac4a83b61813f51562ea17
   srgpc_url: https://www.srgpc.net/cards/23/set-up-the-trash-can/
@@ -28347,6 +28680,20 @@
   tags:
     - Old School Wave 1
     - Old School Wave 2
+- name: Tiger Driver (#23) (ALT-1)
+  db_uuid: db1e0b2192d3458f9da17f826259a7ee
+  srgpc_url: https://www.srgpc.net/cards/23/tiger-driver/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: Your opponent randomly reveals 3 cards in their hand and discards all revealed Stops.
+  artist: Michael Denoya
+  art_year: 2025
+  tags:
+    - Old School Wave 1
+    - Old School Wave 2
+  alt_art_of: 563ee7f0720a4dff84f4f05420fc5f94
 - name: Top Rope Drop
   db_uuid: 88b3f3705fd544cf876553cf9103cdd7
   srgpc_url: https://www.srgpc.net/cards/23/top-rope-drop/
@@ -28689,6 +29036,23 @@
   requirements:
     - min_technique: 10
     - min_submission: 9
+- name: Cyber Attack (Technique, Submission) (ALT-1)
+  db_uuid: dd1e3373fe0d4ce7aee777354667afcc
+  srgpc_url: https://www.srgpc.net/cards/24/cyber-attack/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 24
+  card_text: 'Look at your opponent''s hand, choose 1 card and discard it.
+
+    Your opponent''s next turn roll is -2.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_technique: 10
+    - min_submission: 9
+  alt_art_of: 1c111ffc74784973bdfad552420bc1cd
 - name: Destiny's Call (V1)
   db_uuid: 3d74224802234efb8e29a336db6ed590
   srgpc_url: https://www.srgpc.net/cards/24/destinys-call/
@@ -28716,6 +29080,23 @@
   artist: Kieran Squires
   art_year: 2024
   tags: []
+- name: Destiny's Call (V2) (ALT-1)
+  db_uuid: a4a3e5c7f142467c80b509ce825db7a6
+  srg_url: https://supershowthegame.com/product/24-destinys-call-2/
+  srgpc_url: https://www.srgpc.net/cards/24/destinys-call-2/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 24
+  card_text: 'Search your deck for up to 4 cards and put them into your discard pile.
+
+    Shuffle your deck.
+
+    Draw 2 cards.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  alt_art_of: 6aa7c08a48ba49c3baca127d5880cd0b
 - name: Divergence Singularity
   db_uuid: d094ff94a70449e98ccffec708559c21
   srgpc_url: https://www.srgpc.net/cards/24/divergence-singularity/
@@ -30543,6 +30924,21 @@
   art_year: 2020
   tags: []
   is_stop: true
+- name: Broken In Half (ALT-1)
+  db_uuid: 25b08a9c72554b9aae53f1d562220697
+  srgpc_url: https://www.srgpc.net/cards/26/broken-in-half/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 26
+  card_text: 'Stop any Lead Submission or Finish Submission.
+
+    If you stopped a Finish, the Crowd Meter is +1.'
+  artist: Val Tarroza
+  art_year: 2021
+  tags: []
+  alt_art_of: ba090aeaeca3476f8c0c1af376fe52f9
+  is_stop: true
 - name: Burning Blade (Grapple, Power)
   db_uuid: 013dda2e7b1a419494a982ea6434d622
   srgpc_url: https://www.srgpc.net/cards/26/burning-blade/
@@ -30561,6 +30957,26 @@
   requirements:
     - min_grapple: 10
     - min_power: 9
+  is_stop: true
+- name: Burning Blade (Grapple, Power) (ALT-1)
+  db_uuid: 3238d372b215433b94276e0d4dcab02e
+  srgpc_url: https://www.srgpc.net/cards/26/burning-blade/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 26
+  card_text: 'Stop any Submission.
+
+    Draw 1 card.
+
+    This card is also a Follow Up.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_grapple: 10
+    - min_power: 9
+  alt_art_of: 013dda2e7b1a419494a982ea6434d622
   is_stop: true
 - name: Butterfly Suplex
   db_uuid: 1517fa38945d40749a4a3ccc1de79749
@@ -45091,6 +45507,7 @@
   strike: 8
   submission: 5
   grapple: 9
+  card_text: null
   tags: []
   logos:
     - smiley-back-stats
@@ -62201,6 +62618,7 @@
   strike: 7
   submission: 5
   grapple: 10
+  card_text: null
   tags: []
   logos:
     - jay-lyon
@@ -72798,6 +73216,7 @@
     - 03dbcf246a384e2bbb049f86807e2c75
     - d71aaa9c47c94199978166fae6942d65
     - a1076cbd0fe84d5d8830b60cc252f0c0
+    - 164e4b0d98144b6086fcb9a456a07da3
 - name: Autobahn Annihilator
   db_uuid: 3c01ce8540ea4a55ad3f710ad9ba3cbe
   card_type: MainDeckCard
@@ -72856,7 +73275,7 @@
     - dc9085f6ecfa4c50aa45d770b149caef
     - fcb3c164213a49be9ab0ae4a70bdc211
     - 4bec5b03e06b4edcb2e38a185d4542db
-- name: The Shake 'n Break
+- name: The Shake 'n Break (V1)
   db_uuid: 89c76d332d7943dfbf693ecb6bd51469
   card_type: MainDeckCard
   atk_type: Submission
@@ -72867,6 +73286,24 @@
     If you hit a Submission this turn, this card cannot be stopped.'
   artist: Nunoh
   art_year: 2016
+  tags: []
+  logos:
+    - merlin-von-berlin
+  related_cards:
+    - dc9085f6ecfa4c50aa45d770b149caef
+    - fcb3c164213a49be9ab0ae4a70bdc211
+    - 4bec5b03e06b4edcb2e38a185d4542db
+- name: The Shake 'n Break (V2)
+  db_uuid: 164e4b0d98144b6086fcb9a456a07da3
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+5 to Technique
+
+    If you hit another card this turn, this card cannot be stopped.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   logos:
     - merlin-von-berlin
@@ -73068,6 +73505,7 @@
   strike: 7
   submission: 6
   grapple: 8
+  card_text: null
   tags: []
   logos:
     - meta
@@ -73191,6 +73629,7 @@
   strike: 7
   submission: 6
   grapple: 9
+  card_text: null
   tags: []
   logos:
     - midas-black
@@ -75166,6 +75605,28 @@
     - 15e358d2b11c41fa9c6b57a345e08bdf
     - b1ddf573ae4940798e16f841864d1885
     - ae3038435dd84c42a6f52553bca316d6
+- name: Ms. Tierious (ALT-1)
+  db_uuid: 485b11b59d4b476d8a6d4a741ec07a2d
+  srgpc_url: https://www.srgpc.net/cards/competitors/ms-tierious/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 5
+  technique: 10
+  agility: 9
+  strike: 7
+  submission: 8
+  grapple: 6
+  card_text: When your card is stopped, draw 1 card.
+  artist: Chris Fowler
+  art_year: 2019
+  tags: []
+  logos:
+    - ms-tierious
+  related_finishes:
+    - 15e358d2b11c41fa9c6b57a345e08bdf
+    - b1ddf573ae4940798e16f841864d1885
+    - ae3038435dd84c42a6f52553bca316d6
+  alt_art_of: fbad14e83e1043c1949a671a30cd2323
 - name: Bullet Catch
   db_uuid: 15e358d2b11c41fa9c6b57a345e08bdf
   card_type: MainDeckCard
@@ -75185,6 +75646,7 @@
   related_cards:
     - fbad14e83e1043c1949a671a30cd2323
     - 36b101395bf942bfa8976585fc590c4b
+    - 485b11b59d4b476d8a6d4a741ec07a2d
 - name: Ala-Ka-Slam
   db_uuid: b1ddf573ae4940798e16f841864d1885
   spotlight: true
@@ -75206,6 +75668,7 @@
   related_cards:
     - fbad14e83e1043c1949a671a30cd2323
     - 36b101395bf942bfa8976585fc590c4b
+    - 485b11b59d4b476d8a6d4a741ec07a2d
 - name: Table Of Death
   db_uuid: ae3038435dd84c42a6f52553bca316d6
   card_type: MainDeckCard
@@ -75225,6 +75688,7 @@
   related_cards:
     - fbad14e83e1043c1949a671a30cd2323
     - 36b101395bf942bfa8976585fc590c4b
+    - 485b11b59d4b476d8a6d4a741ec07a2d
 - name: MVP (Most Valuable Polverino)
   db_uuid: b724c6a2db604a95971f30f7a424d2de
   srg_url: https://supershowthegame.com/product/mvp/
@@ -78758,6 +79222,7 @@
     - 03dbcf246a384e2bbb049f86807e2c75
     - d71aaa9c47c94199978166fae6942d65
     - a1076cbd0fe84d5d8830b60cc252f0c0
+    - 164e4b0d98144b6086fcb9a456a07da3
   wants_keywords:
     - Twist
     - Shake
@@ -81563,6 +82028,7 @@
   strike: 5
   submission: 9
   grapple: 6
+  card_text: null
   tags: []
   logos:
     - rock-newman
@@ -84955,6 +85421,7 @@
   strike: 10
   submission: 8
   grapple: 7
+  card_text: null
   tags: []
   logos:
     - the-silver-marvel-back-stats
@@ -87927,6 +88394,30 @@
     - 6b02a038d22e4c2d9af227d644cd9cb0
     - a8e08f5d32d547d38928536ee4989bb2
     - 86e3f187e6a4414aa47949dba6068764
+    - 801aa77f566a4bc3946987a3048f49eb
+- name: Tytan (ALT-1)
+  db_uuid: 8e1d6c9a560240b9a699e2163b6b1583
+  srgpc_url: https://www.srgpc.net/competitor/tytan/
+  card_type: SingleCompetitorCard
+  division: Global
+  power: 10
+  technique: 7
+  agility: 5
+  strike: 8
+  submission: 9
+  grapple: 6
+  card_text: +1 to Power.
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  logos:
+    - tytan
+  related_finishes:
+    - 6b02a038d22e4c2d9af227d644cd9cb0
+    - a8e08f5d32d547d38928536ee4989bb2
+    - 86e3f187e6a4414aa47949dba6068764
+    - 801aa77f566a4bc3946987a3048f49eb
+  alt_art_of: 6868fc4520954fd4a3ca756d11b59d18
 - name: It's High Noon
   db_uuid: 6b02a038d22e4c2d9af227d644cd9cb0
   card_type: MainDeckCard
@@ -87947,6 +88438,7 @@
     - 6868fc4520954fd4a3ca756d11b59d18
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 8e1d6c9a560240b9a699e2163b6b1583
 - name: As Thy Days Are
   db_uuid: a8e08f5d32d547d38928536ee4989bb2
   card_type: MainDeckCard
@@ -87967,6 +88459,7 @@
     - 6868fc4520954fd4a3ca756d11b59d18
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 8e1d6c9a560240b9a699e2163b6b1583
 - name: You Let Us In
   db_uuid: 86e3f187e6a4414aa47949dba6068764
   card_type: MainDeckCard
@@ -87991,6 +88484,7 @@
     - 6868fc4520954fd4a3ca756d11b59d18
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 8e1d6c9a560240b9a699e2163b6b1583
 - name: Ultimate Grump
   db_uuid: 26cdda7245744396ae988697babdef2f
   srgpc_url: https://www.srgpc.net/cards/competitors/ultimate-grump/
@@ -92631,6 +93125,7 @@
 - name: 3 Better Friends
   db_uuid: a14e23bd862b4d4dacf331650e937063
   card_type: TrioCompetitorCard
+  card_text: null
   tags: []
   help_wanted: 'No srgpc page: we don''t know its stats, Gimmick, logos or finishes.'
 - name: 3 Kings (V1)
@@ -93609,6 +94104,30 @@
     - da1d276c18264d2faad39c194e713876
     - dcb7dbb4530643f5aabd135a09d19188
     - 8cfe1d19e20e401eac9c1f6e92fe1a8e
+- name: Brimelight (ALT-1)
+  db_uuid: 333bc8d3cb93447ea8e6721f67270424
+  srgpc_url: https://www.srgpc.net/competitor/brimelight/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 7
+  agility: 6
+  strike: 10
+  submission: 5
+  grapple: 9
+  card_text: '3 times per match:
+
+    You may change your target''s turn roll to 9.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  logos:
+    - brimelight
+  related_finishes:
+    - da1d276c18264d2faad39c194e713876
+    - dcb7dbb4530643f5aabd135a09d19188
+    - 8cfe1d19e20e401eac9c1f6e92fe1a8e
+  alt_art_of: 2185fb6d71e54ad19fa567ff04464047
 - name: Show Them The Light
   db_uuid: da1d276c18264d2faad39c194e713876
   card_type: MainDeckCard
@@ -93631,6 +94150,7 @@
     - 2185fb6d71e54ad19fa567ff04464047
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 333bc8d3cb93447ea8e6721f67270424
 - name: The Pamphlet Driver
   db_uuid: dcb7dbb4530643f5aabd135a09d19188
   card_type: MainDeckCard
@@ -93651,6 +94171,7 @@
     - 2185fb6d71e54ad19fa567ff04464047
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 333bc8d3cb93447ea8e6721f67270424
 - name: The Mission Statement
   db_uuid: 8cfe1d19e20e401eac9c1f6e92fe1a8e
   card_type: MainDeckCard
@@ -93673,6 +94194,7 @@
     - 2185fb6d71e54ad19fa567ff04464047
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+    - 333bc8d3cb93447ea8e6721f67270424
 - name: Brony Coven
   db_uuid: 1dae36dc92644db29c58fb55ac773690
   srg_url: https://supershowthegame.com/product/brony-coven/
@@ -101377,6 +101899,7 @@
   strike: 8
   submission: 9
   grapple: 10
+  card_text: null
   tags: []
   logos:
     - syzygy-back-stats
@@ -102671,6 +103194,7 @@
     - da1d276c18264d2faad39c194e713876
     - dcb7dbb4530643f5aabd135a09d19188
     - 8cfe1d19e20e401eac9c1f6e92fe1a8e
+    - 801aa77f566a4bc3946987a3048f49eb
 - name: The Mission Trip
   db_uuid: 060d5bddabd54cd98458aaaeee0e0d88
   srgpc_url: https://www.srgpc.net/competitor-protectors-of-the-light/
@@ -105856,6 +106380,7 @@
     - 03dbcf246a384e2bbb049f86807e2c75
     - d71aaa9c47c94199978166fae6942d65
     - a1076cbd0fe84d5d8830b60cc252f0c0
+    - 164e4b0d98144b6086fcb9a456a07da3
 - name: The Berlin Wall
   db_uuid: 32e553219e9a4e8fada3dafa2e3d9adf
   srgpc_url: https://www.srgpc.net/cards/competitors/treaty-of-friendship/
@@ -110636,7 +111161,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
-  card_text: 'Choose a skill: Your opponent''''s skill of that type is -1.
+  card_text: 'Choose a skill: Your opponent''s skill of that type is -1.
 
     The next time you roll that skill draw 1 card.'
   tags: []
@@ -111948,7 +112473,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 24
-  card_text: 'Search your deck for 1 card with "Barbed Wire" in the name, add to your hand.  All your Finish Submissions have the added text: "Your opponents Finish rolls are -1.
+  card_text: 'Search your deck for 1 card with "Barbed Wire" in the name, and add it to your hand.
+
+    All Finish Submissions have the added text: "Your opponent''s Breakout rolls are -1."
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
   tags: []
@@ -113803,6 +114330,20 @@
 
     This card counts as 2 Lead Grapples in play.'
   tags: []
+  is_stop: true
+- name: Middling Minions (ALT-1)
+  db_uuid: b7d48098f97042338b5591fc2e35181c
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 26
+  card_text: 'Stop any Submission.
+
+    This card counts as 2 Lead Grapples in play.'
+  artist: Widodo
+  art_year: 2026
+  tags: []
+  alt_art_of: f4d12cb103044b868907426757e49f06
   is_stop: true
 - name: Blindside Backbreaker
   db_uuid: 479d744858fd46358d49e00798ecb0bf
@@ -116744,6 +117285,18 @@
   card_text: Each player randomly buries 1 card in their hand.  Draw 2 cards.
   tags: []
   text_lines_count: 3
+- name: Snap German Suplex (ALT-1)
+  db_uuid: 37bf3b2cf7534c9d949ff549700beea7
+  srgpc_url: https://www.srgpc.net/cards/8/snap-german-suplex/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Each player randomly buries 1 card in their hand.  Draw 2 cards.
+  art_year: 2026
+  tags: []
+  alt_art_of: 3666d14c9c2f4cc990eb87a550472600
+  text_lines_count: 3
 - name: Boss-Rate Uprising
   db_uuid: d45ffac567f04b7abaaf3dc175d8c045
   srgpc_url: https://www.srgpc.net/8-boss-rate-uprising/
@@ -117698,6 +118251,20 @@
     - Holiday Wrapping Paper
   wants_keywords:
     - Wrapping Paper
+- name: Made To Be Champ
+  db_uuid: 2b541cb653d64236b4800977c047080f
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 16
+  card_text: 'Cannot be stopped by "Derailed".
+
+    If you have another Follow Up in play, add 1 card from your discard pile to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_strike: 8
 - name: Turn Up The Holiday Wrapping Paper
   db_uuid: 3884f43d1cfc472db0dee6ad499d4b75
   srgpc_url: https://www.srgpc.net/cards/13/turn-up-the-holiday-wrapping-paper/
@@ -117753,6 +118320,20 @@
   wants_keywords:
     - Wrapping Paper
   is_stop: true
+- name: Sky Dive From The Crowd
+  db_uuid: c0790800aedf4ca3933df82157b04a3a
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 13
+  card_text: 'Search your deck or discard pile for a Strike and add it to your hand.
+
+    You may re-roll your next turn roll.'
+  artist: Kieran Squires
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_agility: 8
 - name: Gathering The Holiday Wrapping Paper
   db_uuid: cae5087146344eff8bdebaedb793cbd8
   srgpc_url: https://www.srgpc.net/cards/10/gathering-the-holiday-wrapping-paper/
@@ -117792,6 +118373,23 @@
   wants_keywords:
     - Holiday
     - Wrapping Paper
+- name: Clear The Way
+  db_uuid: 6dbe961ee074463287f31d90fa8a4725
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'After you recharge: Add this card from your discard pile to your hand.
+
+    Add 1 card from your discard pile to your hand.
+
+    Your opponent discards 1 card from their hand.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_strike: 10
+    - min_agility: 9
 - name: Killer Goats
   db_uuid: e6236522e07744d9a64f5566316157de
   srg_url: https://supershowthegame.com/product/killer-goats-bundle/
@@ -119263,6 +119861,24 @@
   tags: []
   text_lines_count: 6
   is_stop: true
+- name: Sonar Mapping
+  db_uuid: acdf74f37d434479a6d24af7d92364a9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'Stop any Follow Up Strike.
+
+    Download 1 of your cards or your opponent''s cards.
+
+    (Search the deck for 1 card and put it in their discard pile.)'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_technique: 10
+    - min_submission: 9
+  is_stop: true
 - name: Swift Spear
   db_uuid: 39ad99952b2140c589e745db03615110
   srgpc_url: https://www.srgpc.net/cards/5/swift-spear/
@@ -119294,6 +119910,22 @@
   text_lines_count: 5
   wants_keywords:
     - Ladder
+- name: Conjure Cast
+  db_uuid: f170e12fb031405499576b9ed42140a4
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 3
+  card_text: 'Stop any Lead Strike.
+
+    Conjure 1: (Search your deck for 1 card and add it to your hand. Shuffle your deck.)'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_submission: 10
+    - min_technique: 9
+  is_stop: true
 - name: Swift Takedown
   db_uuid: a9a97c146f894e1996e5a24ed312da57
   srgpc_url: https://www.srgpc.net/2-swift-takedown/
@@ -122146,6 +122778,15 @@
 
     Ignore "During your turn" in the text of your Gimmick until the end of the turn.'
   tags: []
+- name: Stealing The Gold With The Herd
+  db_uuid: 0ff540d318944120b09dd00f299b8e5c
+  card_type: EntranceCard
+  card_text: 'Once per match:
+
+    When your opponent rolls 10 for their turn roll, your turn roll is +2.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
 - name: The Good Brothers
   db_uuid: 0a1969f947ed4ca3936079cc88de22b1
   srgpc_url: https://www.srgpc.net/competitor-the-good-brothers/
@@ -122745,6 +123386,20 @@
   deck_card_number: 18
   card_text: For each Submission you have in play, choose up to 1 non-Finish card in your opponent's discard pile and put it into play.
   tags: []
+- name: Master Stretch
+  db_uuid: 522f5a9189db44d0808b8ef9deda24ec
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: 'Cannot be stopped by "Rejected!".
+
+    If you have another Follow Up in play, add 1 card from your discard pile to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_submission: 8
 - name: Drago Nightmare
   db_uuid: 3acd69c448ed41be9e752a17fa1631ce
   srgpc_url: https://www.srgpc.net/competitor-drago-nightmare/
@@ -124306,6 +124961,7 @@
     - da1d276c18264d2faad39c194e713876
     - dcb7dbb4530643f5aabd135a09d19188
     - 8cfe1d19e20e401eac9c1f6e92fe1a8e
+    - 801aa77f566a4bc3946987a3048f49eb
   help_wanted: No finishes recorded.
 - name: Dark Prince
   db_uuid: ae95b81af9624a8e90ab8524dcc352ae
@@ -126110,6 +126766,21 @@
   tags: []
   requirements:
     - min_grapple: 8
+- name: Rushing Barrage
+  db_uuid: 8682e3bee21e4e47b13352ea8f7468c8
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 17
+  card_text: 'Rush 2 [Warrior Card]: (For each Warrior card you have in play, draw 2 cards).
+
+    When you stop a card, your next turn roll is +1.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_grapple: 10
+    - min_power: 9
 - name: Diving Knee Drop (Grapple)
   db_uuid: d4060f5b0cfa4adfadf5ef8f9d3dfa4f
   spotlight: true
@@ -126124,6 +126795,23 @@
   tags: []
   requirements:
     - min_grapple: 8
+- name: Smoke Screen
+  db_uuid: a35ec34e2255429fbdb0641d4f2e37a0
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Stun: (The next card your opponent hits has blank text).
+
+    Recover 2.
+
+    If stopped, Stun, Recover 1, and draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_agility: 10
+    - min_strike: 9
 - name: Decollating Neckbreaker (Grapple)
   db_uuid: 4c8c84eb89c94b48aa176403d91f4528
   srgpc_url: https://www.srgpc.net/cards/29/decollating-neckbreaker/
@@ -126154,6 +126842,19 @@
   requirements:
     - min_power: 8
   is_stop: true
+- name: Buried Alive
+  db_uuid: 50c1798c9b94429db29955bf2175a655
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: 'Bind: (Your opponent cannot draw cards for their effects. They cannot add cards from their discard pile to their hand.)'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  requirements:
+    - min_power: 10
+    - min_grapple: 9
 - name: Vanilla Gorilla (Super Lucha)
   db_uuid: f408f83a2cb04974862078fb652f7689
   srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/
@@ -126387,3 +127088,24 @@
     - crime-wave
   related_cards:
     - 34ebfdc467c84adf90e7e2e282732c96
+- name: King Of The Slums
+  db_uuid: 801aa77f566a4bc3946987a3048f49eb
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Agility
+
+    +4 to Grapple
+
+    When this card is in your discard pile: If your Power would be decreased, it is instead increased.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  logos:
+    - tytan
+  related_cards:
+    - 6868fc4520954fd4a3ca756d11b59d18
+    - 8e1d6c9a560240b9a699e2163b6b1583
+    - fa0211f0ce5542198f9bac23f3e017b7
+    - 5986f2e7ffcb48ba83125c8b07711e56

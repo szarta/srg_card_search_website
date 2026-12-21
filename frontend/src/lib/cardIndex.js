@@ -24,11 +24,12 @@ const CATEGORY_ORDER = {
   MainDeckCard: 4,
   SpectacleCard: 5,
   CrowdMeterCard: 6,
+  TurningPointCard: 7,
 };
 const SINGLE = "SingleCompetitorCard";
 const TORNADO_TRIO = new Set(["TornadoCompetitorCard", "TrioCompetitorCard"]);
 const MAIN = "MainDeckCard";
-const OTHER = new Set(["EntranceCard", "SpectacleCard", "CrowdMeterCard"]);
+const OTHER = new Set(["EntranceCard", "SpectacleCard", "CrowdMeterCard", "TurningPointCard"]);
 const ATK_TYPES = new Set(["Strike", "Grapple", "Submission"]);
 const PLAY_ORDERS = new Set(["Lead", "Followup", "Finish"]);
 const STAT_OPS = {

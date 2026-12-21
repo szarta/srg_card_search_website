@@ -27,6 +27,7 @@
     <ul class="chips">
       <li class="chip">{{ type_label }}</li>
       {% if c.get('division') %}<li class="chip">{{ c.division }}</li>{% endif %}
+      {% if c.get('class') %}<li class="chip">{{ c['class'] }} class</li>{% endif %}
       {% if dnum is not none %}<li class="chip">Deck #{{ dnum }}</li>{% endif %}
       {% if c.get('atk_type') %}<li class="chip">{{ c.atk_type }}</li>{% endif %}
       {% if c.get('play_order') %}<li class="chip">{{ c.play_order }}</li>{% endif %}

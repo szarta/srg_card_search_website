@@ -496,6 +496,7 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
             <option value="EntranceCard">Entrance</option>
             <option value="SpectacleCard">Spectacle</option>
             <option value="CrowdMeterCard">Crowd Meter</option>
+            <option value="TurningPointCard">Turning Point</option>
           </select>
         </Labeled>
 

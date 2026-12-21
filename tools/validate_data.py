@@ -130,7 +130,7 @@ def check_capitals(cards):
             out.append(
                 (
                     c,
-                    f"lower-case {', '.join(repr(w) for w in low)} → \"{' '.join(fixed)}\"",
+                    f'lower-case {", ".join(repr(w) for w in low)} → "{" ".join(fixed)}"',
                 )
             )
     return out
@@ -221,6 +221,20 @@ def check_stats(cards):
     return out
 
 
+# Iku Zo classes (archetypes): a competitor's 10 and 9, or a gimmick that names the class
+CLASSES = ("Assassin", "Cyber", "Goliath", "Gunslinger", "Summoner", "Warrior")
+
+
+def class_problem(c):
+    """Turning Point cards have one of the classes; no other card has one."""
+    cls, tp = c.get("class"), c["card_type"] == "TurningPointCard"
+    if tp and cls not in CLASSES:
+        return f"class {cls!r}: expected one of {', '.join(CLASSES)}"
+    if cls and not tp:
+        return "has a class, which only Turning Point cards have"
+    return None
+
+
 def check_fields(cards):
     out = []
     for c in cards:
@@ -239,6 +253,8 @@ def check_fields(cards):
             missing = [s for s in STATS if c.get(s) is None]
             if missing:
                 out.append((c, f"missing stat(s) {', '.join(missing)}"))
+        if problem := class_problem(c):
+            out.append((c, problem))
         if c.get("requirements") and t not in SKILL_REQ_TYPES:
             out.append(
                 (

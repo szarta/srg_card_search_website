@@ -70,6 +70,7 @@ TYPE_LABELS = {
     "MainDeckCard": "Main Deck",
     "SpectacleCard": "Spectacle",
     "CrowdMeterCard": "Crowd Meter",
+    "TurningPointCard": "Turning Point",
 }
 COMPETITOR_TYPES = {
     "SingleCompetitorCard",
@@ -176,6 +177,7 @@ def api_card(c: dict, by_uuid: dict, depth: int = 0) -> dict:
         "art_photo": bool(c.get("art_photo", False)),
         **{s: c.get(s) for s in STATS},
         "division": c.get("division"),
+        "class": c.get("class"),
         "related_cards": [],
         "related_finishes": [],
     }

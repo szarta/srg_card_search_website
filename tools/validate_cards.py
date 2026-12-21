@@ -18,6 +18,7 @@ VALID_CARD_TYPES = {
     "EntranceCard",
     "SpectacleCard",
     "CrowdMeterCard",
+    "TurningPointCard",
 }
 
 # Valid values for specific fields

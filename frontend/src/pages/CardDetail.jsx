@@ -194,6 +194,7 @@ function CardInfoTable({ card, isCompetitor, stats }) {
           </InfoRow>
           <InfoRow label="Banned" show={!!card.is_banned}>Yes</InfoRow>
           <InfoRow label="Division" show={!!card.division}>{card.division}</InfoRow>
+          <InfoRow label="Class" show={!!card.class}>{card.class}</InfoRow>
           {card.card_text && (
             <tr>
               <td className="w-32 pr-4 py-2 font-semibold text-right align-top">Rules</td>

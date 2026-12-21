@@ -145,7 +145,7 @@ class Page:
 
 def _drop_ruling_marks(text: str) -> str:
     def repl(m: re.Match) -> str:
-        return " (awaiting SRG's confirmation)" if "awaiting" in m.group(0) else ""
+        return " (awaiting confirmation)" if "awaiting" in m.group(0) else ""
 
     return _RULING.sub(repl, text)
 

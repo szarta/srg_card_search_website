@@ -28310,7 +28310,7 @@
 
     Add 1 Strike and 1 Submission from your discard pile to your hand, or your next turn roll is +1.'
   tags: []
-- name: Monkey Flip
+- name: Monkey Flip (Grapple)
   db_uuid: 28d620b44db2437e86a016a37e3b9505
   srgpc_url: https://www.srgpc.net/cards/23/monkey-flip/
   card_type: MainDeckCard
@@ -28321,6 +28321,8 @@
 
     The next time you roll that skill, draw 1 card.'
   tags: []
+  requirements:
+    - min_grapple: 8
 - name: Norseman's Fury (Grapple)
   db_uuid: 2f3b89e0937249588762eccbaae31699
   spotlight: true
@@ -29515,7 +29517,7 @@
 
     Bury 2 cards in your discard pile.'
   tags: []
-- name: Pin To The Wall
+- name: Pin To The Wall (Submission)
   db_uuid: da0099e73b9344f9a3197a13652623ec
   srgpc_url: https://www.srgpc.net/cards/24/pin-to-the-wall/
   card_type: MainDeckCard
@@ -29526,6 +29528,8 @@
 
     The next time you roll that skill, draw 1 card.'
   tags: []
+  requirements:
+    - min_submission: 8
 - name: Pineapple Express
   db_uuid: 9e348c71219044758bf484517893ab3b
   srgpc_url: https://www.srgpc.net/cards/24/pineapple-express/

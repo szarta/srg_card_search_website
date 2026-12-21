@@ -42,7 +42,7 @@
       <li><span class="stat-label">{{ s }}</span><span class="stat-value">{{ c[s] if c.get(s) is not none else "–" }}</span></li>{% endfor %}
     </ul>
     {% endif %}
-    {% if c.get('card_text') %}<section class="card-section"><h2>Rules</h2><p class="rules">{{ c.card_text }}</p></section>{% endif %}
+    {% if c.get('card_text') %}<section class="card-section"><h2>Rules</h2><p class="rules">{{ c.card_text|link_keywords }}</p></section>{% endif %}
     {% if skill and skill.card %}{% set i = skill.card %}{% set L = skill.label %}
     <section class="card-section"><h2>Skill requirement</h2>
       <ul class="req-list">{% for st, v in i.reqs %}

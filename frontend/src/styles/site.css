@@ -606,3 +606,9 @@ details.more[open] summary { margin-bottom: 0.75rem; }
   .rules-toc { position: static; max-height: none; }
   .rules-toc ol { display: none; }  /* "All rules" and the pager cover it on a phone */
 }
+/* Rules keywords linked from card text, and their rows on the keywords page */
+.rule-keyword { color: var(--link); text-decoration: underline dotted; text-underline-offset: 0.2em; font-weight: 600; }
+.rule-keyword:hover { color: var(--text); text-decoration-style: solid; }
+.rules-table tr[id] { scroll-margin-top: 80px; }
+.rules-table tr:target td { background: var(--surface-2); }
+.rules-table tr:target td:first-child { box-shadow: inset 3px 0 0 var(--gold); }

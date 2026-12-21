@@ -406,6 +406,8 @@ def make_env(w: Writer) -> Environment:
 
     # Shared site stylesheet (also imported by the React app), content-hashed
     # under assets/ so it can be cached like the SPA's own bundles.
+    env.filters["link_keywords"] = rules_pages.link_keywords
+    rules_pages.check_js_keywords(ROOT / "frontend/src/lib/ruleKeywords.js")
     site_css = (ROOT / "frontend/src/styles/site.css").read_bytes()
     css_name = f"assets/site.{hashlib.sha256(site_css).hexdigest()[:12]}.css"
     w.write(css_name, site_css)

@@ -19,6 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import markdown
+from markupsafe import Markup, escape
 
 # Reading order: (slug, short label, one-line summary for the index and the
 # page's meta description).
@@ -107,6 +108,25 @@ SOURCE_TAGS = {
     "GD": "get-diced's ruling",
     "SIM": "get-diced's match engine",
 }
+# Rules keywords: one-word rules printed on newer cards, each explained on
+# Understanding Keywords. Card text links them there (link_keywords). Keep in
+# step with frontend/src/lib/ruleKeywords.js; the build checks.
+KEYWORDS = (
+    "Bind",
+    "Break",
+    "Conjure",
+    "Download",
+    "Recharge",
+    "Recover",
+    "Rush",
+    "Stun",
+)
+KEYWORDS_PAGE = "/rules/understanding-keywords"
+_KEYWORD = re.compile(r"\b(" + "|".join(KEYWORDS) + r")\b")
+_KEYWORD_ROW = re.compile(r"<tr>(\s*<td><strong>(" + "|".join(KEYWORDS) + r")\b)")
+# A quoted name ('with "Rush" in the name') is a name keyword, not a rule.
+_QUOTED = re.compile(r'("[^"\n]*"|\u201c[^\u201d\n]*\u201d)')
+
 _TAG = re.compile(r"\[(" + "|".join(map(re.escape, SOURCE_TAGS)) + r")\]")
 _RULING = re.compile(r"\s*\(Brandon,[^)]*\)")
 _PAGE_LINK = re.compile(r'href="([a-z0-9-]+)\.md(#[^"]*)?"')
@@ -155,6 +175,9 @@ def render(slug: str, label: str, summary: str, text: str) -> Page:
     html = html.replace('href="/rules/README"', 'href="/rules"')
     html = _EXTERNAL.sub(r'<a href="\1" rel="noopener"', html)
     html = _TAG.sub(_tag_link, html)
+    html = _KEYWORD_ROW.sub(
+        lambda m: f'<tr id="keyword-{m.group(2).lower()}">{m.group(1)}', html
+    )
     html = html.replace("<table>", '<div class="rules-table"><table>').replace(
         "</table>", "</table></div>"
     )
@@ -177,3 +200,38 @@ def load(folder: Path) -> list[Page]:
             " (run `invoke rules`, or add the page to rules_pages.ORDER)"
         )
     return [render(s, label, summ, files[s].read_text()) for s, label, summ in ORDER]
+
+
+def keyword_anchor(word: str) -> str:
+    return f"{KEYWORDS_PAGE}#keyword-{word.lower()}"
+
+
+def link_keywords(text: str | None) -> Markup:
+    """Card text, HTML-escaped, with each rules keyword outside quotes linked
+    to its explanation on the rules page."""
+    out = []
+    for i, part in enumerate(_QUOTED.split(text or "")):
+        if i % 2:  # a quoted name
+            out.append(str(escape(part)))
+            continue
+        pos = 0
+        for m in _KEYWORD.finditer(part):
+            out.append(str(escape(part[pos : m.start()])))
+            word = m.group(1)
+            out.append(
+                f'<a class="rule-keyword" href="{keyword_anchor(word)}" '
+                f'title="{word}: see Understanding Keywords">{word}</a>'
+            )
+            pos = m.end()
+        out.append(str(escape(part[pos:])))
+    return Markup("".join(out))
+
+
+def check_js_keywords(js: Path) -> None:
+    """The app's copy of KEYWORDS must match (frontend/src/lib/ruleKeywords.js)."""
+    m = re.search(r"RULE_KEYWORDS = \[([^\]]*)\]", js.read_text())
+    found = tuple(re.findall(r'"([A-Za-z]+)"', m.group(1))) if m else ()
+    if found != KEYWORDS:
+        raise SystemExit(
+            f"{js}: keywords {found} differ from rules_pages.KEYWORDS {KEYWORDS}"
+        )

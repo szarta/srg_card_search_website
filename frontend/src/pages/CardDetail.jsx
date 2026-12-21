@@ -5,6 +5,7 @@ import { slugify } from "../lib/slug";
 import SEO from "../components/SEO";
 import JsonLd from "../components/JsonLd";
 import { cardJsonUrl, cardSlug } from "../lib/cardIndex";
+import { splitKeywords, keywordHref } from "../lib/ruleKeywords";
 
 /* ----- constants outside the component (no eslint deps warnings) ----- */
 const COMPETITOR_TYPES = [
@@ -41,6 +42,19 @@ const formatRequirement = (req) => {
     .join(", ");
 };
 
+
+// Card text with each rules keyword linked to its explanation (see lib/ruleKeywords.js).
+function KeywordText({ text }) {
+  return splitKeywords(text).map((p, i) =>
+    typeof p === "string" ? (
+      p
+    ) : (
+      <a key={i} className="rule-keyword" href={keywordHref(p.keyword)} title={`${p.keyword}: see Understanding Keywords`}>
+        {p.keyword}
+      </a>
+    ),
+  );
+}
 function getOrigin() {
   return typeof window !== "undefined" && window.location?.origin
     ? window.location.origin
@@ -198,7 +212,7 @@ function CardInfoTable({ card, isCompetitor, stats }) {
           {card.card_text && (
             <tr>
               <td className="w-32 pr-4 py-2 font-semibold text-right align-top">Rules</td>
-              <td className="whitespace-pre-wrap text-sm py-2">{card.card_text}</td>
+              <td className="whitespace-pre-wrap text-sm py-2"><KeywordText text={card.card_text} /></td>
             </tr>
           )}
           {card.requirements && card.requirements.length > 0 && (

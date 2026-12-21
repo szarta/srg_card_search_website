@@ -17196,6 +17196,7 @@
     - min_submission: 10
     - min_technique: 9
   alt_art_of: 6f992635e10e4478838254efbc1d4526
+  text_lines_count: 4
 - name: Ready To Rumble
   db_uuid: 09f77610a2ec48f5ac653ffbd8c8fbc2
   srg_url: https://supershowthegame.com/product/12-ready-to-rumble/
@@ -17744,6 +17745,7 @@
   tags: []
   requirements:
     - min_technique: 8
+  text_lines_count: 3
 - name: Cosmic Sheep Elbow
   db_uuid: b6ccd22bb6c849b8a97eb06439da3c8d
   srgpc_url: https://www.srgpc.net/cards/13/cosmic-sheep-elbow/
@@ -18924,6 +18926,7 @@
   tags: []
   requirements:
     - min_agility: 8
+  text_lines_count: 3
 - name: Cheat To Win
   db_uuid: 5c567ab9e4f44743a792e3c92220e31b
   srgpc_url: https://www.srgpc.net/cards/14/cheat-to-win/
@@ -18983,6 +18986,7 @@
     - min_grapple: 9
   alt_art_of: 481837b6748045d6a46e524d24c2824a
   is_stop: true
+  text_lines_count: 5
 - name: Corner Snake Eyes
   db_uuid: 353c577e950b40e48cde04d6198a46a3
   srgpc_url: https://www.srgpc.net/cards/14/corner-snake-eyes/
@@ -20696,6 +20700,7 @@
   tags: []
   requirements:
     - min_power: 8
+  text_lines_count: 3
 - name: Rope Break
   db_uuid: 910aab0a7e374b969d2d698e92dafdac
   srgpc_url: https://www.srgpc.net/cards/15/rope-break-njpw/
@@ -22467,6 +22472,7 @@
   artist: Manal O
   art_year: 2026
   tags: []
+  text_lines_count: 6
 - name: Cosmic Suplex
   db_uuid: daa8dddd174b41f19b9555b15562ba33
   srgpc_url: https://www.srgpc.net/cards/17/cosmic-suplex/
@@ -23572,6 +23578,7 @@
   artist: Michael Denoya
   art_year: 2026
   tags: []
+  text_lines_count: 6
 - name: Figure-4 Leg Lock
   db_uuid: db40d60bfeb44e4aa95b7c1725197097
   srgpc_url: https://www.srgpc.net/cards/18/figure-4-leg-lock/
@@ -25029,6 +25036,7 @@
     - min_strike: 9
   alt_art_of: d3fc42e3a9c145749b4b2216e410dfa3
   is_stop: true
+  text_lines_count: 3
 - name: Power Punching
   db_uuid: 518c88dc8f0e4902b9342cb3b40280e7
   srgpc_url: https://www.srgpc.net/cards/19/power-punching/
@@ -25338,6 +25346,7 @@
   artist: Manal O
   art_year: 2025
   tags: []
+  text_lines_count: 3
 - name: The 718 (Agility)
   db_uuid: d0b0c27841854f7ca8ed6b64fa01c7d4
   card_type: MainDeckCard
@@ -26139,7 +26148,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'Look at your opponent''s hand, they bury all Submission cards.
+  card_text: 'Look at your opponent''s hand, they bury all Submissions.
 
     +3 to your next turn roll.'
   artist: Val Tarroza
@@ -26148,6 +26157,7 @@
   requirements:
     - min_power: 8
   alt_art_of: 7c49b4a11b364873af1c67cd03273f64
+  text_lines_count: 3
 - name: Release German Suplex (V2)
   db_uuid: a69f7f4cd9074ac8a54b4cb6dd9e9bd5
   srgpc_url: https://www.srgpc.net/cards/20/release-german-suplex/
@@ -26651,6 +26661,7 @@
   artist: Lada
   art_year: 2019
   tags: []
+  text_lines_count: 3
 - name: Armbar Over The Top (V2)
   db_uuid: bc5249d8841a415d8007cfb7bb9c4167
   card_type: MainDeckCard
@@ -28582,6 +28593,7 @@
   art_year: 2026
   tags: []
   alt_art_of: 9660c331904246c099c57b5d811b7459
+  text_lines_count: 5
 - name: Targeted Aggression
   db_uuid: be1eba150a6b41a39e438c52283fc1e6
   srgpc_url: https://www.srgpc.net/cards/22/targeted-aggression/
@@ -29872,6 +29884,7 @@
   weapon_line:
     - Table
   alt_art_of: dd1cdbf9a8e44ffcace7d828a13966aa
+  text_lines_count: 4
 - name: Set Up The Trash Can
   db_uuid: 2bd87f3076ac4a83b61813f51562ea17
   srgpc_url: https://www.srgpc.net/cards/23/set-up-the-trash-can/
@@ -30091,6 +30104,7 @@
     - Old School Wave 1
     - Old School Wave 2
   alt_art_of: 563ee7f0720a4dff84f4f05420fc5f94
+  text_lines_count: 3
 - name: Top Rope Drop
   db_uuid: 88b3f3705fd544cf876553cf9103cdd7
   srgpc_url: https://www.srgpc.net/cards/23/top-rope-drop/
@@ -30522,6 +30536,7 @@
   art_year: 2026
   tags: []
   alt_art_of: 6aa7c08a48ba49c3baca127d5880cd0b
+  text_lines_count: 5
 - name: Divergence Singularity
   db_uuid: d094ff94a70449e98ccffec708559c21
   srgpc_url: https://www.srgpc.net/cards/24/divergence-singularity/
@@ -123192,6 +123207,7 @@
   requirements:
     - min_strike: 10
     - min_agility: 9
+  text_lines_count: 6
 - name: Killer Goats
   db_uuid: e6236522e07744d9a64f5566316157de
   srg_url: https://supershowthegame.com/product/killer-goats-bundle/
@@ -124774,6 +124790,7 @@
     - min_submission: 10
     - min_technique: 9
   is_stop: true
+  text_lines_count: 4
 - name: Swift Takedown
   db_uuid: a9a97c146f894e1996e5a24ed312da57
   srgpc_url: https://www.srgpc.net/2-swift-takedown/
@@ -131875,6 +131892,7 @@
   requirements:
     - min_grapple: 10
     - min_power: 9
+  text_lines_count: 5
 - name: Diving Knee Drop (Grapple)
   db_uuid: d4060f5b0cfa4adfadf5ef8f9d3dfa4f
   spotlight: true
@@ -131907,6 +131925,7 @@
   requirements:
     - min_agility: 10
     - min_strike: 9
+  text_lines_count: 5
 - name: Decollating Neckbreaker (Grapple)
   db_uuid: 4c8c84eb89c94b48aa176403d91f4528
   srgpc_url: https://www.srgpc.net/cards/29/decollating-neckbreaker/
@@ -131952,6 +131971,7 @@
   requirements:
     - min_power: 10
     - min_grapple: 9
+  text_lines_count: 4
 - name: Vanilla Gorilla (Super Lucha)
   db_uuid: f408f83a2cb04974862078fb652f7689
   srgpc_url: https://www.srgpc.net/competitor-vanilla-gorilla-super-lucha/

@@ -4432,7 +4432,7 @@
   deck_card_number: 28
   card_text: '+2 to Strike
 
-    Your Finish roll is +1 for each card you have in paly with "Over the Top" in the name.'
+    Your Finish roll is +1 for each card you have in play with "Over the Top" in the name.'
   tags: []
   logos:
     - lux-dazzlewing
@@ -5361,7 +5361,7 @@
   deck_card_number: 8
   card_text: 'Add 1 Lead from your discard pile to your hand.
 
-    When your opponent forces you to burn any number of cards from your hand, draw 1 card.'
+    When your opponent forces you to bury any number of cards from your hand, draw 1 card.'
   artist: Gary Radziak
   art_year: 2019
   tags: []
@@ -6173,7 +6173,7 @@
 
     +2 to Submission
 
-    If your opponent flipped a card for your gimmick, this card is also a Lead until the end of your turn.
+    If your opponent flipped a card for your gimmick, this card is also a Lead until the end of the turn.
 
     Your opponent randomly discards 1 card from their hand.'
   artist: Michael Denoya
@@ -6260,7 +6260,7 @@
 
     +2 to Agility
 
-    When your opponent''s turn roll is 5, this card is a Follow Up.'
+    When your opponent''s turn roll is 5, this card is also a Follow Up.'
   artist: Arnav Panda
   art_year: 2020
   tags: []
@@ -6549,6 +6549,7 @@
     - 8a2c698512ed4874aa6f19f38e182e21
     - 6bcb9ae282594a7e918a8a5c45622e3a
     - fa04c0bfe4f748ec82e7168ce00d4e82
+    - 1586c5f1269848cebbb601fc82bde532
 - name: Dread Pirate Tech Support (V2)
   db_uuid: 8dc8327cc95f423aa5b8ac3acf2a4fb4
   srgpc_url: https://www.srgpc.net/competitor-dread-pirate-tech-support-scallywag/
@@ -6583,6 +6584,7 @@
     - 8a2c698512ed4874aa6f19f38e182e21
     - fa04c0bfe4f748ec82e7168ce00d4e82
     - 6bcb9ae282594a7e918a8a5c45622e3a
+    - 1586c5f1269848cebbb601fc82bde532
 - name: Pirate Bay Torrent
   db_uuid: da8b7c809226422ba2a4c0b03b0f546a
   srg_url: https://supershowthegame.com/product/dread-pirate-tech-support/
@@ -6590,7 +6592,7 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: 'Choose 1 card in your opponent''s discard pile: This card copies its text until the end of the turn.  If you rolled Technique or Agility for your turn roll, you may choose a card in your discard pile instead.'
+  card_text: 'Choose 1 card in your opponent''s discard pile: This card copies its text until the end of the turn.  If you rolled Agility or Technique for your turn roll, you may choose a card in your discard pile instead.'
   artist: Michael Denoya
   art_year: 2020
   tags: []
@@ -6601,7 +6603,7 @@
     - 8dc8327cc95f423aa5b8ac3acf2a4fb4
     - cabf020eb091401fa5e705bcd00feadf
   text_lines_count: 6
-- name: The Pirate Code
+- name: The Pirate Code (V1)
   db_uuid: 8a2c698512ed4874aa6f19f38e182e21
   srg_url: https://supershowthegame.com/product/dread-pirate-tech-support/
   card_type: MainDeckCard
@@ -6612,7 +6614,7 @@
 
     +2 to Grapple
 
-    If you used your Gimmick this turn, this card is also a Lead.'
+    If you used your Gimmick this turn, this card is also a Follow Up.'
   artist: Michael Denoya
   art_year: 2020
   tags: []
@@ -6623,6 +6625,26 @@
     - 8dc8327cc95f423aa5b8ac3acf2a4fb4
     - cabf020eb091401fa5e705bcd00feadf
   text_lines_count: 4
+- name: The Pirate Code (V2)
+  db_uuid: 1586c5f1269848cebbb601fc82bde532
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Agility
+
+    +2 to Grapple
+
+    If you used your Gimmick this turn, this card is also a Lead.'
+  artist: Juan Pablo Massa
+  art_year: 2025
+  tags: []
+  logos:
+    - dread-pirate-tech-support
+  related_cards:
+    - d2b10108b44646b4b6527e2d8b8f6de5
+    - 8dc8327cc95f423aa5b8ac3acf2a4fb4
+    - cabf020eb091401fa5e705bcd00feadf
 - name: Gera Gera no Shanghai
   db_uuid: fa04c0bfe4f748ec82e7168ce00d4e82
   spotlight: true
@@ -8529,7 +8551,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
-  card_text: 'When you roll Grapple for your next turn roll; draw 1 card.
+  card_text: 'When you roll Grapple for your turn roll; draw 1 card.
 
     If your next turn roll is Grapple, draw 1 card.'
   artist: Arnav Panda
@@ -8571,7 +8593,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 2
-  card_text: Choose 1 card your opponent has in play an discard it.
+  card_text: Choose 1 card your opponent has in play and discard it.
   tags:
     - Super Lucha
   text_lines_count: 2
@@ -11144,7 +11166,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 5
-  card_text: Flip cards until your flip a Grapple, add that Grapple to your hand.
+  card_text: Flip cards until you flip a Grapple, add that Grapple to your hand.
   artist: Lada
   art_year: 2017
   tags:
@@ -11690,7 +11712,7 @@
   deck_card_number: 6
   card_text: 'Stop any Follow Up Strike.
 
-    Flip cards until your flip a Submission, add that Submission to your hand.'
+    Flip cards until you flip a Submission, add that Submission to your hand.'
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -14247,7 +14269,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  card_text: Draw 1 card or shuffle 4 cards from your discard pile into your deck.
   tags: []
   text_lines_count: 3
 - name: Face Wash
@@ -14675,7 +14697,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Your may play 1 extra card this turn, or if you have less cards in your hand than your opponent draw 2 cards.
+  card_text: You may play 1 extra card this turn, or if you have less cards in your hand than your opponent draw 2 cards.
   artist: Widodo
   art_year: 2019
   tags: []
@@ -16000,7 +16022,7 @@
   deck_card_number: 11
   card_text: 'If you have another Lead in play, look at the top 3 cards of your deck.
 
-    Add 1 card to your hand, put the others back on the top or bottom in any order.'
+    Add 1 card to your hand, put the others back on the top or bottom of your deck in any order.'
   tags:
     - Old School Wave 1
     - Old School Wave 2
@@ -18117,7 +18139,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 13
-  card_text: Look at your opponents hand, choose 1 Grapple and put it on top of their deck.
+  card_text: Look at your opponent's hand, choose 1 Grapple and put it on top of their deck.
   artist: Michael Denoya
   art_year: 2021
   tags: []
@@ -19256,7 +19278,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: If you have a Strike in play, add 1 card fro myour discard pile to your hand.
+  card_text: If you have a Strike in play, add 1 card from your discard pile to your hand.
   artist: Arnav Panda
   art_year: 2021
   tags: []
@@ -19443,7 +19465,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Your opponent''s next turn roll is -2.
+  card_text: 'Your opponent''s next roll is -2.
 
     If this is a Steel Cage or Liger''s Den match and the Crowd Meter is 2 or greater, this card is also a Finish.'
   artist: Val Tarroza
@@ -21657,7 +21679,7 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 16
-  card_text: If you opponent has a Stop in play, choose 1 card your opponent has in play and discard it.
+  card_text: If your opponent has a Stop in play, choose 1 card your opponent has in play and discard it.
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -25490,7 +25512,7 @@
   deck_card_number: 20
   card_text: 'If your opponent has another Submission in play, stop any Finish Submission.
 
-    Draw 1 card.'
+    Draw 2 cards.'
   tags:
     - Super Lucha
   is_stop: true
@@ -25702,7 +25724,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'Your opponent buries 1 randomly card in their hand.
+  card_text: 'Your opponent buries 1 random card in their hand.
 
     Discard 1 card your opponent has in play.'
   artist: Lada
@@ -27614,7 +27636,7 @@
   deck_card_number: 22
   card_text: 'Draw the bottom 2 cards of your deck.
 
-    If either play rolls Strike for their turn roll, their turn roll is -1.'
+    If either player rolls Strike for their turn roll, their turn roll is -1.'
   tags: []
   text_lines_count: 5
 - name: A Shot In The Dark
@@ -28935,7 +28957,7 @@
   deck_card_number: 23
   card_text: 'Draw the bottom 2 cards of your deck.
 
-    If either play rolls Grapple for their turn roll, their turn roll is -1.'
+    If either player rolls Grapple for their turn roll, their turn roll is -1.'
   tags: []
   text_lines_count: 5
 - name: Ace Crusher
@@ -29826,7 +29848,7 @@
   deck_card_number: 23
   card_text: 'Flip 6 cards.
 
-    You may play an additional card this turn.'
+    You may play 1 additional card this turn.'
   artist: Ahmed Rashad
   art_year: 2024
   tags: []
@@ -29900,7 +29922,7 @@
   deck_card_number: 23
   card_text: 'Look at your opponent''s hand.  Choose 1 Follow Up and discard it.
 
-    If this is a Steel Cage match, you may discard 1 card fro myour hand and your opponent buries the chosen card instead.'
+    If this is a Steel Cage match, you may discard 1 card from your hand and your opponent buries the chosen card instead.'
   artist: Val Tarroza
   art_year: 2021
   tags: []
@@ -30127,7 +30149,7 @@
   deck_card_number: 24
   card_text: 'Draw the bottom 2 cards of your deck.
 
-    If either play rolls Submission for their turn roll, their turn roll is -1.'
+    If either player rolls Submission for their turn roll, their turn roll is -1.'
   tags: []
   text_lines_count: 5
 - name: Any Last Words?
@@ -30738,7 +30760,7 @@
   deck_card_number: 24
   card_text: 'Flip 1 card.
 
-    Take 2 cards from your discard pile and shuffle them into your deck.  Draw 2 cards.'
+    Take 2 cards from your discard pile, shuffle them into your deck, then draw 2 cards.'
   artist: Michel Mulipola
   art_year: 2016
   tags: []
@@ -30891,7 +30913,7 @@
   deck_card_number: 24
   card_text: 'Flip 3 cards.
 
-    Add 2 Grapples from your disard pile to your hand or your next turn roll is +1.'
+    Add 2 Grapples from your discard pile to your hand or your next turn roll is +1.'
   artist: Arnav Panda
   art_year: 2021
   tags: []
@@ -31697,7 +31719,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
-  card_text: Each opponent's Gimmick is blank.
+  card_text: Your opponent's Gimmick is blank.
   artist: Juan Pablo Massa
   art_year: 2018
   tags:
@@ -32874,7 +32896,7 @@
 
     Your Finish rolls are -3.
 
-    If this is a Tag Team match, they are -6.
+    If it is a Tag Team match, they are -6.
 
     If it is a Trios match, they are -9.'
   artist: Lada
@@ -33026,7 +33048,7 @@
   atk_type: Grapple
   play_order: Lead
   deck_card_number: 26
-  card_text: 'Stop any Lead Submission or Finish Submission.
+  card_text: 'Stop any Lead Submission or any Finish Submission.
 
     Draw 1 card.'
   artist: Lada
@@ -33923,7 +33945,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 27
-  card_text: 'Stop any Follow Up Strike or Finish Strike.
+  card_text: 'Stop any Lead Strike or Finish Strike.
 
     You may force your opponent to re-roll their next turn roll.'
   tags:
@@ -37025,7 +37047,7 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: If you have a card in play with "Single", a card in play with "Double", and a card in play with "Triple" in the name, your Finish roll is +4.
+  card_text: If you have a card in play with "Single", a card in play with "Double", and a card in play with "Triple" in the name, your Finish roll is instead +4.
   artist: Michael Denoya
   art_year: 2022
   tags: []
@@ -37051,7 +37073,7 @@
 
     Each player flips 7 cards.
 
-    Shuffle any number of cards with "Run", "Swing", "Hit", or "Stetch" in the name from your discard pile into your deck.'
+    Shuffle any number of cards with "Run", "Swing", "Hit", or "Stretch" in the name from your discard pile into your deck.'
   artist: Michael Denoya
   art_year: 2022
   tags: []
@@ -37092,7 +37114,7 @@
   deck_card_number: 28
   card_text: '+3 to Strike
 
-    Look at your opponent''s hand, choose 1 Strike, 1 Submission, 1 Grapple and bury them.'
+    Look at your opponent''s hand, choose 1 Strike, 1 Submission, and 1 Grapple and bury them.'
   artist: Juan Pablo Massa
   art_year: 2019
   tags: []
@@ -37752,7 +37774,7 @@
 
     Add 1 card from your discard pile to your hand.
 
-    If your opponent ended their turn without playing a card, double these bonuses.'
+    If your opponent ended their last turn without playing a card, double these bonuses.'
   artist: Arnav Panda
   art_year: 2019
   tags: []
@@ -39355,7 +39377,7 @@
 
     If you have "Kendo Stick" in play, this card is also a Follow Up.
 
-    If Stopped, you may discard "Kendo Stick" from your hand or play, otherwise you lose this match via disqualification.'
+    If Stopped, you may discard "Kendo Stick" from your hand or in play, otherwise you lose the match via disqualification.'
   artist: Manal O
   art_year: 2020
   tags: []
@@ -42347,7 +42369,7 @@
 
     +2 to Grapple
 
-    Your opponent discards 1 card in their hand for each card you have in play with "Head" or "Skull" in the name.'
+    Your opponent discards 1 card from their hand for each card you have in play with "Head" or "Skull" in the name.'
   artist: Lada
   art_year: 2019
   tags: []
@@ -43054,6 +43076,7 @@
     - d0c784b4608d492c8453c1e6848f1119
     - 97358a0d47f04bd4a7346aec7d6451e8
     - 6fad11260e8f4618972ce5baee0f955b
+    - 174ddece9b054acc9ccecbaf9674327e
 - name: D3 (V2)
   db_uuid: 6f4af6fa97ce442c84d1e4a689647bb7
   srgpc_url: https://www.srgpc.net/cards/competitors/d3/
@@ -43078,6 +43101,7 @@
     - d0c784b4608d492c8453c1e6848f1119
     - 97358a0d47f04bd4a7346aec7d6451e8
     - 6fad11260e8f4618972ce5baee0f955b
+    - 174ddece9b054acc9ccecbaf9674327e
 - name: Contact Juggling (V1)
   db_uuid: 5d22712b4ffc4e3987a9585e7ab9ad42
   card_type: MainDeckCard
@@ -43115,8 +43139,28 @@
   related_cards:
     - 91c51b9ed3e14a0582f050716596dbd6
     - 6f4af6fa97ce442c84d1e4a689647bb7
-- name: Multiplexing
+- name: Multiplexing (V1)
   db_uuid: 63410d5bdf624f40b8ad75f7a5fc9be5
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+3 to Technique
+
+    Draw 3 cards.
+
+    Each time your opponent rolls for a Breakout roll, draw 1 card.'
+  artist: Juan Pablo Massa
+  art_year: 2022
+  tags: []
+  logos:
+    - d3
+  related_cards:
+    - 91c51b9ed3e14a0582f050716596dbd6
+    - 6f4af6fa97ce442c84d1e4a689647bb7
+  text_lines_count: 4
+- name: Multiplexing (V2)
+  db_uuid: 174ddece9b054acc9ccecbaf9674327e
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -43136,7 +43180,6 @@
   related_cards:
     - 91c51b9ed3e14a0582f050716596dbd6
     - 6f4af6fa97ce442c84d1e4a689647bb7
-  text_lines_count: 4
 - name: Claw (V1)
   db_uuid: a63f0291a2e940dfac57f3b2f9c6a567
   card_type: MainDeckCard
@@ -43845,7 +43888,7 @@
 
     Shuffle any number of cards with "Knee" or "Leg" in the name from your discard pile into your deck.
 
-    Your opponent buries 1 card from their hand for each card shuffled in +1.'
+    Your opponent buries 1 card from hand for each card shuffled in +1.'
   artist: Lada
   art_year: 2018
   tags: []
@@ -44019,7 +44062,7 @@
 
     +3 to Technique
 
-    Each time your opponent rolls for a breakout, they bury 1 random card in their hand.'
+    Each time your opponent rolls for a breakout roll, they randomly bury 1 card in their hand.'
   artist: Nunoh
   art_year: 2016
   tags: []
@@ -44461,7 +44504,7 @@
 
     +1 to Agility
 
-    Each player shuffles their hand into their deck and draws the same number of cards.'
+    Each player shuffles their hand into their deck then draws the same number of cards.'
   artist: Manal O
   art_year: 2020
   tags: []
@@ -46975,7 +47018,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: Your Submission and Technique are +2 for each Submission and Strike you have in play.
+  card_text: Your Submission and Technique skills are +2 for each Submission and each Strike you have in play.
   artist: Lada
   art_year: 2019
   tags: []
@@ -52081,7 +52124,7 @@
   deck_card_number: 29
   card_text: '+1 to Power
 
-    +1 to Grapple
+    +2 to Grapple
 
     Your opponent randomly buries a card in their hand until they bury a Strike.'
   artist: Val Tarroza
@@ -52151,7 +52194,7 @@
 
     +1 to Strike
 
-    Your opponent''s 1st breakout roll is -1 for each card you have in paly with "Crowd" in the name.
+    Your opponent''s 1st breakout roll is -1 for each card you have in play with "Crowd" in the name.
 
     Your opponent''s 2nd breakout roll is -1 for each card you have in play with "Elbow" in the name.'
   artist: Val Tarroza
@@ -52580,7 +52623,7 @@
 
     +3 to Grapple
 
-    If stopped, your opponent''s next turn rolls are -1.'
+    If stopped, your opponent''s next 2 turn rolls are -1.'
   artist: Val Tarroza
   art_year: 2024
   tags: []
@@ -57996,7 +58039,7 @@
 
     +1 to Grapple
 
-    If your opponent rolled the same skill for your turn roll, this card is also a Lead.'
+    If you and your opponent rolled the same skill for your turn roll, this card is also a Lead.'
   artist: Roval
   art_year: 2019
   tags: []
@@ -60154,7 +60197,7 @@
 
     +1 to Grapple
 
-    If stopped, discard 1 card from your hand and you may switch your turn roll to Agility.'
+    If stopped, discard 1 card from your hand and you may switch your next turn roll to Agility.'
   tags: []
   logos:
     - fauxtista-v1
@@ -60438,7 +60481,7 @@
 
     +1 to Submission
 
-    If stopped, flip 5 cards and your next turn roll is +2.'
+    If stopped, flip 5 cards and your next turn roll is +1.'
   artist: Kieran Squires
   art_year: 2022
   tags: []
@@ -61302,7 +61345,7 @@
 
     +2 to Grapple
 
-    If you have a card with "Table" in the name or this match has no disqualifications:
+    If you have a card in play with "Table" in the name or this match has no disqualifications:
 
     +1 to Power
 
@@ -64255,7 +64298,9 @@
 
     +3 to Grapple
 
-    Your opponent discards all cards in play and their Gimmick is blank.'
+    Your opponent discards all cards in play.
+
+    Your opponent''s Gimmick is blank.'
   artist: Michael Denoya
   art_year: 2022
   tags: []
@@ -67392,7 +67437,7 @@
 
     Shuffle 4 cards with "Snap" or "Shot" in the name from your discard pile into your deck.
 
-    Your opponent randomly discards 1 card from their hand.'
+    Your opponent discards 1 random card from their hand.'
   artist: Michael Denoya
   art_year: 2021
   tags: []
@@ -73024,7 +73069,7 @@
 
     +3 to Submission
 
-    When this card is in your discard pile, choose an opponent.  They cannot move cards from their discard pile to their hand.'
+    When this card is in your discard pile, choose an opponent.  They cannot move cards from the discard pile to their hand.'
   artist: Widodo
   art_year: 2020
   tags: []
@@ -73153,7 +73198,7 @@
 
     +3 to Grapple
 
-    If you and your opponent rolled the same skill for your turn roll, double these bonuses.'
+    If you and your opponent rolled the same skill for the turn roll, double these bonuses.'
   artist: Val Tarroza
   art_year: 2022
   tags: []
@@ -73527,7 +73572,7 @@
 
     +2 to Strike
 
-    You may shuffle up to 3 cards with "Eat" in the name from your discard pile into your deck, or your opponent''s turn roll is -2.'
+    You may shuffle up to 3 cards with "Eat" in the name from your discard pile into your deck, or your opponent''s next turn roll is -2.'
   artist: Val Tarroza
   art_year: 2023
   tags: []
@@ -77370,7 +77415,7 @@
 
     +2 to Agility
 
-    Your opponent randomly buries 1 card in their hand, then they randomly discard 1 card from their hand.'
+    Your opponent randomly buries 1 card in their hand, then they randomly discard 1 card from hand.'
   artist: Widodo
   art_year: 2018
   tags: []
@@ -78788,7 +78833,7 @@
 
     -2 to your opponent''s Submission
 
-    Your opponent buries 1 card in their hand for each Submission you have in play.'
+    Your opponent buries 1 card in their hand for each Submission card you have in play.'
   artist: Nunoh
   art_year: 2014
   tags: []
@@ -80904,7 +80949,7 @@
 
     +1 to Grapple
 
-    When this card is in your discard pile, if the Crowd Meter is 1 or greater and your opponent won the last turn roll, your next turn roll is +1.'
+    When this card is in your discard pile, if the Crowd Meter is 1 or greater and your opponent won the turn roll, your next turn roll is +1.'
   artist: Nunoh
   art_year: 2019
   tags: []
@@ -83158,7 +83203,7 @@
 
     Your opponent draws 1 card then randomly buries 1 card in their hand.'
   artist: Lada
-  art_year: 2019
+  art_year: 2025
   tags: []
   logos:
     - the-psychiatrist-luna-bellatrix
@@ -83181,7 +83226,7 @@
 
     Draw 2 cards.'
   artist: Lada
-  art_year: 2019
+  art_year: 2025
   tags: []
   logos:
     - the-psychiatrist-luna-bellatrix
@@ -83242,7 +83287,7 @@
 
     Your opponent buries 4 cards in their hand.
 
-    If stopped, unless you have 10 or more cards in your hand, you lose the match via Disqualification.'
+    If stopped, unless you have 10 or more cards in hand, you lose the match via Disqualification.'
   artist: Nomeat
   art_year: 2023
   tags: []
@@ -83608,9 +83653,9 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: '+2 to Submission
+  card_text: '+1 to Technique
 
-    +1 to Technique
+    +2 to Submission
 
     Your opponent flips 4 cards, then bury four cards in your opponent''s discard pile.'
   artist: Elvis Nagrampa
@@ -85035,7 +85080,7 @@
 
     +1 to Grapple
 
-    Your opponent buries cards in their hand at randomly equal to the Crowd Meter +1.'
+    Your opponent buries cards in their hand at random equal to the Crowd Meter +1.'
   artist: Alina Kolesnik
   art_year: 2019
   tags: []
@@ -86577,7 +86622,7 @@
 
     +2 to Submission
 
-    You may shuffle your hand into the deck and draw the same number of cards.'
+    You may shuffle your hand into your deck and draw the same number of cards.'
   artist: Nunoh
   art_year: 2017
   tags: []
@@ -87188,7 +87233,7 @@
 
     +1 to Agility
 
-    When this card is in your hand, you may discard it and draw 1 card.'
+    When this card is in your hand, you may discard it to draw 1 card.'
   artist: Lada
   art_year: 2018
   tags: []
@@ -87714,9 +87759,9 @@
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: '+1 to Agility
+  card_text: '+1 to Technique
 
-    +1 to Technique
+    +1 to Agility
 
     Once a turn, you may force your opponent to re-roll their first or second Breakout roll.'
   artist: Val Tarroza
@@ -88759,7 +88804,7 @@
 
     +2 to Grapple
 
-    If you have used your Gimmick 4 times this match, +7 to Power and +7 to Grapple instead.'
+    If you have used your Gimmick 4 times this match, +7 to Power +7 to Grapple instead.'
   artist: Elvis Nagrampa
   art_year: 2021
   tags: []
@@ -89705,7 +89750,7 @@
 
     +1 to Power
 
-    If you ended the last turn without play a card, this card is also a Follow Up.'
+    If you ended the last turn without playing a card, this card is also a Follow Up.'
   artist: Lada
   art_year: 2019
   tags: []
@@ -89735,7 +89780,7 @@
 
     +2 to Grapple
 
-    If you ended the last turn without play a card, you may re-roll your Finish roll.'
+    If you ended the last turn without playing a card, you may re-roll your Finish roll.'
   artist: Lada
   art_year: 2019
   tags: []
@@ -91570,7 +91615,7 @@
 
     +1 to Grapple
 
-    Shuffle any number of cards from your hand into your deck, then draw the same number of cards.'
+    Shuffle any number of cards from your hand into your deck, and then draw the same number of cards.'
   artist: Nunoh
   art_year: 2014
   tags: []
@@ -91711,7 +91756,7 @@
 
     When this card is in your discard pile:
 
-    If your opponent''s turn roll would be 9, you may bury this card and their turn roll is instead -1.'
+    If your opponent''s turn roll would be 9, you may bury this card and their roll is instead -1.'
   artist: Val Tarroza
   art_year: 2020
   tags: []
@@ -97252,7 +97297,7 @@
 
     +4 to Technique
 
-    Look at your opponent''s hand, choose 1 Follow Up and Finish and bury them.'
+    Look at your opponent''s hand, choose 1 Follow Up and 1 Finish and bury them.'
   artist: Michael Denoya
   art_year: 2021
   tags: []
@@ -100020,7 +100065,7 @@
 
     +3 to Submission
 
-    Flip cards until your flip a Follow Up, add that card to your hand.'
+    Flip cards until you flip a Follow Up, add that card to your hand.'
   tags:
     - Super Lucha
   logos:
@@ -101486,7 +101531,7 @@
 
     +1 to Grapple
 
-    If you rolled the same skill as your opponent for the turn roll, +4 to Grapple instead.'
+    If you rolled the same skill as your opponent for your turn roll, +4 to Grapple instead.'
   tags:
     - Super Lucha
   logos:
@@ -109988,7 +110033,7 @@
   deck_card_number: 29
   card_text: '+9 to Grapple
 
-    If your opponent rolls 10 for their next Breakout Roll, their next Breakout Roll is -6.'
+    If your opponent rolls 10 for their Breakout Roll, their next Breakout Roll is -6.'
   tags: []
   logos:
     - the-unseelie-v2
@@ -112980,6 +113025,7 @@
     - 691ea14067d240188d28710b75fe7bef
     - e107b7c029b44256a608575af5fbc501
     - 93edadab3ee1454bbaef02c45366b695
+    - 1586c5f1269848cebbb601fc82bde532
 - name: Goku Goku No Shotgun!
   db_uuid: 7830c04d1a8f4d62861809408eefd796
   spotlight: true
@@ -113120,7 +113166,7 @@
 
     +3 to Submission
 
-    If you don''t say "Hardy Har Har" your card has blank text.'
+    If you don''t say "Hardy Har Har" this card has blank text.'
   artist: Nunoh
   art_year: 2024
   tags: []
@@ -113340,7 +113386,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'If your opponent has another Submission in play, stop any Submission.
+  card_text: 'If your opponent has another Submission in play, stop any Finish Submission.
 
     Bury 1 Grapple in either player''s discard pile.'
   tags:
@@ -113900,7 +113946,7 @@
 
     Draw 1 card.
 
-    +2 to your next turn roll.'
+    Your next turn roll is +2.'
   artist: Manal O
   art_year: 2025
   tags: []
@@ -114050,7 +114096,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
-  card_text: Search your deck for 1 card with "Table" in the name, add it to your hand or each player buries 1 card in their hand.
+  card_text: Search your deck for one card with "Table" in the name, and add it to your hand or each player buries 1 card in their hand.
   tags: []
   weapon_line:
     - Table
@@ -114336,7 +114382,9 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 12
-  card_text: 'Cannot be stopped by "The Seven Seals". "Derailed" has blank text.
+  card_text: 'Cannot be stopped by "The Seven Seals" or "Colossal Smash".
+
+    "Derailed" has blank text.
 
     Your next turn roll is -1 for each other Lead you have in play.'
   tags: []
@@ -114949,7 +114997,7 @@
   deck_card_number: 18
   card_text: 'If you have another Submission or Follow Up in play, your next turn roll is +1.
 
-    You opponent''s Submissions with "If Stopped" in the text have blanked text.'
+    Your opponent''s Submissions with "If Stopped" in the text have blanked text.'
   tags: []
   text_lines_count: 6
 - name: Death Shooter
@@ -115441,7 +115489,7 @@
   deck_card_number: 22
   card_text: 'Add 2 cards from your discard pile to your hand.
 
-    If either play rolls Strike for their Finish roll, their Finish roll is -1.'
+    If either player rolls Strike for their Finish roll, their Finish roll is -1.'
   tags: []
   text_lines_count: 5
 - name: Spin Wheel Kick
@@ -115454,7 +115502,7 @@
   deck_card_number: 22
   card_text: 'Your opponent randomly reveals 3 cards in their hand and discards all revealed Stops.
 
-    If either play rolls Agility for their Finish roll, their roll is +1.'
+    If either player rolls Agility for their Finish roll, their roll is +1.'
   tags: []
 - name: Super Steel Chain Punch
   db_uuid: 4dbccc56f41d426084f7525eb4951908
@@ -117745,7 +117793,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: '-2 to your opponent''s Power and Technique
+  card_text: 'Your opponent''s Power and Technique are -2.
 
     When this card is in your discard pile, your opponent cannot look at your hand or discard pile.'
   tags: []
@@ -124440,7 +124488,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  card_text: 'If you roll Strike for your Finish roll, your roll is +1.
+  card_text: 'If you roll Strike for your Finish roll, it is +1.
 
     If this match has "Ladder" in the name, your opponent randomly buries 1 card in their hand.'
   tags: []
@@ -124795,7 +124843,7 @@
   deck_card_number: 28
   card_text: 'Your opponent''s Agility is -3.
 
-    If you rolled Agility for your Finish roll, and they did not roll Agility for their first breakout roll, they lose the match via disqualification.'
+    If you rolled Agility for your Finish roll, and your opponent did not roll Agility for their 1st breakout roll, they lose the match via disqualification.'
   tags: []
   logos:
     - born-better-cwc
@@ -127292,7 +127340,7 @@
   deck_card_number: 30
   card_text: '+2 to Submission
 
-    If you rolled Technique for your turn roll and your Finish roll, your opponent cannot breakout.'
+    If you rolled Technique for your turn roll and Finish roll, your opponent cannot breakout.'
   tags: []
   logos:
     - ms-flawless

@@ -104,6 +104,7 @@ SOURCE_TAGS = {
     "LTS3": "srgpc.net Let's Talk Shop, part 3",
     "LTS4": "srgpc.net Let's Talk Shop, part 4",
     "LTS5": "srgpc.net Let's Talk Shop, part 5",
+    "SRG-D": "SRG's designer, on the SRG community Discord",
     "CARD": "the card's printed text",
     "GD": "get-diced's ruling",
     "SIM": "get-diced's match engine",

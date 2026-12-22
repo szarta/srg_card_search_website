@@ -131989,6 +131989,106 @@
   wants_keywords:
     - Ash
   text_lines_count: 5
+- name: Chop Down (ALT-1)
+  db_uuid: 399dc0b147d143aba62ee2ddb815755a
+  srgpc_url: https://www.srgpc.net/cards/1/chop-down/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 1
+  card_text: Each player flips 1 card or stop any Lead Grapple.
+  artist: Elvis Nagrampa
+  art_year: 2025
+  tags: []
+  alt_art_of: 8639a08886224895ab9d8163ddc8a674
+  is_stop: true
+  text_lines_count: 2
+- name: Freeze! Don't Move (ALT-1)
+  db_uuid: 4412916f638d403cb38e393b8c9ae858
+  srgpc_url: https://www.srgpc.net/cards/27/freeze-dont-move/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 27
+  card_text: 'Stop any Follow Up Strike or Finish Strike.
+
+    When you stop a card, the stopped card has blank text until the end of the turn.'
+  artist: Val Tarroza
+  art_year: 2022
+  tags: []
+  alt_art_of: 2ca6da31309b42a8a1e578e4970f5626
+  is_stop: true
+  text_lines_count: 5
+- name: Getting Over (ALT-1)
+  db_uuid: c19f5326157d48d58d3fa33d6c9ba432
+  srgpc_url: https://www.srgpc.net/cards/11/getting-over/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 11
+  card_text: Your next turn roll is +1 for each Lead your opponent has in play.
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  alt_art_of: 41a1efe5f30e4aba87d3c192c7f24a6b
+  text_lines_count: 3
+- name: Muay Thai Strikes (ALT-1)
+  db_uuid: ac6f5ef8ff204dffad02b689e4219c33
+  srgpc_url: https://www.srgpc.net/cards/22/muay-thai-strikes/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Discard 1 card your opponent has in play. Shuffle 2 cards from your discard pile into your deck.
+
+    Draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 7fe08b677c684e6990c0a5b9ac7033c4
+  text_lines_count: 4
+- name: Punch (ALT-3)
+  db_uuid: 8dc8d371c5014dc299e886750a4cb7bf
+  srgpc_url: https://www.srgpc.net/cards/1/punch/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 1
+  card_text: Stop any Lead Grapple.
+  artist: Kieran Squires
+  art_year: 2021
+  tags:
+    - Old School Wave 1
+  alt_art_of: 0870773b955340b998a08b7948e70974
+  is_stop: true
+  text_lines_count: 1
+- name: Rolling Forearm (ALT-1)
+  db_uuid: 5fca4c5eb89d47bf83d8b2772ea31d66
+  srgpc_url: https://www.srgpc.net/cards/7/rolling-forearm/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: You may play 1 extra card this turn or if you have less cards in your hand than your opponent, draw 2 cards.
+  artist: Kieran Squires
+  art_year: 2018
+  tags: []
+  alt_art_of: 6ad4619cdb2c4c50b6853cd3ee9e0d37
+  text_lines_count: 4
+- name: Volley Of Strikes (ALT-1)
+  db_uuid: e2563c4ba3e24970b2b0c365e3df7e70
+  srgpc_url: https://www.srgpc.net/cards/1/volley-of-strikes/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 1
+  card_text: +1 to Strike during turn rolls. If your next turn roll is Strike it is +2.
+  artist: Naika
+  art_year: 2023
+  tags:
+    - Old School Wave 1
+  alt_art_of: b9e4bb79d75949e28f842480a0af0e1e
+  text_lines_count: 3
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

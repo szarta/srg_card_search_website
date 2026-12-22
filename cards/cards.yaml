@@ -6144,6 +6144,9 @@
     - 75a5d7c95e20425d8c1d685cfd27a16f
     - a62244a047184f01b497149d25827b2a
     - 1a6c7ef85ca54ac991d99363f5fa8597
+    - c3a096e91bc846b2aad38145a8a8c103
+    - b1f5a28772e24f1884892fae6ed91a0b
+    - caef3432b09b4fd5859e35c46106df77
 - name: Liberté, Égalité, Fraternité!
   db_uuid: 75a5d7c95e20425d8c1d685cfd27a16f
   spotlight: true
@@ -6166,6 +6169,7 @@
     - alanna-antoinette
   related_cards:
     - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
   text_lines_count: 6
 - name: Let Them Eat Cake
   db_uuid: a62244a047184f01b497149d25827b2a
@@ -6186,8 +6190,9 @@
     - alanna-antoinette
   related_cards:
     - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
   text_lines_count: 6
-- name: The Reign Of Terror (Alanna Antoinette)
+- name: The Reign Of Terror (Alanna Antoinette) (V1)
   db_uuid: 1a6c7ef85ca54ac991d99363f5fa8597
   srg_url: https://supershowthegame.com/product/alana-antoinnette/
   card_type: MainDeckCard
@@ -6208,6 +6213,50 @@
     - alanna-antoinette
   related_cards:
     - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
+  text_lines_count: 7
+- name: The Masquerade
+  db_uuid: c3a096e91bc846b2aad38145a8a8c103
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Submission
+
+    -1 to your opponent''s Submission.
+
+    The skill you rolled for your turn roll is +1 for your Finish roll and -1 for your opponent''s Breakout rolls.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  logos:
+    - alanna-antoinette
+  related_cards:
+    - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
+- name: The Reign Of Terror (Alanna Antoinette) (V2)
+  db_uuid: b1f5a28772e24f1884892fae6ed91a0b
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +2 to Submission
+
+    +1 to Grapple
+
+    If your opponent flipped a card for your gimmick, this card is also a Lead until the end of the turn.
+
+    Your opponent randomly discards 1 card from their hand.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  logos:
+    - alanna-antoinette
+  related_cards:
+    - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
   text_lines_count: 7
 - name: Bartholomew Hooke
   db_uuid: a01036ebb5bf49e382f6c9668fd04cc7
@@ -132116,6 +132165,52 @@
     - Pineapple
   alt_art_of: 92f6f0f603704da080ac361b0b223811
   text_lines_count: 2
+- name: Alanna Antoinette (ALT-1)
+  db_uuid: 00252e7e4b5740efb6b8e16c16191d73
+  srgpc_url: https://www.srgpc.net/cards/competitors/alana-antoinette
+  card_type: SingleCompetitorCard
+  division: Hardcore
+  power: 8
+  technique: 10
+  agility: 5
+  strike: 7
+  submission: 9
+  grapple: 6
+  card_text: 'When you roll Grapple or Power for your turn roll: Reveal the top card of your opponent''s deck.  If it is a Finish, you may flip it; if it is not, you may bury it.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  logos:
+    - alanna-antoinette
+  related_finishes:
+    - 75a5d7c95e20425d8c1d685cfd27a16f
+    - a62244a047184f01b497149d25827b2a
+    - 1a6c7ef85ca54ac991d99363f5fa8597
+    - c3a096e91bc846b2aad38145a8a8c103
+    - b1f5a28772e24f1884892fae6ed91a0b
+    - caef3432b09b4fd5859e35c46106df77
+  alt_art_of: c4732bb7130f49d5830a881f78b0d6a6
+- name: Let Them Eat Cake (ALT-1)
+  db_uuid: caef3432b09b4fd5859e35c46106df77
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Agility
+
+    +3 to Grapple
+
+    Bury 2 cards in any player''s discard pile. Look at the top 4 cards of your opponent''s deck and put them on top in any order.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  logos:
+    - alanna-antoinette
+  related_cards:
+    - c4732bb7130f49d5830a881f78b0d6a6
+    - 00252e7e4b5740efb6b8e16c16191d73
+  alt_art_of: a62244a047184f01b497149d25827b2a
+  text_lines_count: 6
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

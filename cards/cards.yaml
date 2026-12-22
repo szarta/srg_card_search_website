@@ -132211,6 +132211,66 @@
     - 00252e7e4b5740efb6b8e16c16191d73
   alt_art_of: a62244a047184f01b497149d25827b2a
   text_lines_count: 6
+- name: Boss Beats (ALT-1)
+  db_uuid: 6018863e5cab45339e5f49af267e62cc
+  srgpc_url: https://www.srgpc.net/cards/25/boss-beats/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: 'Stop any Follow Up Grapple or Finish Grapple.
+
+    When you stop your opponent''s card, the stopped card has blank text until the end of the turn.'
+  artist: Val Tarroza
+  art_year: 2022
+  tags: []
+  alt_art_of: a584ef6f4006424f896fd794e9041625
+  is_stop: true
+  text_lines_count: 5
+- name: Bow And Arrow (ALT-1)
+  db_uuid: 8fa83a9bb3604cfb9250f331abd24a95
+  srgpc_url: https://www.srgpc.net/cards/15/bow-and-arrow/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: If your Submission skill is greater than your opponent's Submission skill, stop any Strike.
+  artist: Kieran Squires
+  art_year: 2022
+  tags:
+    - Old School Wave 1
+  alt_art_of: 67827b4543d74a2fab5f5d48b3f4eddb
+  is_stop: true
+  text_lines_count: 3
+- name: Derailed (ALT-1)
+  db_uuid: 4e15017972d2473297409d6b111a298d
+  srgpc_url: https://www.srgpc.net/cards/6/derailed/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'Stop any Follow Up Strike.
+
+    Each player shuffles their hand into their deck, then adds the top 4 cards of their deck to their hand.'
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  alt_art_of: 8734e9fde50c47b7a2e51cbc1adbc6de
+  is_stop: true
+  text_lines_count: 4
+- name: Reverse Scoop Slam (ALT-1)
+  db_uuid: bd61d73b320a4970b25765bd64586f6e
+  srgpc_url: https://www.srgpc.net/cards/8/reverse-scoop-slam
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Draw 1 card or shuffle up to 3 cards from your discard pile into your deck.
+  artist: Elvis Nagrampa
+  art_year: 2025
+  tags: []
+  alt_art_of: cc0f951e80054c7997e07eb2be71ac35
+  text_lines_count: 3
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

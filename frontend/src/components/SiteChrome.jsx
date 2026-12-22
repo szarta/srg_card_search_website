@@ -3,29 +3,50 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
 
-const NAV = [
-  { href: "/", label: "Search" },
-  { href: "/browse/main-deck", label: "Browse" },
-  { href: "/rules", label: "Rules" },
-  { href: "https://decks.get-diced.com/browse/", label: "Public Decks" },
-  // decks.get-diced.com: sign in to build and keep decks
-  { href: "https://decks.get-diced.com/decks/", label: "Manage Decks" },
-  { href: "/create-list", label: "Create List" },
+// Same groups and order as decks.get-diced.com's header (its src/Chrome.jsx)
+// and site/templates/base.html: keep the three in step.
+const DECKS = "https://decks.get-diced.com";
+const NAV_GROUPS = [
+  {
+    label: "Cards",
+    links: [
+      { href: "/", label: "Search" },
+      { href: "/browse/main-deck", label: "Browse" },
+      { href: "/rules", label: "Rules" },
+      { href: "/create-list", label: "Lists" },
+    ],
+  },
+  {
+    label: "Decks",
+    links: [
+      { href: `${DECKS}/decks/`, label: "My decks" },
+      { href: `${DECKS}/matchups/`, label: "Matchups" },
+      { href: `${DECKS}/collection/`, label: "Collection" },
+      { href: `${DECKS}/browse/`, label: "Public decks" },
+    ],
+  },
 ];
 
 function isActive(href, pathname) {
+  if (href.startsWith("http")) return false;
   if (href === "/") return pathname === "/" || pathname === "/table";
   if (href.startsWith("/browse")) return pathname.startsWith("/browse") || pathname.startsWith("/card/");
   return pathname === href || pathname.startsWith(href + "/");
 }
 
 // Plain <a> links: Browse is a static page outside the app, and a full load
-// for the rest keeps both kinds of page behaving the same.
-function NavLinks({ pathname }) {
-  return NAV.map(({ href, label }) => (
-    <a key={href} href={href} aria-current={isActive(href, pathname) ? "page" : undefined}>
-      {label}
-    </a>
+// for the rest keeps both kinds of page behaving the same. The phone menu
+// names each group; the wide nav separates them with a rule.
+function NavLinks({ pathname, headings }) {
+  return NAV_GROUPS.map((g, i) => (
+    <div key={g.label} className="site-nav__group">
+      {headings ? <span className="site-nav__heading">{g.label}</span> : i > 0 && <span className="site-nav__sep" aria-hidden="true" />}
+      {g.links.map(({ href, label }) => (
+        <a key={href} href={href} aria-current={isActive(href, pathname) ? "page" : undefined}>
+          {label}
+        </a>
+      ))}
+    </div>
   ));
 }
 
@@ -50,7 +71,7 @@ export function SiteHeader() {
         <details className="site-menu" ref={menu}>
           <summary>Menu</summary>
           <nav aria-label="Main">
-            <NavLinks pathname={pathname} />
+            <NavLinks pathname={pathname} headings />
           </nav>
         </details>
       </div>
@@ -71,16 +92,18 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="site-footer__inner">
-        <div>
-          <h2>Cards</h2>
-          <ul>
-            {NAV.map(({ href, label }) => (
-              <li key={href}>
-                <a href={href}>{label}</a>
-              </li>
-            ))}
-          </ul>
-        </div>
+        {NAV_GROUPS.map((g) => (
+          <div key={g.label}>
+            <h2>{g.label}</h2>
+            <ul>
+              {g.links.map(({ href, label }) => (
+                <li key={href}>
+                  <a href={href}>{label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
         <div>
           <h2>SRG</h2>
           <ul>

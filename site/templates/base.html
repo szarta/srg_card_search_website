@@ -11,31 +11,32 @@
 <link rel="stylesheet" href="{{ site_css }}">
 </head>
 <body>
-{# Keep in step with the React header/footer in frontend/src/components/SiteChrome.jsx #}
-{% set nav = [("/", "Search"), ("/browse/main-deck", "Browse"), ("/rules", "Rules"), ("https://decks.get-diced.com/browse/", "Public Decks"),
-              ("https://decks.get-diced.com/decks/", "Manage Decks"),
-              ("/create-list", "Create List")] %}
+{# Keep in step with the React header/footer in frontend/src/components/SiteChrome.jsx
+   and decks.get-diced.com's src/Chrome.jsx: same groups, same order #}
+{% set decks = "https://decks.get-diced.com" %}
+{% set nav_groups = [
+     ("Cards", [("/", "Search"), ("/browse/main-deck", "Browse"), ("/rules", "Rules"), ("/create-list", "Lists")]),
+     ("Decks", [(decks ~ "/decks/", "My decks"), (decks ~ "/matchups/", "Matchups"),
+                (decks ~ "/collection/", "Collection"), (decks ~ "/browse/", "Public decks")]),
+   ] %}
+{% macro nav_links(headings) %}{% for group, links in nav_groups %}<div class="site-nav__group">{% if headings %}<span class="site-nav__heading">{{ group }}</span>{% elif not loop.first %}<span class="site-nav__sep" aria-hidden="true"></span>{% endif %}{% for href, label in links %}<a href="{{ href }}"{% if active == label %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</div>{% endfor %}{% endmacro %}
 <header class="site-header">
   <div class="site-header__inner">
     <a class="brand" href="/">Get<span>-Diced</span></a>
-    <nav class="site-nav" aria-label="Main">
-      {% for href, label in nav %}<a href="{{ href }}"{% if active == label %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
-    </nav>
+    <nav class="site-nav" aria-label="Main">{{ nav_links(false) }}</nav>
     <details class="site-menu">
       <summary>Menu</summary>
-      <nav aria-label="Main">
-        {% for href, label in nav %}<a href="{{ href }}"{% if active == label %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
-      </nav>
+      <nav aria-label="Main">{{ nav_links(true) }}</nav>
     </details>
   </div>
 </header>
 <main class="page">{% block body %}{% endblock %}</main>
 <footer class="site-footer">
   <div class="site-footer__inner">
-    <div>
-      <h2>Cards</h2>
-      <ul>{% for href, label in nav %}<li><a href="{{ href }}">{{ label }}</a></li>{% endfor %}</ul>
-    </div>
+    {% for group, links in nav_groups %}<div>
+      <h2>{{ group }}</h2>
+      <ul>{% for href, label in links %}<li><a href="{{ href }}">{{ label }}</a></li>{% endfor %}</ul>
+    </div>{% endfor %}
     <div>
       <h2>SRG</h2>
       <ul>

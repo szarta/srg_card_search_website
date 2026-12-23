@@ -122113,9 +122113,10 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Each player randomly buries 1 card in their hand.  Draw 2 cards.
+  card_text: Each player randomly buries 1 card in their hand. Draw 2 cards.
+  art_year: 2026
   tags: []
-  text_lines_count: 3
+  text_lines_count: 2
 - name: Snap German Suplex
   db_uuid: 3666d14c9c2f4cc990eb87a550472600
   srgpc_url: https://www.srgpc.net/cards/8/snap-german-suplex/
@@ -125129,6 +125130,19 @@
     If this card is flipped, you may add it to your hand.'
   tags: []
   text_lines_count: 3
+- name: Under Your Spell
+  db_uuid: 2963792581be48958bdfad0b49d9638d
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 21
+  card_text: 'Choose Strike, Grapple, or Submission: during the next turn, cards of the chosen type cannot be played by you or your opponent.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_power: 8
+  text_lines_count: 5
 - name: Catch In The Jaws Of The Ladder
   db_uuid: bcd2c2be4bc2424b815860bd59eab817
   srgpc_url: https://www.srgpc.net/cards/23/catch-in-the-jaws-of-the-ladder/
@@ -126416,6 +126430,21 @@
   wants_keywords:
     - Training With
   text_lines_count: 7
+- name: Gold Medal History
+  db_uuid: f6d5c68a5f9440488cc2fd7ed70ca0f9
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: 'Shuffle 2 cards from your discard pile into your deck.
+
+    Draw 1 card.
+
+    Once during the next turn roll, you may choose a player to re-roll their turn roll.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  text_lines_count: 6
 - name: A Beacon Of Hope
   db_uuid: 8679328f1b434a419e77ecf0124db535
   srgpc_url: https://www.srgpc.net/20-a-beacon-of-hope/
@@ -126552,6 +126581,19 @@
   text_lines_count: 5
   wants_keywords:
     - Training With
+- name: For We Are Many
+  db_uuid: 49454dcae6984aaba7892ccf64d1af2f
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'Stop any Follow Up Submission.
+
+    If either player has fewer than 4 cards in their hand, they draw 2 cards.'
+  art_year: 2026
+  tags: []
+  is_stop: true
+  text_lines_count: 4
 - name: The Rule Of 2
   db_uuid: f8332c3908a8403dbf4f62cca5598eb0
   card_type: MainDeckCard
@@ -132139,6 +132181,18 @@
   tags: []
   alt_art_of: 6ad4619cdb2c4c50b6853cd3ee9e0d37
   text_lines_count: 4
+- name: Through The Table
+  db_uuid: e363a671e8034ec18375ae1c292a3fd8
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Draw 1 card.
+
+    Bury up to 4 cards in your opponent''s discard pile.'
+  art_year: 2025
+  tags: []
+  text_lines_count: 3
 - name: Volley Of Strikes (ALT-1)
   db_uuid: e2563c4ba3e24970b2b0c365e3df7e70
   srgpc_url: https://www.srgpc.net/cards/1/volley-of-strikes/
@@ -132302,6 +132356,18 @@
   tags:
     - Old School Wave 1
   alt_art_of: 1cb9b3465c5f4ec68cbf5a9da4d1e6b9
+  text_lines_count: 3
+- name: Genesis Chin Lock (ALT-1)
+  db_uuid: bf0d5a0eb761411e8c403890053ab05b
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Each player randomly buries 1 card in their hand. Draw 2 cards.
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  alt_art_of: 6c4411031f4c4fcf9deae56fb02615d7
   text_lines_count: 3
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3

@@ -1579,6 +1579,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
 - name: The Big Shot (V1)
   db_uuid: 34920b2f4af2455da98b228debb1e87f
   srg_url: https://supershowthegame.com/product/the-big-shot/
@@ -1602,6 +1605,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
 - name: Lights Out!
   db_uuid: fbde02856d4c4b70a785ac5242932b26
   srg_url: https://supershowthegame.com/product/the-big-shot/
@@ -1627,6 +1633,7 @@
     - 330b2b0143044d47b08f54881ff6d293
     - 2940ac1fddf54ee5a1245615bd109907
     - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
   text_lines_count: 4
 - name: Shot Down!
   db_uuid: 2e90fdf49f4846dcab979a85aa2b3cab
@@ -1653,6 +1660,7 @@
     - 330b2b0143044d47b08f54881ff6d293
     - 2940ac1fddf54ee5a1245615bd109907
     - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
   text_lines_count: 4
 - name: The Last Word
   db_uuid: 4cbdb4a7a01f45048f46ee0fcf3ac1ec
@@ -1677,6 +1685,7 @@
     - 330b2b0143044d47b08f54881ff6d293
     - 2940ac1fddf54ee5a1245615bd109907
     - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
   text_lines_count: 2
 - name: The Big Shot (V2)
   db_uuid: 4c59dca707f641e7bb45e2aa533c1ba6
@@ -1701,6 +1710,9 @@
     - fbde02856d4c4b70a785ac5242932b26
     - 2e90fdf49f4846dcab979a85aa2b3cab
     - 4cbdb4a7a01f45048f46ee0fcf3ac1ec
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
   wants_keywords:
     - Punch
 - name: One Punch, Man!
@@ -1730,6 +1742,7 @@
     - 666536238d51453381fc0f4394b29e34
     - 21b065984465423c90b631545f94e0fb
     - 45e50a736772469f940d26ffb97bf5d9
+    - f8e14c56c4ff4039966700b8393e1293
   wants_keywords:
     - Punch
   text_lines_count: 9
@@ -1755,6 +1768,7 @@
     - 666536238d51453381fc0f4394b29e34
     - 21b065984465423c90b631545f94e0fb
     - 45e50a736772469f940d26ffb97bf5d9
+    - f8e14c56c4ff4039966700b8393e1293
   wants_keywords:
     - Punch
   text_lines_count: 7
@@ -1780,6 +1794,7 @@
     - 666536238d51453381fc0f4394b29e34
     - 21b065984465423c90b631545f94e0fb
     - 45e50a736772469f940d26ffb97bf5d9
+    - f8e14c56c4ff4039966700b8393e1293
   is_stop: true
   text_lines_count: 6
 - name: The Above Average Warrior
@@ -39208,7 +39223,31 @@
     - 180073d7502e46bd957a7379a99afe54
     - d16073414ba74786afc2653391d61667
   text_lines_count: 4
-- name: Belinda
+- name: Belinda (V1)
+  db_uuid: 8b957c26a7e54572b8b3f50261dc8f36
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 6
+  agility: 9
+  strike: 5
+  submission: 10
+  grapple: 7
+  card_text: 'When you stop a card with a Lead, your next turn roll is +2.
+
+    When you stop a card with a Follow Up, your next turn roll is +1.'
+  artist: Nunoh
+  art_year: 2019
+  tags: []
+  logos:
+    - belinda
+  related_cards:
+    - 1aec57ec927945748d95c7c874392841
+  related_finishes:
+    - 484d54ca733146ef821f12bb50171520
+    - 458c3366e6d046e69c6b7f17147c82cc
+    - c5611af6ebe345b5893d42642001c099
+- name: Belinda (V2)
   db_uuid: e38223a08984404b83bd34e9a7f17025
   srgpc_url: https://www.srgpc.net/cards/competitors/belinda/
   card_type: SingleCompetitorCard
@@ -39247,6 +39286,7 @@
   related_cards:
     - e38223a08984404b83bd34e9a7f17025
     - 1aec57ec927945748d95c7c874392841
+    - 8b957c26a7e54572b8b3f50261dc8f36
   text_lines_count: 4
 - name: Hell On High Heels
   db_uuid: 458c3366e6d046e69c6b7f17147c82cc
@@ -39267,6 +39307,7 @@
   related_cards:
     - e38223a08984404b83bd34e9a7f17025
     - 1aec57ec927945748d95c7c874392841
+    - 8b957c26a7e54572b8b3f50261dc8f36
   text_lines_count: 5
 - name: Enter Sandman
   db_uuid: c5611af6ebe345b5893d42642001c099
@@ -39289,6 +39330,7 @@
   related_cards:
     - e38223a08984404b83bd34e9a7f17025
     - 1aec57ec927945748d95c7c874392841
+    - 8b957c26a7e54572b8b3f50261dc8f36
   text_lines_count: 5
 - name: Beverly Hills Booker
   db_uuid: 85616c84da2a41b7b65448a08eb7a4ed
@@ -85726,6 +85768,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
 - name: Rolling Outlaw
   db_uuid: 09d06a9ded0f4fcd8c197946ec4f2424
   srgpc_url: https://www.srgpc.net/cards/competitors/rolling-outlaw/
@@ -111535,6 +111580,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
 - name: Bites Out!
   db_uuid: acfc6028b21242019134f2d2397f072d
   card_type: MainDeckCard
@@ -118018,6 +118066,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
   wants_keywords:
     - Punch
 - name: The Bird Bite
@@ -131818,6 +131869,9 @@
     - 2da1afba9876478ca4d27b0810bef5c9
     - 1148fe9862c04b9c9c548482cd3a7dca
     - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
 - name: The Snake Bite
   db_uuid: aee83ab536834e7d9fb20f5a196ccde2
   srgpc_url: https://www.srgpc.net/cards/competitors/snake-pitt/
@@ -133007,6 +133061,112 @@
   tags: []
   alt_art_of: e22c784373b5495bb95d5b19ff8c9a9e
   text_lines_count: 5
+- name: The Big Shot (V1) (ALT-1)
+  db_uuid: f8e14c56c4ff4039966700b8393e1293
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 9
+  technique: 6
+  agility: 5
+  strike: 10
+  submission: 7
+  grapple: 8
+  card_text: Once a turn roll, when your opponent rolls Submission you may force them to re-roll.
+  artist: Nunoh
+  art_year: 2019
+  tags: []
+  logos:
+    - the-big-shot
+  related_finishes:
+    - fbde02856d4c4b70a785ac5242932b26
+    - 2e90fdf49f4846dcab979a85aa2b3cab
+    - 4cbdb4a7a01f45048f46ee0fcf3ac1ec
+    - 2da1afba9876478ca4d27b0810bef5c9
+    - 1148fe9862c04b9c9c548482cd3a7dca
+    - bb11d5bcd26b4a64acfe76852596b038
+    - 5b2882cd39f049618ad2115e9a3ab9a4
+    - 3b6ed461a6084ca987c9ced91dbd748b
+    - 8f0ca19f9a0b43b68606a837721da6f5
+  alt_art_of: 34920b2f4af2455da98b228debb1e87f
+- name: The Last Word (ALT-2)
+  db_uuid: 5b2882cd39f049618ad2115e9a3ab9a4
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+4 to Technique
+
+    +2 to Submission'
+  artist: Kieran Squires
+  art_year: 2019
+  tags: []
+  logos:
+    - the-big-shot
+  related_cards:
+    - 34920b2f4af2455da98b228debb1e87f
+    - 21b065984465423c90b631545f94e0fb
+    - 666536238d51453381fc0f4394b29e34
+    - 45e50a736772469f940d26ffb97bf5d9
+    - 330b2b0143044d47b08f54881ff6d293
+    - 2940ac1fddf54ee5a1245615bd109907
+    - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
+  alt_art_of: 4cbdb4a7a01f45048f46ee0fcf3ac1ec
+  text_lines_count: 2
+- name: Lights Out! (ALT-2)
+  db_uuid: 3b6ed461a6084ca987c9ced91dbd748b
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Power
+
+    +4 to Agility
+
+    Your opponent buries 5 cards in their hand.'
+  artist: Kieran Squires
+  art_year: 2019
+  tags: []
+  logos:
+    - the-big-shot
+  related_cards:
+    - 34920b2f4af2455da98b228debb1e87f
+    - 21b065984465423c90b631545f94e0fb
+    - 666536238d51453381fc0f4394b29e34
+    - 45e50a736772469f940d26ffb97bf5d9
+    - 330b2b0143044d47b08f54881ff6d293
+    - 2940ac1fddf54ee5a1245615bd109907
+    - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
+  alt_art_of: fbde02856d4c4b70a785ac5242932b26
+  text_lines_count: 4
+- name: Shot Down! (ALT-2)
+  db_uuid: 8f0ca19f9a0b43b68606a837721da6f5
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    +2 to Grapple
+
+    Take one card from your discard pile and add it to your hand.'
+  artist: Kieran Squires
+  art_year: 2019
+  tags: []
+  logos:
+    - the-big-shot
+  related_cards:
+    - 34920b2f4af2455da98b228debb1e87f
+    - 21b065984465423c90b631545f94e0fb
+    - 666536238d51453381fc0f4394b29e34
+    - 45e50a736772469f940d26ffb97bf5d9
+    - 330b2b0143044d47b08f54881ff6d293
+    - 2940ac1fddf54ee5a1245615bd109907
+    - 4c59dca707f641e7bb45e2aa533c1ba6
+    - f8e14c56c4ff4039966700b8393e1293
+  alt_art_of: 2e90fdf49f4846dcab979a85aa2b3cab
+  text_lines_count: 4
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

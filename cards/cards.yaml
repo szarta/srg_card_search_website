@@ -60080,6 +60080,7 @@
     - a891785061d84677ab35303a4934d01a
     - fe38c448f5f140b4a96123f63fc24346
     - 569dbccfb5274af1ad01fdec455b5193
+    - c5330fbeba9e416986f20ba349667987
   wants_keywords:
     - Ring
     - Fire
@@ -60107,6 +60108,7 @@
     - a891785061d84677ab35303a4934d01a
     - fe38c448f5f140b4a96123f63fc24346
     - 569dbccfb5274af1ad01fdec455b5193
+    - c5330fbeba9e416986f20ba349667987
 - name: Gouda Cheese To The Face
   db_uuid: 9708085a9bf443a78abde7caeca17237
   card_type: MainDeckCard
@@ -60128,6 +60130,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 6
 - name: Drop Cheese Hold
   db_uuid: 7ee62c79c9e1414eb977b3a332fd4785
@@ -60154,6 +60157,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 7
 - name: You Got Fondue'd!
   db_uuid: 11fdbffabdca4a52a02769c3ed80beff
@@ -60174,6 +60178,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 4
 - name: Evil Ed's Lingering Leg Drop
   db_uuid: a891785061d84677ab35303a4934d01a
@@ -60196,6 +60201,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 5
 - name: Evil Ed-Gecution
   db_uuid: fe38c448f5f140b4a96123f63fc24346
@@ -60216,6 +60222,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 6
 - name: The Evil Cheese Grater
   db_uuid: 569dbccfb5274af1ad01fdec455b5193
@@ -60236,6 +60243,7 @@
   related_cards:
     - 0f1c0eb5ecb241d9987f1a71697e460b
     - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
   is_stop: true
   text_lines_count: 5
 - name: Fast Hands Cam
@@ -60907,6 +60915,7 @@
     - ae2b1fde64e343da8848984231aa5c83
     - 56d2caa296fc4cf1bf3aa14ddfe3bc31
     - 9b9593c9dd1549bc9369ab33220b0f5a
+    - bb30c06ed46b4a4d8c743ded01d5ed72
   text_lines_count: 4
 - name: Firefighter Driver
   db_uuid: 11f144af513c446d901413f6d6c5576a
@@ -60928,6 +60937,7 @@
     - ae2b1fde64e343da8848984231aa5c83
     - 56d2caa296fc4cf1bf3aa14ddfe3bc31
     - 9b9593c9dd1549bc9369ab33220b0f5a
+    - bb30c06ed46b4a4d8c743ded01d5ed72
   wants_keywords:
     - Fire
   text_lines_count: 7
@@ -60951,6 +60961,7 @@
     - ae2b1fde64e343da8848984231aa5c83
     - 56d2caa296fc4cf1bf3aa14ddfe3bc31
     - 9b9593c9dd1549bc9369ab33220b0f5a
+    - bb30c06ed46b4a4d8c743ded01d5ed72
   text_lines_count: 5
 - name: Flip Gordon
   db_uuid: 23cd4515a4a14ddc9af09390a3a0865c
@@ -132400,6 +132411,58 @@
   tags: []
   alt_art_of: 9454f68580e642c2984909ddccc1f74e
   text_lines_count: 7
+- name: Evil Ed The Cheesehead (V1) (ALT-1)
+  db_uuid: f175fe6cf45a4d8b94e00bd2a465a9c5
+  card_type: SingleCompetitorCard
+  division: Hardcore
+  power: 5
+  technique: 10
+  agility: 9
+  strike: 8
+  submission: 7
+  grapple: 6
+  card_text: 'If this is a Single or Tag Team Match:
+
+    When you have 4 cards in play with "Ring", "Fire", or "Cheese" in the name, the Crowd Meter is a "Ring of Fire" match instead.'
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  logos:
+    - evil-ed-the-cheesehead-v1
+  related_finishes:
+    - 9708085a9bf443a78abde7caeca17237
+    - 7ee62c79c9e1414eb977b3a332fd4785
+    - 11fdbffabdca4a52a02769c3ed80beff
+    - a891785061d84677ab35303a4934d01a
+    - fe38c448f5f140b4a96123f63fc24346
+    - 569dbccfb5274af1ad01fdec455b5193
+    - c5330fbeba9e416986f20ba349667987
+  alt_art_of: 0f1c0eb5ecb241d9987f1a71697e460b
+  wants_keywords:
+    - Ring
+    - Fire
+    - Cheese
+- name: Flame Fighter (ALT-1)
+  db_uuid: bb30c06ed46b4a4d8c743ded01d5ed72
+  card_type: SingleCompetitorCard
+  division: Underworld
+  power: 8
+  technique: 9
+  agility: 10
+  strike: 7
+  submission: 5
+  grapple: 6
+  card_text: 'Once per turn roll: When you roll Strike, Submission, or Grapple, your opponent reveals the top card of their deck. If the move type matches the rolled skill, flip it. If not, you may bury it. '
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  logos:
+    - flame-fighter
+  related_finishes:
+    - 9baa5dfc2f134125be5a18e4695c4d37
+    - 11f144af513c446d901413f6d6c5576a
+    - 04a5edcddd224619ba79547528df0460
+  alt_art_of: ae2b1fde64e343da8848984231aa5c83
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard
@@ -132739,6 +132802,18 @@
     - 7856b03bb89e465aa1795e518be290e8
     - 7faf73c71b774d0a857a0f72d25e77f7
   text_lines_count: 6
+- name: There's No Help Coming
+  db_uuid: 204dbd7b64584ae99b0dfd3c6b0895ea
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: If the Crowd Meter is 5 or greater, this card can only be stopped by your opponent, and your opponent cannot be saved.
+  artist: Michael Denoya
+  art_year: 2026
+  tags:
+    - Logoless
+  text_lines_count: 5
 - name: The Showstealer
   db_uuid: 443b1bf428bb41e4842f0348db114689
   spotlight: true
@@ -132800,3 +132875,22 @@
     - 8e1d6c9a560240b9a699e2163b6b1583
     - fa0211f0ce5542198f9bac23f3e017b7
     - 5986f2e7ffcb48ba83125c8b07711e56
+- name: Mr. Cheese O
+  db_uuid: c5330fbeba9e416986f20ba349667987
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+5 to Power
+
+    The skill you rolled for your turn roll is +3.'
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  logos:
+    - evil-ed-the-cheesehead-v1
+  related_cards:
+    - 0f1c0eb5ecb241d9987f1a71697e460b
+    - 62e48ff740964254a8e73f3af363ac0f
+    - f175fe6cf45a4d8b94e00bd2a465a9c5
+  text_lines_count: 3

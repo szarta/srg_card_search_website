@@ -132929,6 +132929,31 @@
   text_lines_count: 2
   wants_keywords:
     - Over the Top
+- name: Charge Into The Corner (ALT-1)
+  db_uuid: 75192e4792fb46cd8349fce594ae0ab7
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Your opponent buries 1 card in their hand.
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags: []
+  alt_art_of: 1d4ba5e0f640428aa7f0d0912083733b
+  text_lines_count: 2
+- name: Lock Up (ALT-4)
+  db_uuid: bffbb07c55b94d06bd495a8071eee6dc
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Stop any Lead Submission.
+  artist: Kieran Squires
+  art_year: 2021
+  tags: []
+  alt_art_of: 2f5237eb21a748a6a9f3b02a26ab497c
+  is_stop: true
+  text_lines_count: 1
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

@@ -67406,6 +67406,7 @@
     - jt-dunn
   related_cards:
     - b41d30281182409c8d64717d314ab4bc
+    - 3df964645b904f5582427b5811791924
   text_lines_count: 3
 - name: El Dirtay (V2)
   db_uuid: 57380ab45677479aa6c10306e6fd26aa
@@ -67425,6 +67426,7 @@
     - jt-dunn
   related_cards:
     - b41d30281182409c8d64717d314ab4bc
+    - 3df964645b904f5582427b5811791924
   text_lines_count: 5
 - name: Strong Style Sleeper
   db_uuid: 017ffaf9055f43b3afe0f8bb65546c7b
@@ -67444,6 +67446,7 @@
     - jt-dunn
   related_cards:
     - b41d30281182409c8d64717d314ab4bc
+    - 3df964645b904f5582427b5811791924
   text_lines_count: 5
 - name: Death By Elbow (JT Dunn)
   db_uuid: deaa1adf5172416a9a4d41fdef3e94dc
@@ -67461,6 +67464,7 @@
     - jt-dunn
   related_cards:
     - b41d30281182409c8d64717d314ab4bc
+    - 3df964645b904f5582427b5811791924
   wants_keywords:
     - Elbow
   text_lines_count: 6
@@ -90350,7 +90354,7 @@
   related_cards:
     - a1c585eca71546a3820f4410e925a8fe
   text_lines_count: 6
-- name: The Stone
+- name: The Stone (V1)
   db_uuid: d4c9a7cc966c44feb7d2f09d6b8ccb04
   srgpc_url: https://www.srgpc.net/competitors/the-stone/
   card_type: SingleCompetitorCard
@@ -90370,6 +90374,26 @@
     - 794f0114197c495c9d15c12156de29f6
     - 5301501fe19545d8b11a5cfb42bc081c
     - 4315fb52be8a4118833a77ae87f81e3b
+- name: The Stone (V2)
+  db_uuid: 394903f3022b4f99989c3320e1dac4ce
+  card_type: SingleCompetitorCard
+  power: 10
+  technique: 6
+  agility: 5
+  strike: 8
+  submission: 7
+  grapple: 9
+  card_text: When you hit a Strike or Grapple, bury 1 card in any player's discard pile.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags:
+    - Old School
+  logos:
+    - the-stone-v2
+  related_finishes:
+    - c3144f84ced84178b10209e9f68bf6de
+    - 301c4664e1f943299b5ee690aa56d8eb
+    - 431616bae9df470ab2d494362ef07cd9
 - name: The Pebble's Elbow
   db_uuid: 794f0114197c495c9d15c12156de29f6
   card_type: MainDeckCard
@@ -132463,6 +132487,196 @@
     - 11f144af513c446d901413f6d6c5576a
     - 04a5edcddd224619ba79547528df0460
   alt_art_of: ae2b1fde64e343da8848984231aa5c83
+- name: Bow And Arrow (ALT-2)
+  db_uuid: 85972626dbe349f3a7cc4834f65143ce
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: If your Submission skill is greater than your opponent's Submission skill, stop any Strike.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 67827b4543d74a2fab5f5d48b3f4eddb
+  is_stop: true
+  text_lines_count: 4
+- name: DDT (ALT-1)
+  db_uuid: ba76163e49144c0d955fe6edd3c962b1
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: If your Grapple skill is greater than your opponent's Grapple skill, stop any Submission.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 226b283843d6423cabe6fa55cfa038ae
+  is_stop: true
+  text_lines_count: 3
+- name: Double Armbar (ALT-1)
+  db_uuid: 6fc49c2fd6614ae0aae19ba016df3196
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 27
+  card_text: Stop any Strike.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 24da2f850f4d43289999418be2c29f73
+  is_stop: true
+  text_lines_count: 1
+- name: Dropkick (ALT-1)
+  db_uuid: d3b154b377d24b40a092bd022b2ec838
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: Stop any Grapple.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 1541769e71fa45da97417b60a5d207c3
+  is_stop: true
+  text_lines_count: 1
+- name: Elbow Strikes (ALT-1)
+  db_uuid: c80673f3f17a46e0b4d636bc23cb58f7
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: If your opponent has another Grapple in play, stop any Grapple.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: bae14053965e4d2e84352bcda2e3ed61
+  is_stop: true
+  text_lines_count: 3
+- name: Fallaway Slam (ALT-1)
+  db_uuid: dc0af6b1d77a44c1aff05ac223afef24
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 26
+  card_text: Stop any Submission.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: c26a19d620d54164b5d792f06a9e11c8
+  is_stop: true
+  text_lines_count: 1
+- name: Falling Powerslam (ALT-1)
+  db_uuid: e4c6a98a4d3047ec94b0505da53500e5
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: If your Power skill is greater than your opponent's Power skill, stop any Submission.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 22ce4c4eb4f14b6cae463afced6d8b32
+  is_stop: true
+  text_lines_count: 3
+- name: Kick Into The Corner (ALT-1)
+  db_uuid: 58706a5eb30e4a288ab1db7be5cc983c
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 13
+  card_text: If your Agility skill is greater than your opponent's Agility skill, stop any Grapple.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 7fb5d6c7305d4e5792358063e2a88c1f
+  is_stop: true
+  text_lines_count: 3
+- name: Leg Lock (ALT-1)
+  db_uuid: e0a1b9e5a89c49ae9f60f3ced6069c49
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 21
+  card_text: If your opponent has another Strike in play, stop any Strike.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 630b12050d8843d0b7810e0acab11bad
+  is_stop: true
+  text_lines_count: 2
+- name: Neckbreaker (ALT-1)
+  db_uuid: 40ba2f3b86674891a04ca9ee349b8fab
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: If your opponent has another Submission in play, stop any Submission.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 636509a8a72d4e8fb340fafcf9b8e17d
+  is_stop: true
+  text_lines_count: 3
+- name: Single Leg Crab (ALT-1)
+  db_uuid: 97701085fabb43c7a1d29ae679280aa9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Strike.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
+  tags:
+    - Super Lucha
+  alt_art_of: 9f115bf53e384d3a90dce3b58d6b8f90
+  is_stop: true
+  text_lines_count: 3
+- name: Atomic Splash (ALT-1)
+  db_uuid: 2e23ff4cdbd5480eab6bc273833e5143
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: +4 to your lowest skill.
+  artist: Arnav Panda
+  art_year: 2026
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: d55a1a4dbaf443d396af0339681b8888
+  text_lines_count: 1
+- name: JT Dunn (ALT-1)
+  db_uuid: 3df964645b904f5582427b5811791924
+  card_type: SingleCompetitorCard
+  division: Global
+  power: 8
+  technique: 7
+  agility: 9
+  strike: 10
+  submission: 5
+  grapple: 6
+  card_text: When you hit a Strike, choose 1 card your opponent has in play and bury it.
+  artist: Nunoh
+  art_year: 2022
+  tags: []
+  logos:
+    - jt-dunn
+  related_finishes:
+    - 8332ff9f787643159fb407202acc1138
+    - 57380ab45677479aa6c10306e6fd26aa
+    - 017ffaf9055f43b3afe0f8bb65546c7b
+    - deaa1adf5172416a9a4d41fdef3e94dc
+  alt_art_of: b41d30281182409c8d64717d314ab4bc
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard
@@ -132813,6 +133027,26 @@
   art_year: 2026
   tags:
     - Logoless
+  related_cards: []
+  text_lines_count: 5
+- name: The Most Peb-Lectrifying Elbow In All Of Old School Entertainment
+  db_uuid: c3144f84ced84178b10209e9f68bf6de
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+1 to Technique
+
+    +2 to Agility
+
+    Once per turn: You may re-roll your Finish roll.'
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  logos:
+    - the-stone-v2
+  related_cards:
+    - 394903f3022b4f99989c3320e1dac4ce
   text_lines_count: 5
 - name: The Showstealer
   db_uuid: 443b1bf428bb41e4842f0348db114689
@@ -132834,6 +133068,27 @@
   related_cards:
     - 34ebfdc467c84adf90e7e2e282732c96
   text_lines_count: 7
+- name: The Stone's Stunner
+  db_uuid: 301c4664e1f943299b5ee690aa56d8eb
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Technique
+
+    +3 to Agility
+
+    +1 to Grapple
+
+    If you have "Kick" in play, your Strike and Agility are +1.'
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  logos:
+    - the-stone-v2
+  related_cards:
+    - 394903f3022b4f99989c3320e1dac4ce
+  text_lines_count: 6
 - name: Sleeping With The Fishes
   db_uuid: bfc9fc0f10dc4b0683a2437d827fe208
   spotlight: true
@@ -132894,3 +133149,22 @@
     - 62e48ff740964254a8e73f3af363ac0f
     - f175fe6cf45a4d8b94e00bd2a465a9c5
   text_lines_count: 3
+- name: The Rockslide
+  db_uuid: 431616bae9df470ab2d494362ef07cd9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+3 to Technique
+
+    +1 to Submission
+
+    Draw the bottom card of your deck.'
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  logos:
+    - the-stone-v2
+  related_cards:
+    - 394903f3022b4f99989c3320e1dac4ce
+  text_lines_count: 4

@@ -111729,6 +111729,7 @@
     - 841038f531984bd0899a626cc3f820f8
     - 68c0e08262964b17baa39c93ea6433eb
     - 5bd10cf85a5d445d993a16851fbc5c84
+    - 03d0291eb55d49ea926cd660c70dbbe2
   wants_keywords:
     - Shovel
 - name: Alpacalypse
@@ -111743,6 +111744,8 @@
     +10 to Agility
 
     When this card is in your discard pile and your opponent stops a card with "Shovel" in the name or "Disqualification" in the text, draw 2 cards.'
+  artist: Val Tarroza
+  art_year: 2021
   tags: []
   logos:
     - shovel-club
@@ -116953,7 +116956,7 @@
   requirements:
     - min_technique: 10
     - min_submission: 9
-- name: Solar Shotgun
+- name: Solar Shotgun (V1)
   db_uuid: 05d2bb41fb0348189598d504dae41c0c
   srgpc_url: https://www.srgpc.net/cards/entrance-gears/solar-shotgun/
   card_type: EntranceCard
@@ -116967,6 +116970,23 @@
   requirements:
     - min_strike: 10
     - min_agility: 9
+  class: Gunslinger
+- name: Solar Shotgun (V2)
+  db_uuid: e3f6edea997643be8d1a8ceddd6a33db
+  card_type: EntranceCard
+  card_text: 'After you roll these skills for your turn roll:
+
+    Technique-Technique-Strike
+
+    Your target discards 1 card from their hand.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags:
+    - Entrance Gear
+  requirements:
+    - min_strike: 10
+    - min_agility: 9
+  class: Gunslinger
 - name: Summoning Circle
   db_uuid: 640ffd901b734092a8b181fb197ab391
   srgpc_url: https://www.srgpc.net/cards/entrance-gears/summoning-circle/
@@ -116994,6 +117014,7 @@
   requirements:
     - min_grapple: 10
     - min_power: 9
+  class: Warrior
 - name: Pretty Paul Says, "Let It Rip!"
   db_uuid: 5224820cfea446b6938f65d7154bd2f0
   srgpc_url: https://www.srgpc.net/entrance-pretty-paul-says-let-it-rip/
@@ -132679,6 +132700,23 @@
     - 017ffaf9055f43b3afe0f8bb65546c7b
     - deaa1adf5172416a9a4d41fdef3e94dc
   alt_art_of: b41d30281182409c8d64717d314ab4bc
+- name: Volcanic Claymore (ALT-1)
+  db_uuid: 91c0026ae914420bb97ff5c7fbdebd0d
+  card_type: EntranceCard
+  card_text: 'After you roll these skills for your turn roll:
+
+    G-G-T
+
+    Draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags:
+    - Entrance Gear
+  requirements:
+    - min_grapple: 10
+    - min_power: 9
+  alt_art_of: d1052e6b0d5f4721a5425161a65b65cd
+  class: Warrior
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard
@@ -133091,6 +133129,27 @@
   related_cards:
     - 394903f3022b4f99989c3320e1dac4ce
   text_lines_count: 6
+- name: The King's Gambit (Shovel Club)
+  db_uuid: 03d0291eb55d49ea926cd660c70dbbe2
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Technique
+
+    +2 to Submission
+
+    +2 to Grapple
+
+    Discard up to 4 cards, flip the same number of cards.'
+  artist: Lada
+  art_year: 2021
+  tags: []
+  logos:
+    - shovel-club
+  related_cards:
+    - 9e6ce3f2e2af4005a7b9f246f32b310c
+  text_lines_count: 5
 - name: Sleeping With The Fishes
   db_uuid: bfc9fc0f10dc4b0683a2437d827fe208
   spotlight: true

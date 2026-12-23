@@ -8334,7 +8334,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 1
-  card_text: When you roll Strike for your turn roll, draw 1 card. If your next turn roll is Strike, draw 1 card.
+  card_text: When you roll Strike for your turn roll; draw 1 card. If your next turn roll is Strike, draw 1 card.
   artist: Arnav Panda
   art_year: 2019
   tags: []
@@ -39225,8 +39225,8 @@
   text_lines_count: 4
 - name: Belinda (V1)
   db_uuid: 8b957c26a7e54572b8b3f50261dc8f36
+  is_banned: true
   card_type: SingleCompetitorCard
-  division: United States
   power: 8
   technique: 6
   agility: 9

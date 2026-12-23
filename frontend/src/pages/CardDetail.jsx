@@ -166,6 +166,7 @@ function ArtCredit({ card }) {
 
 // Basic card attributes table.
 function CardInfoTable({ card, isCompetitor, stats }) {
+  const hasErrata = !!(card.errata_text && card.errata_text.trim());
   return (
     <div className="overflow-x-auto">
       <table className="w-full table-fixed border-collapse">
@@ -211,8 +212,21 @@ function CardInfoTable({ card, isCompetitor, stats }) {
           <InfoRow label="Class" show={!!card.class}>{card.class}</InfoRow>
           {card.card_text && (
             <tr>
-              <td className="w-32 pr-4 py-2 font-semibold text-right align-top">Rules</td>
+              <td className="w-32 pr-4 py-2 font-semibold text-right align-top">
+                {hasErrata ? "Printed text" : "Rules"}
+              </td>
               <td className="whitespace-pre-wrap text-sm py-2"><KeywordText text={card.card_text} /></td>
+            </tr>
+          )}
+          {hasErrata && (
+            <tr>
+              <td className="w-32 pr-4 py-2 font-semibold text-right align-top">Errata</td>
+              <td className="whitespace-pre-wrap text-sm py-2 border-l-4 border-rose-400 pl-3">
+                <KeywordText text={card.errata_text} />
+                <div className="text-xs text-gray-400 mt-1">
+                  Official correction: play the card this way. Older printings read differently.
+                </div>
+              </td>
             </tr>
           )}
           {card.requirements && card.requirements.length > 0 && (
@@ -238,12 +252,6 @@ function CardInfoTable({ card, isCompetitor, stats }) {
           <InfoRow label="Deck Card #" show={card.deck_card_number != null}>
             {card.deck_card_number}
           </InfoRow>
-          {card.errata_text && card.errata_text.trim() !== "" && (
-            <tr>
-              <td className="w-32 pr-4 py-2 font-semibold text-right">Errata</td>
-              <td className="text-rose-300 whitespace-pre-wrap py-2">{card.errata_text}</td>
-            </tr>
-          )}
           {card.tags && card.tags.length > 0 && (
             <tr>
               <td className="w-32 pr-4 py-2 font-semibold text-right align-top">Tags</td>

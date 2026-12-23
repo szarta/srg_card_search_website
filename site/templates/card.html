@@ -34,6 +34,7 @@
       {% if c.get('is_stop') %}<li class="chip chip--icon">{{ stop_icon() }}Stop</li>{% endif %}
       {% if c.get('spotlight') %}<li class="chip chip--icon">{{ spotlight_icon() }}Spotlight</li>{% endif %}
       {% if c.get('is_banned') %}<li class="chip chip--warn">Banned</li>{% endif %}
+      {% if c.get('errata_text') %}<li class="chip chip--warn">Errata</li>{% endif %}
       {% if skill and skill.card %}{% set k = skill.card.kind %}<li class="chip chip--gold">{{ {"iku_zo": "Iku Zo", "equal8": "Equal 8"}.get(k, "Skill card") }}</li>{% if skill.card.key_stop %}<li class="chip chip--gold">Key stop</li>{% endif %}{% endif %}
       {% if skill and skill.archetype %}<li class="chip chip--gold">{{ skill.archetype[0] }}</li>{% endif %}
     </ul>
@@ -42,7 +43,8 @@
       <li><span class="stat-label">{{ s }}</span><span class="stat-value">{{ c[s] if c.get(s) is not none else "–" }}</span></li>{% endfor %}
     </ul>
     {% endif %}
-    {% if c.get('card_text') %}<section class="card-section"><h2>Rules</h2><p class="rules">{{ c.card_text|link_keywords }}</p></section>{% endif %}
+    {% if c.get('card_text') %}<section class="card-section"><h2>{{ "Printed text" if c.get('errata_text') else "Rules" }}</h2><p class="rules">{{ c.card_text|link_keywords }}</p></section>{% endif %}
+    {% if c.get('errata_text') %}<section class="card-section errata"><h2>Errata</h2><p class="rules">{{ c.errata_text|link_keywords }}</p><p class="note">Official correction: play the card this way. Older printings read differently.</p></section>{% endif %}
     {% if skill and skill.card %}{% set i = skill.card %}{% set L = skill.label %}
     <section class="card-section"><h2>Skill requirement</h2>
       <ul class="req-list">{% for st, v in i.reqs %}
@@ -84,7 +86,6 @@
       <p>{% if skill.iku_zo or skill.equal8 or skill.stops %}Plus {% endif %}{{ skill.others }} other skill card{{ "s" if skill.others != 1 }} whose requirements it meets.</p>
       <p class="note">A deck can run at most 2 skill-requirement cards in total.</p>
     </section>{% endif %}
-    {% if c.get('errata_text') %}<section class="card-section"><h2>Errata</h2><p class="rules">{{ c.errata_text }}</p></section>{% endif %}
     {% if c.get('comments') %}<p class="rules"><em>{{ c.comments }}</em></p>{% endif %}
     {% if c.get('tags') %}<section class="card-section"><h2>Tags</h2><ul class="chips">{% for t in c.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul></section>{% endif %}
     {% if related_finishes %}<section class="card-section"><h2>Finishes</h2>

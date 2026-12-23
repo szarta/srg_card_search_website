@@ -492,6 +492,7 @@ details.more[open] summary { margin-bottom: 0.75rem; }
 }
 .card-section { margin-bottom: 1.5rem; }
 .card-section h2 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.card-section.errata { border-left: 4px solid var(--danger); padding-left: 0.9rem; }
 .link-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .link-list a {
   display: inline-block;

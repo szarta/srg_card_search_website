@@ -132848,6 +132848,87 @@
   alt_art_of: 2f5237eb21a748a6a9f3b02a26ab497c
   is_stop: true
   text_lines_count: 1
+- name: Grapple For Position (ALT-1)
+  db_uuid: 972a1721e8dd467abc47ab0fc6daef0b
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: '+1 to Grapple during turn rolls.
+
+    If your next turn roll is Grapple, it is +2.'
+  artist: Naika
+  art_year: 2023
+  tags: []
+  alt_art_of: e83b908bab4c4de0aa9beeb24c5938c6
+  text_lines_count: 3
+- name: Look For An Opening (ALT-1)
+  db_uuid: 6071c85ff86b4bd5bc75dff842558780
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Stop any Lead Submission or each player buries 1 card in their discard pile.
+  artist: Ahmed Rashed
+  art_year: 2023
+  tags: []
+  alt_art_of: 3f65ab7bac514eb2aff68fb181ff350b
+  is_stop: true
+  text_lines_count: 3
+- name: Tandem Takedown (ALT-1)
+  db_uuid: 9fd4ecb85b59466193229c9a3ed01275
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Each player flips 1 card or Stop any Lead Submission.
+  artist: Elvis Nagrampa
+  art_year: 2025
+  tags: []
+  alt_art_of: 30f39acaf3774ef48a6eb1e8886c1f25
+  is_stop: true
+  text_lines_count: 2
+- name: Lock Up (ALT-2)
+  db_uuid: ac07d19251de48e49973ef6a2a31f51f
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Stop any Lead Submission.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 2f5237eb21a748a6a9f3b02a26ab497c
+  is_stop: true
+  text_lines_count: 1
+- name: Lock Up (ALT-3)
+  db_uuid: fd29e48a1eb4419e968ce30bff2e781f
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Stop any Lead Submission.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  alt_art_of: 2f5237eb21a748a6a9f3b02a26ab497c
+  is_stop: true
+  text_lines_count: 1
+- name: Sealed You In (ALT-1)
+  db_uuid: 182eb76284bb4ddf8be972209c91514a
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: Stop any Submission with "Over the Top" in the name.
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  alt_art_of: 0803953e416e471799b9e5bf1b14c30b
+  is_stop: true
+  text_lines_count: 2
+  wants_keywords:
+    - Over the Top
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

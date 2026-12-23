@@ -111730,6 +111730,7 @@
     - 68c0e08262964b17baa39c93ea6433eb
     - 5bd10cf85a5d445d993a16851fbc5c84
     - 03d0291eb55d49ea926cd660c70dbbe2
+    - 8730e83a42514d24a0ad3b446e852969
   wants_keywords:
     - Shovel
 - name: Alpacalypse
@@ -133088,6 +133089,25 @@
   related_cards:
     - 394903f3022b4f99989c3320e1dac4ce
   text_lines_count: 5
+- name: Anarchy's Shovel (Shovel Club)
+  db_uuid: 8730e83a42514d24a0ad3b446e852969
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +2 to Agility
+
+    If stopped, discard 1 card from your hand and bury this card or lose the match via disqualification.'
+  artist: Alina Kolesnik
+  art_year: 2021
+  tags: []
+  logos:
+    - shovel-club
+  related_cards:
+    - 9e6ce3f2e2af4005a7b9f246f32b310c
+  text_lines_count: 6
 - name: The Showstealer
   db_uuid: 443b1bf428bb41e4842f0348db114689
   spotlight: true

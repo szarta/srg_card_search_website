@@ -80474,6 +80474,9 @@
     - 46d24b823b5e4d3c9a253b2ecf17bcd4
     - 508eee53b35543b7b773b2d80d0e329e
     - 4d36d212f8404e96b308d2b3724659c2
+    - 1822d5b0b01a4f40ab00cee512ea989e
+    - 49852d13213045c180bebc644f190fe8
+    - fc144a46ab604c48a455544da13c8279
 - name: New School Clothesline
   db_uuid: 46d24b823b5e4d3c9a253b2ecf17bcd4
   spotlight: true
@@ -80495,6 +80498,7 @@
     - over-giver
   related_cards:
     - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
   text_lines_count: 6
 - name: Headstone Piledriver
   db_uuid: 508eee53b35543b7b773b2d80d0e329e
@@ -80514,6 +80518,7 @@
     - over-giver
   related_cards:
     - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
   text_lines_count: 3
 - name: The Gates Of Hell
   db_uuid: 4d36d212f8404e96b308d2b3724659c2
@@ -80535,6 +80540,7 @@
     - over-giver
   related_cards:
     - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
   text_lines_count: 4
 - name: Overdog (V1)
   db_uuid: 5f78183903ba49eabae4c4ec9f0ffd11
@@ -132720,6 +132726,31 @@
     - min_power: 9
   alt_art_of: d1052e6b0d5f4721a5425161a65b65cd
   class: Warrior
+- name: Over Giver (ALT-1)
+  db_uuid: e708b703f7c540158b8e50a8e49f0b15
+  card_type: SingleCompetitorCard
+  division: Old School
+  power: 10
+  technique: 5
+  agility: 6
+  strike: 9
+  submission: 7
+  grapple: 8
+  card_text: Your target's Finish rolls are -1.
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags:
+    - Old School
+  logos:
+    - over-giver
+  related_finishes:
+    - 46d24b823b5e4d3c9a253b2ecf17bcd4
+    - 508eee53b35543b7b773b2d80d0e329e
+    - 4d36d212f8404e96b308d2b3724659c2
+    - 1822d5b0b01a4f40ab00cee512ea989e
+    - 49852d13213045c180bebc644f190fe8
+    - fc144a46ab604c48a455544da13c8279
+  alt_art_of: ed197a8258854b84b89b11a3b0790896
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard
@@ -133110,6 +133141,24 @@
   related_cards:
     - 9e6ce3f2e2af4005a7b9f246f32b310c
   text_lines_count: 6
+- name: Hell Dove Over
+  db_uuid: 1822d5b0b01a4f40ab00cee512ea989e
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+3 to Agility
+
+    If your opponent breaks out, the Crowd Meter is +1. Your opponent''s next Finish roll is -1.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags: []
+  logos:
+    - over-giver
+  related_cards:
+    - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
+  text_lines_count: 5
 - name: The Showstealer
   db_uuid: 443b1bf428bb41e4842f0348db114689
   spotlight: true
@@ -133172,6 +133221,26 @@
   related_cards:
     - 9e6ce3f2e2af4005a7b9f246f32b310c
   text_lines_count: 5
+- name: The Ride's Over
+  db_uuid: 49852d13213045c180bebc644f190fe8
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +1 to Strike
+
+    Search your deck for 1 card and put it into your discard pile; this card copies that card''s text until the end of the turn.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags: []
+  logos:
+    - over-giver
+  related_cards:
+    - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
+  text_lines_count: 7
 - name: Sleeping With The Fishes
   db_uuid: bfc9fc0f10dc4b0683a2437d827fe208
   spotlight: true
@@ -133251,3 +133320,23 @@
   related_cards:
     - 394903f3022b4f99989c3320e1dac4ce
   text_lines_count: 4
+- name: The Undertaking
+  db_uuid: fc144a46ab604c48a455544da13c8279
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    +2 to Grapple
+
+    If stopped, you may switch your next turn roll to Technique.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags: []
+  logos:
+    - over-giver
+  related_cards:
+    - ed197a8258854b84b89b11a3b0790896
+    - e708b703f7c540158b8e50a8e49f0b15
+  text_lines_count: 5

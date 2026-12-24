@@ -133521,6 +133521,50 @@
     - Sledgehammer
   alt_art_of: b1810ef2c8924de5ad8b22bd637af991
   text_lines_count: 2
+- name: Single Leg Crab (ALT-2)
+  db_uuid: ac91cad572bb4c689f1d7d5d2381c2a9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 15
+  card_text: If your Technique skill is greater than your opponent's Technique skill, stop any Strike.
+  artist: Michael Denoya
+  art_year: 2022
+  tags: []
+  alt_art_of: 9f115bf53e384d3a90dce3b58d6b8f90
+  is_stop: true
+  text_lines_count: 3
+- name: Jackhammer (ALT-1)
+  db_uuid: 0a49d88c22ed40729a8103b87ac4c894
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 23
+  card_text: 'Discard 1 card your opponent has in play, shuffle 2 cards from your discard pile into your deck.
+
+    Draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 5538bdae8345481ca3d414396a7dc766
+  text_lines_count: 4
+- name: Big Body Block (ALT-1)
+  db_uuid: 58bff43eb14e474bb5ffbfcb3906173a
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'Stop any Follow Up Strike or "Apocalypse".
+
+    Your opponent reveals the top card of their deck, they may flip it.'
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  related_cards:
+    - c8f2b59005a54db7aa26bacd590fdf31
+  alt_art_of: 30a1a508143640d0bae1ebaa3e108ad9
+  is_stop: true
+  text_lines_count: 4
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

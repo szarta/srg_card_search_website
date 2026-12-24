@@ -763,8 +763,12 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 3
-  card_text: +1 to Power
+  card_text: +1 to Power.
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
+  requirements:
+    - min_power: 8
   text_lines_count: 1
 - name: Dive Skull First
   db_uuid: b6b96464d6454ded9e3e7dd07705c04e
@@ -11902,7 +11906,7 @@
   art_year: 2019
   tags: []
   text_lines_count: 4
-- name: Kicker Choke
+- name: Kicker Choke (V1)
   db_uuid: 5e95c1d5c3994d68944802252c799c7f
   srgpc_url: https://www.srgpc.net/cards/6/kicker-choke/
   card_type: MainDeckCard
@@ -11916,6 +11920,20 @@
   art_year: 2020
   tags: []
   text_lines_count: 4
+- name: Kicker Choke (V2)
+  db_uuid: e3427c485a3b42d490faf6dd9c9dcdfc
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'If you have no other cards in play, this card cannot be stopped.
+
+
+    Look at the top 4 cards of your deck; flip 2, and you may bury the others or put them back on top of your deck in any order.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  text_lines_count: 7
 - name: Knead The Dough
   db_uuid: 222e0d66fa5a4ee1acf23004c7ff51b8
   srgpc_url: https://www.srgpc.net/cards/6/knead-the-dough/
@@ -12068,7 +12086,7 @@
   art_year: 2021
   tags: []
   text_lines_count: 2
-- name: The Boss Drops Off The Fire'Panadas
+- name: The Boss Drops Off The Fire'Panadas (V1)
   db_uuid: 70f56b4d314047039e695f4fd9c4953b
   srgpc_url: https://www.srgpc.net/cards/6/the-boss-drops-off-the-firepanadas/
   card_type: MainDeckCard
@@ -12078,6 +12096,21 @@
   card_text: Stop any Follow Up Strike or each player buries 1 card in their hand and if this is a Ring of Fire match, your opponent flips 1 card.
   artist: Val Tarroza
   art_year: 2021
+  tags: []
+  is_stop: true
+  text_lines_count: 4
+- name: The Boss Drops Off The Fire'Panadas (V2)
+  db_uuid: 55b872a49e9e4091898952f82e8ebaed
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'Stop any Follow Up Strike or each player buries 1 card in their hand.
+
+
+    If this is a Ring of Fire match, your opponent flips 1 card.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -123208,6 +123241,20 @@
   tags: []
   is_stop: true
   text_lines_count: 4
+- name: Crusader's Blade
+  db_uuid: 15fd8b70cb0946ec88311c74eaafa8fe
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: 'If you have no other cards in play, this card cannot be stopped.
+
+
+    Look at the top 4 cards of your deck; flip 2, and you may bury the others or put them back on top of your deck in any order.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  text_lines_count: 7
 - name: Apocalypse (ALT-1)
   db_uuid: 1d822302c03a449294b222b930d6798c
   srgpc_url: https://www.srgpc.net/cards/4/apocalypse/
@@ -126800,6 +126847,20 @@
   tags: []
   is_stop: true
   text_lines_count: 4
+- name: Memory Eraser
+  db_uuid: e78557118ba647e4be5b9623781e1706
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'If you have no other cards in play, this card cannot be stopped.
+
+
+    Look at the top 4 cards of your deck; flip 2, and you may bury the others or put them back on top of your deck in any order.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  text_lines_count: 7
 - name: The Rule Of 2
   db_uuid: f8332c3908a8403dbf4f62cca5598eb0
   srgpc_url: https://www.srgpc.net/2-the-rule-of-2/

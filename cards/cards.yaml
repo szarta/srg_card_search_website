@@ -133429,6 +133429,53 @@
   alt_art_of: 270f8415997947569504d6bb11ebc23d
   text_lines_count: 2
   is_stop: true
+- name: Microphone Swing (ALT-1)
+  db_uuid: 6f696f65c12248379bb3fb60007e5e83
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 3
+  card_text: 'Stop any Lead Strike.
+
+    Randomly reveal 1 card in your hand: If it has "Microphone" in the name, your next turn roll is +1.'
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  weapon_line:
+    - Microphone
+  alt_art_of: 9fa7dd6a34564c79bfcef45456652739
+  is_stop: true
+  text_lines_count: 5
+  wants_keywords:
+    - Microphone
+- name: Clutch Onto Opponent (ALT-1)
+  db_uuid: 3fdee0a051734cf3b79e53445a78ac93
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 3
+  card_text: '+1 to Submission during turn rolls.
+
+    If your next turn roll is Submission it is +2.'
+  artist: Naika
+  art_year: 2023
+  tags: []
+  alt_art_of: 0e3860769f7749d998cc99ad10c205ad
+  text_lines_count: 3
+- name: Sledgehammer (ALT-1)
+  db_uuid: 5b49dbfe3a9243a8a053c43b5e12ed62
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 3
+  card_text: +1 to Submission during your breakout rolls.
+  artist: AlKid
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Sledgehammer
+  alt_art_of: b1810ef2c8924de5ad8b22bd637af991
+  text_lines_count: 2
 - name: Double The Funtime (Grapple)
   db_uuid: 805074e32ca64ea7aa2dbe2b457a2bd3
   card_type: MainDeckCard

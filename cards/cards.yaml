@@ -11109,6 +11109,23 @@
     - Table
   is_stop: true
   text_lines_count: 5
+- name: Going Over The Table (ALT-1)
+  db_uuid: 73488a0a1eb34e1ebb447daece1d14ba
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Submission.
+
+    Draw 1 card and shuffle 1 card from your discard pile into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  weapon_line:
+    - Table
+  alt_art_of: 9997bb6bbe5b44e1880af04476f66a60
+  is_stop: true
+  text_lines_count: 5
 - name: Going Over The Trash Can
   db_uuid: 2cb560b951bb4965ac8008004c934ece
   srg_url: https://supershowthegame.com/product/05-going-over-the-trash-can/
@@ -11125,6 +11142,25 @@
   tags: []
   weapon_line:
     - Trash Can
+  is_stop: true
+  text_lines_count: 5
+  wants_keywords:
+    - Trash Can
+- name: Going Over The Trash Can (ALT-1)
+  db_uuid: 9616ca2c5a8d4db1825bb3cf40ccfb9d
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'If you have a card in play with "Trash Can" in the name, stop any Follow Up Submission.
+
+    Draw 1 card. Shuffle 1 card from your discard pile into your deck.'
+  artist: Widodo
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Trash Can
+  alt_art_of: 2cb560b951bb4965ac8008004c934ece
   is_stop: true
   text_lines_count: 5
   wants_keywords:
@@ -11238,6 +11274,20 @@
   artist: Alina Kolesnik
   art_year: 2018
   tags: []
+  text_lines_count: 4
+- name: Neck Drop (ALT-1)
+  db_uuid: 9f57f9cd05b045cf90e362bda71bacf4
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 5
+  card_text: 'Draw 1 card.
+
+    If your Grapple skill is greater than your opponent''s Grapple skill, draw 2 cards instead.'
+  artist: Kieran Squires
+  art_year: 2020
+  tags: []
+  alt_art_of: c15baff793244c7582ba8c9dfb605858
   text_lines_count: 4
 - name: New Magazine
   db_uuid: 39c0ce1128e949cf8552f780ec0a6d2c

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import BinderGrid from "../components/BinderGrid";
 import useMediaQuery from "../lib/useMediaQuery";
 import { useSearchParams } from "react-router-dom";
@@ -6,6 +6,7 @@ import SearchBar from "../components/SearchBar";
 import CardGrid from "../components/CardGrid";
 import { appendInt } from "../lib/cardExport";
 import { searchCards } from "../lib/cardIndex";
+import { STAT_NAMES, appliedFilterChips } from "../lib/searchFilters";
 import {
   LAYOUTS,
   LAYOUT_KEYS,
@@ -15,7 +16,7 @@ import {
   pageSizeFor,
 } from "../lib/pageSizes";
 
-const STAT_KEYS = ["power", "agility", "strike", "submission", "grapple", "technique"];
+const STAT_KEYS = STAT_NAMES;
 const STAT_OP_KEYS = STAT_KEYS.map((k) => `${k}_op`);
 
 const FILTER_KEYS = [
@@ -51,6 +52,8 @@ function filtersToSearchParams(f, pageVal, limitVal, layout) {
   const sp = new URLSearchParams();
   FILTER_KEYS.forEach((k) => {
     const v = f[k];
+    // The deck number range applies only to Main Deck cards
+    if (k.startsWith("deckCardNumber") && f.cardType !== "MainDeckCard") return;
     if (v !== undefined && v !== null && String(v).trim() !== "") {
       sp.set(k, String(v));
     }
@@ -107,6 +110,166 @@ async function fetchCardsData(f, pNum, lNum) {
   };
 }
 
+// Applied-filter chips: removing one starts again at page 1 (onChange gets
+// the filters without it). Focus moves to the chip that takes its place, or to
+// the search box when none are left.
+function FilterChips({ filters, onChange }) {
+  const chips = appliedFilterChips(filters);
+  const chipList = useRef(null);
+  const focusChipAt = useRef(null);
+  const chipKeys = chips.map((c) => c.key).join("|");
+
+  useEffect(() => {
+    const i = focusChipAt.current;
+    if (i === null) return;
+    focusChipAt.current = null;
+    const buttons = chipList.current?.querySelectorAll("button[data-chip]") ?? [];
+    const target = buttons[Math.min(i, buttons.length - 1)] ?? document.getElementById("q");
+    target?.focus();
+  }, [chipKeys]);
+
+  if (chips.length === 0) return null;
+
+  const removeChip = (chip, i) => {
+    focusChipAt.current = i;
+    onChange(chip.remove(filters));
+  };
+  const clearAll = () => {
+    focusChipAt.current = -1;
+    onChange(chips.reduce((f, c) => c.remove(f), filters));
+  };
+
+  return (
+    <div className="mt-4 flex flex-wrap items-center gap-2">
+      <h2 className="eyebrow m-0" id="applied-filters">
+        Filters
+      </h2>
+      <ul className="chips m-0" aria-labelledby="applied-filters" ref={chipList}>
+        {chips.map((c, i) => (
+          <li key={c.key}>
+            <button
+              type="button"
+              data-chip
+              className="chip chip--action"
+              aria-label={`Remove filter: ${c.label}`}
+              onClick={() => removeChip(c, i)}
+            >
+              {c.label}
+              <span aria-hidden="true" className="chip__x">
+                ×
+              </span>
+            </button>
+          </li>
+        ))}
+        {chips.length >= 2 && (
+          <li>
+            <button type="button" className="chip chip--action chip--clear" onClick={clearAll}>
+              Clear all
+            </button>
+          </li>
+        )}
+      </ul>
+    </div>
+  );
+}
+
+function countText(status, page, limit, totalCount) {
+  if (status === "loading") return "Searching…";
+  if (status === "error" || totalCount === 0) return "";
+  const first = (page - 1) * limit + 1;
+  const last = Math.min(page * limit, totalCount);
+  return `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${totalCount.toLocaleString()} cards`;
+}
+
+// Results bar: count, layout, page size
+function ResultsBar({ status, page, limit, totalCount, layout, wide, onLayout, onLimit }) {
+  const sizes = LAYOUTS[layout].sizes.includes(limit)
+    ? LAYOUTS[layout].sizes
+    : [...LAYOUTS[layout].sizes, limit].sort((a, b) => a - b);
+  return (
+    <div className="mt-5 mb-4 flex flex-wrap items-center justify-between gap-3">
+      <p className="m-0 text-sm text-subtle" aria-live="polite">
+        {countText(status, page, limit, totalCount)}
+      </p>
+      <div className="flex flex-wrap items-center gap-3">
+        {wide && (
+          <div className="segmented" role="group" aria-label="Layout">
+            {LAYOUT_KEYS.map((k) => (
+              <button
+                key={k}
+                type="button"
+                aria-pressed={layout === k}
+                title={LAYOUTS[k].title}
+                onClick={() => onLayout(k)}
+              >
+                {LAYOUTS[k].label}
+              </button>
+            ))}
+          </div>
+        )}
+        <label className="flex items-center gap-2 text-sm text-muted">
+          Per page
+          <select value={limit} onChange={onLimit} className="field py-1 min-h-[38px]">
+            {sizes.map((n) => (
+              <option key={n} value={n}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+    </div>
+  );
+}
+
+// The results: kept on screen, dimmed, while the next search loads. `layout`
+// is null on narrow screens (phones get the plain grid).
+function Results({ status, cards, layout }) {
+  const loading = status === "loading";
+  let content;
+  if (status === "error") {
+    content = (
+      <p className="py-12 text-center text-danger" role="alert">
+        The search didn't load. Check your connection and try again.
+      </p>
+    );
+  } else if (cards.length > 0) {
+    const sheet = layout && LAYOUTS[layout].cols;
+    content = sheet ? (
+      <BinderGrid cards={cards} cols={LAYOUTS[layout].cols} rows={LAYOUTS[layout].rows} />
+    ) : (
+      <CardGrid cards={cards} />
+    );
+  } else if (loading) {
+    content = <div className="results__placeholder" aria-hidden="true" />;
+  } else {
+    content = <p className="py-12 text-center text-muted">No cards match these filters.</p>;
+  }
+  return (
+    <div className={`results${loading ? " results--busy" : ""}`} aria-busy={loading}>
+      {content}
+    </div>
+  );
+}
+
+function Pager({ page, limit, totalCount, loading, onPrev, onNext }) {
+  const totalPages = Math.max(1, Math.ceil(totalCount / limit));
+  if (totalPages <= 1) return null;
+  return (
+    <nav className="flex items-center justify-center gap-3 mt-8" aria-label="Pages">
+      <button onClick={onPrev} disabled={loading || page === 1} className="btn">
+        ← Previous
+      </button>
+      <span className="text-muted tabular-nums">
+        Page {page} of {totalPages}
+      </span>
+      <button onClick={onNext} disabled={loading || page * limit >= totalCount} className="btn">
+        Next →
+      </button>
+    </nav>
+  );
+}
+
 export default function Home() {
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -134,7 +297,11 @@ export default function Home() {
   // Binder sheets need desktop width; phones get two across
   const wide = useMediaQuery("(min-width: 768px)");
   const [totalCount, setTotalCount] = useState(0);
-  const [loading, setLoading] = useState(false);
+  // "loading" | "done" | "error"; results stay on screen while the next load
+  const [status, setStatus] = useState("loading");
+  const loading = status === "loading";
+  // Only the newest search may update the results
+  const latestRequest = useRef(0);
 
   const writeToURL = (f, p, l, lay = layout) => {
     setSearchParams(filtersToSearchParams(f ?? filters, p ?? page, l ?? limit, lay), {
@@ -143,21 +310,23 @@ export default function Home() {
   };
 
   const fetchCards = async (f, pNum = 1, lNum = limit) => {
-    setLoading(true);
-    setCards([]);
-    setTotalCount(0);
-
+    const request = ++latestRequest.current;
+    setStatus("loading");
     try {
       const { items, totalCount: tc } = await fetchCardsData(f, pNum, lNum);
+      if (request !== latestRequest.current) return;
       setCards(items);
       setTotalCount(tc);
       setPage(pNum);
       setLimit(lNum);
       setFilters(f);
+      setStatus("done");
     } catch (e) {
+      if (request !== latestRequest.current) return;
       console.error("Search failed:", e);
-    } finally {
-      setLoading(false);
+      setCards([]);
+      setTotalCount(0);
+      setStatus("error");
     }
   };
 
@@ -195,10 +364,6 @@ export default function Home() {
     if (page * limit < totalCount) writeToURL(filters, page + 1, limit);
   };
 
-  const totalPages = Math.max(1, Math.ceil(totalCount / limit));
-
-  const first = totalCount === 0 ? 0 : (page - 1) * limit + 1;
-  const last = Math.min(page * limit, totalCount);
 
   return (
     <div>
@@ -206,72 +371,32 @@ export default function Home() {
 
       <SearchBar onSearch={handleSearch} defaultValues={filters} />
 
-      {/* Results bar: count, layout, page size */}
-      <div className="mt-5 mb-4 flex flex-wrap items-center justify-between gap-3">
-        <p className="m-0 text-sm text-subtle" aria-live="polite">
-          {loading
-            ? "Searching…"
-            : totalCount === 0
-              ? ""
-              : `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${totalCount.toLocaleString()} cards`}
-        </p>
-        <div className="flex flex-wrap items-center gap-3">
-          {wide && (
-            <div className="segmented" role="group" aria-label="Layout">
-              {LAYOUT_KEYS.map((k) => (
-                <button
-                  key={k}
-                  type="button"
-                  aria-pressed={layout === k}
-                  title={LAYOUTS[k].title}
-                  onClick={() => handleLayout(k)}
-                >
-                  {LAYOUTS[k].label}
-                </button>
-              ))}
-            </div>
-          )}
-          <label className="flex items-center gap-2 text-sm text-muted">
-            Per page
-            <select value={limit} onChange={handleLimit} className="field py-1 min-h-[38px]">
-              {(LAYOUTS[layout].sizes.includes(limit)
-                ? LAYOUTS[layout].sizes
-                : [...LAYOUTS[layout].sizes, limit].sort((a, b) => a - b)
-              ).map((n) => (
-                <option key={n} value={n}>
-                  {n}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
-      </div>
+      <FilterChips
+        filters={filters}
+        onChange={(f) => writeToURL(f, 1, limit)}
+      />
 
-      {loading ? null : cards.length === 0 ? (
-        <p className="py-12 text-center text-muted">No cards match these filters.</p>
-      ) : wide && LAYOUTS[layout].cols ? (
-        <BinderGrid cards={cards} cols={LAYOUTS[layout].cols} rows={LAYOUTS[layout].rows} />
-      ) : (
-        <CardGrid cards={cards} />
-      )}
+      <ResultsBar
+        status={status}
+        page={page}
+        limit={limit}
+        totalCount={totalCount}
+        layout={layout}
+        wide={wide}
+        onLayout={handleLayout}
+        onLimit={handleLimit}
+      />
 
-      {totalPages > 1 && (
-        <nav className="flex items-center justify-center gap-3 mt-8" aria-label="Pages">
-          <button onClick={handlePrev} disabled={loading || page === 1} className="btn">
-            ← Previous
-          </button>
-          <span className="text-muted tabular-nums">
-            Page {page} of {totalPages}
-          </span>
-          <button
-            onClick={handleNext}
-            disabled={loading || page * limit >= totalCount}
-            className="btn"
-          >
-            Next →
-          </button>
-        </nav>
-      )}
+      <Results status={status} cards={cards} layout={wide ? layout : null} />
+
+      <Pager
+        page={page}
+        limit={limit}
+        totalCount={totalCount}
+        loading={loading}
+        onPrev={handlePrev}
+        onNext={handleNext}
+      />
     </div>
   );
 }

@@ -1,16 +1,20 @@
 import React, { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-
-const COMPETITOR_TYPES = [
-  "SingleCompetitorCard",
-  "TornadoCompetitorCard",
-  "TrioCompetitorCard",
-];
+import {
+  CARD_TYPES,
+  COMPETITOR_TYPES,
+  SKILL_REQ_OPTIONS,
+  SKILL_REQ_TYPES,
+  STAT_NAMES,
+  STAT_OPS,
+  filtersClearedFor,
+  parseDivisions,
+} from "../lib/searchFilters";
 
 const SELECT_CLASS = "field w-full";
 
-// Only Main Deck and Entrance cards have skill requirements.
-const SKILL_REQ_TYPES = ["MainDeckCard", "EntranceCard"];
+// Example searches under the search box: tapping one runs it.
+const EXAMPLE_QUERIES = ['in-title:slam', 'in-text:"draw 2"', 'tag:"old school"', 'artist:"juan pablo"'];
 
 // A labelled filter control (label above, full width of its grid cell)
 function Labeled({ label, htmlFor, className = "", children }) {
@@ -24,30 +28,6 @@ function Labeled({ label, htmlFor, className = "", children }) {
   );
 }
 
-const STAT_NAMES = ["power", "agility", "strike", "submission", "grapple", "technique"];
-
-// Skill-requirement filter options. Value is the token sent to the backend as
-// `has_requirements`: "" = no filter, "any" = has any requirement, "none" = has no requirement, or a stat
-// name to require that specific skill.
-const SKILL_REQ_OPTIONS = [
-  { value: "", label: "Any requirement" },
-  { value: "any", label: "Has skill requirement" },
-  { value: "none", label: "No skill requirement" },
-  ...STAT_NAMES.map((s) => ({
-    value: s,
-    label: `Requires ${s.charAt(0).toUpperCase() + s.slice(1)}`,
-  })),
-];
-
-// Comparison operators for stat filters. Value is the token sent to the backend;
-// label is what the user sees.
-const STAT_OPS = [
-  { value: "eq", label: "=" },
-  { value: "lt", label: "<" },
-  { value: "gt", label: ">" },
-  { value: "ne", label: "≠" },
-];
-
 // Known competitor divisions (checkbox multi-select).
 const DIVISIONS = [
   "United States",
@@ -59,15 +39,6 @@ const DIVISIONS = [
   "Underworld",
   "Super Lucha",
 ];
-
-// Parse the comma-separated `division` value from the URL into an array.
-function parseDivisions(value) {
-  if (!value) return [];
-  return value
-    .split(",")
-    .map((d) => d.trim())
-    .filter(Boolean);
-}
 
 // Normalize URL-provided defaults into concrete input values (with fallbacks).
 function normalizeDefaults(d) {
@@ -374,27 +345,35 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
     submitWith();
   };
 
+  // Clear fields that don't apply to the new card type (the same rule the
+  // results page uses when the card type chip is removed)
   const handleCardTypeChange = (e) => {
     const v = e.target.value;
     setCardType(v);
-    // Clear fields that don't apply when switching card types
-    if (!SKILL_REQ_TYPES.includes(v)) setSkillReq("");
-    if (v !== "MainDeckCard") {
-      setDeckCardNumberMin("1");
-      setDeckCardNumberMax("27");
-      setAtkType("");
-      setPlayOrder("");
-    }
-    if (!COMPETITOR_TYPES.includes(v)) {
-      setPower("");
-      setAgility("");
-      setStrike("");
-      setSubmission("");
-      setGrapple("");
-      setTechnique("");
-      setStatOps(STAT_NAMES.reduce((acc, s) => ((acc[s] = "eq"), acc), {}));
-      setDivisions([]);
-    }
+    const setters = {
+      skillReq: setSkillReq,
+      deckCardNumberMin: setDeckCardNumberMin,
+      deckCardNumberMax: setDeckCardNumberMax,
+      atkType: setAtkType,
+      playOrder: setPlayOrder,
+      power: setPower,
+      agility: setAgility,
+      strike: setStrike,
+      submission: setSubmission,
+      grapple: setGrapple,
+      technique: setTechnique,
+    };
+    Object.entries(filtersClearedFor(v)).forEach(([k, val]) => {
+      if (setters[k]) setters[k](val);
+      else if (k.endsWith("_op")) setStatOp(k.slice(0, -3), val || "eq");
+      else if (k === "division") setDivisions(parseDivisions(val));
+    });
+  };
+
+  // An example search replaces the text query and keeps the other filters
+  const runExample = (q) => {
+    setQuery(q);
+    submitWith({ query: q });
   };
 
   const handleViewTable = () => {
@@ -477,9 +456,24 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
           Filters{activeFilters ? ` (${activeFilters})` : ""}
         </button>
       </div>
-      <p id="q-help" className="text-xs text-subtle mt-2">
-        Narrow it with <code>in-title:slam</code>, <code>in-text:"draw 2"</code> or <code>tag:"old school"</code>, or find an illustrator's work with <code>artist:"juan pablo"</code>; combine as many as you like.
-      </p>
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-2">
+        <p id="q-help" className="m-0 text-xs text-subtle">
+          Search by title, text, tag or artist; combine as many as you like. Try:
+        </p>
+        <ul className="chips m-0" aria-label="Example searches">
+          {EXAMPLE_QUERIES.map((ex) => (
+            <li key={ex}>
+              <button
+                type="button"
+                className="chip chip--action chip--example"
+                onClick={() => runExample(ex)}
+              >
+                <code>{ex}</code>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       {/* Filters: always shown from md up; folded behind the button on phones */}
       <div
@@ -489,14 +483,11 @@ export default function SearchBar({ onSearch, defaultValues = {} }) {
         <Labeled label="Card type" htmlFor="f-type">
           <select id="f-type" value={cardType} onChange={handleCardTypeChange} className={SELECT_CLASS}>
             <option value="">All types</option>
-            <option value="MainDeckCard">Main Deck</option>
-            <option value="SingleCompetitorCard">Single Competitor</option>
-            <option value="TornadoCompetitorCard">Tornado Competitor</option>
-            <option value="TrioCompetitorCard">Trio Competitor</option>
-            <option value="EntranceCard">Entrance</option>
-            <option value="SpectacleCard">Spectacle</option>
-            <option value="CrowdMeterCard">Crowd Meter</option>
-            <option value="TurningPointCard">Turning Point</option>
+            {CARD_TYPES.map(([value, label]) => (
+              <option key={value} value={value}>
+                {label}
+              </option>
+            ))}
           </select>
         </Labeled>
 

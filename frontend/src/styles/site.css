@@ -300,9 +300,13 @@ select.field { padding-right: 2rem; }
   width: 100%;
   height: auto;
   border-radius: 8px;
-  transition: transform 0.15s;
+  transition: transform 0.15s, box-shadow 0.15s;
 }
-.tile:hover .tile__img { transform: translateY(-3px); }
+.tile:hover .tile__img { transform: translateY(-3px); box-shadow: 0 8px 24px rgb(0 0 0 / 0.5); }
+@media (prefers-reduced-motion: reduce) {
+  .tile__img { transition: none; }
+  .tile:hover .tile__img { transform: none; }
+}
 .tile__name {
   display: block;
   margin-top: 0.45rem;
@@ -368,6 +372,12 @@ a.pocket:hover .pocket__name { color: var(--text); text-decoration: underline; }
   text-overflow: ellipsis;
 }
 
+/* search results: the last results stay, dimmed, while the next load */
+.results { transition: opacity 0.15s; }
+.results--busy { opacity: 0.5; pointer-events: none; }
+.results__placeholder { min-height: 60vh; }
+@media (prefers-reduced-motion: reduce) { .results { transition: none; } }
+
 /* layout switch: segmented buttons */
 .segmented { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); overflow: hidden; }
 .segmented button {
@@ -417,6 +427,25 @@ a.pocket:hover .pocket__name { color: var(--text); text-decoration: underline; }
 }
 .chip--warn { border-color: var(--danger); color: var(--danger); font-weight: 700; }
 .chip--gold { border-color: var(--gold); color: var(--gold); font-weight: 700; }
+/* chips that are buttons (search page: applied filters, example searches);
+   taller on touch screens */
+.chip--action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 32px;
+  border-color: var(--line-strong);
+  color: var(--text);
+  font-family: inherit;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.chip--action:hover { background: var(--surface-2); }
+.chip--action:hover .chip__x { color: var(--text); }
+.chip__x { font-size: 1.1em; line-height: 1; color: var(--muted); }
+.chip--clear { background: transparent; text-decoration: underline; text-underline-offset: 0.18em; }
+.chip--example { background: var(--bg); font-size: 0.8rem; }
+@media (pointer: coarse) { .chip--action { min-height: 40px; } }
 
 /* stop sign / spotlight marks (site/templates/icons.html) */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

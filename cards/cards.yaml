@@ -10213,6 +10213,23 @@
     - Ladder
   is_stop: true
   text_lines_count: 4
+- name: Going Over The Ladder (ALT-1)
+  db_uuid: d64dde509d384a0ea5d5641dcf2491dd
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.
+
+    Draw 1 card, choose 1 card your opponent has in play and discard it.'
+  artist: Val Tarroza
+  art_year: 2025
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: a75811e7ff374a4db6aaac1548b7fe37
+  is_stop: true
+  text_lines_count: 4
 - name: Going Over The Pineapple
   db_uuid: 9176cbad938743ccbe40826618d523ed
   srgpc_url: https://www.srgpc.net/cards/4/going-over-the-pineapple/
@@ -10313,6 +10330,20 @@
   requirements:
     - min_strike: 8
   text_lines_count: 1
+- name: Kick (Strike) (ALT-1)
+  db_uuid: 52b7d26bc9c64bfc862bcadf4d7b4ca0
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: +1 to Strike.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  requirements:
+    - min_strike: 8
+  alt_art_of: aeda5fdd8c814f599ea38889c81ef3b1
+  text_lines_count: 1
 - name: Kicks To The Gut
   db_uuid: e6fb4cd801174c2b93fe9e9418c0e8ac
   srgpc_url: https://www.srgpc.net/cards/4/kicks-to-the-gut/
@@ -10324,6 +10355,19 @@
   artist: Widodo
   art_year: 2019
   tags: []
+  text_lines_count: 2
+  is_stop: true
+- name: Kicks To The Gut (ALT-1)
+  db_uuid: e1acdd458a7b448ab11441c7dcbca455
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: Each player flips 1 card or stop any Follow Up Grapple.
+  artist: Elvis Nagrampa
+  art_year: 2025
+  tags: []
+  alt_art_of: e6fb4cd801174c2b93fe9e9418c0e8ac
   text_lines_count: 2
   is_stop: true
 - name: Meditate
@@ -133077,6 +133121,32 @@
   art_year: 2024
   tags:
     - Super Lucha
+  alt_art_of: 7f77eddfbef044728d4fb54fe5440a1d
+  is_stop: true
+  text_lines_count: 1
+- name: Kick (ALT-2)
+  db_uuid: 06c70941a3c44807ac00a0a4be01310d
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: Stop any Follow Up Grapple.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 7f77eddfbef044728d4fb54fe5440a1d
+  is_stop: true
+  text_lines_count: 1
+- name: Kick (ALT-3)
+  db_uuid: 4b9f94519490469d94c3fd66a53cf4d3
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: Stop any Follow Up Grapple.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
   alt_art_of: 7f77eddfbef044728d4fb54fe5440a1d
   is_stop: true
   text_lines_count: 1

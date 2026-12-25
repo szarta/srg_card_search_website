@@ -18,3 +18,9 @@ cards/new/
 site/out/
 site/.image-hash-cache.json
 site/shared-lists-backup/
+
+# Local todo list (todo-sqlite-cli): not published
+.todo-sqlite-cli
+todo-sqlite-cli.db
+todo-sqlite-cli.db-shm
+todo-sqlite-cli.db-wal

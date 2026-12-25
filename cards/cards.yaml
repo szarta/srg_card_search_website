@@ -12192,9 +12192,11 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
-  card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Strike.
+  card_text: 'If the Crowd Meter is 1 or greater, stop any Follow Up Strike.
 
     Draw 1 card.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 3
@@ -12417,7 +12419,17 @@
   tags:
     - Old School Wave 3
   text_lines_count: 4
-- name: Young Dumb, Young Dumb, Young Dumb, And Broke!
+- name: Young Dumb, Young Dumb, Young Dumb, And Broke! (V1)
+  db_uuid: 901732889ac349e7aaddded5f7f5834c
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: If stopped, choose 1 card your opponent has in play and discard it.
+  artist: Michael Denoya
+  art_year: 2022
+  tags: []
+- name: Young Dumb, Young Dumb, Young Dumb, And Broke! (V2)
   db_uuid: f846de0a09244f2bb7e49e75ab94bc18
   srgpc_url: https://www.srgpc.net/cards/6/young-dumb-young-dumb-young-dumb-and-broke/
   card_type: MainDeckCard

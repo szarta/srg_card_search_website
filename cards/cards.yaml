@@ -114424,7 +114424,7 @@
     - Thumbtack
   is_stop: true
   text_lines_count: 6
-- name: Till I Collapse
+- name: '''Till I Collapse'
   db_uuid: 4e27aad6eaad43eaae226cfe5074668d
   srgpc_url: https://www.srgpc.net/cards/2/till-i-collapse/
   card_type: MainDeckCard
@@ -114475,6 +114475,8 @@
   card_text: 'Stop any Lead Submission.
 
     This card counts as 2 Lead Grapples in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
@@ -114489,6 +114491,8 @@
   card_text: 'If you roll Grapple for your Finish roll, it is +1.
 
     If this match has "Table" in the name, choose 1 card your opponent has in play and discard it.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -134504,3 +134508,17 @@
     - ed197a8258854b84b89b11a3b0790896
     - e708b703f7c540158b8e50a8e49f0b15
   text_lines_count: 5
+- name: Trash Can (ALT-1)
+  db_uuid: 03ea9aa986444dd4ab20f9c57d6aa36b
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 2
+  card_text: +1 to Grapple during your breakout rolls.
+  artist: Michael Denoya
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Trash Can
+  alt_art_of: 6edea4576aaf4d348653a69616f7180b
+  text_lines_count: 2

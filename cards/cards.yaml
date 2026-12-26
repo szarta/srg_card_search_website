@@ -11942,7 +11942,7 @@
   tags: []
   text_lines_count: 3
   is_stop: true
-- name: Embrace The Cringe
+- name: Embrace The Cringe (V2)
   db_uuid: 938ca75d43e142b1888c5b961da26c61
   srgpc_url: https://www.srgpc.net/cards/6/embrace-the-cringe/
   card_type: MainDeckCard
@@ -12061,7 +12061,7 @@
   text_lines_count: 5
   wants_keywords:
     - Microphone
-- name: Going Over The Ring Steps
+- name: Going Over The Ring Steps (V1)
   db_uuid: 716d1055d99c4a1888764642aa7d6109
   srgpc_url: https://www.srgpc.net/cards/6/going-over-the-ring-steps-v2/
   card_type: MainDeckCard
@@ -114832,6 +114832,8 @@
   card_text: 'Stop any Follow Up Strike.
 
     This card counts as 2 Lead Submissions in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
@@ -134544,3 +134546,61 @@
   tags: []
   is_stop: true
   text_lines_count: 6
+- name: Big Body Block (ALT-2)
+  db_uuid: a261aa5ead094442ba2e52ec26ee827d
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'Stop any Follow Up Strike or "Apocalypse".
+
+    Your opponent reveals the top card of their deck, they may flip it.'
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  related_cards:
+    - c8f2b59005a54db7aa26bacd590fdf31
+  alt_art_of: 30a1a508143640d0bae1ebaa3e108ad9
+  is_stop: true
+  text_lines_count: 4
+- name: Armbar (ALT-2)
+  db_uuid: 4e902884959a4e75ab4cec33c521d6e7
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: Stop any Follow Up Strike.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: cda286cadae54ff0bbaa5aa168598f05
+  is_stop: true
+  text_lines_count: 1
+- name: Embrace The Cringe (V1)
+  db_uuid: f0b02149bf9345ba84796a6e95d3d5e2
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: Stop any Follow Up Strike or the player with fewest cards in hand draws 1 card.
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  is_stop: true
+  text_lines_count: 3
+- name: Going Over The Ring Steps (V2)
+  db_uuid: 564559cafa2f493ea294b10d901f6659
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Strike.
+
+    Draw 1 card. Your opponent randomly buries 1 card in their hand.'
+  artist: Lada
+  art_year: 2024
+  tags: []
+  weapon_line:
+    - Ring Step
+  is_stop: true
+  text_lines_count: 5

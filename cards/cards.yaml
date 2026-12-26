@@ -12800,7 +12800,7 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
-  card_text: Bury 2 cards in any players discard pile or look at your opponent's hand.
+  card_text: Bury 2 cards in any player's discard pile or look at your opponent's hand.
   artist: Nunoh
   art_year: 2019
   tags: []
@@ -135054,3 +135054,29 @@
     - min_strike: 8
   alt_art_of: b684f046dbca4e608eeef10581716eb1
   text_lines_count: 5
+- name: Run It Back (ALT-1)
+  db_uuid: 08257e2c997349568c39fef8f9e8b23f
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Discard 2 cards from your hand.
+
+    Add 1 card from your discard pile to your hand.'
+  artist: Val Tarroza
+  art_year: 2026
+  tags: []
+  alt_art_of: 958d63b6e6bb4ec3800ef7eec3060c2f
+  text_lines_count: 3
+- name: Elbow Smash (ALT-1)
+  db_uuid: cecbe879f9af408c96560ff8854f8705
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Bury 2 cards in any player's discard pile or look at your opponent's hand.
+  artist: Michael Denoya
+  art_year: 2022
+  tags: []
+  alt_art_of: 3f8141333cb7453aadfb0feed8f83ef4
+  text_lines_count: 3

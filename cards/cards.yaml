@@ -12415,7 +12415,9 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 6
-  card_text: 'Your opponent randomly reveals 2 cards in their hand: they choose 1 of those cards and bury it.'
+  card_text: Your opponent randomly reveals 2 cards in their hand; they choose 1 of those cards and buries it.
+  artist: Lada
+  art_year: 2019
   tags:
     - Old School Wave 3
   text_lines_count: 4
@@ -134604,3 +134606,46 @@
     - Ring Step
   is_stop: true
   text_lines_count: 5
+- name: Armbar (ALT-3)
+  db_uuid: 524167c6b6e641b98a5170daeaba20f5
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: Stop any Follow Up Strike.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  alt_art_of: cda286cadae54ff0bbaa5aa168598f05
+  is_stop: true
+  text_lines_count: 1
+- name: Going Over The Ring Steps (V1) (ALT-1)
+  db_uuid: 2b2cbf8687084dc09581a480b8b824c4
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Strike.
+
+    Draw 1 card or your opponent randomly buries 1 card in their hand.'
+  artist: Arnav Panda
+  art_year: 2019
+  tags: []
+  weapon_line:
+    - Ring Step
+  alt_art_of: 716d1055d99c4a1888764642aa7d6109
+  is_stop: true
+  text_lines_count: 5
+- name: Pretzel Twist (ALT-1)
+  db_uuid: dd3ad978b6c340f1be0ce8efd7beb199
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 6
+  card_text: Each player flips 1 card or stop any Follow Up Strike.
+  artist: Elvis Nagrampa
+  art_year: 2025
+  tags: []
+  alt_art_of: 6e44af311d8b4d3091a800c045f3d6f8
+  is_stop: true
+  text_lines_count: 2

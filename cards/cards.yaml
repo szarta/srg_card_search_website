@@ -13794,7 +13794,7 @@
   deck_card_number: 8
   card_text: '+3 to Power, Technique, and Strike during your next turn roll.
 
-    When you stop a card, the stopped card has blank text until the end of the turn and you may bury it.'
+    When you stop a card, the stopped card has blank text until the end of the turn, and you may bury it.'
   artist: Michael Denoya
   art_year: 2024
   tags: []
@@ -13976,7 +13976,7 @@
   deck_card_number: 8
   card_text: 'Bury 1 Grapple in any player''s discard pile.
 
-    Your opponent cannot Double Team, Save, or Protect until the end of their next turn.'
+    Your opponent cannot Double Team, Save or Protect until the end of their next turn.'
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -14059,7 +14059,7 @@
   deck_card_number: 8
   card_text: 'Your next turn roll is +2.
 
-    If the Crowd Meter is 1 or greater, it is +3 instead.'
+    If the Crowd Meter is 1 or greater it is +3 instead.'
   artist: Kieran Squires
   art_year: 2023
   tags: []
@@ -114288,6 +114288,7 @@
   card_text: 'Draw 1 card.
 
     Bury up to 4 cards in your opponent''s discard pile.'
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Rise To The Occasion
@@ -135080,3 +135081,76 @@
   tags: []
   alt_art_of: 3f8141333cb7453aadfb0feed8f83ef4
   text_lines_count: 3
+- name: German Suplex (ALT-1)
+  db_uuid: 6b5204ab74bb49438f10df72d64546e8
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Your opponent randomly buries 1 card in their hand.
+  artist: Val Tarroza
+  art_year: 2023
+  tags: []
+  alt_art_of: 91f63dfe8c904b8dafca32a254b769bf
+  text_lines_count: 2
+- name: 'Restoration Potion #8 (ALT-1)'
+  db_uuid: 79ae421bbb2148cab456cdec5eb0c4df
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: 'Draw 1 card.
+
+    When this card is discarded from play for a breakout, shuffle 3 other cards from your discard pile into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  alt_art_of: d0c314cb65a94de78da5b21a9286b3d5
+  text_lines_count: 5
+- name: Trash Can Uprising (ALT-1)
+  db_uuid: 298f3bb805c94893b574234ef75036fd
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: 'Add 1 card with "Trash Can" in the name from your discard pile to your hand.
+
+    Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
+  artist: Widodo
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Trash Can
+  alt_art_of: e182c5784db04a73b36c231617c73d0e
+  wants_keywords:
+    - Trash Can
+  text_lines_count: 5
+- name: Scoop Slam (ALT-1)
+  db_uuid: 169b6d34b8ca435ba7e025f2bc420180
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 447cb460131e4da390511a59641fe257
+  text_lines_count: 3
+- name: Table Uprising (ALT-1)
+  db_uuid: 83097d12ae634cdd9756c189b23ea9a3
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Search your deck for 1 card with "Table" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  weapon_line:
+    - Table
+  alt_art_of: f38632d5c22e4af0a937e18a3e3ed383
+  wants_keywords:
+    - Table
+  text_lines_count: 5

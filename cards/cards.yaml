@@ -3980,7 +3980,7 @@
     Put 1 card with "Cosmic" in the name from your discard pile on top of your deck.'
   tags: []
   text_lines_count: 6
-- name: Stomp
+- name: Stomp (V1)
   db_uuid: 46c5ed46ccdc4cd2984300175fcbbfdc
   srg_url: https://supershowthegame.com/product/07-stomp/
   srgpc_url: https://www.srgpc.net/cards/7/stomp/
@@ -5280,7 +5280,7 @@
   deck_card_number: 7
   card_text: 'Bury 1 Strike in any player''s discard pile.
 
-    Your opponent cannot double team, save, or protect until the end of their next turn.'
+    Your opponent cannot double team, save or protect until the end of their next turn.'
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -114969,6 +114969,8 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Discard 2 cards from your hand. Add 2 Strikes from your discard pile to your hand.
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Smash Your Face Into The Table
@@ -114979,7 +114981,9 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
-  card_text: Search your deck for one card with "Table" in the name, and add it to your hand or each player buries 1 card in their hand.
+  card_text: Search your deck for one card with "Table" in the name, and add it to your hand, or each player buries 1 card in their hand.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -134746,3 +134750,48 @@
   tags: []
   alt_art_of: 1863c003eba044b382ffc46278dd96b5
   text_lines_count: 4
+- name: Drawin' Dimes (ALT-1)
+  db_uuid: 93c5f346476d48c6a9498b25dc7a9649
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Add 1 Finish from your discard pile to your hand.
+
+    If your next turn roll is 10, it is +1.'
+  artist: Juan Pablo Massa
+  art_year: 2025
+  tags: []
+  alt_art_of: 3985ce9c65644441becdde562788868a
+  text_lines_count: 4
+- name: Pineapple Uprising (ALT-1)
+  db_uuid: e3e526ab263f470ab143e61d2ed94d88
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Add 1 card with "Pineapple" in the name from your discard pile to your hand.
+
+    Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
+  artist: Michael Denoya
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Pineapple
+  alt_art_of: a5258b6158364ff995d60cda1c10684a
+  wants_keywords:
+    - Pineapple
+  text_lines_count: 5
+- name: Stomp (V2)
+  db_uuid: 39b278ada1ad4bfb994840f9686c7d09
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Your opponent buries 1 card in their hand.
+
+    Your next turn roll is +1.'
+  artist: Nunoh
+  art_year: 2025
+  tags: []
+  text_lines_count: 3

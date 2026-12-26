@@ -10202,7 +10202,7 @@
   deck_card_number: 4
   card_text: 'If the Crowd Meter is 1 or less, stop any Follow Up Grapple.
 
-    Draw 1 card, discard 1 card your opponent has in play.'
+    Draw 1 card. Discard 1 card your opponent has in play.'
   artist: Alina Kolesnik
   art_year: 2024
   tags: []
@@ -114600,7 +114600,7 @@
   art_year: 2024
   tags: []
   text_lines_count: 5
-- name: Dive To The Outside (#4)
+- name: Dive To The Outside (#4) (V1)
   db_uuid: 7705581120874fbda218552ab8172ff5
   srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
   srgpc_url: https://www.srgpc.net/cards/4/dive-to-the-outside
@@ -114611,6 +114611,8 @@
   card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.
 
     Shuffle 1 card from your discard pile into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -114624,6 +114626,8 @@
   card_text: 'Stop any Follow Up Grapple.
 
     This card counts as 2 Lead Strikes in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
@@ -134526,3 +134530,17 @@
     - Trash Can
   alt_art_of: 6edea4576aaf4d348653a69616f7180b
   text_lines_count: 2
+- name: Dive To The Outside (#4) (V2)
+  db_uuid: 28bcf2e2725b4761a2a150910337f03d
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 4
+  card_text: 'If the Crowd Meter is 2 or greater, stop any Follow Up Grapple.
+
+    Draw 1 card, shuffle 1 card from your discard pile into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  is_stop: true
+  text_lines_count: 6

@@ -14219,7 +14219,7 @@
   art_year: 2020
   tags: []
   text_lines_count: 1
-- name: Surfboard Buster
+- name: Surfboard Buster (V1)
   db_uuid: 572b9bc170e84cb69aae0acd959f50c7
   srgpc_url: https://www.srgpc.net/cards/8/surfboard-buster/
   card_type: MainDeckCard
@@ -135283,4 +135283,55 @@
   artist: Nunoh
   art_year: 2019
   tags: []
+  text_lines_count: 3
+- name: Surfboard Buster (V2)
+  db_uuid: 99aff63077a045118adc0469eca193ee
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: 'If stopped, your opponent buries 1 card in their hand.
+
+    If this is a Liger''s Den match, draw 2 cards.'
+  artist: Arnav Panda
+  art_year: 2024
+  tags: []
+  text_lines_count: 4
+- name: Scoop Slam (ALT-2)
+  db_uuid: 8df5f57c97a241289e5133a86e3ef368
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  alt_art_of: 447cb460131e4da390511a59641fe257
+  text_lines_count: 3
+- name: One More Time (ALT-1)
+  db_uuid: a86f750c7e714c1f9aa5214e6f78fdba
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: 'Discard 2 card from your hand.
+
+    Add 1 card from your discard pile to your hand.'
+  artist: Manal O
+  art_year: 2021
+  tags: []
+  alt_art_of: 67fd3364a1944796a1bf9967b7a562e5
+  text_lines_count: 3
+- name: Body Slam (ALT-1)
+  db_uuid: 90ad565b217e43f79c5a8d09692311ea
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Lead
+  deck_card_number: 8
+  card_text: Bury 2 cards in any players discard pile or look at your opponents hand.
+  artist: Michael Denoya
+  art_year: 2022
+  tags: []
+  alt_art_of: 15301778a743475aaba62e88881d9114
   text_lines_count: 3

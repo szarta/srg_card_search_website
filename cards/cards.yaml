@@ -3970,6 +3970,7 @@
   tags: []
 - name: Cosmic Uprising
   db_uuid: 1fd474d8e703422fa4b59c5dbc3961bb
+  srg_url: https://supershowthegame.com/product/07-cosmic-uprising/
   srgpc_url: https://www.srgpc.net/7-cosmic-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -3978,6 +3979,8 @@
   card_text: 'Your opponent cannot move cards they have in play to any other location with their Gimmick.
 
     Put 1 card with "Cosmic" in the name from your discard pile on top of your deck.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Stomp (V1)
@@ -4001,16 +4004,21 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Look at your opponent's hand.  Bury 1 card in each player's discard pile.
+  artist: Nunoh
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Terror Spin
   db_uuid: 494e6954d9b74d42941349e07a03135a
   srg_url: https://supershowthegame.com/product/07-terror-spin/
+  srgpc_url: https://www.srgpc.net/cards/7/rip-n-ship-terror-spin/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
   card_text: Look at the top 4 cards of either player's deck and put them back on the top or bottom of their deck in any order.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 4
@@ -7425,6 +7433,8 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Search your deck for a Spotlight card and add it to your hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 2
 - name: Running Leg Drop
@@ -12501,6 +12511,8 @@
   card_text: 'Shuffle 1 card from your discard pile into your deck.
 
     When this card is in your discard pile: When you roll Strike for your turn roll, you may put this card on top of your deck.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 7
@@ -12512,11 +12524,14 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Draw 1 card or add 1 Follow Up from your discard pile to your hand.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 3
 - name: Back Elbow
   db_uuid: b7083110c10d42898b9d6622d35da1b3
+  srg_url: https://supershowthegame.com/product/07-back-elbow/
   srgpc_url: https://www.srgpc.net/cards/7/back-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12529,6 +12544,7 @@
   text_lines_count: 3
 - name: Back Smash
   db_uuid: 417773f219214b83bfc938bd8731a2ee
+  srg_url: https://supershowthegame.com/product/07-back-smash/
   srgpc_url: https://www.srgpc.net/cards/7/back-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12553,6 +12569,7 @@
   text_lines_count: 3
 - name: Baseball Slide
   db_uuid: 82e3194e67ee41b78c75f5aa099877c4
+  srg_url: https://supershowthegame.com/product/07-baseball-slide/
   srgpc_url: https://www.srgpc.net/cards/7/baseball-slide/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12578,6 +12595,8 @@
     Your next turn roll is +1.
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Baseball Bat
@@ -12588,6 +12607,7 @@
 - name: Blinding Potion No. 7
   db_uuid: 5f0e6868fb3548a8b2edec12b58a65cb
   spotlight: true
+  srg_url: https://supershowthegame.com/product/07-blinding-potion/
   srgpc_url: https://www.srgpc.net/cards/7/blinding-potion-no-7/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12602,12 +12622,13 @@
   text_lines_count: 5
 - name: Boss-rate Chop
   db_uuid: b80e9039cbe743f19ec0f1412397a57d
+  srg_url: https://supershowthegame.com/product/07-boss-rate-chop/
   srgpc_url: https://www.srgpc.net/cards/7/boss-rate-chop/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
-  card_text: Your opponent's next turn roll is -1 or if you have fewer cards in your hand than your opponent they discard 1 random card from their hand.
+  card_text: Your opponent's next turn roll is -1 or if you have fewer cards in your hand than your opponent, they discard 1 random card from their hand.
   artist: Roval
   art_year: 2019
   tags: []
@@ -12627,6 +12648,7 @@
   text_lines_count: 5
 - name: Cat Uprising
   db_uuid: 184d0e7a6e674a01943827813aad9a39
+  srg_url: https://supershowthegame.com/product/07-cat-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/cat-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12643,6 +12665,7 @@
     - Cat
 - name: Charging Elbow
   db_uuid: 0954b5bfbd4748a792f8b52c93937ca6
+  srg_url: https://supershowthegame.com/product/07-charging-elbow/
   srgpc_url: https://www.srgpc.net/cards/7/charging-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12655,6 +12678,7 @@
   text_lines_count: 2
 - name: Chest Slap
   db_uuid: 4bc26310639641e9a19329c27f1e163d
+  srg_url: https://supershowthegame.com/product/07-chest-slap/
   srgpc_url: https://www.srgpc.net/cards/7/chest-slap/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12681,6 +12705,7 @@
   text_lines_count: 5
 - name: Discus Punch
   db_uuid: 36c7c0d50aaa49928de7d6dc651ee640
+  srg_url: https://supershowthegame.com/product/07-discus-punch/
   srgpc_url: https://www.srgpc.net/cards/7/discus-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12693,6 +12718,7 @@
   text_lines_count: 5
 - name: Doomsday Lariat (Strike)
   db_uuid: 35ca2bdfe72b4553aaa134122d58685a
+  srg_url: https://supershowthegame.com/product/07-doomsday-lariat/
   srgpc_url: https://www.srgpc.net/cards/7/doomsday-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12707,6 +12733,7 @@
   text_lines_count: 3
 - name: Dragon Punch
   db_uuid: 7cda714d91bc443386071bdd3327985d
+  srg_url: https://supershowthegame.com/product/07-dragon-punch/
   srgpc_url: https://www.srgpc.net/cards/7/dragon-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12735,6 +12762,7 @@
   text_lines_count: 5
 - name: Drumstick Uprising
   db_uuid: 0c7c6c9d439b461499c8806be4f18a69
+  srg_url: https://supershowthegame.com/product/07-drumstick-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/drumstick-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12753,6 +12781,7 @@
     - Drumstick
 - name: Elbow Drop
   db_uuid: 3dcc8886aaf2402f82a98f13d5d26bd1
+  srg_url: https://supershowthegame.com/product/07-elbow-drop/
   srgpc_url: https://www.srgpc.net/cards/7/elbow-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12765,6 +12794,7 @@
   text_lines_count: 4
 - name: Elbow Smash
   db_uuid: 3f8141333cb7453aadfb0feed8f83ef4
+  srg_url: https://supershowthegame.com/product/07-elbow-smash/
   srgpc_url: https://www.srgpc.net/cards/7/elbow-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12790,6 +12820,7 @@
   text_lines_count: 4
 - name: Face-Off
   db_uuid: 4d9d13cbb0c74d89bd1270e44015f91a
+  srg_url: https://supershowthegame.com/product/07-face-off/
   srgpc_url: https://www.srgpc.net/cards/7/face-off/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12802,6 +12833,7 @@
   text_lines_count: 5
 - name: Forearm Shot
   db_uuid: 223b9ba299c044ed88fb92525bed1e43
+  srg_url: https://supershowthegame.com/product/07-forearm-shot/
   srgpc_url: https://www.srgpc.net/cards/7/forearm-shot/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12820,12 +12852,15 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Draw 1 card or take 4 cards from your discard pile and randomly put them on top of your deck.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 4
 - name: Jump Kick
   db_uuid: 0b95e98f3b4448ffaf94817ccc881285
   spotlight: true
+  srg_url: https://supershowthegame.com/product/07-jump-kick/
   srgpc_url: https://www.srgpc.net/cards/7/jump-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12872,6 +12907,7 @@
   text_lines_count: 4
 - name: Kabuki (V2)
   db_uuid: 13bb2d4e7ec844c0a7a2659fe38d905a
+  srgpc_url: https://www.srgpc.net/cards/7/kabuki/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -12885,6 +12921,7 @@
   text_lines_count: 4
 - name: Kendo Stick Uprising
   db_uuid: 6f3e75fa3c22490980b75be621d4ecf3
+  srg_url: https://supershowthegame.com/product/07-kendo-stick-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/kendo-stick-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12903,6 +12940,7 @@
     - Kendo Stick
 - name: Knife Edge Chop
   db_uuid: d383bb3c29fc4f8c9a6f24a74a314523
+  srg_url: https://supershowthegame.com/product/07-knife-edge-chop/
   srgpc_url: https://www.srgpc.net/cards/7/knife-edge-chop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12916,6 +12954,7 @@
   text_lines_count: 3
 - name: Ladder Uprising
   db_uuid: 2af58ceb7d284d3ab73c4fc88864c04c
+  srg_url: https://supershowthegame.com/product/07-ladder-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/ladder-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12932,6 +12971,7 @@
     - Ladder
 - name: Long Boat Leap
   db_uuid: 101a0600c73c4e169bc66031f56fb92a
+  srg_url: https://supershowthegame.com/product/07-long-boat-leap/
   srgpc_url: https://www.srgpc.net/cards/7/long-boat-leap/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12940,10 +12980,13 @@
   card_text: 'If you have fewer cards in your hand than your opponent, draw 3 cards.
 
     If this is a Steel Cage match, flip 1 card.'
+  artist: Michael Denoya
+  art_year: 2024
   tags: []
   text_lines_count: 5
 - name: Low Blow With The Chain
   db_uuid: d3e0f4ae49c6443d8c3b2edd8ca20a2a
+  srg_url: https://supershowthegame.com/product/07-low-blow-with-the-chain/
   srgpc_url: https://www.srgpc.net/cards/7/low-blow-with-the-chain/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12958,6 +13001,7 @@
     - Steel Chain
 - name: Making An Impact
   db_uuid: cee9c4abd2d2493397ba54997b27c888
+  srg_url: https://supershowthegame.com/product/07-making-an-impact/
   srgpc_url: https://www.srgpc.net/cards/7/making-an-impact/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12972,6 +13016,7 @@
   text_lines_count: 5
 - name: Muay Thai Knee
   db_uuid: a5fac40b35bf4b1c841b5ff764904061
+  srg_url: https://supershowthegame.com/product/07-muay-thai-knee/
   srgpc_url: https://www.srgpc.net/cards/7/muay-thai-knee/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12986,6 +13031,7 @@
   text_lines_count: 6
 - name: Off The Ropes
   db_uuid: 79c0a55cc3ee4a0ea43547ebe4dee90b
+  srg_url: https://supershowthegame.com/product/07-off-the-ropes/
   srgpc_url: https://www.srgpc.net/cards/7/off-the-ropes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -12998,6 +13044,7 @@
   text_lines_count: 5
 - name: Overrun
   db_uuid: 883f0e07eb9440a684591d82cfc9efab
+  srg_url: https://supershowthegame.com/product/07-overrun/
   srgpc_url: https://www.srgpc.net/cards/7/overrun/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13010,6 +13057,7 @@
   text_lines_count: 1
 - name: Pineapple Uprising
   db_uuid: a5258b6158364ff995d60cda1c10684a
+  srg_url: https://supershowthegame.com/product/07-pineapple-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/pineapple-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13046,6 +13094,7 @@
   text_lines_count: 5
 - name: Potion Uprising
   db_uuid: 9b059306ce624967ad27124a4d864c6e
+  srg_url: https://supershowthegame.com/product/07-potion-uprising/
   srgpc_url: https://www.srgpc.net/cards/7/potion-uprising/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13070,11 +13119,14 @@
   card_text: 'Your next turn roll is +1.
 
     Draw 1 card.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 2
 - name: Rainbow Punch
   db_uuid: 14a171e84211442d9ead218029299e5d
+  srg_url: https://supershowthegame.com/product/07-rainbow-punch/
   srgpc_url: https://www.srgpc.net/cards/7/rainbow-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13087,6 +13139,7 @@
   text_lines_count: 5
 - name: Razor Whip
   db_uuid: 9e65bf2574444dfab2b555debfdec34b
+  srg_url: https://supershowthegame.com/product/07-razor-whip/
   srgpc_url: https://www.srgpc.net/cards/7/razor-whip/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13101,6 +13154,7 @@
   text_lines_count: 6
 - name: Ride The Wave
   db_uuid: dd0ff543ee0647259c947c9fd15aff15
+  srg_url: https://supershowthegame.com/product/07-ride-the-wave/
   srgpc_url: https://www.srgpc.net/cards/7/ride-the-wave/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13113,18 +13167,20 @@
   text_lines_count: 2
 - name: Rolling Forearm
   db_uuid: 6ad4619cdb2c4c50b6853cd3ee9e0d37
+  srg_url: https://supershowthegame.com/product/07-rolling-forearm/
   srgpc_url: https://www.srgpc.net/cards/7/rolling-forearm/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 7
-  card_text: You may play 1 extra card this turn or if you have less cards in your hand than your opponent, draw 2 cards.
+  card_text: You may play 1 extra card this turn, or if you have less cards in your hand than your opponent draw 2 cards.
   artist: Juan Pablo Massa
   art_year: 2019
   tags: []
   text_lines_count: 4
 - name: Rolling Forearm (Technique)
   db_uuid: ae508887f4354efa8263f4396da7c661
+  srg_url: https://supershowthegame.com/product/07-rolling-forearm-technique/
   srgpc_url: https://www.srgpc.net/cards/7/rolling-forearm-technique/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13141,6 +13197,7 @@
   text_lines_count: 3
 - name: Run It Back
   db_uuid: 958d63b6e6bb4ec3800ef7eec3060c2f
+  srg_url: https://supershowthegame.com/product/07-run-it-back/
   srgpc_url: https://www.srgpc.net/cards/7/run-it-back/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13155,6 +13212,7 @@
   text_lines_count: 3
 - name: Rainbow Kick
   db_uuid: b25ca3cc19584e428b3f2f582ff33d41
+  srg_url: https://supershowthegame.com/product/07-rainbow-punch-2/
   srgpc_url: https://www.srgpc.net/cards/7/rainbow-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13167,6 +13225,7 @@
   text_lines_count: 1
 - name: Scissor Kick
   db_uuid: 82de40ce66744b89a2806840ca048525
+  srg_url: https://supershowthegame.com/product/07-butterfly-kick/
   srgpc_url: https://www.srgpc.net/cards/7/scissor-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13183,6 +13242,7 @@
   text_lines_count: 3
 - name: Skull Punch
   db_uuid: 046871f823a645f6b514bfc4408c92a2
+  srg_url: https://supershowthegame.com/product/07-skull-punch/
   srgpc_url: https://www.srgpc.net/cards/7/skull-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13207,6 +13267,7 @@
   text_lines_count: 6
 - name: Springboard Leg Drop
   db_uuid: e6dccf40aac542c5a50c59c71f5e9a33
+  srg_url: https://supershowthegame.com/product/07-springboard-leg-drop/
   srgpc_url: https://www.srgpc.net/cards/7/springboard-leg-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13224,6 +13285,7 @@
 - name: Standing Dropkick
   db_uuid: c97ea70d1df749f9873f3a85bad5af5a
   spotlight: true
+  srg_url: https://supershowthegame.com/product/07-standing-dropkick/
   srgpc_url: https://www.srgpc.net/cards/7/standing-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13255,7 +13317,8 @@
   text_lines_count: 6
 - name: Surprise Hit (V1)
   db_uuid: 466176151ead41faab01e638ac550443
-  srgpc_url: https://www.srgpc.net/cards/7/surprise-hit-v2/
+  srg_url: https://supershowthegame.com/product/07-surprise-hit/
+  srgpc_url: https://www.srgpc.net/cards/7/surprise-hit-v1/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -13267,6 +13330,8 @@
   text_lines_count: 1
 - name: Surprise Hit (V2)
   db_uuid: d857de8645244d448295dd569f618fba
+  srg_url: https://supershowthegame.com/product/07-surprise-hit-2/
+  srgpc_url: https://www.srgpc.net/cards/7/surprise-hit-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -13280,7 +13345,8 @@
   text_lines_count: 3
 - name: Taunting Kick (V1)
   db_uuid: 5ee1c60c7bf9415cb4e10287062e6214
-  srgpc_url: https://www.srgpc.net/cards/7/taunting-kick-v2/
+  srg_url: https://supershowthegame.com/product/07-taunting-kick/
+  srgpc_url: https://www.srgpc.net/cards/7/taunting-kick-v1/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -13292,6 +13358,7 @@
   text_lines_count: 3
 - name: Taunting Kick (V2)
   db_uuid: b763301787f94d209bc0ba661c2be08d
+  srgpc_url: https://www.srgpc.net/cards/7/taunting-kick-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -13347,6 +13414,7 @@
   text_lines_count: 4
 - name: Too Sheep!
   db_uuid: aa623cae60bb4b24a79fd696241539a9
+  srg_url: https://supershowthegame.com/product/07-too-sheep/
   srgpc_url: https://www.srgpc.net/cards/7/too-sheep/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13354,13 +13422,14 @@
   deck_card_number: 7
   card_text: 'Flip 3 cards.
 
-    Choose 3 cards in your discard pile, your opponent puts one in your hand, buries another, and the last stays in your discard pile.'
+    Choose 3 cards in your discard pile, your opponent puts one in your hand, buries another and the last stays in your discard pile.'
   artist: Juan Pablo Massa
   art_year: 2018
   tags: []
   text_lines_count: 5
 - name: Took It On The Chin! (#7)
   db_uuid: 3cca1f55a44b48d6b3aac0d9b3af6863
+  srg_url: https://supershowthegame.com/product/07-took-it-on-the-chin/
   srgpc_url: https://www.srgpc.net/cards/7/took-it-on-the-chin/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13373,6 +13442,7 @@
   text_lines_count: 3
 - name: Tornillo
   db_uuid: 72e8bc2d2ddb40f68d50be7f62568f25
+  srg_url: https://supershowthegame.com/product/07-tornillo/
   srgpc_url: https://www.srgpc.net/cards/7/tornillo/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13390,6 +13460,7 @@
 - name: Unacceptable Impact
   db_uuid: d25674b488a94ec7a5c4a6bb87623425
   spotlight: true
+  srg_url: https://supershowthegame.com/product/07-unacceptable-impact/
   srgpc_url: https://www.srgpc.net/cards/7/unacceptable-impact/
   card_type: MainDeckCard
   atk_type: Strike
@@ -13404,6 +13475,7 @@
   text_lines_count: 5
 - name: Wrench Trip
   db_uuid: 0d08fcd610e74828ba6e418179b2aa46
+  srg_url: https://supershowthegame.com/product/07-wrench-trip/
   srgpc_url: https://www.srgpc.net/cards/7/wrench-trip/
   card_type: MainDeckCard
   atk_type: Strike
@@ -114101,8 +114173,9 @@
   tags: []
   is_stop: true
   text_lines_count: 6
-- name: Clothesline Over The Top Rope (#7)
+- name: Clothesline Over The Rope
   db_uuid: 4f3e2d273fae47659777c12652073c7b
+  srgpc_url: https://www.srgpc.net/cards/7/clothesline-over-the-rope/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -114110,6 +114183,8 @@
   card_text: 'The Crowd Meter is considered +1 for card effects.
 
     Draw 1 card.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 3
@@ -114123,6 +114198,8 @@
   card_text: 'Look at the bottom 2 cards of your deck, add 1 to your hand.
 
     Your opponent''s maximum handsize is -1.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 4
@@ -114959,6 +115036,8 @@
     Shuffle your deck.
 
     When you flip cards for "Flying Lariat", add 2 of the flipped cards to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 8
 - name: Gut-Checking Elbow
@@ -122804,6 +122883,8 @@
   card_text: 'The Crowd Meter is considered -2 for all effects.
 
     If you would bump on the next turn roll, your opponent''s roll is instead -1.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Mancer Eye Gouge
@@ -122814,6 +122895,8 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Each player randomly buries 1 card in their hand.  Draw 2 cards.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 3
 - name: Call Your Shot
@@ -123894,6 +123977,8 @@
     Reveal the bottom card of your deck:
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Holiday Wrapping Paper
@@ -123903,6 +123988,7 @@
     - Wrapping Paper
 - name: Clear The Way
   db_uuid: 6dbe961ee074463287f31d90fa8a4725
+  srgpc_url: https://www.srgpc.net/7-clear-the-way/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -132861,6 +132947,7 @@
   text_lines_count: 4
 - name: Through The Table
   db_uuid: e363a671e8034ec18375ae1c292a3fd8
+  srgpc_url: https://www.srgpc.net/7-through-the-table/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -133643,6 +133730,7 @@
   text_lines_count: 5
 - name: Elbow Shot (ALT-1)
   db_uuid: 39d52b0230094ca295cfaabf7339b9eb
+  srg_url: https://supershowthegame.com/product/07-elbow-shot-full-art-prize-card/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -134795,3 +134883,63 @@
   art_year: 2025
   tags: []
   text_lines_count: 3
+- name: Elbow Shot (ALT-2)
+  db_uuid: 8991119e9c1f490fa913c9b33c4d9b47
+  srg_url: https://supershowthegame.com/product/07-elbow-shot-alt/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Draw 1 card or shuffle up to 3 cards from your discard pile into your deck.
+  artist: Neil Daryl Osorio
+  art_year: 2024
+  tags: []
+  alt_art_of: e4809829f15e4232937e72b281f75edc
+  text_lines_count: 3
+- name: Making An Impact (ALT-1)
+  db_uuid: 202d8cd9cd3d4348836f15baa446b054
+  srg_url: https://supershowthegame.com/product/07-making-an-impact-alt/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Add 1 Lead from your discard pile to your hand.
+
+    When your opponent forces you to bury any number of cards from your hand, draw 1 card.'
+  artist: Val Tarroza
+  art_year: 2021
+  tags: []
+  alt_art_of: cee9c4abd2d2493397ba54997b27c888
+  text_lines_count: 5
+- name: Drawin' Dimes (Strike) (ALT-1)
+  db_uuid: 9ed91ac010274807926fae6a35c447b6
+  srg_url: https://supershowthegame.com/product/07-drawin-dimes-full-art/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Add 1 card from your discard pile to your hand.
+
+    If the Crowd Meter is 3 or greater, add 2 cards from your discard pile to your hand instead.'
+  artist: Kieran Squires
+  art_year: 2022
+  tags: []
+  requirements:
+    - min_strike: 8
+  alt_art_of: b684f046dbca4e608eeef10581716eb1
+  text_lines_count: 5
+- name: Kabuki (V2) (ALT-1)
+  db_uuid: 550b00e846c4443b955a572b7dab4ae7
+  srg_url: https://supershowthegame.com/product/07-kabuki/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: '+3 to Technique, Agility, and Strike during your next turn roll.
+
+    Cards in your opponent''s discard pile have blank text.'
+  artist: Kieran Squires
+  art_year: 2021
+  tags: []
+  alt_art_of: 13bb2d4e7ec844c0a7a2659fe38d905a
+  text_lines_count: 4

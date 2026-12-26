@@ -13118,7 +13118,9 @@
   deck_card_number: 7
   card_text: 'Your next turn roll is +1.
 
-    Draw 1 card.'
+    Draw 1 card.
+
+    If the Crowd Meter is 2 or greater, double these bonuses.'
   artist: Ridho Sarasdiyanto
   art_year: 2024
   tags:
@@ -13249,6 +13251,8 @@
   play_order: Lead
   deck_card_number: 7
   card_text: Your opponent's Gimmick is blank until the end of their next turn.
+  artist: Kieran Squires
+  art_year: 2021
   tags: []
   text_lines_count: 2
 - name: Slithering Shot
@@ -134978,7 +134982,8 @@
   card_text: Draw 2 cards.
   artist: Ridho Sarasdiyanto
   art_year: 2025
-  tags: []
+  tags:
+    - Super Lucha
   alt_art_of: 883f0e07eb9440a684591d82cfc9efab
   text_lines_count: 1
 - name: Ladder Uprising (ALT-1)

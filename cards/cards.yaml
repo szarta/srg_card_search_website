@@ -134943,3 +134943,109 @@
   tags: []
   alt_art_of: 13bb2d4e7ec844c0a7a2659fe38d905a
   text_lines_count: 4
+- name: Too Sheep! (ALT-1)
+  db_uuid: f4d1b7c0335e4cb0a83d789baa017829
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Flip 3 cards.
+
+    Choose 3 cards in your discard pile, your opponent puts one in your hand, buries another and the last stays in your discard pile.'
+  artist: Val Tarroza
+  art_year: 2024
+  tags: []
+  alt_art_of: aa623cae60bb4b24a79fd696241539a9
+  text_lines_count: 5
+- name: Rolling Forearm (ALT-2)
+  db_uuid: 8c11400fc4b74383ad7cb8adb2f9fec7
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: You may play 1 extra card this turn, or if you have less cards in your hand than your opponent draw 2 cards.
+  artist: Ed Taub
+  art_year: 2020
+  tags: []
+  alt_art_of: 6ad4619cdb2c4c50b6853cd3ee9e0d37
+  text_lines_count: 4
+- name: Overrun (ALT-1)
+  db_uuid: de935dbd98824f41be1ce783d90458d9
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Draw 2 cards.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
+  tags: []
+  alt_art_of: 883f0e07eb9440a684591d82cfc9efab
+  text_lines_count: 1
+- name: Ladder Uprising (ALT-1)
+  db_uuid: 84a20fceaa8c4f8bb6a1f79e80d86727
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Search your deck for 1 card with "Ladder" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
+  artist: Neil Daryl Osorio
+  art_year: 2025
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: 2af58ceb7d284d3ab73c4fc88864c04c
+  wants_keywords:
+    - Ladder
+  text_lines_count: 5
+- name: Knife Edge Chop (ALT-1)
+  db_uuid: 76d98ea4c4154419acdf92fed8975223
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Flip 2 cards or take 1 Follow Up from your discard pile and add it to your hand.
+  artist: Juan Pablo Massa
+  art_year: 2020
+  tags: []
+  alt_art_of: d383bb3c29fc4f8c9a6f24a74a314523
+  text_lines_count: 3
+- name: Forearm Shot (ALT-1)
+  db_uuid: 0ff9bb69c25547e4860d2f611173fc51
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 223b9ba299c044ed88fb92525bed1e43
+  text_lines_count: 3
+- name: Forearm Shot (ALT-2)
+  db_uuid: 708e506fb1344eeabdd236139fba6eab
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Neil Daryl Osorio
+  art_year: 2026
+  tags: []
+  alt_art_of: 223b9ba299c044ed88fb92525bed1e43
+  text_lines_count: 3
+- name: Drawin' Dimes (Strike) (ALT-2)
+  db_uuid: 9ec04c7b5f2046a8beb961742fa47914
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 7
+  card_text: 'Add 1 card from your discard pile to your hand.
+
+    If the Crowd Meter is 3 or greater, add 2 cards from your discard pile to your hand instead.'
+  artist: Kieran Squires
+  art_year: 2022
+  tags: []
+  requirements:
+    - min_strike: 8
+  alt_art_of: b684f046dbca4e608eeef10581716eb1
+  text_lines_count: 5

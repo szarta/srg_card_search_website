@@ -4056,6 +4056,8 @@
   card_text: 'Your opponent cannot move cards they have in play to any other location with their Gimmick.
 
     Put 1 card with "Bird" in the name from your discard pile on top of your deck.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Pineapple Says "You Are Out"
@@ -4068,6 +4070,8 @@
   card_text: 'The Crowd Meter is considered -2 for all effects.
 
     If you would bump on the next turn roll, your opponent''s roll is instead -1.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Targeted Attack
@@ -4082,6 +4086,8 @@
     Shuffle your deck.
 
     When you flip cards for "Working On The Knee", add 2 of the flipped cards to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 8
 - name: You've Been Naughty (#8)
@@ -4113,11 +4119,14 @@
 - name: Salt Shaker
   db_uuid: ae03c6b4945e4f0f82319a8a3d0f8fb1
   srg_url: https://supershowthegame.com/product/09-rip-n-ship-salt-shaker/
+  srgpc_url: https://www.srgpc.net/cards/9/rip-n-ship-salt-shaker/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
   card_text: Look at the top 4 cards of either player's deck and put them back on the top or bottom of their deck in any order.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 4
@@ -4153,7 +4162,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Your opponent buries 1 card in their hand, or your next turn roll is +1.
+  card_text: Your opponent buries 1 card in their hand or your next turn roll is +1.
   artist: Nunoh
   art_year: 2019
   tags: []
@@ -4934,7 +4943,7 @@
   text_lines_count: 6
 - name: Strength In Numbers (Power)
   db_uuid: bd478dc1d8d94eaeb45e9fd6bda6222c
-  srg_url: https://supershowthegame.com/product/09-strength-in-numbers/
+  srg_url: https://supershowthegame.com/product/09-strength-in-numbers-power/
   srgpc_url: https://www.srgpc.net/cards/9/strength-in-numbers-power/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14531,7 +14540,7 @@
   text_lines_count: 5
 - name: 2 Handed Grab
   db_uuid: 6e278d01a7cc4b8f8ff155be9e747cff
-  srgpc_url: https://www.srgpc.net/cards/9/a-punchers-chance/
+  srgpc_url: https://www.srgpc.net/cards/9/2-handed-grab/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -14549,6 +14558,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Draw 1 card or add 1 Follow Up from your discard pile to your hand.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 3
@@ -14570,6 +14581,8 @@
   text_lines_count: 5
 - name: A Puncher's Chance
   db_uuid: fb948362651a4e7fa19264488e990d52
+  srg_url: https://supershowthegame.com/product/09-a-punchers-chance-2/
+  srgpc_url: https://www.srgpc.net/cards/9/a-punchers-chance/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -14581,6 +14594,7 @@
   text_lines_count: 4
 - name: All American Hold
   db_uuid: a652df7beeb643d788dd143654f3af9f
+  srg_url: https://supershowthegame.com/product/09-all-american-hold/
   srgpc_url: https://www.srgpc.net/cards/9/all-american-hold/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14593,6 +14607,7 @@
   text_lines_count: 5
 - name: An Iconic Performance
   db_uuid: 77dff7f6cedd4f498acb13676570c4d2
+  srg_url: https://supershowthegame.com/product/09-an-iconic-performance/
   srgpc_url: https://www.srgpc.net/cards/9/an-iconic-performance/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14607,6 +14622,7 @@
   text_lines_count: 5
 - name: Apply Pressure
   db_uuid: e51caa2e9db64eb9bf0f2fc2b2e124cd
+  srg_url: https://supershowthegame.com/product/09-apply-pressure/
   srgpc_url: https://www.srgpc.net/cards/9/apply-pressure/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14620,6 +14636,7 @@
 - name: Arm Buster
   db_uuid: 60016e6dbe27473f90cdf28cd9a63579
   spotlight: true
+  srg_url: https://supershowthegame.com/product/09-arm-buster/
   srgpc_url: https://www.srgpc.net/cards/9/arm-buster/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14634,6 +14651,7 @@
   text_lines_count: 5
 - name: Arm Wringer
   db_uuid: 5b1951fddca84ba89c8eaadf26a0c2f4
+  srg_url: https://supershowthegame.com/product/09-arm-wringer/
   srgpc_url: https://www.srgpc.net/cards/9/arm-wringer/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14659,6 +14677,7 @@
   text_lines_count: 3
 - name: Atomic Chicken Wing (Submission)
   db_uuid: e17735b32e0c49eb80e8fe142130d920
+  srg_url: https://supershowthegame.com/product/09-atomic-chicken-wing/
   srgpc_url: https://www.srgpc.net/cards/9/atomic-chicken-wing/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14673,6 +14692,7 @@
   text_lines_count: 3
 - name: Brainwashed
   db_uuid: 28e5071b77104535936cc2f0adfa2af8
+  srg_url: https://supershowthegame.com/product/09-brainwashed/
   srgpc_url: https://www.srgpc.net/cards/9/brainwashed/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14705,17 +14725,22 @@
   card_text: 'Look at the bottom 2 cards of your deck, add 1 to your hand.
 
     Your opponent''s maximum handsize is -1.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 4
 - name: Chicken Wing Cutter
   db_uuid: c7fe80e54d7e400cbbb15d933ad678ad
+  srg_url: https://supershowthegame.com/product/09-chicken-wing-cutter/
   srgpc_url: https://www.srgpc.net/cards/9/chicken-wing-cutter/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
   card_text: Your opponent's Gimmick is blank until the end of their next turn.
+  artist: Kieran Squires
+  art_year: 2021
   tags: []
   text_lines_count: 2
 - name: Chin Wrenching
@@ -14754,6 +14779,7 @@
 - name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug! (Agility)
   db_uuid: f275dfe7304d4014852c712b5bdd60b4
   srg_url: https://supershowthegame.com/product/09-chugga-chugga-chugga-chugga-chugga-chugga-chug-agility/
+  srgpc_url: https://www.srgpc.net/cards/9/chugga-chugga-chugga-chugga-chugga-chugga-chug-agility/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -14767,9 +14793,27 @@
   requirements:
     - min_agility: 8
   text_lines_count: 5
+- name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug! (Agility) (ALT-1)
+  db_uuid: af2d8542469948f0a3aef302f83b40af
+  srg_url: https://supershowthegame.com/product/09-chugga-chugga-chugga-chugga-chugga-chugga-chug-2/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: 'Add 1 card from your discard pile to your hand.
+
+    If the Crowd Meter is 3 or greater, add 2 cards from your discard pile to your hand instead.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  requirements:
+    - min_agility: 8
+  alt_art_of: f275dfe7304d4014852c712b5bdd60b4
+  text_lines_count: 5
 - name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug!
   db_uuid: 8a1299aa5d354566a8686984becacc19
   srg_url: https://supershowthegame.com/product/09-chugga-chugga-chugga-chugga-chugga-chugga-chug/
+  srgpc_url: https://www.srgpc.net/cards/9/chugga-chugga-chugga-chugga-chugga-chugga-chug/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -14779,8 +14823,21 @@
   art_year: 2019
   tags: []
   text_lines_count: 4
+- name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug! (ALT-1)
+  db_uuid: 784ae9c9c93545409c68d393d62588b0
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Add 1 Finish from your discard pile to your hand.  If your next turn roll is 10, it is +1.
+  artist: Gary Radziak
+  art_year: 2021
+  tags: []
+  alt_art_of: 8a1299aa5d354566a8686984becacc19
+  text_lines_count: 4
 - name: Cosmic Clutch
   db_uuid: 657f6abc1eaa48ac9f9d9abf048c8cff
+  srg_url: https://supershowthegame.com/product/09-cosmic-clutch/
   srgpc_url: https://www.srgpc.net/cards/9/cosmic-clutch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14793,6 +14850,7 @@
   text_lines_count: 1
 - name: Desperate Times
   db_uuid: 6b1e226730b34f5f9a1a8a109a357498
+  srg_url: https://supershowthegame.com/product/09-desperate-times/
   srgpc_url: https://www.srgpc.net/cards/9/desperate-times/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14805,6 +14863,7 @@
   text_lines_count: 5
 - name: Duck The Clothesline
   db_uuid: 7d535e18c31044109c26c411dd1eb248
+  srg_url: https://supershowthegame.com/product/09-duck-the-clothesline/
   srgpc_url: https://www.srgpc.net/cards/9/duck-the-clothesline/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14817,14 +14876,13 @@
   text_lines_count: 3
 - name: Epic Stare Down
   db_uuid: d6eaaa3aee034420ac002429caa57b5b
+  srg_url: https://supershowthegame.com/product/09-epic-stare-down/
   srgpc_url: https://www.srgpc.net/cards/9/epic-stare-down/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: 'Reveal your hand to your opponent.
-
-    They choose and bury 1 card.
+  card_text: 'Reveal your hand to your opponent they choose and bury 1 card.
 
     Draw 3 cards.'
   artist: Arnav Panda
@@ -14834,6 +14892,7 @@
 - name: 'Escape Potion #9 (V1)'
   db_uuid: a695ccc133714ed6aaa1caaefa61705f
   spotlight: true
+  srg_url: https://supershowthegame.com/product/09-escape-potion-9/
   srgpc_url: https://www.srgpc.net/cards/9/escape-potion-9/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14862,6 +14921,7 @@
   text_lines_count: 3
 - name: Embossed Steel Surfboard (V1)
   db_uuid: 4bc64c5f6d124047b23ace96346ebd49
+  srg_url: https://supershowthegame.com/product/09-embossed-steel-surfboard/
   srgpc_url: https://www.srgpc.net/cards/9/embossed-steel-surfboard/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14889,6 +14949,7 @@
   text_lines_count: 6
 - name: Eye Rake
   db_uuid: e9a79ab3491c43918784474d50dbd2be
+  srg_url: https://supershowthegame.com/product/09-eye-rake/
   srgpc_url: https://www.srgpc.net/cards/9/eye-rake/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14902,6 +14963,7 @@
   text_lines_count: 4
 - name: Face Lift
   db_uuid: b78ef94a0e9a42a2baabc9a13cb28318
+  srg_url: https://supershowthegame.com/product/09-face-lift/
   srgpc_url: https://www.srgpc.net/cards/9/face-lift/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14914,6 +14976,7 @@
   text_lines_count: 5
 - name: Face Stretch
   db_uuid: 47cc8051aa3143d1b878aebb2c832e24
+  srg_url: https://supershowthegame.com/product/09-face-stretch/
   srgpc_url: https://www.srgpc.net/cards/9/face-stretch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14926,6 +14989,7 @@
   text_lines_count: 3
 - name: Face Wash
   db_uuid: 59b26ebd2474414c9ee828eae7e49366
+  srg_url: https://supershowthegame.com/product/09-face-wash/
   srgpc_url: https://www.srgpc.net/cards/9/face-wash/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14934,12 +14998,15 @@
   card_text: 'Draw 1 card.
 
     Your opponent reveals 1 card in their hand and buries it.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 3
 - name: Feeding Off The Crowd
   db_uuid: d928a2ccf4684c40a29a84a071a4361b
+  srg_url: https://supershowthegame.com/product/09-feeding-off-the-crowd/
   srgpc_url: https://www.srgpc.net/cards/9/feeding-off-the-crowd/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14952,6 +15019,7 @@
   text_lines_count: 5
 - name: Front Chancery
   db_uuid: 0bbaac4c54de40f7ac3f9130002f7a1e
+  srg_url: https://supershowthegame.com/product/09-front-chancery/
   srgpc_url: https://www.srgpc.net/cards/9/front-chancery/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14977,6 +15045,7 @@
   text_lines_count: 2
 - name: Funtime Hold
   db_uuid: 528b9e85accc46998b61d05d6437bbe7
+  srg_url: https://supershowthegame.com/product/09-funtime-hold/
   srgpc_url: https://www.srgpc.net/cards/9/funtime-hold/
   card_type: MainDeckCard
   atk_type: Submission
@@ -14989,6 +15058,7 @@
   text_lines_count: 4
 - name: Gory Special
   db_uuid: 8733b466902d47989b8efd3f987443dd
+  srg_url: https://supershowthegame.com/product/09-gory-special/
   srgpc_url: https://www.srgpc.net/cards/9/gory-special/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15010,13 +15080,14 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Bury 2 cards in any players discard pile, or look at your opponent's hand.
+  card_text: Bury 2 cards in any players discard pile, or look at your opponents hand.
   artist: Nunoh
   art_year: 2017
   tags: []
   text_lines_count: 3
 - name: Head Scratch
   db_uuid: 5435de8327e444a18766400c061855e8
+  srg_url: https://supershowthegame.com/product/09-head-scratch/
   srgpc_url: https://www.srgpc.net/cards/9/head-scratch
   card_type: MainDeckCard
   atk_type: Submission
@@ -15027,8 +15098,22 @@
   art_year: 2023
   tags: []
   text_lines_count: 3
+- name: Head Scratch (ALT-1)
+  db_uuid: d1c8b9cfa95945a0967058300471f7de
+  srg_url: https://supershowthegame.com/product/09-head-scratch-full-alt-art-prize-card/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Draw 1 card or shuffle up to 3 cards from your discard pile into your deck.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 5435de8327e444a18766400c061855e8
+  text_lines_count: 3
 - name: Headlock Punch
   db_uuid: 062cb708a6264889a02ee9442285a965
+  srg_url: https://supershowthegame.com/product/09-headlock-punch/
   srgpc_url: https://www.srgpc.net/cards/9/headlock-punch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15055,6 +15140,20 @@
   art_year: 2024
   tags: []
   text_lines_count: 5
+- name: Hip Cracker
+  db_uuid: e9558ba94a854bb2aa4a6f52b77eb6ed
+  srgpc_url: https://www.srgpc.net/cards/9/hip-cracker/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: 'Look at your opponent''s hand.
+
+    Bury 1 card in each player''s discard pile.'
+  artist: Nunoh
+  art_year: 2025
+  tags: []
+  text_lines_count: 2
 - name: Hoagie Sandwich
   db_uuid: 82b2e7f07460497a9a0c87a8792de2f9
   srgpc_url: https://www.srgpc.net/cards/9/hoagie-sandwhich/
@@ -15070,6 +15169,7 @@
   text_lines_count: 2
 - name: Land On Generic Building Blocks
   db_uuid: 0ab6ce462a724703909497420b6700b0
+  srg_url: https://supershowthegame.com/product/09-land-on-generic-building-blocks/
   srgpc_url: https://www.srgpc.net/cards/9/land-on-generic-building-blocks/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15084,6 +15184,7 @@
   text_lines_count: 6
 - name: Listen Up, Jack!
   db_uuid: 5627f5f8aa8042788689f1eb8bf17e8f
+  srg_url: https://supershowthegame.com/product/09-listen-up-jack/
   srgpc_url: https://www.srgpc.net/cards/9/listen-up-jack/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15117,6 +15218,7 @@
     - Microphone
 - name: Norwegian Scapegoat Slam
   db_uuid: 3bc5207b590944acb9fa934e45c1084c
+  srg_url: https://supershowthegame.com/product/09-norwegian-scapegoat-slam/
   srgpc_url: https://www.srgpc.net/cards/9/norwegian-scapegoat-slam/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15131,6 +15233,7 @@
   text_lines_count: 6
 - name: Pendulum Swing
   db_uuid: f655cee6c8a74860aae14830cdd5ecdb
+  srg_url: https://supershowthegame.com/product/09-pendulum-swing/
   srgpc_url: https://www.srgpc.net/cards/9/pendulum-swing/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15148,6 +15251,7 @@
 - name: Restoration Hand Shake
   db_uuid: ed6069fb980543e99c81de6e935d39e1
   spotlight: true
+  srg_url: https://supershowthegame.com/product/09-restoration-hand-shake/
   srgpc_url: https://www.srgpc.net/cards/9/restoration-hand-shake
   card_type: MainDeckCard
   atk_type: Submission
@@ -15176,6 +15280,8 @@
   text_lines_count: 5
 - name: Ricotta (V2)
   db_uuid: 3f941d1bb879460eb8a2f6167541a28b
+  srg_url: https://supershowthegame.com/product/09-ricotta/
+  srgpc_url: https://www.srgpc.net/cards/9/ricotta/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15189,6 +15295,7 @@
   text_lines_count: 5
 - name: Ring Step Uprising (V1)
   db_uuid: a16ae04068a54523aa0d868abfe9b8d7
+  srg_url: https://supershowthegame.com/product/09-ring-step-uprising/
   srgpc_url: https://www.srgpc.net/cards/9/ring-step-uprising/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15208,6 +15315,7 @@
 - name: Rolling Headlock
   db_uuid: 0d8a3553822c4eab9b3ff8a52022a152
   spotlight: true
+  srg_url: https://supershowthegame.com/product/09-rolling-headlock/
   srgpc_url: https://www.srgpc.net/cards/9/rolling-headlock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15223,7 +15331,8 @@
   text_lines_count: 6
 - name: Second Wind (V1)
   db_uuid: 70a21e643efe41ffbf9bf52ce9ad50af
-  srgpc_url: https://www.srgpc.net/cards/9/second-wind-v2/
+  srg_url: https://supershowthegame.com/product/09-second-wind/
+  srgpc_url: https://www.srgpc.net/cards/9/second-wind/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15235,6 +15344,7 @@
   text_lines_count: 1
 - name: Second Wind (V2)
   db_uuid: 07d8d55a0796445a8287cdf3b28c054c
+  srgpc_url: https://www.srgpc.net/cards/9/second-wind-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15248,6 +15358,7 @@
   text_lines_count: 3
 - name: Sheep Uprising
   db_uuid: 5d643b7d2d454745b013bc219645d36f
+  srg_url: https://supershowthegame.com/product/09-sheep-uprising/
   srgpc_url: https://www.srgpc.net/cards/9/sheep-uprising/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15264,6 +15375,7 @@
     - Sheep
 - name: Sledgehammer Uprising
   db_uuid: 149c47939a5d4cfdb06c89f233503e7f
+  srg_url: https://supershowthegame.com/product/09-sledge-hammer-uprising/
   srgpc_url: https://www.srgpc.net/cards/9/sledgehammer-uprising/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15293,6 +15405,7 @@
   text_lines_count: 4
 - name: Split Finger Gouge
   db_uuid: 2c58faca0e2849c4b66c27d3ad1e23d8
+  srg_url: https://supershowthegame.com/product/09-split-finger-gouge/
   srgpc_url: https://www.srgpc.net/cards/9/split-finger-gouge/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15305,6 +15418,7 @@
   text_lines_count: 3
 - name: Split Finger Lock
   db_uuid: f97411cc94ec4df58f62c88cf22f774e
+  srg_url: https://supershowthegame.com/product/09-split-finger-lock/
   srgpc_url: https://www.srgpc.net/cards/9/split-finger-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15318,6 +15432,7 @@
   text_lines_count: 3
 - name: Stare Down
   db_uuid: f09fbf28f99c433ea44a384fbabdcac1
+  srg_url: https://supershowthegame.com/product/09-stare-down/
   srgpc_url: https://www.srgpc.net/cards/9/stare-down/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15329,6 +15444,7 @@
   text_lines_count: 2
 - name: Steel Chain Uprising
   db_uuid: e5785a492a5e46309b67496fb208b206
+  srg_url: https://supershowthegame.com/product/09-steel-chain-uprising/
   srgpc_url: https://www.srgpc.net/cards/9/steel-chain-uprising/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15343,8 +15459,27 @@
   text_lines_count: 5
   wants_keywords:
     - Steel Chain
+- name: Steel Chain Uprising (ALT-1)
+  db_uuid: 196f41ba53a541288265e27cac0b11b3
+  srg_url: https://supershowthegame.com/product/09-steel-chain-uprising-new/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Search your deck for 1 card with "Steel Chain" in the name, add it to your hand and shuffle your deck or each player buries 1 card in their hand.
+  artist: Elvis Nagrampa
+  art_year: 2023
+  tags: []
+  weapon_line:
+    - Steel Chain
+  alt_art_of: e5785a492a5e46309b67496fb208b206
+  wants_keywords:
+    - Steel Chain
+  text_lines_count: 5
 - name: Strength In Numbers
   db_uuid: 419e8097b8c043ca936ce18a77fefe23
+  srg_url: https://supershowthegame.com/product/09-strength-in-numbers/
+  srgpc_url: https://www.srgpc.net/cards/9/strength-in-numbers/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15353,6 +15488,18 @@
   artist: Widodo
   art_year: 2019
   tags: []
+  text_lines_count: 4
+- name: Strength In Numbers (ALT-1)
+  db_uuid: 5bf78c02f26c4a0ba62af41a181bf981
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: You may play 1 extra card this turn, or if you have less cards in your hand than your opponent draw 2 cards.
+  artist: Alina Kolesnik
+  art_year: 2019
+  tags: []
+  alt_art_of: 419e8097b8c043ca936ce18a77fefe23
   text_lines_count: 4
 - name: Stretch Plum
   db_uuid: 8e0956d66b7540a4ba9e00b72bcd322c
@@ -15378,6 +15525,8 @@
   card_text: 'The Crowd Meter is considered +1 for card effects.
 
     Draw 1 card.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 3
@@ -15392,10 +15541,13 @@
   card_text: 'Shuffle 1 card from your discard pile into your deck.
 
     When this card is in your discard pile: When you roll Submission for your turn roll, you may put this card on top of your deck.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags: []
   text_lines_count: 7
 - name: Submerge
   db_uuid: 89b7a3de1c354c20b2732998a1a7afd2
+  srg_url: https://supershowthegame.com/product/09-submerge/
   srgpc_url: https://www.srgpc.net/cards/9/submerge/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15410,7 +15562,8 @@
   text_lines_count: 6
 - name: Taunting Choke Hold (V1)
   db_uuid: b4e6aeef7f544376a817f0f80a9d9578
-  srgpc_url: https://www.srgpc.net/cards/9/taunting-choke-hold-v2/
+  srg_url: https://supershowthegame.com/product/09-taunting-choke-hold/
+  srgpc_url: https://www.srgpc.net/cards/9/taunting-choke-hold-v1/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15422,6 +15575,7 @@
   text_lines_count: 2
 - name: Taunting Choke Hold (V2)
   db_uuid: 0019c17e27b9436baafdeca848905dc3
+  srgpc_url: https://www.srgpc.net/cards/9/taunting-choke-hold-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Lead
@@ -15433,6 +15587,7 @@
   text_lines_count: 2
 - name: Took It On The Chin! (#9)
   db_uuid: dcb477d7149d4651b1483463c46357d5
+  srg_url: https://supershowthegame.com/product/09-took-it-on-the-chin/
   srgpc_url: https://www.srgpc.net/cards/9/took-it-on-the-chin/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15447,6 +15602,7 @@
   text_lines_count: 3
 - name: Twisting Wrist Burn
   db_uuid: e19bdf66f7af46c88c6560760815bfea
+  srg_url: https://supershowthegame.com/product/09-twisting-wrist-burn/
   srgpc_url: https://www.srgpc.net/cards/9/twisting-wrist-burn/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15461,6 +15617,7 @@
   text_lines_count: 5
 - name: Two-Handed Choke
   db_uuid: 15c337c9832945589a3a51c3725a8e98
+  srg_url: https://supershowthegame.com/product/09-two-handed-choke/
   srgpc_url: https://www.srgpc.net/cards/9/two-handed-choke/
   card_type: MainDeckCard
   atk_type: Submission
@@ -15480,7 +15637,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: 'Look at the top 3 cards of your deck, add 1 to your hand, put the others on the top or bottom of your deck in any order.
+  card_text: 'Look at the top 3 cards of your deck. Add 1 to your hand, put the others on the top or bottom of your deck in any order.
 
     Your maximum handsize is +1.'
   artist: Naika
@@ -15497,7 +15654,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Bury 2 cards in any player's discard pile or look at your opponent's hand.
+  card_text: Bury 2 cards in any players discard pile, or look at your opponents hand.
   artist: Nunoh
   art_year: 2019
   tags: []
@@ -15509,7 +15666,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Your opponent buries 1 card in their hand or your next turn roll is +1.
+  card_text: Your opponent buries 1 card in their hand, or your next turn roll is +1.
   artist: Nunoh
   art_year: 2017
   tags: []
@@ -115235,6 +115392,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Search your deck for one card with "Table" in the name, and add it to your hand or each player buries 1 card in their hand.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -115274,6 +115433,7 @@
   text_lines_count: 4
 - name: Un-American Backstabbers
   db_uuid: 46520c870bcc478a90ba45af68c548e3
+  srg_url: https://supershowthegame.com/product/09-un-american-backstabbers/
   srgpc_url: https://www.srgpc.net/cards/9/un-american-backstabbers/
   card_type: MainDeckCard
   atk_type: Submission
@@ -117810,7 +117970,11 @@
   deck_card_number: 9
   card_text: 'Put 1 card with "Barbed Wire" in the name from your discard pile on top of your deck.
 
-    your next turn roll is +1 Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
+    Your next turn roll is +1.
+
+    Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Barbed Wire
@@ -125587,6 +125751,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Search your deck for 1 card with "Ladder" in the name and add it to your hand, or each player buries 1 card in their hand.
+  artist: Val Tarroza
+  art_year: 2025
   tags: []
   weapon_line:
     - Ladder

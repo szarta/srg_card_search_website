@@ -4042,6 +4042,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Search your deck for a Spotlight card and add it to your hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 2
 - name: Bird Uprising
@@ -14535,6 +14537,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Discard 2 cards from your hand.  Add 2 Submissions from your discard pile to your hand.
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Sheepish Swarming Potion
@@ -14557,7 +14561,7 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: 'Randomly choose 2 cards in your discard pile.  Add 1 to your hand.
+  card_text: 'Randomly choose 2 cards in your discard pile, add 1 of those to your hand.
 
     When this card is discarded from play for a breakout, your opponent randomly discards 1 card from their hand.'
   artist: Michael Denoya
@@ -14731,7 +14735,7 @@
     - Old School Wave 2
     - Old School Wave 3
   text_lines_count: 6
-- name: Chugga-Chugga-Chugga-Chugga-Chugga-Chugga-Chug! (Submission)
+- name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug! (Submission)
   db_uuid: f7c98b41634a4272be29f4bf8a37bc9f
   srgpc_url: https://www.srgpc.net/cards/9/chugga-chugga-chugga-chugga-chugga-chugga-chug-submission/
   card_type: MainDeckCard
@@ -14747,7 +14751,7 @@
   requirements:
     - min_submission: 8
   text_lines_count: 3
-- name: Chugga-Chugga-Chugga-Chugga-Chugga-Chugga-Chug! (Agility)
+- name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug! (Agility)
   db_uuid: f275dfe7304d4014852c712b5bdd60b4
   srg_url: https://supershowthegame.com/product/09-chugga-chugga-chugga-chugga-chugga-chugga-chug-agility/
   card_type: MainDeckCard
@@ -14757,11 +14761,13 @@
   card_text: 'Add 1 card from your discard pile to your hand.
 
     If the Crowd Meter is 3 or greater, add 2 cards from your discard pile to your hand instead.'
+  artist: Val Tarroza
+  art_year: 2023
   tags: []
   requirements:
     - min_agility: 8
   text_lines_count: 5
-- name: Chugga-Chugga-Chugga-Chugga-Chugga-Chugga-Chug!
+- name: Chugga-Chugga Chugga-Chugga Chugga-Chugga, Chug!
   db_uuid: 8a1299aa5d354566a8686984becacc19
   srg_url: https://supershowthegame.com/product/09-chugga-chugga-chugga-chugga-chugga-chugga-chug/
   card_type: MainDeckCard
@@ -14913,7 +14919,9 @@
   atk_type: Submission
   play_order: Lead
   deck_card_number: 9
-  card_text: Draw 1 card or shuffle 4 cards from your discard pile into your deck.
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Nunoh
+  art_year: 2019
   tags: []
   text_lines_count: 3
 - name: Face Wash
@@ -15179,7 +15187,7 @@
   art_year: 2021
   tags: []
   text_lines_count: 5
-- name: Ring Step Uprising
+- name: Ring Step Uprising (V1)
   db_uuid: a16ae04068a54523aa0d868abfe9b8d7
   srgpc_url: https://www.srgpc.net/cards/9/ring-step-uprising/
   card_type: MainDeckCard
@@ -15527,6 +15535,8 @@
   play_order: Lead
   deck_card_number: 9
   card_text: Your opponent randomly buries 1 card in their hand.
+  artist: Heather Bopray
+  art_year: 2023
   tags: []
   alt_art_of: 69294cf1fc414d418efdb6dedf54251b
   text_lines_count: 2
@@ -115213,6 +115223,7 @@
   card_text: 'Draw 1 card.
 
     Bury up to 4 cards in your opponent''s discard pile.'
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Back Shots Off The Table
@@ -135335,3 +135346,78 @@
   tags: []
   alt_art_of: 15301778a743475aaba62e88881d9114
   text_lines_count: 3
+- name: Sledgehammer Uprising (ALT-1)
+  db_uuid: 52fa08cb9d1748adb98d628e469861fc
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: 'Add 1 card with "Sledgehammer" in the name from your discard pile to your hand.
+
+    Ignore any "Cannot be stopped" text on your opponent''s Finish cards.'
+  artist: Ahmed Rashad
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Sledgehammer
+  alt_art_of: 149c47939a5d4cfdb06c89f233503e7f
+  wants_keywords:
+    - Sledgehammer
+  text_lines_count: 5
+- name: Split Finger Lock (ALT-1)
+  db_uuid: 4ae6287efa664d4c8d76411a644567be
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Flip 2 cards or take 1 Follow Up from your discard pile and add it to your hand.
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  alt_art_of: f97411cc94ec4df58f62c88cf22f774e
+  text_lines_count: 3
+- name: Face Stretch (ALT-1)
+  db_uuid: aa27f473061b4ba2b231ca5d8a823e27
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: Draw 1 card or take 4 cards from your discard pile and shuffle them into your deck.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 47cc8051aa3143d1b878aebb2c832e24
+  text_lines_count: 3
+- name: Strength In Numbers (Power) (ALT-1)
+  db_uuid: 15ea563a36bb42269f4f26075d90a466
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: 'Your opponent buries 2 cards in their hand.
+
+    If the Crowd Meter is 3 or greater, your opponent buries 3 cards from their hand instead.'
+  artist: Juan Pablo Massa
+  art_year: 2021
+  tags: []
+  requirements:
+    - min_power: 8
+  alt_art_of: bd478dc1d8d94eaeb45e9fd6bda6222c
+  text_lines_count: 5
+- name: Ring Step Uprising (V2)
+  db_uuid: 639cbff26b824a19ba8738b9454e1d14
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 9
+  card_text: 'If stopped, search your deck for 1 card with "Ring Step" in the name and put it on top of your shuffled deck.
+
+    When your opponent increases their turn roll, draw 1 card.'
+  artist: Lada
+  art_year: 2023
+  tags: []
+  weapon_line:
+    - Ring Step
+  wants_keywords:
+    - Ring Step
+  text_lines_count: 6

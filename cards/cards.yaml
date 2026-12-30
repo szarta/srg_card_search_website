@@ -5610,6 +5610,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   weapon_line:
     - Thumbtack
@@ -5617,6 +5619,7 @@
   text_lines_count: 8
 - name: Jurassic Chokeslam
   db_uuid: 21125f12c22b4086919eb14911780474
+  srg_url: https://supershowthegame.com/product/20-jurassic-choke-slam/
   srgpc_url: https://www.srgpc.net/cards/20/jurassic-chokeslam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -5625,6 +5628,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     When Submissions are stopped, they have blank text until the end of the turn.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 6
@@ -7433,6 +7438,8 @@
   card_text: 'The Crowd Meter is +1.
 
     If this card is flipped, you may add it to your hand.'
+  artist: Val Tarroza
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Hook The Top Rope
@@ -27783,6 +27790,8 @@
     Your opponent and your tag team partner draw 1 card.
 
     You cannot be prevented from double teaming or saving.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 7
@@ -27794,34 +27803,40 @@
   play_order: Followup
   deck_card_number: 20
   card_text: If your opponent has another Submission in play, stop any Submission or each player chooses 1 card their opponent has in play and discards it.
+  artist: Kieran Squires
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: Airplane Slam
   db_uuid: 560ba7f5c61946f8828dcfde7cef7382
-  srg_url: https://supershowthegame.com/product/08-airplane-spin/
+  srg_url: https://supershowthegame.com/product/20-airplane-slam/
   srgpc_url: https://www.srgpc.net/cards/20/airplane-slam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: +1 to Power
+  card_text: +1 to Power.
   artist: Alina Kolesnik
   art_year: 2019
   tags: []
   text_lines_count: 1
 - name: All American Powerslam
   db_uuid: a381d6ff9a304956bd01758efb0855fa
+  srg_url: https://supershowthegame.com/product/20-all-american-powerslam/
   srgpc_url: https://www.srgpc.net/cards/20/all-american-powerslam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: +1 to Submission
+  card_text: +1 to Submission.
+  artist: Kieran Squires
+  art_year: 2021
   tags: []
   text_lines_count: 1
 - name: Arrow Driver
   db_uuid: bcfd0683a3ae4481a5c3a3ec8ba001d8
+  srg_url: https://supershowthegame.com/product/20-arrow-driver/
   srgpc_url: https://www.srgpc.net/cards/20/arrow-driver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27834,6 +27849,7 @@
   text_lines_count: 2
 - name: Back Drop Over The Top (V1)
   db_uuid: 82a343ae8b9e49298e2a6492d37ea825
+  srg_url: https://supershowthegame.com/product/20-back-drop-over-the-top/
   srgpc_url: https://www.srgpc.net/cards/20/back-drop-over-the-top/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27846,6 +27862,7 @@
   text_lines_count: 2
 - name: Back Drop Over The Top (V2)
   db_uuid: d90cad51517c4f5ba131500fbcc0f37a
+  srgpc_url: https://www.srgpc.net/cards/20/backdrop-over-the-top-v2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -27853,12 +27870,15 @@
   card_text: 'If your opponent has 2 other Submissions in play, stop any Submission.
 
     Your opponent cannot increase their turn rolls.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
   text_lines_count: 4
 - name: Backbuster (V1)
   db_uuid: c758940d0c504f949600594d9710644e
+  srg_url: https://supershowthegame.com/product/20-backbuster/
   srgpc_url: https://www.srgpc.net/cards/20/backbuster/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27879,6 +27899,8 @@
   card_text: 'If your opponent has 2 other Submissions in play, stop any Submission.
 
     Your opponent cannot force you to move cards from your hand to any other location.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
@@ -27893,6 +27915,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Finish Submission.
 
     Draw 2 cards.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   is_stop: true
@@ -27900,6 +27924,7 @@
 - name: Big Steel Chain Throw
   db_uuid: 65d6c368c28c4773aab606168c98e225
   spotlight: true
+  srg_url: https://supershowthegame.com/product/20-big-pig-steel-chain-throw/
   srgpc_url: https://www.srgpc.net/cards/20/big-steel-chain-throw/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27907,7 +27932,7 @@
   deck_card_number: 20
   card_text: 'The Crowd Meter is +1.
 
-    If this card is flipped by "Set Up the Steel Chain", add it to your hand.'
+    If this card is flipped by "Set Up The Steel Chain," add it to your hand.'
   artist: Val Tarroza
   art_year: 2023
   tags: []
@@ -27916,6 +27941,7 @@
   text_lines_count: 3
 - name: Boulder Breaker
   db_uuid: 1643167a263a419089f9fb14a35dbda1
+  srg_url: https://supershowthegame.com/product/20-boulder-breaker/
   srgpc_url: https://www.srgpc.net/cards/20/boulder-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27931,6 +27957,7 @@
   text_lines_count: 4
 - name: Bridging Suplex
   db_uuid: 5671ce23f4d4456ba91c75c9c0f2e575
+  srg_url: https://supershowthegame.com/product/20-bridging-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/bridging-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27943,6 +27970,7 @@
   text_lines_count: 3
 - name: Bulldog Takedown
   db_uuid: e604d41855f84270b6fe678b655dc7be
+  srg_url: https://supershowthegame.com/product/20-bulldog-takedown/
   srgpc_url: https://www.srgpc.net/cards/20/bulldog-takedown/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27955,6 +27983,7 @@
   text_lines_count: 3
 - name: Catapult
   db_uuid: 611c1d0cc4374c3cb0b5574e68fc6cca
+  srg_url: https://supershowthegame.com/product/20-catapult/
   srgpc_url: https://www.srgpc.net/cards/20/catapult/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27968,6 +27997,7 @@
   text_lines_count: 4
 - name: Cultural Downfall
   db_uuid: 5d788c2cadd7423a867f0f1f4190665e
+  srg_url: https://supershowthegame.com/product/20-cultural-downfall/
   srgpc_url: https://www.srgpc.net/cards/20/cultural-downfall/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27975,7 +28005,7 @@
   deck_card_number: 20
   card_text: 'If your opponent has 2 other Submissions in play, stop any Submission.
 
-    +2 to Grapple'
+    +2 to Grapple.'
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -27985,6 +28015,7 @@
   text_lines_count: 4
 - name: Detroit Breaker Bomb
   db_uuid: 7e3b39ce46a24cdf8d7a84fba6cdaa2f
+  srg_url: https://supershowthegame.com/product/20-detroit-breaker-bomb/
   srgpc_url: https://www.srgpc.net/cards/20/detroit-breaker-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -27997,6 +28028,7 @@
   text_lines_count: 3
 - name: Dive Bomb
   db_uuid: aa2aef55adac4c56a903634f7e19e42c
+  srg_url: https://supershowthegame.com/product/20-dive-bomb/
   srgpc_url: https://www.srgpc.net/cards/20/dive-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28009,6 +28041,7 @@
   text_lines_count: 2
 - name: Divide And Conquer (Grapple)
   db_uuid: f1242a18cad2493695f51a06f62481a3
+  srg_url: https://supershowthegame.com/product/20-divide-and-conquer/
   srgpc_url: https://www.srgpc.net/cards/20/divide-and-conquer/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28025,6 +28058,7 @@
   text_lines_count: 3
 - name: Double Leg Powerbomb
   db_uuid: 9a51d798372e4ecaa2ac60b4c29cacb8
+  srg_url: https://supershowthegame.com/product/20-double-leg-powerbomb/
   srgpc_url: https://www.srgpc.net/cards/20/double-leg-powerbomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28038,7 +28072,8 @@
   text_lines_count: 5
 - name: Drop On The Floor (#20)
   db_uuid: 05492d7935bc49b9bc54febac62d051c
-  srgpc_url: https://www.srgpc.net/cards/20/drop-over-the-top/
+  srg_url: https://supershowthegame.com/product/20-drop-on-the-floor/
+  srgpc_url: https://www.srgpc.net/cards/20/drop-on-the-floor/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28051,6 +28086,8 @@
   text_lines_count: 5
 - name: Drop Over The Top
   db_uuid: 1731e66b4e444f71a896cec4fce3f60b
+  srg_url: https://supershowthegame.com/product/20-drop-over-the-top/
+  srgpc_url: https://www.srgpc.net/cards/20/drop-over-the-top/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28062,6 +28099,7 @@
   text_lines_count: 2
 - name: Electric Chair Drop
   db_uuid: eeeb7233ec634e3fb0767f7462b9b62e
+  srg_url: https://supershowthegame.com/product/20-electric-chair-drop/
   srgpc_url: https://www.srgpc.net/cards/20/electric-chair-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28074,12 +28112,13 @@
   text_lines_count: 2
 - name: Embrace The Madness (Strike)
   db_uuid: 56d648736c9348e4b8bd31f22867c8fa
+  srg_url: https://supershowthegame.com/product/20-embrace-the-madness/
   srgpc_url: https://www.srgpc.net/cards/20/embrace-the-madness/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'Your opponent''s next Submission has the added text: "If stopped, you lose the match via disqualification.'
+  card_text: 'Your opponent''s next Submission has the added text: "If stopped, you lose the match via disqualification."'
   artist: Val Tarroza
   art_year: 2022
   tags: []
@@ -28088,18 +28127,20 @@
   text_lines_count: 4
 - name: Face Buster Suplex
   db_uuid: 35e7345681dc4768b1b626b2988f0125
+  srg_url: https://supershowthegame.com/product/20-face-buster-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/face-buster-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: +1 to Technique
+  card_text: +1 to Technique.
   artist: Lada
   art_year: 2019
   tags: []
   text_lines_count: 1
 - name: Face Drop Suplex
   db_uuid: a2070591840142dc859fb2f6b70d5ebb
+  srg_url: https://supershowthegame.com/product/20-face-drop-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/face-drop-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28115,6 +28156,7 @@
   text_lines_count: 4
 - name: Face Drop
   db_uuid: ed5cf4ca0e894ade85a603607a9b0693
+  srg_url: https://supershowthegame.com/product/20-face-drop/
   srgpc_url: https://www.srgpc.net/cards/20/face-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28127,12 +28169,13 @@
   text_lines_count: 1
 - name: Flipping Face Buster
   db_uuid: f084224ebc0d4b3689fecb291351e9ff
+  srg_url: https://supershowthegame.com/product/20-flipping-face-buster/
   srgpc_url: https://www.srgpc.net/cards/20/flipping-face-buster/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'Choose 1 of your skills: that skill is +1 during your turn and turn rolls.'
+  card_text: Choose 1 of your skills; that skill is +1 during your turn and turn rolls.
   artist: Lada
   art_year: 2018
   tags:
@@ -28140,6 +28183,7 @@
   text_lines_count: 2
 - name: Full Nelson Slam
   db_uuid: 55c21d26ec0344dba65c1679e7176f50
+  srg_url: https://supershowthegame.com/product/20-full-nelson-slam/
   srgpc_url: https://www.srgpc.net/cards/20/full-nelson-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28154,6 +28198,7 @@
   text_lines_count: 5
 - name: Guitar Knockdown
   db_uuid: cdc723c58463478a86a7945a5c38ff67
+  srg_url: https://supershowthegame.com/product/20-guitarknockdown-nologo/
   srgpc_url: https://www.srgpc.net/cards/20/guitar-knockdown/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28173,6 +28218,7 @@
   text_lines_count: 6
 - name: High Impact Back Drop (Strike)
   db_uuid: cd5501e9ef644b63ba9ae92ee448157e
+  srg_url: https://supershowthegame.com/product/20-high-impact-back-drop/
   srgpc_url: https://www.srgpc.net/cards/20/high-impact-back-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28190,6 +28236,7 @@
   text_lines_count: 5
 - name: Hold The Steel Chair
   db_uuid: cc6b18ddd1f04dd6aabdf531f9debaef
+  srg_url: https://supershowthegame.com/product/20-hold-the-steel-chair/
   srgpc_url: https://www.srgpc.net/cards/20/hold-the-steel-chair/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28207,6 +28254,7 @@
   text_lines_count: 4
 - name: Hold The Trash Can
   db_uuid: cd22f710c8234b8e9288c42439366ea0
+  srg_url: https://supershowthegame.com/product/20-hold-the-trash-can/
   srgpc_url: https://www.srgpc.net/cards/20/hold-the-trash-can/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28226,18 +28274,20 @@
   text_lines_count: 6
 - name: Hurricanrana
   db_uuid: 3936e1072eb64e4ab600ba3f6107697a
+  srg_url: https://supershowthegame.com/product/20-hurricanrana/
   srgpc_url: https://www.srgpc.net/cards/20/hurricanrana/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: +1 to Agility
+  card_text: +1 to Agility.
   artist: Juan Pablo Massa
   art_year: 2018
   tags: []
   text_lines_count: 1
 - name: Inverted Suplex
   db_uuid: 5f87c106434d4ff8b7fc18f12f7f3b64
+  srg_url: https://supershowthegame.com/product/20-inverted-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/inverted-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28283,6 +28333,7 @@
 - name: Knockdown The Table
   db_uuid: 1c655f78aba24d4ab6470a51f372b80f
   spotlight: true
+  srg_url: https://supershowthegame.com/product/20-knockdown-the-table/
   srgpc_url: https://www.srgpc.net/cards/20/knockdown-the-table/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28290,7 +28341,7 @@
   deck_card_number: 20
   card_text: 'The Crowd Meter is +1.
 
-    If this card is flipped by "Set Up the Table" add it to your hand.'
+    If this card is flipped by "Set Up The Table" add it to your hand.'
   artist: Juan Pablo Massa
   art_year: 2018
   tags: []
@@ -28299,6 +28350,7 @@
   text_lines_count: 3
 - name: Knockdown The Trash Can
   db_uuid: 94d9ad80cd5244dba58211f236a75669
+  srg_url: https://supershowthegame.com/product/20-knockdown-the-trash-can/
   srgpc_url: https://www.srgpc.net/cards/20/knockdown-the-trash-can/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28330,6 +28382,7 @@
   text_lines_count: 4
 - name: Neckbreaker
   db_uuid: 636509a8a72d4e8fb340fafcf9b8e17d
+  srg_url: https://supershowthegame.com/product/20-neckbreaker/
   srgpc_url: https://www.srgpc.net/cards/20/neckbreaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28342,8 +28395,21 @@
     - Old School Wave 1
   is_stop: true
   text_lines_count: 3
+- name: Neckbreaker (ALT-2)
+  db_uuid: 90f9895decbe4e5ab67e1e4662b51b53
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: If your opponent has another Submission in play, stop any Submission.
+  art_year: 2021
+  tags: []
+  alt_art_of: 636509a8a72d4e8fb340fafcf9b8e17d
+  is_stop: true
+  text_lines_count: 3
 - name: Never Backing Down
   db_uuid: c129fe5ea83c4caa97af3118a23e00a1
+  srg_url: https://supershowthegame.com/product/20-never-backing-down/
   srgpc_url: https://www.srgpc.net/cards/20/never-backing-down/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28357,7 +28423,8 @@
   text_lines_count: 5
 - name: Pancake Slam
   db_uuid: 5f4475182857499db105c8c3c6661d23
-  srgpc_url: https://www.srgpc.net/cards/20/panic-slam/
+  srg_url: https://supershowthegame.com/product/20-pancake-slam/
+  srgpc_url: https://www.srgpc.net/cards/20/pancake-slam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28369,6 +28436,8 @@
   text_lines_count: 2
 - name: Panic Slam
   db_uuid: b2ed769b813f4da3805a1fe3e3e49d3a
+  srg_url: https://supershowthegame.com/product/20-panic-slam/
+  srgpc_url: https://www.srgpc.net/cards/20/panic-slam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28381,8 +28450,24 @@
   tags: []
   is_stop: true
   text_lines_count: 4
+- name: Panic Slam (ALT-1)
+  db_uuid: b3830b68d94c42fca37940e3fbc41b4b
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 20
+  card_text: 'If your opponent has another Submission in play, stop any Submission.
+
+    Each player draws 1 card.'
+  artist: Robert Henry
+  art_year: 2021
+  tags: []
+  alt_art_of: b2ed769b813f4da3805a1fe3e3e49d3a
+  is_stop: true
+  text_lines_count: 4
 - name: Piledriver
   db_uuid: 10ad3bb7498e453490934b32bf074b5e
+  srg_url: https://supershowthegame.com/product/20-piledriver-2/
   srgpc_url: https://www.srgpc.net/cards/20/piledriver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28415,6 +28500,7 @@
   text_lines_count: 3
 - name: Press Slam
   db_uuid: c00035e8ecf74c0e837bd733a633e7b7
+  srgpc_url: https://www.srgpc.net/cards/20/press-slam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28428,6 +28514,7 @@
   text_lines_count: 3
 - name: Press Slam (Power)
   db_uuid: 7c49b4a11b364873af1c67cd03273f64
+  srg_url: https://supershowthegame.com/product/20-press-slam/
   srgpc_url: https://www.srgpc.net/cards/20/press-slam-power/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28475,6 +28562,7 @@
   text_lines_count: 2
 - name: Release German Suplex (V1)
   db_uuid: f5eee8d9a4da48d1ae6db76404577843
+  srg_url: https://supershowthegame.com/product/20-release-german-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/release-german-suplex-v1/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28489,6 +28577,7 @@
   text_lines_count: 2
 - name: Rolling Down The Street
   db_uuid: 4a502ef0b5c44941ab280beb808117b9
+  srg_url: https://supershowthegame.com/product/20-rolling-down-the-street/
   srgpc_url: https://www.srgpc.net/cards/20/rolling-down-the-street/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28501,6 +28590,7 @@
   text_lines_count: 4
 - name: Rush Of Adrenaline
   db_uuid: d3acf9ed6c514267861a19cd41f89a9d
+  srg_url: https://supershowthegame.com/product/20-rush-of-adrenaline/
   srgpc_url: https://www.srgpc.net/cards/20/rush-of-adrenaline/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28509,6 +28599,8 @@
   card_text: 'Your breakout rolls are +1.
 
     If the Crowd Meter is 1 or greater, they are +2 instead.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   text_lines_count: 3
 - name: Sealed Away
@@ -28521,7 +28613,7 @@
   deck_card_number: 20
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
-    Each player reveals the top card of their deck and adds it to their hand.  If this is a Steel Cage or Liger''s Den match, you may choose to flip both cards instead.'
+    Each player reveals the top card of their deck and adds it to their hand. If this is a Steel Cage or Liger''s Den match, you may choose to flip both cards instead.'
   artist: Arnav Panda
   art_year: 2021
   tags: []
@@ -28543,6 +28635,7 @@
   text_lines_count: 1
 - name: Sitout Powerbomb (Grapple)
   db_uuid: c1f5ba253d35472a959d3fbd6d69c8e1
+  srg_url: https://supershowthegame.com/product/20-sitout-powerbomb-2/
   srgpc_url: https://www.srgpc.net/cards/20/sitout-powerbomb
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28560,6 +28653,7 @@
   text_lines_count: 4
 - name: Skull Slam
   db_uuid: ff8842b730e4447ebf679e3444bf4b46
+  srg_url: https://supershowthegame.com/product/20-skull-slam/
   srgpc_url: https://www.srgpc.net/cards/20/skull-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28568,6 +28662,8 @@
   card_text: 'If the Crowd Meter is 1 or greater and your opponent has another Submission in play, stop any Submission.
 
     Draw 1 card.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
@@ -28575,6 +28671,7 @@
   text_lines_count: 4
 - name: Slam Out Of The Ring
   db_uuid: 81dc3e518aaa4998a1d2ece11c417b23
+  srg_url: https://supershowthegame.com/product/20-slam-out-of-the-ring/
   srgpc_url: https://www.srgpc.net/cards/20/slam-out-of-the-ring
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28587,6 +28684,7 @@
   text_lines_count: 2
 - name: Slammin' And Jammin'
   db_uuid: 48d7fd9d041e4fbe92033f489d3736f3
+  srg_url: https://supershowthegame.com/product/20-slammin-and-jammin/
   srgpc_url: https://www.srgpc.net/cards/20/slammin-and-jammin/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28599,6 +28697,7 @@
   text_lines_count: 1
 - name: Slithering Chin Slam
   db_uuid: 9898d3bbd2b64ea084c4a5ead8393ef6
+  srg_url: https://supershowthegame.com/product/20-slithering-chin-slam/
   srgpc_url: https://www.srgpc.net/cards/20/slithering-chin-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28611,7 +28710,7 @@
   text_lines_count: 2
 - name: Spinebuster (V1)
   db_uuid: 9240659848784cf5bf5566ac0e8a79af
-  srgpc_url: https://www.srgpc.net/cards/20/spinebuster/
+  srgpc_url: https://www.srgpc.net/cards/20/spinebuster-2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28626,11 +28725,13 @@
   text_lines_count: 4
 - name: Spinebuster (V2)
   db_uuid: f31334d1d4f64e6399d1298430453621
+  srg_url: https://supershowthegame.com/product/20-spinebuster/
+  srgpc_url: https://www.srgpc.net/cards/20/spinebuster/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'If your opponent has 2 other Submissions in play stop any Submission.
+  card_text: 'If your opponent has 2 other Submissions in play, stop any Submission.
 
     +2 to your next turn roll.'
   artist: Nunoh
@@ -28640,6 +28741,7 @@
   text_lines_count: 4
 - name: STO Backbreaker
   db_uuid: 6bac102efff540539c5b90d1dfc982f4
+  srg_url: https://supershowthegame.com/product/20-sto-backbreaker/
   srgpc_url: https://www.srgpc.net/cards/20/sto-backbreaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28656,6 +28758,7 @@
   text_lines_count: 3
 - name: Sunshine Buster
   db_uuid: e994f5d689024f61a883a1d668438e0b
+  srg_url: https://supershowthegame.com/product/20-sunshine-buster/
   srgpc_url: https://www.srgpc.net/cards/20/sunshine-buster/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28671,6 +28774,7 @@
   text_lines_count: 5
 - name: Super Powerbomb (Power)
   db_uuid: 2ecb0737e9244d04807b32f573cdfeb9
+  srg_url: https://supershowthegame.com/product/20-super-power-bomb/
   srgpc_url: https://www.srgpc.net/cards/20/super-powerbomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28678,7 +28782,7 @@
   deck_card_number: 20
   card_text: 'If your opponent has 2 other Submissions in play, stop any Submission.
 
-    +2 to Power'
+    +2 to Power.'
   artist: Arnav Panda
   art_year: 2021
   tags: []
@@ -28688,6 +28792,7 @@
   text_lines_count: 4
 - name: Super Shoulder Breaker
   db_uuid: 16ade5b3ef2e4713b596450e3ab48c3a
+  srgpc_url: https://www.srgpc.net/cards/20/super-shoulder-breaker-v2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28701,7 +28806,8 @@
   text_lines_count: 3
 - name: Super Shoulder Breaker (Grapple)
   db_uuid: 6d80f5514d134c35939ab2762f8f26d8
-  srgpc_url: https://www.srgpc.net/cards/20/super-shoulder-breaker-v2/
+  srg_url: https://supershowthegame.com/product/20-super-shoulder-breaker/
+  srgpc_url: https://www.srgpc.net/cards/20/super-shoulder-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28717,6 +28823,7 @@
   text_lines_count: 3
 - name: Superkick Suplex
   db_uuid: fd6faadb23a647ecbde9ac36c84d7eee
+  srg_url: https://supershowthegame.com/product/20-superkick-suplex/
   srgpc_url: https://www.srgpc.net/cards/20/superkick-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28731,6 +28838,7 @@
   text_lines_count: 4
 - name: Superplex Off The Ropes
   db_uuid: 25dc294232cc4ba280d03ce0bcdeb9ce
+  srg_url: https://supershowthegame.com/product/20-suplex-off-the-cage/
   srgpc_url: https://www.srgpc.net/cards/20/superplex-off-the-ropes/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28747,7 +28855,7 @@
   text_lines_count: 5
 - name: Suplex Out Of The Ring (V1)
   db_uuid: 87eca3c27ff54bd3b4b66c935b13aae7
-  srgpc_url: https://www.srgpc.net/cards/20/suplex-out-of-the-ring-v2
+  srgpc_url: https://www.srgpc.net/cards/20/suplex-out-of-the-ring/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -28759,6 +28867,7 @@
   text_lines_count: 3
 - name: Suplex Out Of The Ring (V2)
   db_uuid: 4c2e6f0d1ab1443994eb41834cbb9041
+  srg_url: https://supershowthegame.com/product/20-suplex-out-of-the-ring-2/
   srgpc_url: https://www.srgpc.net/cards/20/suplex-out-of-the-ring-v2
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28777,6 +28886,8 @@
   play_order: Followup
   deck_card_number: 20
   card_text: If the Crowd Meter is 1 or greater and your opponent has another Submission in play, stop any Submission. Your next turn roll is +1.
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 2
     - Old School Wave 3
@@ -28784,6 +28895,7 @@
   text_lines_count: 5
 - name: Teaching From The Dark (Grapple)
   db_uuid: 8da7ef986bd24b6aafc65c8849a8f95a
+  srg_url: https://supershowthegame.com/product/20-teaching-from-the-dark/
   srgpc_url: https://www.srgpc.net/cards/20/teaching-from-the-dark/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28793,7 +28905,7 @@
 
     Your opponent discards all Follow Ups from play.
 
-    Your partner chooses an opponent: they discard all Follow Ups in play.'
+    Your partner chooses an opponent; they discard all Follow Ups in play.'
   artist: Val Tarroza
   art_year: 2021
   tags: []
@@ -28802,6 +28914,7 @@
   text_lines_count: 5
 - name: That Doesn't Work For Me, Brother! (Grapple)
   db_uuid: f6a2e224589e475a987fed9e8ea0601a
+  srg_url: https://supershowthegame.com/product/20-that-doesnt-work-for-me-brother/
   srgpc_url: https://www.srgpc.net/cards/20/that-doesnt-work-for-me-brother/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28832,6 +28945,7 @@
   text_lines_count: 2
 - name: Train Breaker
   db_uuid: 8be346379ab2414cb44f7c1840511b2f
+  srg_url: https://supershowthegame.com/product/20-train-breaker/
   srgpc_url: https://www.srgpc.net/cards/20/train-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -28848,6 +28962,7 @@
   text_lines_count: 6
 - name: Unreal Teamwork
   db_uuid: 91438f2ff2774c16803e6ddbac3b22ba
+  srg_url: https://supershowthegame.com/product/20-unreal-teamwork/
   srgpc_url: https://www.srgpc.net/cards/20/unreal-teamwork/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116078,6 +116193,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     Each player flips 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -116091,6 +116208,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Finish Submission.
 
     Bury 1 Grapple in either player''s discard pile.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   is_stop: true
@@ -118045,6 +118164,8 @@
   play_order: Followup
   deck_card_number: 20
   card_text: If you have a card in play with "Table" in the name and your opponent has another Submission in play, stop any Submission.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -118054,6 +118175,7 @@
   text_lines_count: 5
 - name: Old School Shoulder Breaker
   db_uuid: d84eea58cf254ddead5bb47036a30e11
+  srg_url: https://supershowthegame.com/product/20-old-school-shoulder-breaker/
   srgpc_url: https://www.srgpc.net/cards/20/old-school-shoulder-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -118062,6 +118184,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     This card counts as 2 Follow Up Grapples in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -118081,6 +118205,7 @@
   text_lines_count: 3
 - name: Tales Of Terror
   db_uuid: 2a8b47a2776f45ccb4fb88574f6265ff
+  srg_url: https://supershowthegame.com/product/20-tales-of-terror/
   srgpc_url: https://www.srgpc.net/cards/20/tales-of-terror/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -118089,11 +118214,14 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     The Crowd Meter is considered +1 for all Stop text.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: Wonderful Championship Mugs (Grapple)
   db_uuid: 64775305ff9544eaa4cd87992504fb13
+  srg_url: https://supershowthegame.com/product/20-wonderful-championship-mugs/
   srgpc_url: https://www.srgpc.net/card/20/wonderful-championship-mugs/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -119323,9 +119451,11 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 20
-  card_text: 'If  your opponent has another Submission in play, stop any Submission.
+  card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     The Crowd Meter is considered -1 for all Stop text.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -129145,6 +129275,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Saber of Light
@@ -136164,6 +136296,8 @@
   card_text: 'If your opponent has another Submission in play, stop any Submission.
 
     Choose 1 card your opponent has in play and discard it.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   requirements:
     - min_power: 8
@@ -136171,6 +136305,7 @@
   text_lines_count: 5
 - name: Buried Alive
   db_uuid: 50c1798c9b94429db29955bf2175a655
+  srgpc_url: https://www.srgpc.net/20-buried-alive/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup

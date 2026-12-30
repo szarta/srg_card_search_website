@@ -5158,6 +5158,20 @@
   art_year: 2019
   tags: []
   text_lines_count: 4
+- name: Armenian Power Punch (ALT-1)
+  db_uuid: b7a800299e3343d6b438d79d94cb571e
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Flip 2 cards.
+
+    Add 1 Strike and 1 Submission from your discard pile to your hand, or draw 1 card.'
+  artist: Val Tarroza
+  art_year: 2021
+  tags: []
+  alt_art_of: 57f66614167f44bb9085e15b14d9268d
+  text_lines_count: 4
 - name: Skull Compression
   db_uuid: 2982db1cfe7940b7a39cd87667b42fcd
   card_type: MainDeckCard
@@ -7500,6 +7514,8 @@
     Add 1 card from your discard pile to your hand.
 
     Draw 2 cards.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   requirements:
@@ -7514,6 +7530,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Your opponent randomly reveals 3 cards in their hand and discards all revealed stops.
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
@@ -7527,6 +7545,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Add 2 cards from your discard pile to your hand or look at the top 4 cards of your deck, put 2 cards in your hand, and bury the others.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   requirements:
@@ -7541,6 +7561,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Add 2 cards from your discard pile to your hand or look at the top 4 cards of your deck, put 2 cards in your hand, and bury the others.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   requirements:
@@ -30240,12 +30262,15 @@
   text_lines_count: 5
 - name: American Sledgehammer Shot
   db_uuid: ad95b96207cb4ce296b4bfeeff39f142
+  srg_url: https://supershowthegame.com/product/22-american-sledgehammer-shot/
   srgpc_url: https://www.srgpc.net/cards/22/american-sledgehammer-shot/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
-  card_text: 'Discard up to 3 cards from your hand: add the same number of cards from your discard pile to your hand.'
+  card_text: Discard up to 3 cards from your hand; add the same number of cards from your discard pile to your hand.
+  artist: Juan Pablo Massa
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Splash Off The Corner
@@ -30256,6 +30281,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Put 1 card from your discard pile on top of your deck.  Look at the bottom 4 cards of your deck; put 1 in your hand, and put the others back in any order.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 6
@@ -30266,7 +30293,9 @@
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
-  card_text: Look at your opponent's hand.  Choose 1 Lead and discard it.
+  card_text: Look at your opponent's hand, choose 1 Lead and discard it.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 2
@@ -30280,11 +30309,14 @@
   card_text: 'The Crowd Meter is +1.
 
     Draw cards equal to the Crowd Meter.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 3
 - name: 360 Lariat
   db_uuid: a811ce990f59487da29a7de21f7b389c
+  srg_url: https://supershowthegame.com/product/22-360-lariat/
   srgpc_url: https://www.srgpc.net/cards/22/360-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30297,9 +30329,23 @@
   art_year: 2016
   tags: []
   text_lines_count: 4
+- name: 360 Lariat (ALT-1)
+  db_uuid: 8360513f70e24a5daea48460385fe934
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Flip 1 card.
+
+    Take 2 cards from your discard pile, shuffle them into your deck, then draw 2 cards.'
+  artist: Ed Taub
+  art_year: 2020
+  tags: []
+  alt_art_of: a811ce990f59487da29a7de21f7b389c
+  text_lines_count: 4
 - name: Highland Headbutt
   db_uuid: b878bf46b71c4003bd18d87d58473fae
-  srg_url: https://supershowthegame.com/product/gen-con-2025-daily-promo-bundle/
+  srg_url: https://supershowthegame.com/product/22-highland-headbutt/
   srgpc_url: https://www.srgpc.net/cards/22/highland-headbutt/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30308,10 +30354,13 @@
   card_text: 'Draw the bottom 2 cards of your deck.
 
     If either player rolls Strike for their turn roll, their turn roll is -1.'
+  artist: Nunoh
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: A Shot In The Dark
   db_uuid: be2e4f2c9f1746ce9bbb1f08111748d1
+  srg_url: https://supershowthegame.com/product/22-a-shot-in-the-dark/
   srgpc_url: https://www.srgpc.net/cards/22/a-shot-in-the-dark/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30326,6 +30375,7 @@
   text_lines_count: 5
 - name: Tornado Tackle
   db_uuid: a9303c667c144617bff255b415237915
+  srg_url: https://supershowthegame.com/product/22-tornado-tackle/
   srgpc_url: https://www.srgpc.net/cards/22/tornado-tackle/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30338,6 +30388,8 @@
     Draw 1 card.
 
     If either player rolls Agility for their turn roll, their turn roll is -1.'
+  artist: Nunoh
+  art_year: 2026
   tags: []
   text_lines_count: 8
 - name: Cracking Goal Kick
@@ -30352,6 +30404,8 @@
     Shuffle 2 cards from your discard pile into your deck.
 
     Draw 1 card.'
+  artist: Juan Pablo Massa
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Atomic Knee Smash
@@ -30364,10 +30418,28 @@
   card_text: 'If this is the first turn of the game or the Crowd Meter is 1 or greater, this card is also a Lead.
 
     Your opponent cannot move this card from in play.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 5
-- name: Bank-Breaking Knee
+- name: Atomic Knee Smash (ALT-1)
+  db_uuid: 1c47935c9e2645e4ba517f5aed3b9046
+  srg_url: https://supershowthegame.com/product/22-atomic-knee-smash/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'If this is the first turn of the game or the Crowd Meter is 1 or greater, this card is also a Lead.
+
+    Your opponent cannot move this card from in play.'
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  alt_art_of: c1a201f39d384355bcc4c8f589be75cb
+  text_lines_count: 5
+- name: Bank-Breaking Knees
   db_uuid: e385e063bb5a449990ecbcc2957cf29d
+  srg_url: https://supershowthegame.com/product/22-bank-breaking-knee/
   srgpc_url: https://www.srgpc.net/cards/22/bank-breaking-knee/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30377,13 +30449,14 @@
 
     Add 1 Strike from your discard pile to your hand.
 
-    All Finish Submissions have the added text: "Your Finish rolls are +1".'
+    All Finish Submissions have the added text: "Your Finish rolls are +1."'
   artist: Val Tarroza
   art_year: 2023
   tags: []
   text_lines_count: 4
 - name: Beat Down
   db_uuid: f90d30a72e35458c945e192c3a5497f7
+  srg_url: https://supershowthegame.com/product/22-beat-down/
   srgpc_url: https://www.srgpc.net/cards/22/beat-down/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30396,6 +30469,7 @@
   text_lines_count: 1
 - name: Blast Into The Light Tubes
   db_uuid: 8e67ea9758d341508c7051a8d70a6823
+  srg_url: https://supershowthegame.com/product/22-blast-into-the-light-tubes/
   srgpc_url: https://www.srgpc.net/cards/22/blast-into-the-light-tubes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30412,6 +30486,7 @@
   text_lines_count: 6
 - name: Booty Drop Chop (Power)
   db_uuid: c09f41ad04af40429b15946cb58aa674
+  srg_url: https://supershowthegame.com/product/22-booty-drop-chop/
   srgpc_url: https://www.srgpc.net/cards/22/booty-drop-chop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30444,6 +30519,8 @@
     Draw 3 cards.
 
     Add the bottom 3 cards of your deck to your hand.'
+  artist: Juan Pablo Massa
+  art_year: 2025
   tags: []
   requirements:
     - min_strike: 8
@@ -30459,10 +30536,13 @@
   card_text: 'If stopped, you lose the match via disqualification.
 
     If the Crowd Meter is 2 or greater, this card is also a Finish.'
+  artist: Kieran Squires
+  art_year: 2023
   tags: []
   text_lines_count: 4
 - name: Buckshot Driver
   db_uuid: 9058fa1a557c467a8b005bd41dd3b7a2
+  srg_url: https://supershowthegame.com/product/22-buckshot-driver/
   srgpc_url: https://www.srgpc.net/cards/22/buckshot-driver/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30483,11 +30563,14 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Add 1 card from your discard pile to your hand or look at the top 3 cards of your deck. Put 2 cards in your hand and bury the other.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 5
 - name: Callous Elbow Strike (Strike)
   db_uuid: fa199326c50b4067ac90038219314b9f
+  srg_url: https://supershowthegame.com/product/22-callous-elbow-strike/
   srgpc_url: https://www.srgpc.net/cards/22/callous-elbow-strike/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30496,12 +30579,15 @@
   card_text: 'Choose a skill: your opponent''s skill of that type is -1.
 
     The next time you roll that skill, draw 1 card.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   requirements:
     - min_strike: 8
   text_lines_count: 5
 - name: Catch, Twist, Kick (Agility)
   db_uuid: 82dbb30da1e84bfb8aad957b572da0aa
+  srg_url: https://supershowthegame.com/product/22-catch-twist-catch/
   srgpc_url: https://www.srgpc.net/cards/22/catch-twist-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30536,6 +30622,7 @@
   text_lines_count: 5
 - name: Chop The Back Of The Knee
   db_uuid: 3a1a9e87d4754655811889d1694b4aba
+  srg_url: https://supershowthegame.com/product/22-chop-the-back-of-the-knee/
   srgpc_url: https://www.srgpc.net/cards/22/chop-the-back-of-the-knee/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30548,6 +30635,7 @@
   text_lines_count: 3
 - name: Clothesline
   db_uuid: ce1e31c662184b4bb36fa90f5f389496
+  srg_url: https://supershowthegame.com/product/22-clothesline/
   srgpc_url: https://www.srgpc.net/cards/22/clothesline/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30584,10 +30672,13 @@
   card_text: 'Flip 1 card.
 
     Draw 3 cards.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   text_lines_count: 2
 - name: Cosmic Charging Splash
   db_uuid: 622cefcd937542a898e672605e962f1b
+  srg_url: https://supershowthegame.com/product/22-cosmic-charging-splash/
   srgpc_url: https://www.srgpc.net/cards/22/cosmic-charging-splash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30600,6 +30691,7 @@
   text_lines_count: 5
 - name: Daredevil Dive (Agility)
   db_uuid: 311503316e1c4cf6a67f5b792b801503
+  srg_url: https://supershowthegame.com/product/22-daredevil-dive/
   srgpc_url: https://www.srgpc.net/cards/22/daredevil-dive/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30614,18 +30706,20 @@
   text_lines_count: 3
 - name: Discus Elbow
   db_uuid: a7ef5df2b6fd421984806994e84949d7
+  srg_url: https://supershowthegame.com/product/22-discus-elbow/
   srgpc_url: https://www.srgpc.net/cards/22/discus-elbow/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
-  card_text: Your opponent randomly reveals 3 cards in their hand. Choose 1 of those cards and bury it.
+  card_text: Your opponent randomly reveals 3 cards in their hand, choose 1 of those cards and bury it.
   artist: Nunoh
   art_year: 2019
   tags: []
   text_lines_count: 3
 - name: Dive Off The Top Rope
   db_uuid: 95f7dd31526f479b8fb1d069f267b853
+  srg_url: https://supershowthegame.com/product/22-dive-off-the-top-rope/
   srgpc_url: https://www.srgpc.net/cards/22/dive-off-the-top-rope/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30644,12 +30738,15 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Draw 3 cards.
+  artist: Ridho Sarasdiyanto
+  art_year: 2026
   tags:
     - Super Lucha
   text_lines_count: 1
 - name: Diving Knee Drop (Strike)
   db_uuid: 6119d008eaaa4f57b9a9087178909feb
   spotlight: true
+  srg_url: https://supershowthegame.com/product/22-knee-drop/
   srgpc_url: https://www.srgpc.net/cards/22/diving-knee-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30680,6 +30777,7 @@
   text_lines_count: 4
 - name: Double Foot Stomp
   db_uuid: a1004107f2644ca9b7b9a9971bda2e25
+  srg_url: https://supershowthegame.com/product/22-double-foot-stomp/
   srgpc_url: https://www.srgpc.net/cards/22/double-foot-stomp/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30688,13 +30786,16 @@
   card_text: 'Flip 3 cards.
 
     Shuffle up to 6 cards from your discard pile into your deck.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 3
 - name: Double Jump Knee Strike
   db_uuid: 50229c75e12049f19aa6f2425d12c47d
-  srgpc_url: https://www.srgpc.net/cards/22/double-knee-strike/
+  srg_url: https://supershowthegame.com/product/22-double-jump-knee-strike/
+  srgpc_url: https://www.srgpc.net/cards/22/double-jump-knee-strike/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -30710,6 +30811,7 @@
   text_lines_count: 4
 - name: Double Jump Moonsault
   db_uuid: 67b1e87d32024767a8a7ec9554e734bc
+  srg_url: https://supershowthegame.com/product/22-double-jump-moonsault/
   srgpc_url: https://www.srgpc.net/cards/22/double-jump-moonsault/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30722,6 +30824,7 @@
   text_lines_count: 3
 - name: Double Knee - Drop
   db_uuid: 9402b85185124620bc47e329d4cfa28c
+  srg_url: https://supershowthegame.com/product/22-double-knee-drop/
   srgpc_url: https://www.srgpc.net/cards/22/double-knee-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30734,6 +30837,8 @@
   text_lines_count: 3
 - name: Double Knee Strike (V1)
   db_uuid: bca1bde690854f0aad1826b70ee0edb8
+  srg_url: https://supershowthegame.com/product/22-double-knee-strike/
+  srgpc_url: https://www.srgpc.net/cards/22/double-knee-strike/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -30750,6 +30855,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: Draw the bottom 2 cards of your deck.  Bury 2 cards in your discard pile.
+  artist: Edguardo Garcia
+  art_year: 2025
   tags: []
   text_lines_count: 4
 - name: Eternal Conk
@@ -30768,6 +30875,7 @@
   text_lines_count: 3
 - name: Fire One Across The Bow (Strike)
   db_uuid: a5b3a331d4c942a7a22a5d309b2ab7f1
+  srg_url: https://supershowthegame.com/product/22-fire-one-across-the-bow/
   srgpc_url: https://www.srgpc.net/cards/22/fire-one-across-the-bow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30799,6 +30907,7 @@
   text_lines_count: 3
 - name: Flying Knee Strike (V2)
   db_uuid: 1cb9b3465c5f4ec68cbf5a9da4d1e6b9
+  srg_url: https://supershowthegame.com/product/22-flying-knee-strike/
   srgpc_url: https://www.srgpc.net/cards/22/flying-knee-strike/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30812,6 +30921,7 @@
   text_lines_count: 3
 - name: High Impact Forearm Smash
   db_uuid: 2d982259fe324a51a5b55eeb8de4f736
+  srg_url: https://supershowthegame.com/product/22-high-impact-forearm-smash/
   srgpc_url: https://www.srgpc.net/cards/22/high-impact-forearm-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30824,8 +30934,23 @@
   art_year: 2020
   tags: []
   text_lines_count: 3
+- name: High Impact Forearm Smash (ALT-1)
+  db_uuid: f0bde9b8d9774751a285da97f3c6781c
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Flip 5 cards.
+
+    Add 2 Finishes from your discard pile to your hand.'
+  artist: Manal O
+  art_year: 2020
+  tags: []
+  alt_art_of: 2d982259fe324a51a5b55eeb8de4f736
+  text_lines_count: 3
 - name: High Strike
   db_uuid: 8163db04d5e4463ca439a1c225b02017
+  srg_url: https://supershowthegame.com/product/22-high-strike/
   srgpc_url: https://www.srgpc.net/cards/22/high-strike/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30834,10 +30959,13 @@
   card_text: 'Your next turn roll is +3.
 
     If either player rolls Strike for their turn roll, their roll is +1.'
+  artist: Kieran Squires
+  art_year: 2022
   tags: []
   text_lines_count: 3
 - name: Karate Kick
   db_uuid: 8d53c96216fb4065b38868c5a51e93dc
+  srg_url: https://supershowthegame.com/product/22-karate-kick/
   srgpc_url: https://www.srgpc.net/cards/22/karate-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30859,6 +30987,8 @@
   card_text: 'Shuffle 2 cards from your discard pile into your deck.
 
     If your Agility skill is greater than your opponent''s Strike skill, draw 3 cards.'
+  artist: Nunoh
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: Lariat Over The Top
@@ -30877,6 +31007,7 @@
   text_lines_count: 5
 - name: Leaping Lariat (V1)
   db_uuid: b98b23173f7f48bd9b6bae9defc4b374
+  srg_url: https://supershowthegame.com/product/22-leaping-lariat/
   srgpc_url: https://www.srgpc.net/cards/22/leaping-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30905,6 +31036,7 @@
   text_lines_count: 4
 - name: Let's Roll
   db_uuid: 10bd8a1e9f1b43ffb26a149bcf1cb726
+  srg_url: https://supershowthegame.com/product/22-lets-roll/
   srgpc_url: https://www.srgpc.net/cards/22/lets-roll/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30915,11 +31047,14 @@
     Add 1 card from your discard pile to your hand.
 
     If either player rolls Strike for their Finish roll, their roll is +1.'
+  artist: Kieran Squires
+  art_year: 2022
   tags: []
   text_lines_count: 5
 - name: Level Up Spear
   db_uuid: b97547650b6e44368f9234d8e01369ad
-  srgpc_url: https://www.srgpc.net/cards/22/level-up-spear/
+  srg_url: https://supershowthegame.com/product/22-level-up-spear-2/
+  srgpc_url: https://www.srgpc.net/cards/22/level-up-spear-2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -30929,8 +31064,23 @@
   art_year: 2024
   tags: []
   text_lines_count: 2
+- name: Level Up Spear (ALT-1)
+  db_uuid: 0a47e0614ea44a70b191b3eba902a436
+  srg_url: https://supershowthegame.com/product/22-level-up-spear/
+  srgpc_url: https://www.srgpc.net/cards/22/level-up-spear/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: Your Technique skill is +2 during your turn.
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  alt_art_of: b97547650b6e44368f9234d8e01369ad
+  text_lines_count: 2
 - name: Lightning Strikes
   db_uuid: da799d6709664d6a8145dcb5e617e0a8
+  srg_url: https://supershowthegame.com/product/22-lightning-strikes/
   srgpc_url: https://www.srgpc.net/cards/22/lightning-strikes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30945,6 +31095,7 @@
   text_lines_count: 3
 - name: Lucky Dragon Jawbreaker
   db_uuid: 156a35701ea54b6eabad337ff513b105
+  srg_url: https://supershowthegame.com/product/22-lucky-dragon-jaw-breaker/
   srgpc_url: https://www.srgpc.net/cards/22/lucky-dragon-jawbreaker/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30957,6 +31108,7 @@
   text_lines_count: 2
 - name: Mist In The Face
   db_uuid: b283fe8806214cbfb67576c246730aa2
+  srg_url: https://supershowthegame.com/product/22-mist-in-the-face/
   srgpc_url: https://www.srgpc.net/cards/22/mist-in-the-face/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30969,8 +31121,23 @@
   art_year: 2019
   tags: []
   text_lines_count: 5
+- name: Mist In The Face (ALT-1)
+  db_uuid: b7fe8536a5474872bfb8adc751af9021
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Draw 1 card. Add 1 card from your discard pile to your hand. Your next turn roll is +1.
+
+    If stopped, you lose the match via disqualification.'
+  artist: Elvis Nagrampa
+  art_year: 2019
+  tags: []
+  alt_art_of: b283fe8806214cbfb67576c246730aa2
+  text_lines_count: 5
 - name: Muay Thai Strikes
   db_uuid: 7fe08b677c684e6990c0a5b9ac7033c4
+  srg_url: https://supershowthegame.com/product/22-muay-thai-strikes/
   srgpc_url: https://www.srgpc.net/cards/22/muay-thai-strikes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30985,6 +31152,7 @@
   text_lines_count: 4
 - name: Multiversal Headbutt
   db_uuid: e61030e566e547b0aae4799f61efce95
+  srg_url: https://supershowthegame.com/product/22-multiversal-headbutt/
   srgpc_url: https://www.srgpc.net/cards/22/multiversal-headbutt/
   card_type: MainDeckCard
   atk_type: Strike
@@ -30992,11 +31160,13 @@
   deck_card_number: 22
   card_text: 'Flip 2 cards.
 
-    Add 1 Submission and 1 Grapple from your discard pile to your hand or your next turn roll is +1.'
+    Add 1 Submission and 1 Grapple from your discard pile to your hand, or your next turn roll is +1.'
+  artist: Juan Pablo Massa
   tags: []
   text_lines_count: 5
 - name: Old School Knockdown
   db_uuid: eca33c5df09a441f873fbb1112c36b31
+  srg_url: https://supershowthegame.com/product/22-old-school-knockdown-non-miso/
   srgpc_url: https://www.srgpc.net/cards/22/old-school-knockdown/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31009,6 +31179,7 @@
   text_lines_count: 2
 - name: The Opening Act
   db_uuid: be03498d58ad418f9ac634f5e4f03cf3
+  srg_url: https://supershowthegame.com/product/22-the-opening-act/
   srgpc_url: https://www.srgpc.net/cards/22/the-opening-act/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31017,21 +31188,27 @@
   card_text: 'Draw 3 cards.
 
     If either player rolls Power for their breakout roll, their roll is +1.'
+  artist: Kieran Squires
+  art_year: 2022
   tags: []
   text_lines_count: 4
 - name: Reckless Assault
   db_uuid: a1288af8daed45e5bd4fb6b4d443ad6c
+  srg_url: https://supershowthegame.com/product/22-reckless-assault/
   srgpc_url: https://www.srgpc.net/cards/22/reckless-assault/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
   card_text: Add 2 cards from your discard pile to your hand.
+  artist: Juan Pablo Massa
+  art_year: 2021
   tags: []
   text_lines_count: 1
 - name: Red Splash (Technique)
   db_uuid: 2aa42464af8341aca8a1ec311cf52e18
   spotlight: true
+  srg_url: https://supershowthegame.com/product/22-red-splash/
   srgpc_url: https://www.srgpc.net/cards/22/red-splash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31056,11 +31233,14 @@
   card_text: 'Flip 1 card.
 
     Add 1 card from your discard pile to your hand. Draw 1 card.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 3
 - name: Runaway Kick
   db_uuid: c7cd90ecc0c6451d8f2ee807be3d36af
+  srg_url: https://supershowthegame.com/product/22-runaway-kick/
   srgpc_url: https://www.srgpc.net/cards/22/runaway-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31075,17 +31255,21 @@
   text_lines_count: 3
 - name: Running Face Kick
   db_uuid: 31b0cbc5069749919ba976f2ec37fe52
+  srg_url: https://supershowthegame.com/product/22-running-face-kick/
   srgpc_url: https://www.srgpc.net/cards/22/running-face-kick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 22
   card_text: Flip 4 cards, then take 1 card from your discard pile and add it to your hand.
+  artist: Nunoh
+  art_year: 2014
   tags: []
   text_lines_count: 3
 - name: Scratch
   db_uuid: 25824f9b22234a6b884ca37fbdb8917b
   spotlight: true
+  srg_url: https://supershowthegame.com/product/22-scratch/
   srgpc_url: https://www.srgpc.net/cards/22/scratch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31109,6 +31293,8 @@
     All Finish Strikes have the added text: "Your opponent''s breakout rolls are -1".
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Baseball Bat
@@ -31134,6 +31320,7 @@
   text_lines_count: 6
 - name: Set Up The Kendo Stick
   db_uuid: d35f7c01c3594459b381bdf47a9c3791
+  srg_url: https://supershowthegame.com/product/22-set-up-the-kendo-stick/
   srgpc_url: https://www.srgpc.net/cards/22/set-up-the-kendo-stick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31146,8 +31333,9 @@
   weapon_line:
     - Kendo Stick
   text_lines_count: 5
-- name: Showboat
+- name: Showboat (V2)
   db_uuid: 9660c331904246c099c57b5d811b7459
+  srgpc_url: https://www.srgpc.net/cards/22/show-boat-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -31161,7 +31349,21 @@
   art_year: 2024
   tags: []
   text_lines_count: 4
-- name: Showboat (ALT-1)
+- name: Showboat (V1)
+  db_uuid: 9af8d0feaca24b77aa5f6eec1d8b6d8a
+  srg_url: https://supershowthegame.com/product/22-show-boat/
+  srgpc_url: https://www.srgpc.net/cards/22/show-boat/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Search your deck for up to 4 cards and put them into your discard pile.
+
+    Shuffle your deck.'
+  artist: Manal O
+  art_year: 2020
+  tags: []
+- name: Showboat (V2) (ALT-1)
   db_uuid: 17565fd365eb409c9927bf01b0b5b77a
   card_type: MainDeckCard
   atk_type: Strike
@@ -31193,6 +31395,7 @@
   text_lines_count: 5
 - name: Set Up The Ladder
   db_uuid: f47b548b4fe34d99acd62e2127060c69
+  srg_url: https://supershowthegame.com/product/22-set-up-the-ladder/
   srgpc_url: https://www.srgpc.net/cards/22/set-up-the-ladder/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31206,6 +31409,38 @@
   tags: []
   weapon_line:
     - Ladder
+  text_lines_count: 4
+- name: Set Up The Ladder (ALT-2)
+  db_uuid: ea36d30c6bd347d88a1b2774569aae9f
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Flip 4 cards.  Add 1 Strike from your discard pile to your hand.
+
+    All Finish Strikes have the added text "Your Finish rolls are +1".'
+  artist: Manal O
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: f47b548b4fe34d99acd62e2127060c69
+  text_lines_count: 4
+- name: Set Up The Ladder (ALT-1)
+  db_uuid: 9eabe6fcc9c446adb384a41d7d08f4e4
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Flip 4 cards.  Add 1 Strike from your discard pile to your hand.
+
+    All Finish Strikes have the added text "Your Finish rolls are +1".'
+  artist: Manal O
+  art_year: 2020
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: f47b548b4fe34d99acd62e2127060c69
   text_lines_count: 4
 - name: Set Up The Pineapple
   db_uuid: 62c61ec9024840ae983874fa9019893b
@@ -31227,7 +31462,7 @@
   text_lines_count: 6
 - name: Send It Home
   db_uuid: 7bf9bbc9966043fbbb12162a8d043130
-  srg_url: https://supershowthegame.com/product/kickstarter-comic-promos/
+  srg_url: https://supershowthegame.com/product/22-send-it-home/
   srgpc_url: https://www.srgpc.net/cards/22/send-it-home/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31236,10 +31471,13 @@
   card_text: 'Add 1 Finish from your discard pile to your hand.
 
     Your next turn roll is +2 for each Finish in your discard pile.'
+  artist: Kieran Squires
+  art_year: 2023
   tags: []
   text_lines_count: 4
 - name: Short Arm Lariat
   db_uuid: 05733d622542445dbaa94b9ef04d1bb7
+  srg_url: https://supershowthegame.com/product/22-short-arm-lariat/
   srgpc_url: https://www.srgpc.net/cards/22/short-arm-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31256,6 +31494,7 @@
   text_lines_count: 5
 - name: Sky-High Knee Drop
   db_uuid: d7d8149656db4acb86cef99cbbc0942d
+  srg_url: https://supershowthegame.com/product/22-sky-high-knee-drop/
   srgpc_url: https://www.srgpc.net/cards/22/sky-high-knee-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31272,7 +31511,8 @@
   text_lines_count: 6
 - name: Smash Into The Corner
   db_uuid: 6fe4fc047e1a4c09a38f65eea4e3bf0c
-  srgpc_url: https://www.srgpc.net/cards/22/splash-in-the-corner/
+  srg_url: https://supershowthegame.com/product/22-smash-into-the-corner/
+  srgpc_url: https://www.srgpc.net/cards/22/smash-into-the-corner/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -31287,6 +31527,7 @@
 - name: Snap Headbutt (Strike)
   db_uuid: 8ab52bee3fdc47a3a4a8077cbfef78ad
   spotlight: true
+  srg_url: https://supershowthegame.com/product/22-snap-headbutt/
   srgpc_url: https://www.srgpc.net/cards/22/snap-headbutt/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31303,6 +31544,7 @@
   text_lines_count: 6
 - name: Soaring Skateboard Smash
   db_uuid: 226d7a4c82d94598927d4e0a3e12530f
+  srg_url: https://supershowthegame.com/product/22-soaring-skateboard-smash/
   srgpc_url: https://www.srgpc.net/cards/22/soaring-skateboard-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31317,6 +31559,8 @@
   text_lines_count: 3
 - name: Splash In The Corner
   db_uuid: e2a3a781bcfa4a39a89a60bf769404e2
+  srg_url: https://supershowthegame.com/product/22-splash-in-the-corner/
+  srgpc_url: https://www.srgpc.net/cards/22/splash-in-the-corner/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -31326,8 +31570,22 @@
   art_year: 2019
   tags: []
   text_lines_count: 3
+- name: Splash In The Corner (ALT-1)
+  db_uuid: cb25fbed77c347e995fd96c09786608f
+  srg_url: https://supershowthegame.com/product/22-splash-in-the-corner-2/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: Take 2 cards from your discard pile and shuffle them into your deck, then draw 2 cards.
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  alt_art_of: e2a3a781bcfa4a39a89a60bf769404e2
+  text_lines_count: 3
 - name: Standing Moonsault
   db_uuid: 38a52829bcaa4022ad19a7cb2351ba07
+  srg_url: https://supershowthegame.com/product/22-standing-moonsault/
   srgpc_url: https://www.srgpc.net/cards/22/standing-moonsault/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31343,6 +31601,7 @@
   text_lines_count: 4
 - name: Stinging Splash
   db_uuid: 9641927c81c948d69090b74068a0b03d
+  srg_url: https://supershowthegame.com/product/22-stinging-splash/
   srgpc_url: https://www.srgpc.net/cards/22/stinging-splash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31351,12 +31610,15 @@
   card_text: 'Look at your opponent''s hand.
 
     Add 1 card from your discard pile to your hand.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 3
 - name: Taking Candy From A Man!
   db_uuid: 3f53ab0fef934963b1c29d880378b6f0
+  srg_url: https://supershowthegame.com/product/22-taking-candy-from-a-man/
   srgpc_url: https://www.srgpc.net/cards/22/taking-candy-from-a-man/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31384,6 +31646,7 @@
   text_lines_count: 3
 - name: Time Jump
   db_uuid: b03a0747851e4660818c5b8b541f0b0b
+  srg_url: https://supershowthegame.com/product/22-time-jump/
   srgpc_url: https://www.srgpc.net/cards/22/time-jump/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31392,10 +31655,13 @@
   card_text: 'Your opponent randomly buries 1 card in their hand.
 
     The Crowd Meter is considered -2 for all effects.'
+  artist: Manal O
+  art_year: 2022
   tags: []
   text_lines_count: 4
 - name: Title Belt Shot
   db_uuid: 6575c1e280ad4e45bd3082e9854ed085
+  srg_url: https://supershowthegame.com/product/22-title-belt-shot-2/
   srgpc_url: https://www.srgpc.net/cards/22/title-belt-shot/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31404,10 +31670,28 @@
   card_text: 'Your opponent buries 3 cards in their hand.
 
     If stopped, you lose the match via disqualification.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
+  text_lines_count: 4
+- name: Title Belt Shot (ALT-1)
+  db_uuid: 41fd68efbcba4d40814828401d1dee4c
+  srg_url: https://supershowthegame.com/product/22-title-belt-shot/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 22
+  card_text: 'Your opponent buries 3 cards in their hand.
+
+    If stopped, you lose the match via disqualification.'
+  artist: Michael Denoya
+  art_year: 2022
+  tags: []
+  alt_art_of: 6575c1e280ad4e45bd3082e9854ed085
   text_lines_count: 4
 - name: Top Rope Dropkick
   db_uuid: 3ebeb72da8794cd4bf6ab19360db9895
+  srg_url: https://supershowthegame.com/product/22-top-rope-drop-kick/
   srgpc_url: https://www.srgpc.net/cards/22/top-rope-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31416,6 +31700,8 @@
   card_text: 'Draw 1 card.
 
     This card cannot be stopped by Follow Ups.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 2
     - Old School Wave 3
@@ -31438,6 +31724,7 @@
   text_lines_count: 3
 - name: Triple Swing And An Elbow
   db_uuid: 5c7f43a26b1c4f6083bf487ce9f0d306
+  srg_url: https://supershowthegame.com/product/22-triple-swing-and-an-elbow/
   srgpc_url: https://www.srgpc.net/cards/22/triple-swing-and-an-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31452,6 +31739,7 @@
   text_lines_count: 2
 - name: Turnip The Heat
   db_uuid: d4e06c5905094f80bf5db470fcc36b57
+  srg_url: https://supershowthegame.com/product/22-turnip-the-heat/
   srgpc_url: https://www.srgpc.net/cards/22/turnip-the-heat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31464,6 +31752,7 @@
   text_lines_count: 6
 - name: Twisting Backflip
   db_uuid: d10aa4ba87844b32adaec99d7f1fda6d
+  srg_url: https://supershowthegame.com/product/22-twisting-backflip/
   srgpc_url: https://www.srgpc.net/cards/22/twisting-backflip/
   card_type: MainDeckCard
   atk_type: Strike
@@ -31478,6 +31767,7 @@
   text_lines_count: 4
 - name: Ultra Cosmic Titanic Slam
   db_uuid: c1010ed33620451c9e0a0b4b68730fb3
+  srg_url: https://supershowthegame.com/product/22-ultra-cosmic-slam/
   srgpc_url: https://www.srgpc.net/cards/22/ultra-cosmic-titanic-slam/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118486,6 +118776,7 @@
   text_lines_count: 4
 - name: Fireball (#22)
   db_uuid: e57f47edb44948799a0ed1642842a2dc
+  srg_url: https://supershowthegame.com/product/22-fire-ball/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -118493,6 +118784,8 @@
   card_text: 'During your opponent''s next turn, they randomly reveal a card in their hand until they reveal a playable card; they must play that card.
 
     If stopped, you lose the match via disqualification.'
+  artist: Elvis Nagrampa
+  art_year: 2026
   tags: []
   text_lines_count: 7
 - name: A Good Brother Beatdown
@@ -118514,11 +118807,14 @@
   card_text: 'Bury 1 card in your discard pile.
 
     Your next 3 turn rolls are +1.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 2
 - name: Beat With The Microphone
   db_uuid: 42bb47d5f8cd44e79dfb8364d6522e9b
+  srg_url: https://supershowthegame.com/product/22-beat-with-the-microphone/
   srgpc_url: https://www.srgpc.net/cards/22/beat-with-the-microphone/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118529,10 +118825,13 @@
     Shuffle 1 card from your discard pile into your deck.
 
     Draw 1 card.'
+  artist: Erin Livingston
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Butterfly Kick
   db_uuid: 45acbef9f5f24d219f9c5a969192bea1
+  srg_url: https://supershowthegame.com/product/22-butterfly-kick/
   srgpc_url: https://www.srgpc.net/cards/22/butterfly-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118543,10 +118842,13 @@
     Draw the top and bottom card of your deck.
 
     If either player rolls Strike for their Breakout roll, their roll is -1.'
+  artist: Nunoh
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Machine Gun Punches
   db_uuid: f711725414114c1c86544ad64a6b8645
+  srg_url: https://supershowthegame.com/product/22-machine-gun-punches/
   srgpc_url: https://www.srgpc.net/cards/22/machine-gun-punches/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118557,10 +118859,13 @@
     Choose 1 Follow Up and discard it.
 
     If either player rolls Agility for their Breakout roll, their roll is -1.'
+  artist: Nunoh
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Soaring Corner Avalanche
   db_uuid: 513dd00c2a734859b6ea8f37f75be350
+  srg_url: https://supershowthegame.com/product/22-soaring-corner-avalanche/
   srgpc_url: https://www.srgpc.net/cards/22/soaring-corner-avalanche/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118571,6 +118876,8 @@
     Draw 1 card.
 
     If either player rolls Agility for their Finish roll, their roll is -1.'
+  artist: Nunoh
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Ultimate Splash
@@ -118585,6 +118892,8 @@
     Un-blank your Finishes.
 
     If the Crowd Meter is 5 or greater, this card is also a Finish.'
+  artist: Nunoh
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Catch These Hands (Agility)
@@ -118597,6 +118906,8 @@
   card_text: 'Choose a skill: Your opponent''s skill of that type is -1.
 
     The next time you roll that skill draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2026
   tags: []
   requirements:
     - min_agility: 8
@@ -118611,11 +118922,14 @@
   deck_card_number: 22
   card_text: 'Flip 4 cards. Add 1 Strike from your discard pile to your hand.
 
-    All Finish Grapples have the added text"Your Finish rolls are +1.'
+    All Finish Grapples have the added text: "Your Finish rolls are +1."'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Face First
   db_uuid: 329f05de91a740b6b1492753f68a7330
+  srg_url: https://supershowthegame.com/product/22-face-first/
   srgpc_url: https://www.srgpc.net/cards/22/face-first/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118635,10 +118949,13 @@
   card_text: 'Shuffle 2 cards from your discard pile into your deck.
 
     If your Strike skill is greater than your opponent''s Agility skill, draw 3 cards.'
+  artist: Nunoh
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: Fleecing The Flock
   db_uuid: a1ae025096624590986c28c114b03eff
+  srg_url: https://supershowthegame.com/product/22-fleecing-the-flock/
   srgpc_url: https://www.srgpc.net/cards/22/fleecing-the-flock/
   card_type: MainDeckCard
   atk_type: Strike
@@ -118649,6 +118966,8 @@
     Draw 2 cards.
 
     Add 1 card from your discard pile to your hand.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Forearm To The Face
@@ -118661,6 +118980,8 @@
   card_text: 'Add 2 cards from your discard pile to your hand.
 
     If either player rolls Strike for their Finish roll, their Finish roll is -1.'
+  artist: Nunoh
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: Spin Wheel Kick
@@ -118674,6 +118995,8 @@
   card_text: 'Your opponent randomly reveals 3 cards in their hand and discards all revealed Stops.
 
     If either player rolls Agility for their Finish roll, their roll is +1.'
+  artist: Neil Daryl Osorio
+  art_year: 2024
   tags: []
   text_lines_count: 5
 - name: Super Steel Chain Punch
@@ -121169,6 +121492,8 @@
   play_order: Followup
   deck_card_number: 22
   card_text: +1 to Strike
+  artist: Ridho Sarasdiyanto
+  art_year: 2026
   tags:
     - Super Lucha
   text_lines_count: 1
@@ -121180,11 +121505,14 @@
   play_order: Followup
   deck_card_number: 22
   card_text: +1 to Agility
+  artist: Ridho Sarasdiyanto
+  art_year: 2026
   tags:
     - Super Lucha
   text_lines_count: 1
 - name: Thumbtacks In Barbed Wire
   db_uuid: b36e240f7ea640a19e5a0581fb2ead52
+  srgpc_url: https://www.srgpc.net/cards/22/thumb-tacks-in-barb-wire/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -121192,10 +121520,13 @@
   card_text: 'Shuffle up to 5 cards from your discard pile into your deck.
 
     The next time you would lose a turn roll, you may re-roll your turn roll and your roll is +1.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   text_lines_count: 6
 - name: Stomp Your Block Off (Strike)
   db_uuid: 7427d162ea8b47cfb667db3694fd70fd
+  srg_url: https://supershowthegame.com/product/22-stomp-your-block-off-strike-skill/
   srgpc_url: https://www.srgpc.net/cards/22/stomp-your-block-off/
   card_type: MainDeckCard
   atk_type: Strike
@@ -121204,6 +121535,8 @@
   card_text: 'Draw 1 card.
 
     You may play 1 Strike from your discard pile as an additional card this turn.'
+  artist: Kieran Squires
+  art_year: 2025
   tags: []
   requirements:
     - min_strike: 8
@@ -123519,6 +123852,8 @@
   card_text: 'Your next turn roll is +3.
 
     If either player rolls Agility for their turn roll, their roll is +1.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Impact Bomb (Submission)
@@ -126030,6 +126365,8 @@
     Reveal the bottom card of your deck:
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Holiday Wrapping Paper
@@ -136424,12 +136761,15 @@
   card_text: 'Choose 1 card your opponent has in play and discard it.
 
     When this card is in your discard pile and you roll Grapple for your turn roll, you may add this card to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   requirements:
     - min_grapple: 8
   text_lines_count: 6
 - name: Smoke Screen
   db_uuid: a35ec34e2255429fbdb0641d4f2e37a0
+  srgpc_url: https://www.srgpc.net/22-smoke-screen/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup

@@ -5630,6 +5630,7 @@
   text_lines_count: 6
 - name: Jurassic Clothesline
   db_uuid: 3fda3cd6417b429d834ef95572c9d9f3
+  srg_url: https://supershowthegame.com/product/19-jurassic-lariat/
   srgpc_url: https://www.srgpc.net/cards/19/jurassic-clothesline/
   card_type: MainDeckCard
   atk_type: Strike
@@ -5638,6 +5639,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     When Grapples are stopped, they have blank text until the end of the turn.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -5778,6 +5781,8 @@
   play_order: Followup
   deck_card_number: 19
   card_text: If you have a card in play with "Ladder" in the name and your opponent has another Grapple in play, stop any Grapple.
+  artist: Val Tarroza
+  art_year: 2025
   tags: []
   weapon_line:
     - Ladder
@@ -5797,7 +5802,7 @@
 
     Each player discards the bottom card of their deck.
 
-    Is this is a Triad match, you may add those cards to each player''s hand.'
+    If this is a Triad match, you may add those cards to each player''s hand.'
   artist: Elvis Nagrampa
   art_year: 2022
   tags: []
@@ -5832,6 +5837,18 @@
   art_year: 2019
   tags:
     - Old School Wave 1
+  is_stop: true
+  text_lines_count: 3
+- name: Elbow Strikes (ALT-2)
+  db_uuid: ba79957266114a7e9a2ceeebc9292f46
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: If your opponent has another Grapple in play, stop any Grapple.
+  art_year: 2021
+  tags: []
+  alt_art_of: bae14053965e4d2e84352bcda2e3ed61
   is_stop: true
   text_lines_count: 3
 - name: Art The Seal
@@ -26485,11 +26502,14 @@
   play_order: Followup
   deck_card_number: 19
   card_text: If your opponent has another Grapple in play, stop any Grapple or each player chooses 1 card their opponent has in play and discards it.
+  artist: Kieran Squires
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: All American Baattering Ram
   db_uuid: 8c735afc21ea420f8b41543267be7950
+  srg_url: https://supershowthegame.com/product/19-all-american-baattering-ram/
   srgpc_url: https://www.srgpc.net/cards/19/all-american-baattering-ram/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26531,6 +26551,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Baseball Bat
@@ -26540,6 +26562,7 @@
   text_lines_count: 6
 - name: Blindside Kick
   db_uuid: 150a02faff9842b1b5862dc74e737650
+  srg_url: https://supershowthegame.com/product/19-blindside-kick/
   srgpc_url: https://www.srgpc.net/cards/19/blindside-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26553,6 +26576,7 @@
   text_lines_count: 3
 - name: Blindside Smash
   db_uuid: 6ff9ea12ebc84264b9a6e3ccc31c6f2a
+  srg_url: https://supershowthegame.com/product/19-blindside-smash/
   srgpc_url: https://www.srgpc.net/cards/19/blindside-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26568,6 +26592,7 @@
   text_lines_count: 3
 - name: Boot Over The Top
   db_uuid: 43d69424ea814e75b35e6237d6bac8f8
+  srg_url: https://supershowthegame.com/product/19-boot-over-the-top/
   srgpc_url: https://www.srgpc.net/cards/19/boot-over-the-top/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26580,6 +26605,7 @@
   text_lines_count: 3
 - name: Blockbuster Deal
   db_uuid: 1332788ccd024f46bc355bf9bbc9f362
+  srg_url: https://supershowthegame.com/product/19-blockbuster-deal/
   srgpc_url: https://www.srgpc.net/cards/19/blockbuster-deal/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26588,12 +26614,15 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     This card counts as 2 Follow Up Strikes in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: Cosmic Steel Chain Whip
   db_uuid: b9cd5a40c2004d829cca4225a340ee07
   spotlight: true
+  srg_url: https://supershowthegame.com/product/19-cosmic-steel-chain-whip/
   srgpc_url: https://www.srgpc.net/cards/19/cosmic-steel-chain-whip/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26601,7 +26630,7 @@
   deck_card_number: 19
   card_text: 'The Crowd Meter is +1.
 
-    If this card is flipped by "Set Up the Steel Chain", add it to your hand.'
+    If this card is flipped by "Set Up The Steel Chain," add it to your hand.'
   artist: Val Tarroza
   art_year: 2023
   tags: []
@@ -26610,6 +26639,7 @@
   text_lines_count: 3
 - name: Cosmic Uppercut
   db_uuid: 42a31bb5bfe04eed926240cf30393c6d
+  srg_url: https://supershowthegame.com/product/19-cosmic-uppercut/
   srgpc_url: https://www.srgpc.net/cards/19/cosmic-uppercut/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26625,6 +26655,7 @@
   text_lines_count: 5
 - name: Counter Punching (Agility)
   db_uuid: fa47c664aa2f4c7eb750d8176bbfd4e7
+  srg_url: https://supershowthegame.com/product/19-counter-punching/
   srgpc_url: https://www.srgpc.net/cards/19/counter-punching/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26642,6 +26673,7 @@
   text_lines_count: 3
 - name: Death Defying Elbow Drop (V1)
   db_uuid: 0c0a3d3523af430595a897fa757e9c43
+  srg_url: https://supershowthegame.com/product/19-death-defying-elbow-drop/
   srgpc_url: https://www.srgpc.net/cards/19/death-defying-elbow-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26654,6 +26686,7 @@
   text_lines_count: 3
 - name: Death Defying Elbow Drop (V2)
   db_uuid: 742787b312ff4b79a8da45c24aff58cd
+  srg_url: https://supershowthegame.com/product/19-death-defying-elbow-drop-2/
   srgpc_url: https://www.srgpc.net/cards/19/death-defying-elbow-drop-v2/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26666,16 +26699,20 @@
   text_lines_count: 3
 - name: Dirty Boxing
   db_uuid: 3666c65f83f847cd9794c716a2ae6c81
+  srg_url: https://supershowthegame.com/product/19-dirty-boxing/
   srgpc_url: https://www.srgpc.net/cards/19/dirty-boxing/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
   card_text: +1 to Grapple.
+  artist: Kieran Squires
+  art_year: 2021
   tags: []
   text_lines_count: 1
 - name: Dive Through The Ropes
   db_uuid: 99eb23bde24f420a81e87f8e817bdc72
+  srg_url: https://supershowthegame.com/product/19-dive-through-the-ropes/
   srgpc_url: https://www.srgpc.net/cards/19/dive-through-the-ropes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26703,6 +26740,7 @@
   text_lines_count: 3
 - name: Double Clothesline (#19)
   db_uuid: 6706f07a6a3c463aa2566cfdbc362b94
+  srg_url: https://supershowthegame.com/product/19-double-clothesline/
   srgpc_url: https://www.srgpc.net/cards/19/double-clothesline/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26716,6 +26754,7 @@
   text_lines_count: 4
 - name: Dragon Gate Crash
   db_uuid: b687f6ae6f354444a7f4a1a08cad5537
+  srg_url: https://supershowthegame.com/product/19-dragon-gate-crash/
   srgpc_url: https://www.srgpc.net/cards/19/dragon-gate-crash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26752,6 +26791,7 @@
   text_lines_count: 6
 - name: Finger Stomp
   db_uuid: 45d3fecd7df942d1a18f22b96844391c
+  srg_url: https://supershowthegame.com/product/19-finger-stomp/
   srgpc_url: https://www.srgpc.net/cards/19/finger-stomp/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26764,7 +26804,7 @@
   text_lines_count: 1
 - name: Gut Punch (V1)
   db_uuid: dae48dd8ce904fb19efdb35efe07d933
-  srgpc_url: https://www.srgpc.net/cards/19/gut-punch/
+  srgpc_url: https://www.srgpc.net/cards/19/gut-punch-v1/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -26779,6 +26819,8 @@
   text_lines_count: 3
 - name: Gut Punch (V2)
   db_uuid: 0331aec0751a45a5a12d90fa519def03
+  srg_url: https://supershowthegame.com/product/19-gut-punch/
+  srgpc_url: https://www.srgpc.net/cards/19/gut-punch/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -26793,6 +26835,7 @@
   text_lines_count: 3
 - name: Head Over Yeet
   db_uuid: 5f8e48c7f7bf4871a1ec9cb9f812f205
+  srg_url: https://supershowthegame.com/product/19-head-over-yeet/
   srgpc_url: https://www.srgpc.net/cards/19/head-over-yeet/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26809,6 +26852,7 @@
   text_lines_count: 5
 - name: High Flying Flip
   db_uuid: a4fb74ed0b1b449cb58b1540c1a884a1
+  srg_url: https://supershowthegame.com/product/19-high-flying-flip/
   srgpc_url: https://www.srgpc.net/cards/19/high-flying-flip/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26821,6 +26865,7 @@
   text_lines_count: 2
 - name: High Knee
   db_uuid: c0e4b819f0ea416cbdf844ab92f7e3ff
+  srg_url: https://supershowthegame.com/product/19-high-knee/
   srgpc_url: https://www.srgpc.net/cards/19/high-knee/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26833,6 +26878,7 @@
   text_lines_count: 2
 - name: Hold The Kendo Stick
   db_uuid: 61e5da341dd64a3887cd8237a5e59f28
+  srg_url: https://supershowthegame.com/product/19-hold-the-kendo-stick/
   srgpc_url: https://www.srgpc.net/cards/19/hold-the-kendo-stick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26850,6 +26896,7 @@
   text_lines_count: 4
 - name: Hold The Pineapple
   db_uuid: 0fdc7f47bb1c4531b6484c95be92cbed
+  srg_url: https://supershowthegame.com/product/19-hold-the-pineapple/
   srgpc_url: https://www.srgpc.net/cards/19/hold-the-pineapple/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26869,6 +26916,7 @@
   text_lines_count: 6
 - name: Isolate And Attack (Strike)
   db_uuid: 0fc3b4ee34244f48a7bd75e4d38c351b
+  srg_url: https://supershowthegame.com/product/19-isolate-and-attack/
   srgpc_url: https://www.srgpc.net/cards/19/isolate-and-attack/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26876,7 +26924,7 @@
   deck_card_number: 19
   card_text: 'If the Crowd Meter is 1 or greater, your opponent''s Gimmick is blank.
 
-    +1 to Strike'
+    +1 to Strike.'
   artist: Widodo
   art_year: 2020
   tags: []
@@ -26885,6 +26933,7 @@
   text_lines_count: 3
 - name: Jumping Back Kick
   db_uuid: 8b242d5690af4b3097e7746579b842e0
+  srg_url: https://supershowthegame.com/product/19-jumping-back-kick/
   srgpc_url: https://www.srgpc.net/cards/19/jumping-back-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26902,18 +26951,20 @@
   text_lines_count: 4
 - name: Kick To The Head
   db_uuid: 98e8f4755d09437789683e66d554df7b
+  srg_url: https://supershowthegame.com/product/19-kick-to-the-head/
   srgpc_url: https://www.srgpc.net/cards/19/kick-to-the-head/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
-  card_text: +1 to Strike
+  card_text: +1 to Strike.
   artist: Nunoh
   art_year: 2019
   tags: []
   text_lines_count: 1
 - name: Knee In The Corner
   db_uuid: 2a902331e5a8474a89f0ecc68ad53289
+  srg_url: https://supershowthegame.com/product/19-knee-in-the-corner/
   srgpc_url: https://www.srgpc.net/cards/19/knee-in-the-corner/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26926,7 +26977,8 @@
   text_lines_count: 3
 - name: Knee Out Of The Ring
   db_uuid: e8c5c3f8d59841238bf9cf54e2843422
-  srgpc_url: https://www.srgpc.net/cards/19/shove-out-of-the-ring
+  srg_url: https://supershowthegame.com/product/19-knee-out-of-the-ring-2/
+  srgpc_url: https://www.srgpc.net/cards/19/knee-out-of-the-ring/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -26938,6 +26990,7 @@
   text_lines_count: 2
 - name: Knee Smash
   db_uuid: 9559041d70564e4db1856ab2f61baff3
+  srg_url: https://supershowthegame.com/product/19-knee-smash/
   srgpc_url: https://www.srgpc.net/cards/19/knee-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26952,6 +27005,7 @@
   text_lines_count: 4
 - name: Knockdown The Kendo Stick
   db_uuid: 88e4063c97cc4f2bba73c972ceff6e77
+  srg_url: https://supershowthegame.com/product/19-knockdown-the-kendo-stick/
   srgpc_url: https://www.srgpc.net/cards/19/knockdown-the-kendo-stick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26969,6 +27023,7 @@
 - name: Knockdown The Ladder
   db_uuid: fbb77ed95adc4564ae62b844fd31e073
   spotlight: true
+  srg_url: https://supershowthegame.com/product/19-knockdown-the-ladder/
   srgpc_url: https://www.srgpc.net/cards/19/knockdown-the-ladder/
   card_type: MainDeckCard
   atk_type: Strike
@@ -26976,15 +27031,33 @@
   deck_card_number: 19
   card_text: 'The Crowd Meter is +1.
 
-    If this card is flipped by "Set Up the Ladder" add it to your hand.'
+    If this card is flipped by "Set Up The Ladder" add it to your hand.'
   artist: Juan Pablo Massa
   art_year: 2018
   tags: []
   weapon_line:
     - Ladder
   text_lines_count: 3
+- name: Knockdown The Ladder (ALT-1)
+  db_uuid: e8356d479a994b0ea18015f73589b1b7
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: 'The Crowd Meter is +1.
+
+    If this card is flipped by "Set Up The Ladder" add it to your hand.'
+  artist: Manal O
+  art_year: 2020
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: fbb77ed95adc4564ae62b844fd31e073
+  text_lines_count: 3
 - name: Knockdown The Pineapple
   db_uuid: 8c321e03580a460e8b8ba123d8f5d5fa
+  srg_url: https://supershowthegame.com/product/19-knockdown-the-pineapple/
   srgpc_url: https://www.srgpc.net/cards/19/knockdown-the-pineapple/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27001,6 +27074,7 @@
   text_lines_count: 3
 - name: Leaping Knee To The Face
   db_uuid: b6df8b8a5b904f0cad7578afcb6fdb91
+  srg_url: https://supershowthegame.com/product/19-leaping-knee-to-the-face/
   srgpc_url: https://www.srgpc.net/cards/19/leaping-knee-to-the-face/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27013,6 +27087,7 @@
   text_lines_count: 1
 - name: Leg Launch
   db_uuid: 179d678166314b27b0c688c98a8c4ce4
+  srg_url: https://supershowthegame.com/product/19-leg-launch/
   srgpc_url: https://www.srgpc.net/cards/19/leg-launch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27025,6 +27100,7 @@
   text_lines_count: 2
 - name: Legendary Dive
   db_uuid: 156186f8e395454c982f8be2d9b6986e
+  srg_url: https://supershowthegame.com/product/19-legendary-dive/
   srgpc_url: https://www.srgpc.net/cards/19/legendary-dive/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27054,6 +27130,7 @@
   text_lines_count: 3
 - name: Lou Thesz Press Punches
   db_uuid: d27205ae68c54e859f896f476ca72674
+  srgpc_url: https://www.srgpc.net/cards/19/lou-thesz-press-punches/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27073,6 +27150,8 @@
   play_order: Followup
   deck_card_number: 19
   card_text: 'Your opponent''s next Grapple has the added text: "If stopped, you lose the match via disqualification."'
+  artist: Val Tarroza
+  art_year: 2022
   tags: []
   requirements:
     - min_agility: 8
@@ -27089,7 +27168,7 @@
   art_year: 2016
   tags: []
   text_lines_count: 2
-- name: Missile Drop Kick (V2)
+- name: Missile Drop Kick (V3)
   db_uuid: 804ce043b2974ba4a945c158973a5ef4
   srg_url: https://supershowthegame.com/product/19-missle-drop-kick/
   srgpc_url: https://www.srgpc.net/cards/19/missile-drop-kick/
@@ -27104,7 +27183,7 @@
   art_year: 2019
   tags: []
   text_lines_count: 2
-- name: Missile Drop Kick (V3)
+- name: Missile Drop Kick (V2)
   db_uuid: 60370aa92efc42139f03ed2fcff64492
   srgpc_url: https://www.srgpc.net/cards/19/missile-drop-kick-v2/
   card_type: MainDeckCard
@@ -27124,6 +27203,8 @@
   play_order: Followup
   deck_card_number: 19
   card_text: Your next turn roll is +4.
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 2
     - Old School Wave 3
@@ -27138,12 +27219,15 @@
   card_text: 'If your opponent has 2 other Grapples in play, stop any Grapple.
 
     Your opponent cannot increase their turn rolls.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
   text_lines_count: 4
 - name: Outsider Distraction
   db_uuid: 9fc7d84e32f345d38278fd2a5a86a848
+  srg_url: https://supershowthegame.com/product/19-outsider-distraction/
   srgpc_url: https://www.srgpc.net/cards/19/outsider-distraction
   card_type: MainDeckCard
   atk_type: Strike
@@ -27156,6 +27240,7 @@
   text_lines_count: 2
 - name: Pineapple Crush
   db_uuid: 5d916bd2abec4b0fae7b478ac54839a6
+  srg_url: https://supershowthegame.com/product/19-pineapple-crush/
   srgpc_url: https://www.srgpc.net/cards/19/pineapple-crush/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27176,6 +27261,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Your opponent''s Gimmick is blank.'
+  artist: Arnav Panda
+  art_year: 2021
   tags: []
   requirements:
     - min_agility: 10
@@ -27203,6 +27290,7 @@
   text_lines_count: 3
 - name: Power Punching
   db_uuid: 518c88dc8f0e4902b9342cb3b40280e7
+  srg_url: https://supershowthegame.com/product/19-power-punching/
   srgpc_url: https://www.srgpc.net/cards/19/power-punching/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27215,6 +27303,7 @@
   text_lines_count: 1
 - name: Pump Kick (Strike)
   db_uuid: 0d983b55b1ed4dd3a350e217f0572cdf
+  srg_url: https://supershowthegame.com/product/19-pump-kick/
   srgpc_url: https://www.srgpc.net/cards/19/pump-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27222,7 +27311,7 @@
   deck_card_number: 19
   card_text: 'If your opponent has 2 other Grapples in play, stop any Grapple.
 
-    +2 to Strike'
+    +2 to Strike.'
   artist: Widodo
   art_year: 2018
   tags: []
@@ -27232,6 +27321,7 @@
   text_lines_count: 3
 - name: Punch Into The Turnbuckle (Agility)
   db_uuid: d2ffe1617c734e8fb50e0c0d98396a44
+  srg_url: https://supershowthegame.com/product/19-punch-into-the-turnbuckle/
   srgpc_url: https://www.srgpc.net/cards/19/punch-into-the-turnbuckle/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27249,6 +27339,7 @@
   text_lines_count: 3
 - name: Rain Down
   db_uuid: 3bf913cbb85f4a8ebdee84b5426d1745
+  srg_url: https://supershowthegame.com/product/19-rain-down/
   srgpc_url: https://www.srgpc.net/cards/19/rain-down/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27257,10 +27348,13 @@
   card_text: 'Your breakout rolls are +1.
 
     If the Crowd Meter is 2 or greater, they are +2 instead.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   text_lines_count: 3
 - name: Raja Ripcord Chop
   db_uuid: b2b01a74dee648a19862290022473b7e
+  srg_url: https://supershowthegame.com/product/19-raja-ripcord-chop/
   srgpc_url: https://www.srgpc.net/cards/19/raja-ripcord-chop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27276,6 +27370,7 @@
   text_lines_count: 5
 - name: Repeated Superkicks (Submission)
   db_uuid: e48ba3b7926a4b3680cfcaaefc2bdaa5
+  srg_url: https://supershowthegame.com/product/19-repeated-superkicks/
   srgpc_url: https://www.srgpc.net/cards/19/repeated-superkicks/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27293,6 +27388,7 @@
   text_lines_count: 4
 - name: Save The Bacon! (Strike)
   db_uuid: 83ad66c9de7345ebbf62cb3cb742793d
+  srg_url: https://supershowthegame.com/product/19-save-the-bacon/
   srgpc_url: https://www.srgpc.net/cards/19/save-the-bacon/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27310,6 +27406,7 @@
   text_lines_count: 5
 - name: Series Of Kicks
   db_uuid: 816eedf545494030bf30fb5e4b6e6a8f
+  srg_url: https://supershowthegame.com/product/19-series-of-kicks/
   srgpc_url: https://www.srgpc.net/cards/19/series-of-kicks/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27322,6 +27419,7 @@
   text_lines_count: 2
 - name: Series Of Punches
   db_uuid: 8d37926f77774339805dbc5db6e75bf0
+  srg_url: https://supershowthegame.com/product/19-series-of-punches/
   srgpc_url: https://www.srgpc.net/cards/19/series-of-punches/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27348,6 +27446,7 @@
   text_lines_count: 3
 - name: Shove Out Of The Ring
   db_uuid: 4d6ec43c806e48f2982643641551f465
+  srg_url: https://supershowthegame.com/product/19-shove-out-of-the-ring/
   srgpc_url: https://www.srgpc.net/cards/19/shove-out-of-the-ring
   card_type: MainDeckCard
   atk_type: Strike
@@ -27363,20 +27462,20 @@
   text_lines_count: 3
 - name: Skull Kick
   db_uuid: 8d73406a2f5b4e079ae5804dce8f6934
+  srg_url: https://supershowthegame.com/product/19-skull-kick/
   srgpc_url: https://www.srgpc.net/cards/19/skull-kick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
-  card_text: 'Look at your opponent''s hand.
-
-    Choose 1 Grapple and discard it.'
+  card_text: Look at your opponent's hand, choose 1 Grapple and discard it.
   artist: Alina Kolesnik
   art_year: 2021
   tags: []
   text_lines_count: 2
 - name: 'Skullduggery Potion #19'
   db_uuid: a1491c05bad44f23928914333d76bd34
+  srg_url: https://supershowthegame.com/product/19-skullduggery-potion-19/
   srgpc_url: https://www.srgpc.net/cards/19/skullduggery-potion-19/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27390,6 +27489,7 @@
   text_lines_count: 4
 - name: Somersault Senton
   db_uuid: 9645c367bb6f4bca8c9da5c138411180
+  srg_url: https://supershowthegame.com/product/19-somersault-senton/
   srgpc_url: https://www.srgpc.net/cards/19/somersault-senton/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27404,6 +27504,7 @@
   text_lines_count: 2
 - name: Spear (#19)
   db_uuid: 08f93887b1b94730956eec9d5f585935
+  srg_url: https://supershowthegame.com/product/19-spear/
   srgpc_url: https://www.srgpc.net/cards/19/spear/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27417,20 +27518,36 @@
   tags:
     - Old School Wave 1
   text_lines_count: 4
+- name: Spear (#19) (ALT-1)
+  db_uuid: e2b88ffbd77740889f8cb6fba64ed022
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Followup
+  deck_card_number: 19
+  card_text: 'Your opponent buries 1 random card in their hand.
+
+    Discard 1 card your opponent has in play.'
+  artist: Manal O
+  art_year: 2021
+  tags: []
+  alt_art_of: 08f93887b1b94730956eec9d5f585935
+  text_lines_count: 4
 - name: Spinning Clothesline
   db_uuid: 6d10cf457eb345f5b0592b2732479587
+  srg_url: https://supershowthegame.com/product/19-spinning-clothesline/
   srgpc_url: https://www.srgpc.net/cards/19/spinning-clothesline/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
   deck_card_number: 19
-  card_text: +1 to Technique
+  card_text: +1 to Technique.
   artist: Lada
   art_year: 2018
   tags: []
   text_lines_count: 1
 - name: Standing Side Kick
   db_uuid: 7e192364f85a4abd9041acd81ffddd26
+  srg_url: https://supershowthegame.com/product/19-standing-side-kick/
   srgpc_url: https://www.srgpc.net/cards/19/standing-side-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27445,6 +27562,7 @@
   text_lines_count: 5
 - name: Steel Chin Buster
   db_uuid: 93190ce889d8453ba10a69868b924ae4
+  srg_url: https://supershowthegame.com/product/19-steel-chin-buster/
   srgpc_url: https://www.srgpc.net/cards/19/steel-chin-buster/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27478,6 +27596,8 @@
   play_order: Followup
   deck_card_number: 19
   card_text: If your opponent has another Grapple in play, stop any Finish Grapple. Draw 1 card.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   is_stop: true
@@ -27500,6 +27620,7 @@
   text_lines_count: 3
 - name: The 718
   db_uuid: 5a99ee32f423415cb60487fddcfef7e6
+  srgpc_url: https://www.srgpc.net/cards/19/the-718/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27513,6 +27634,8 @@
   text_lines_count: 3
 - name: The 718 (Agility)
   db_uuid: d0b0c27841854f7ca8ed6b64fa01c7d4
+  srg_url: https://supershowthegame.com/product/19-the-718/
+  srgpc_url: https://www.srgpc.net/cards/19/the-718-agility/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27529,6 +27652,7 @@
   text_lines_count: 3
 - name: The Chop Heard Round The World (V1)
   db_uuid: 289081bf2bb14c029cf391203cb5f077
+  srg_url: https://supershowthegame.com/product/19-the-chop-heard-round-the-world/
   srgpc_url: https://www.srgpc.net/cards/19/the-chop-heard-round-the-world/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27541,6 +27665,7 @@
   text_lines_count: 2
 - name: The Chop Heard Round The World (V2)
   db_uuid: 5391d3049da54164804f19497b1b339b
+  srgpc_url: https://www.srgpc.net/cards/19/the-chop-heard-around-the-world-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27548,12 +27673,15 @@
   card_text: 'If your opponent has 2 other Grapples in play, stop any Grapple.
 
     Your opponent cannot force you to move cards from your hand to any other location.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
   text_lines_count: 6
 - name: The Hat Trick (Strike)
   db_uuid: 6c4269cddbd5419780da4c90fdf28e28
+  srg_url: https://supershowthegame.com/product/19-the-hat-trick/
   srgpc_url: https://www.srgpc.net/cards/19/the-hat-trick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27572,7 +27700,8 @@
   text_lines_count: 5
 - name: The Seven Bells Of The Belfry (V1)
   db_uuid: 6e681e5458d14ce8b1150b969647a730
-  srgpc_url: https://www.srgpc.net/cards/19/the-seven-bells-of-the-belfry-v2/
+  srg_url: https://supershowthegame.com/product/19-the-seven-bells-of-the-belfry/
+  srgpc_url: https://www.srgpc.net/cards/19/the-seven-bells-of-the-belfry/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27584,6 +27713,8 @@
   text_lines_count: 4
 - name: The Seven Bells Of The Belfry (V2)
   db_uuid: d6fc3fd4471249aa82e07e73104547d6
+  srg_url: https://supershowthegame.com/product/19-the-seven-bells-of-the-belfry-2/
+  srgpc_url: https://www.srgpc.net/cards/19/the-seven-bells-of-the-belfry-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Followup
@@ -27595,6 +27726,7 @@
   text_lines_count: 2
 - name: Tope Suicida
   db_uuid: 13406717ee1e4506b5f55b81f919f9b3
+  srg_url: https://supershowthegame.com/product/19-tope-suicida/
   srgpc_url: https://www.srgpc.net/cards/19/tope-suicida/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27603,12 +27735,15 @@
   card_text: 'Search your deck for a Strike and add it to your hand.
 
     Shuffle your deck.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 3
 - name: Trash-Bash-Smash
   db_uuid: 18ace5401c9341dbb1d2c7d4af2db6de
+  srg_url: https://supershowthegame.com/product/19-trash-bash-smash-2/
   srgpc_url: https://www.srgpc.net/cards/19/trash-bash-smash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -27625,6 +27760,7 @@
   text_lines_count: 4
 - name: Trust Drop
   db_uuid: 096182e3070b4b0391976ca44aebddf4
+  srg_url: https://supershowthegame.com/product/19-trust-drop/
   srgpc_url: https://www.srgpc.net/cards/19/trust-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -117656,7 +117792,9 @@
   deck_card_number: 19
   card_text: 'The Crowd Meter is +1.
 
-    If this card is flipped by "Set up the Table" add it to your hand.'
+    If this card is flipped by "Set Up The Table," add it to your hand.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -117832,6 +117970,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Finish Grapple.
 
     Bury 1 Strike in either player''s discard pile.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   is_stop: true
@@ -117861,6 +118001,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Each player flips 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -117874,6 +118016,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     Your opponent and your tag team partner draw 1 card.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 7
@@ -117887,6 +118031,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     The Crowd Meter is considered +1 for all Stop text.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -120983,6 +121129,8 @@
   card_text: 'If your opponent has another Grapple in play, stop any Grapple.
 
     The Crowd Meter is considered -1 for all Stop text.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -125596,6 +125744,8 @@
     Reveal the bottom card of your deck:
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Holiday Wrapping Paper

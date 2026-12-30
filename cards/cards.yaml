@@ -5707,6 +5707,8 @@
   card_text: 'Each player randomly buries 3 cards in their hand.
 
     Draw 1 card.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 3
 - name: Big Blue Team Wins
@@ -5719,6 +5721,8 @@
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     The player with fewest cards in hand draws 1 card.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -20043,6 +20047,7 @@
   text_lines_count: 5
 - name: Al13n Boot Drop
   db_uuid: fe6c2777a7e249438a2842f9c888d685
+  srg_url: https://supershowthegame.com/product/14-alien-boot-drop/
   srgpc_url: https://www.srgpc.net/cards/14/al13n-boot-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20058,6 +20063,7 @@
   text_lines_count: 4
 - name: Alvin The Cat's Lucky Day (Grapple)
   db_uuid: 2fa0d8c8f2ae42e293857461e2a93785
+  srg_url: https://supershowthegame.com/product/14-alvin-the-cats-lucky-day/
   srgpc_url: https://www.srgpc.net/cards/14/alvin-the-cats-lucky-day/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20074,7 +20080,7 @@
   text_lines_count: 3
 - name: Atomic Drop (V1)
   db_uuid: 90bf8b8280304b5680ad2d1b6119a70e
-  srgpc_url: https://www.srgpc.net/cards/14/atomic-drop-v2/
+  srgpc_url: https://www.srgpc.net/cards/14/atomic-drop/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20086,6 +20092,8 @@
   text_lines_count: 2
 - name: Atomic Drop (V2)
   db_uuid: 7c393550cead4d068797223807e2795c
+  srg_url: https://supershowthegame.com/product/14-atomic-drop/
+  srgpc_url: https://www.srgpc.net/cards/14/atomic-drop-v2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20094,13 +20102,14 @@
 
     Un-blank your Finishes.
 
-    If the Crowd Meter is 5 or greater, this card is also a Finish.'
+    If the Crowd Meter is 5 or greater this card is also a Finish.'
   artist: Nunoh
   art_year: 2023
   tags: []
   text_lines_count: 5
 - name: Back Body Drop (V2)
   db_uuid: 6ecacd4579324ccd8a20bdedd6c6eeec
+  srg_url: https://supershowthegame.com/product/14-back-body-drop/
   srgpc_url: https://www.srgpc.net/cards/14/back-body-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20113,6 +20122,20 @@
   art_year: 2019
   tags: []
   text_lines_count: 3
+- name: Back Body Drop (V2) (ALT-1)
+  db_uuid: a7db1162aa434edf870176a69fe43437
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: 'Each player flips 1 card.
+
+    You may bury 1 card in each player''s discard pile.'
+  artist: Arnav Panda
+  art_year: 2019
+  tags: []
+  alt_art_of: 6ecacd4579324ccd8a20bdedd6c6eeec
+  text_lines_count: 3
 - name: Back Body Drop (V1)
   db_uuid: 22b2cb6c22eb4e18a8cac46620f64593
   srgpc_url: https://www.srgpc.net/cards/14/back-body-drop-v1/
@@ -20120,9 +20143,7 @@
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Your opponent flips 1 card.
-
-    then You may bury 1 card in your opponent''s discard pile.'
+  card_text: Your opponent flips 1 card, then you may bury 1 card in your opponent's discard pile.
   artist: Nunoh
   art_year: 2016
   tags: []
@@ -20160,6 +20181,7 @@
   text_lines_count: 4
 - name: Back In The Saddle
   db_uuid: 1dff164b85c54cdba8366cdf85d5bdea
+  srg_url: https://supershowthegame.com/product/14-back-in-the-saddle/
   srgpc_url: https://www.srgpc.net/cards/14/back-in-the-saddle/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20175,6 +20197,7 @@
   text_lines_count: 3
 - name: Bulldog Buster
   db_uuid: 8a8b06a8c2934804880c2c7b64e9c618
+  srg_url: https://supershowthegame.com/product/14-bulldog-buster/
   srgpc_url: https://www.srgpc.net/cards/14/bulldog-buster/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20200,6 +20223,7 @@
   text_lines_count: 3
 - name: Catch The Guitar
   db_uuid: 8a675981d5b04d71831a8f0e9568d87b
+  srg_url: https://supershowthegame.com/product/14-catch-the-guitar/
   srgpc_url: https://www.srgpc.net/cards/14/catch-the-guitar/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20207,7 +20231,7 @@
   deck_card_number: 14
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
-    Randomly reveal 1 card in your hand; if it has "Guitar" in the name, draw 1 card.'
+    Randomly reveal 1 card in your hand: if it has "Guitar" in the name, draw 1 card.'
   artist: Michael Denoya
   art_year: 2023
   tags: []
@@ -20219,6 +20243,7 @@
   text_lines_count: 6
 - name: Catch The Ropes (Agility) (V1)
   db_uuid: 3aebaea664064346b166bff127e16ffc
+  srg_url: https://supershowthegame.com/product/14-catch-the-ropes/
   srgpc_url: https://www.srgpc.net/cards/14/catch-the-ropes/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20246,6 +20271,7 @@
   text_lines_count: 3
 - name: Cheat To Win
   db_uuid: 5c567ab9e4f44743a792e3c92220e31b
+  srg_url: https://supershowthegame.com/product/14-cheat-to-win/
   srgpc_url: https://www.srgpc.net/cards/14/cheat-to-win/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20266,6 +20292,8 @@
   play_order: Followup
   deck_card_number: 14
   card_text: If you have a Stop in play, add 1 card from your discard pile to your hand.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 3
@@ -20279,6 +20307,8 @@
   card_text: 'If your Power skill is greater than or equal to your opponent''s Power skill, stop any Submission.
 
     Discard 2 cards your opponent has in play.'
+  artist: Arnav Panda
+  art_year: 2021
   tags: []
   requirements:
     - min_power: 10
@@ -20306,6 +20336,7 @@
   text_lines_count: 5
 - name: Corner Snake Eyes
   db_uuid: 353c577e950b40e48cde04d6198a46a3
+  srg_url: https://supershowthegame.com/product/14-corner-snake-eyes/
   srgpc_url: https://www.srgpc.net/cards/14/corner-snake-eyes/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20318,7 +20349,8 @@
   text_lines_count: 2
 - name: Cradle Driver
   db_uuid: 4c6eee36007542309403aed4065a3518
-  srgpc_url: https://www.srgpc.net/cards/14/cradle-piledriver/
+  srg_url: https://supershowthegame.com/product/14-cradle-driver/
+  srgpc_url: https://www.srgpc.net/cards/14/cradle-driver/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20332,6 +20364,8 @@
   text_lines_count: 6
 - name: Cradle Piledriver
   db_uuid: 31e86ec0e98148338f29c623d3d4415d
+  srg_url: https://supershowthegame.com/product/14-cradle-piledriver/
+  srgpc_url: https://www.srgpc.net/cards/14/cradle-piledriver/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20346,6 +20380,7 @@
   text_lines_count: 5
 - name: Dangerous Slam
   db_uuid: aae536d617944eb8aff4133f0bcc5e47
+  srg_url: https://supershowthegame.com/product/14-dangerous-slam/
   srgpc_url: https://www.srgpc.net/cards/14/dangerous-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20361,6 +20396,7 @@
   text_lines_count: 4
 - name: Dangerous Suplex
   db_uuid: b5001c5af3ca4df39a38f6914b068d7e
+  srg_url: https://supershowthegame.com/product/14-dangerous-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/dangerous-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20376,6 +20412,7 @@
   text_lines_count: 4
 - name: DDT
   db_uuid: 226b283843d6423cabe6fa55cfa038ae
+  srg_url: https://supershowthegame.com/product/14-ddt/
   srgpc_url: https://www.srgpc.net/cards/14/ddt/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20388,19 +20425,36 @@
     - Old School Wave 1
   is_stop: true
   text_lines_count: 3
-- name: DDT (Grapple)
-  db_uuid: a572f334141f4ffca56ea83153d1e67a
+- name: DDT (ALT-2)
+  db_uuid: 81eddda2dd8d4fa09c0b7fca471ae804
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: +2 to Grapple
+  card_text: If your Grapple skill is greater than your opponent's Grapple skill, stop any Submission.
+  artist: Arnav Panda
+  art_year: 2019
+  tags: []
+  alt_art_of: 226b283843d6423cabe6fa55cfa038ae
+  is_stop: true
+  text_lines_count: 3
+- name: DDT (Grapple)
+  db_uuid: a572f334141f4ffca56ea83153d1e67a
+  srgpc_url: https://www.srgpc.net/14-ddt-grapple/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: +2 to Grapple.
+  artist: Elvis Nagrampa
+  art_year: 2026
   tags: []
   requirements:
     - min_grapple: 8
   text_lines_count: 1
 - name: Delayed Atomic Drop
   db_uuid: bc0fd01e83ca4e4a9116a5b7e17e29ee
+  srg_url: https://supershowthegame.com/product/14-delayed-atomic-drop/
   srgpc_url: https://www.srgpc.net/cards/14/delayed-atomic-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20414,6 +20468,7 @@
   text_lines_count: 3
 - name: Deranger
   db_uuid: df08d68cf0d141f199fffd6ade89ae5b
+  srg_url: https://supershowthegame.com/product/14-deranger/
   srgpc_url: https://www.srgpc.net/cards/14/deranger/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20443,6 +20498,7 @@
   text_lines_count: 2
 - name: Elevated Backbreaker
   db_uuid: 6919e619862d4a9aa42ed1af1447e32f
+  srg_url: https://supershowthegame.com/product/14-elevated-backbreaker/
   srgpc_url: https://www.srgpc.net/cards/14/elevated-backbreaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20455,6 +20511,7 @@
   text_lines_count: 2
 - name: En Garde Touché
   db_uuid: d6b4211ddc104b0fac312ab4ca802c6a
+  srg_url: https://supershowthegame.com/product/14-en-garde-touche/
   srgpc_url: https://www.srgpc.net/cards/14/en-garde-touche/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20467,6 +20524,7 @@
   text_lines_count: 2
 - name: Faceplant Piledriver (Power)
   db_uuid: 3ce9b52b3b2a405db8ea055d11afc6d2
+  srg_url: https://supershowthegame.com/product/14-faceplant-piledriver/
   srgpc_url: https://www.srgpc.net/cards/14/faceplant-piledriver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20484,7 +20542,8 @@
   text_lines_count: 5
 - name: Falling Powerslam
   db_uuid: 22ce4c4eb4f14b6cae463afced6d8b32
-  srgpc_url: https://www.srgpc.net/cards/14/flipping-powerslam/
+  srg_url: https://supershowthegame.com/product/14-falling-powerslam-2/
+  srgpc_url: https://www.srgpc.net/cards/14/falling-powerslam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20498,8 +20557,23 @@
     - Old School Wave 3
   is_stop: true
   text_lines_count: 3
+- name: Falling Powerslam (ALT-2)
+  db_uuid: d0ac6fa626344b9a880a02f17c9a6dbb
+  srg_url: https://supershowthegame.com/product/14-falling-powerslam-10ann/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: If your Power skill is greater than your opponent's Power skill, stop any Submission.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  alt_art_of: 22ce4c4eb4f14b6cae463afced6d8b32
+  is_stop: true
+  text_lines_count: 3
 - name: Fisherman Suplex
   db_uuid: 1fcdaa5ac7814c0a97dcb2288e2e385b
+  srg_url: https://supershowthegame.com/product/14-fisherman-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/fisherman-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20514,8 +20588,25 @@
   art_year: 2018
   tags: []
   text_lines_count: 4
+- name: Fisherman Suplex (ALT-1)
+  db_uuid: 74bb0a91897e44efb44031a82e47bdeb
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: 'Draw 1 card.
+
+    Un-blank your Gimmick.
+
+    When the Crowd Meter is 5 or greater, this card is also a Finish.'
+  artist: Michael Denoya
+  art_year: 2021
+  tags: []
+  alt_art_of: 1fcdaa5ac7814c0a97dcb2288e2e385b
+  text_lines_count: 4
 - name: Flapjack
   db_uuid: a476aa4ac98a4100a617b1cb847d6502
+  srg_url: https://supershowthegame.com/product/14-flapjack/
   srgpc_url: https://www.srgpc.net/cards/14/flapjack/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20530,6 +20621,7 @@
   text_lines_count: 5
 - name: Flipping Powerslam
   db_uuid: 78e15b690a4243fbacafd2c9f5e6bf4c
+  srgpc_url: https://www.srgpc.net/cards/14/flipping-powerslam/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20537,12 +20629,15 @@
   card_text: 'Randomly add 1 card from your discard pile to your hand.
 
     The Crowd Meter is considered +1 for your effects.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School
     - Old School Wave 3
   text_lines_count: 4
 - name: Guitar Takeover
   db_uuid: ff5660b17ba04df5b9a0ee15defb04dd
+  srg_url: https://supershowthegame.com/product/14-guitartakeover-nologo/
   srgpc_url: https://www.srgpc.net/cards/14/guitar-takeover/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20562,6 +20657,7 @@
   text_lines_count: 6
 - name: Head Scissor Takedown
   db_uuid: 80f1be665cd44eb28b47fc7306fe5911
+  srg_url: https://supershowthegame.com/product/14-head-scissor-takedown/
   srgpc_url: https://www.srgpc.net/cards/14/head-scissor-takedown/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20577,16 +20673,20 @@
   text_lines_count: 4
 - name: Heel Sweep
   db_uuid: 490e65a4366e45c3aa27395ffe5dc2f6
+  srg_url: https://supershowthegame.com/product/14-heel-sweep/
   srgpc_url: https://www.srgpc.net/cards/14/heel-sweep/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
   card_text: Your opponent flips 2 cards, then you may bury 2 cards in your opponent's discard pile.
+  artist: Nunoh
+  art_year: 2014
   tags: []
   text_lines_count: 3
 - name: High On Fire
   db_uuid: 1bd61b910dab4bae91470dd7478edddf
+  srg_url: https://supershowthegame.com/product/14-high-on-fire/
   srgpc_url: https://www.srgpc.net/cards/14/high-on-fire/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20602,12 +20702,12 @@
 - name: Inside Cradle (V1)
   db_uuid: cf6935579ba4415e82abc18da238f1c4
   srg_url: https://supershowthegame.com/product/14-inside-cradle/
-  srgpc_url: https://www.srgpc.net/cards/14/inside-cradle-2/
+  srgpc_url: https://www.srgpc.net/cards/14/inside-cradle/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Stop "Sharpshooter".
+  card_text: 'Stop "Sharpshooter."
 
     Shuffle 1 card from your discard pile into your deck.
 
@@ -20622,11 +20722,12 @@
 - name: Inside Cradle (V2)
   db_uuid: c5b83c3486c24817a9f3b774c2a25156
   srg_url: https://supershowthegame.com/product/14-inside-cradle-new/
+  srgpc_url: https://www.srgpc.net/cards/14/inside-cradle-2/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
-  card_text: 'Stop "Sharpshooter" or "The Plot Twist". Shuffle 1 card from your discard pile into your deck.
+  card_text: 'Stop "Sharpshooter" or "The Plot Twist." Shuffle 1 card from your discard pile into your deck.
 
     Draw 1 card.
 
@@ -20653,6 +20754,7 @@
   text_lines_count: 3
 - name: Leg Scissor Sweep
   db_uuid: 387c5596a8294dc698020cd8460a2602
+  srg_url: https://supershowthegame.com/product/14-leg-scissor-sweep/
   srgpc_url: https://www.srgpc.net/cards/14/leg-scissor-sweep/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20665,6 +20767,7 @@
   text_lines_count: 3
 - name: Legendary Acknowledgment
   db_uuid: 2696dc834d5e42daa19d96942fbbdd12
+  srg_url: https://supershowthegame.com/product/14-legendary-acknowledgement/
   srgpc_url: https://www.srgpc.net/cards/14/legendary-acknowledgement/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20680,6 +20783,7 @@
   text_lines_count: 4
 - name: Level Up Apron Driver
   db_uuid: 91c66b827c774fb2b1cfcc68c430b723
+  srg_url: https://supershowthegame.com/product/14-level-up-apron-driver/
   srgpc_url: https://www.srgpc.net/cards/14/level-up-apron-driver
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20708,6 +20812,7 @@
   text_lines_count: 5
 - name: Lower Lumbar Buster
   db_uuid: 3a097daa7f88462d9dba04f46c112486
+  srg_url: https://supershowthegame.com/product/14-lower-lumbar-buster/
   srgpc_url: https://www.srgpc.net/cards/14/lower-lumbar-buster/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20720,6 +20825,7 @@
   text_lines_count: 2
 - name: Lumbar Breaker
   db_uuid: feeaf7eaf73f47618bd94f8549cff5ae
+  srg_url: https://supershowthegame.com/product/14-lumbar-breaker/
   srgpc_url: https://www.srgpc.net/cards/14/lumbar-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20750,6 +20856,8 @@
   text_lines_count: 5
 - name: Oklahoma Stampede (Grapple)
   db_uuid: d45705f3ea974566b7a5f1b853184e38
+  srg_url: https://supershowthegame.com/product/14-oklahoma-stampede-g/
+  srgpc_url: https://www.srgpc.net/cards/14/oklahoma-stampede/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -20781,6 +20889,7 @@
   text_lines_count: 2
 - name: Overhead Suplex
   db_uuid: 8b0c213505e84300820787965d4f7b36
+  srg_url: https://supershowthegame.com/product/14-overhead-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/overhead-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20796,6 +20905,7 @@
   text_lines_count: 4
 - name: Power Breaker
   db_uuid: 9d914e3bfff2443abd5597980cf8c503
+  srg_url: https://supershowthegame.com/product/14-power-breaker/
   srgpc_url: https://www.srgpc.net/cards/14/power-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20811,6 +20921,7 @@
   text_lines_count: 4
 - name: Pull Down The Ropes (Grapple)
   db_uuid: 30bf8aad2264401fb07376bc982dab12
+  srg_url: https://supershowthegame.com/product/14-pull-down-the-ropes/
   srgpc_url: https://www.srgpc.net/cards/14/pull-down-the-ropes/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20828,6 +20939,7 @@
   text_lines_count: 4
 - name: Radical Bomb
   db_uuid: d9e11573cc9443d1ac7f112d829d70cb
+  srg_url: https://supershowthegame.com/product/14-radical-bomb/
   srgpc_url: https://www.srgpc.net/cards/14/radical-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20842,6 +20954,7 @@
   text_lines_count: 4
 - name: Rib Breaker
   db_uuid: 8f00165679c04a4c8580099701c7f978
+  srg_url: https://supershowthegame.com/product/14-rib-breaker/
   srgpc_url: https://www.srgpc.net/cards/14/rib-breaker/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20854,8 +20967,23 @@
   art_year: 2018
   tags: []
   text_lines_count: 3
+- name: Rib Breaker (ALT-1)
+  db_uuid: 286ed2de4849497a86435eb623cfa615
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Followup
+  deck_card_number: 14
+  card_text: 'Flip 2 cards.
+
+    Put 1 card from your discard pile on top of your deck.'
+  artist: Michael Denoya
+  art_year: 2020
+  tags: []
+  alt_art_of: 8f00165679c04a4c8580099701c7f978
+  text_lines_count: 3
 - name: Running Suplex (Power)
   db_uuid: 26cfd0d44eb74f748d7af6c624505cbe
+  srg_url: https://supershowthegame.com/product/14-running-suplex-2/
   srgpc_url: https://www.srgpc.net/cards/14/running-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20873,6 +21001,7 @@
   text_lines_count: 4
 - name: Samoan Driver
   db_uuid: 17e2e79d0be0418aa3e23b341dd70bd3
+  srg_url: https://supershowthegame.com/product/14-samoan-driver/
   srgpc_url: https://www.srgpc.net/cards/14/samoan-driver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20887,6 +21016,7 @@
   text_lines_count: 2
 - name: Sidewalk Slam
   db_uuid: fecbc4e795b64f4fa2dfede88382b4cd
+  srg_url: https://supershowthegame.com/product/14-sidewalk-slam/
   srgpc_url: https://www.srgpc.net/cards/14/sidewalk-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20899,6 +21029,7 @@
   text_lines_count: 2
 - name: Slingshot Slam
   db_uuid: 7f9b6122e52a47f2aaf8e39f200694a3
+  srg_url: https://supershowthegame.com/product/14-slingshot-slam/
   srgpc_url: https://www.srgpc.net/cards/14/slingshot-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20945,6 +21076,7 @@
   text_lines_count: 3
 - name: Soaring Suplex (Agility)
   db_uuid: 0cf018349d3b4391b7dcc4bd20b62446
+  srg_url: https://supershowthegame.com/product/14-soaring-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/soaring-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20962,6 +21094,7 @@
   text_lines_count: 5
 - name: Spike Powerbomb
   db_uuid: 47621b3eb87e4e4bb07b8099e148629d
+  srg_url: https://supershowthegame.com/product/14-spike-powerbomb/
   srgpc_url: https://www.srgpc.net/cards/14/spike-powerbomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -20994,7 +21127,8 @@
   text_lines_count: 5
 - name: Springboard Cutter
   db_uuid: 2d99a58207ac44b29a2285b740a65169
-  srgpc_url: https://www.srgpc.net/cards/14/springboard-stunner/
+  srg_url: https://supershowthegame.com/product/14-springboard-cutter/
+  srgpc_url: https://www.srgpc.net/cards/14/springboard-cutter/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -21008,6 +21142,8 @@
   text_lines_count: 2
 - name: Springboard Stunner (Strike)
   db_uuid: f3c251dc6ed4452a8786cc4f5289b262
+  srg_url: https://supershowthegame.com/product/14-springboard-stunner/
+  srgpc_url: https://www.srgpc.net/cards/14/springboard-stunner/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -21025,6 +21161,7 @@
 - name: Surprise Cutter (V1)
   db_uuid: f1ad724d2fc547ddb9ba0371556143ee
   spotlight: true
+  srg_url: https://supershowthegame.com/product/14-surpise-cutter/
   srgpc_url: https://www.srgpc.net/cards/14/surprise-cutter/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21055,7 +21192,8 @@
   help_wanted: Our picture is srgpc's small watermarked copy. Need a clear photo of the card.
 - name: Takeover With The Steel Chair
   db_uuid: 2be35a3f9b4c44b89dd396bdde9c1811
-  srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-steel-chair-v2/
+  srg_url: https://supershowthegame.com/product/14-takeover-with-the-steel-chair/
+  srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-steel-chair/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -21069,6 +21207,7 @@
   text_lines_count: 2
 - name: Takeover With The Table
   db_uuid: 9a34fb22e17a48eaa428df3a474f332a
+  srg_url: https://supershowthegame.com/product/14-takeover-with-the-table/
   srgpc_url: https://www.srgpc.net/cards/14/takeover-with-the-table/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21115,6 +21254,7 @@
   text_lines_count: 4
 - name: Thicker Than Water
   db_uuid: 34ab2a1bed974bfb80e3d14bca70d2ef
+  srg_url: https://supershowthegame.com/product/14-thicker-then-water/
   srgpc_url: https://www.srgpc.net/cards/14/thicker-than-water/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21127,6 +21267,7 @@
   text_lines_count: 2
 - name: Throw Over The Tables
   db_uuid: 33701e1852ab4c30a09f2085881ddde5
+  srg_url: https://supershowthegame.com/product/14-throw-over-the-table/
   srgpc_url: https://www.srgpc.net/cards/14/throw-over-the-tables/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21158,6 +21299,7 @@
   text_lines_count: 3
 - name: Turn Up The Tables
   db_uuid: 03b3a9a5c23e40bab4ddb4f4c9812f8f
+  srg_url: https://supershowthegame.com/product/14-turn-up-the-tables/
   srgpc_url: https://www.srgpc.net/cards/14/turn-up-the-tables/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21175,6 +21317,7 @@
   text_lines_count: 5
 - name: Twistable Toss
   db_uuid: f7c21878b31f4256b2c5aaef74313457
+  srg_url: https://supershowthegame.com/product/14-twistable-toss/
   srgpc_url: https://www.srgpc.net/cards/14/twistable-toss/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21192,7 +21335,7 @@
   text_lines_count: 6
 - name: Unstable Upheaval
   db_uuid: 25678aec8d344a2398df457266b9184e
-  srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
+  srg_url: https://supershowthegame.com/product/14-unstable-upheaval/
   srgpc_url: https://www.srgpc.net/cards/14/unstable-upheaval/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21207,6 +21350,7 @@
   text_lines_count: 4
 - name: Wave-Breaking Kendo Stick
   db_uuid: 9b60d08fe9914e6990c6f10d86c11d96
+  srg_url: https://supershowthegame.com/product/14-wave-breaking-kendo-stick/
   srgpc_url: https://www.srgpc.net/cards/14/wave-breaking-kendo-stick/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21220,6 +21364,7 @@
   text_lines_count: 4
 - name: Wave-Breaking Kendo Stick (ALT-1)
   db_uuid: 673143adf6334791a17c0673fcf2d84c
+  srg_url: https://supershowthegame.com/product/14-wave-breaking-kendo-stick-2/
   srgpc_url: https://www.srgpc.net/cards/14/wave-breaking-kendo-stick/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21234,6 +21379,7 @@
   text_lines_count: 4
 - name: Sub-Atomic Drop
   db_uuid: 73d3cba0ab4f4dd987fadc17f9909c3a
+  srg_url: https://supershowthegame.com/product/14-sub-atomic-drop/
   srgpc_url: https://www.srgpc.net/cards/14/sub-atomic-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -21246,6 +21392,7 @@
   text_lines_count: 1
 - name: Soup'r Potion
   db_uuid: 8f0249aded5b43c89dbe5290970ef4a6
+  srg_url: https://supershowthegame.com/product/14-soupr-potion/
   srgpc_url: https://www.srgpc.net/cards/14/soupr-potion/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116322,6 +116469,8 @@
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   weapon_line:
     - Thumbtack
@@ -116337,6 +116486,8 @@
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force both players to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   weapon_line:
     - Thumbtack
@@ -116351,6 +116502,8 @@
   card_text: 'Search your deck or discard pile for a Grapple and add it to your hand.
 
     You may re-roll your next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: Double Underhook Suplex
@@ -116361,11 +116514,14 @@
   play_order: Followup
   deck_card_number: 14
   card_text: If the Crowd Meter is 1 or greater, add 1 card from your discard pile to your hand.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 3
 - name: Pixel-Perfect Plex
   db_uuid: eee4703983314573a954166931fa8348
+  srg_url: https://supershowthegame.com/product/14-pixel-perfect-plex/
   srgpc_url: https://www.srgpc.net/cards/14/pixel-perfect-plex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116374,6 +116530,8 @@
   card_text: 'Stop any Finish Submission without a Competitor logo.
 
     Your opponent cannot discard this card from play.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -116396,6 +116554,7 @@
   text_lines_count: 3
 - name: Chaos Undivided
   db_uuid: e0a84dd1efc44ae285acaf774d094d64
+  srg_url: https://supershowthegame.com/product/14-chaos-undivided/
   srgpc_url: https://www.srgpc.net/cards/14/chaos-undivided/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116432,21 +116591,27 @@
   card_text: '+1 to your next turn roll.
 
     Add 1 Finish from your discard pile to your hand.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   text_lines_count: 3
 - name: Legendary Coaching
   db_uuid: 0c12750e07144bb5a24349007a2b34e1
+  srg_url: https://supershowthegame.com/product/14-legendary-coaching/
   srgpc_url: https://www.srgpc.net/cards/14/legendary-coaching/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
   deck_card_number: 14
   card_text: If your Power skill is greater than your opponent's Power skill, stop any Follow Up Submission or Finish Submission even if it cannot be stopped.
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: Lightning-Fast Whip
   db_uuid: d4a5a5ae81804b1da2903bae84f0f920
+  srg_url: https://supershowthegame.com/product/14-lightning-fast-whip/
   srgpc_url: https://www.srgpc.net/cards/14/lightning-fast-whip/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116466,10 +116631,13 @@
   play_order: Followup
   deck_card_number: 14
   card_text: 'Reveal the top 2 cards of your deck: Choose 1 and play it as an additional card this turn.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Rip N Ship Suplex
   db_uuid: 82b215f6751c4cb198ec736d5e3999e6
+  srg_url: https://supershowthegame.com/product/14-rip-n-ship-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/rip-n-ship-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -116478,6 +116646,8 @@
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Follow Up Submission or Finish Submission.
 
     When you stop a card, the stopped card has blank text until the end of the turn.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 7
@@ -118289,6 +118459,8 @@
   card_text: 'Search your deck for a Finish Grapple and add it to your hand.
 
     Shuffle your deck.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Star Spangled Serenade By Alexander Slamilton
@@ -124403,6 +124575,7 @@
   text_lines_count: 5
 - name: Double German Suplex
   db_uuid: 12c920efe70e4512951cf54e77d566f5
+  srg_url: https://supershowthegame.com/product/14-double-german-suplex/
   srgpc_url: https://www.srgpc.net/cards/14/double-german-suplex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124411,11 +124584,14 @@
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     This card counts as 2 Follow Up Grapples in play.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
 - name: Union-Sanctioned Fire Bomb
   db_uuid: 14a26104217748708c129de022b03142
+  srg_url: https://supershowthegame.com/product/14-union-safety-firebomb/
   srgpc_url: https://www.srgpc.net/cards/14/union-sanctioned-fire-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124424,6 +124600,8 @@
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     This card counts as 2 Follow Up Grapples in play.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -126296,6 +126474,8 @@
   play_order: Followup
   deck_card_number: 14
   card_text: If your Power skill is at least 4 greater than your opponent's Power skill, or this match has "Ladder" in the name, stop any Submission.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags: []
   weapon_line:
     - Ladder
@@ -128077,6 +128257,8 @@
     Put 1 card from your discard pile on top of your deck.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Saber of Light
@@ -128093,6 +128275,8 @@
   card_text: 'If your Power skill is greater than your opponent''s Power skill, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Saber of Light
@@ -128110,6 +128294,8 @@
   card_text: 'If your Grapple skill is greater than your opponent''s Grapple skill, stop any Submission.
 
     If you have a card with "Training With" in the name revealed, you may draw 1 card and bury 1 card in your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Saber of Light
@@ -129005,11 +129191,14 @@
   play_order: Followup
   deck_card_number: 14
   card_text: If you have a Stop in play, draw 2 cards.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 2
 - name: Panini Press
   db_uuid: 7dfc5caa9bbb4d12bb581382471bf0bc
+  srgpc_url: https://www.srgpc.net/cards/14/long-island-tabletop-gaming-panini-press/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Followup
@@ -129017,6 +129206,8 @@
   card_text: 'Shuffle up to 1 card from your discard pile into your deck.
 
     Your next turn roll is +1.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2026
   tags:
     - Super Lucha
   text_lines_count: 3

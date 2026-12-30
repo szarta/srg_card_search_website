@@ -5539,6 +5539,8 @@
   card_text: 'Flip 2 cards for each Follow Up you have in play.
 
     Add 1 card with "Ladder" in the name from your discard pile to your hand.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags: []
   wants_keywords:
     - Ladder
@@ -5550,7 +5552,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: If you have another Follow Up in play, look at the top 4 cards of your deck; put 1 in your hand and flip the others.
+  card_text: If you have another Follow Up in play, look at the top 4 cards of your deck; put 1 in your hand, and flip the others.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 4
@@ -5562,6 +5566,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Follow Up in play, look at the top 4 cards of your deck; put 2 cards in your hand, flip or shuffle the other 2 cards into your deck.
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   requirements:
@@ -5575,6 +5581,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Follow Up in play, draw 1 card or add 1 Submission from your discard pile to your hand.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   text_lines_count: 4
 - name: Cat Scratch
@@ -25222,6 +25230,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Submission in play, discard 2 cards from your hand, and add 1 card from your discard pile to your hand.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 4
 - name: Catch The Drumstick
@@ -25234,20 +25244,25 @@
   card_text: 'Flip 2 cards for each card you have in play with "Drumstick" in the name.
 
     Add 1 card with "Drumstick" in the name from your discard pile to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   weapon_line:
     - Drumstick
   text_lines_count: 6
 - name: The Result Is The Same
   db_uuid: 69411638d3ad4f8aa0af692db64185af
+  srg_url: https://supershowthegame.com/product/18-the-results-the-same/
   srgpc_url: https://www.srgpc.net/cards/18/the-result-is-the-same/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: 'If you have another Submission in play, shuffle 1 Submission from your discard pile into your deck and draw 1 card.
+  card_text: 'If you have another Submission in play, shuffle 1 Submission from your discard pile into your deck, and draw 1 card.
 
-    If you have "Reverse the Pressure" in play, your Finish rolls are +1.'
+    If you have "Reverse The Pressure" in play, your Finish rolls are +1.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Game The System
@@ -25258,11 +25273,14 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Submission in play, search your deck for up to 3 Submissions and put them into your discard pile.  Shuffle your deck, and draw 1 card.
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 5
 - name: Abdominal Stretch (V1)
   db_uuid: 731363a81ad9432ebcdd36cc63cde50c
-  srgpc_url: https://www.srgpc.net/cards/18/abdominal-stretch-v2/
+  srg_url: https://supershowthegame.com/product/18-abdominal-stretch/
+  srgpc_url: https://www.srgpc.net/cards/18/abdominal-stretch-v1/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
@@ -25280,11 +25298,14 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Follow Up in play, search your deck for a Submission, and put it on top of your shuffled deck.
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Super Lucha
   text_lines_count: 4
 - name: Abdominal Stretch (V2)
   db_uuid: 85b9920889a04f368bb1057b48cd8404
+  srgpc_url: https://www.srgpc.net/cards/18/abdominal-stretch-v2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
@@ -25297,6 +25318,7 @@
   text_lines_count: 3
 - name: Ambush With The Ring Steps
   db_uuid: 5f54740ddfd740549edcfed0c90aa29e
+  srg_url: https://supershowthegame.com/product/18-ambush-with-the-ring-steps/
   srgpc_url: https://www.srgpc.net/cards/18/ambush-with-the-ring-steps/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25331,6 +25353,7 @@
   text_lines_count: 4
 - name: Ambush With The Steel Chain
   db_uuid: 836ce42e15a44974a82d9731dfa2950e
+  srg_url: https://supershowthegame.com/product/18-ambush-with-the-steel-chain/
   srgpc_url: https://www.srgpc.net/cards/18/ambush-with-the-steel-chain/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25347,8 +25370,46 @@
   wants_keywords:
     - Steel Chain
   text_lines_count: 5
+- name: Ambush With The Steel Chain (ALT-2)
+  db_uuid: 7f35ef7556734299b7d14b6f105c7553
+  srg_url: https://supershowthegame.com/product/18-ambush-with-the-steel-chain-2/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: 'Flip 2 cards for each Follow Up you have in play.
+
+    Add 1 card with "Steel Chain" in the name from your discard pile to your hand.'
+  artist: Val Tarroza
+  art_year: 2023
+  tags: []
+  weapon_line:
+    - Steel Chain
+  alt_art_of: 836ce42e15a44974a82d9731dfa2950e
+  wants_keywords:
+    - Steel Chain
+  text_lines_count: 5
+- name: Ambush With The Steel Chain (ALT-1)
+  db_uuid: 440e1d66ee9e40a386705494d540abf9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: 'Flip 2 cards for each Follow Up you have in play.
+
+    Add 1 card with "Steel Chain" in the name from your discard pile to your hand.'
+  artist: Manal O
+  art_year: 2021
+  tags: []
+  weapon_line:
+    - Steel Chain
+  alt_art_of: 836ce42e15a44974a82d9731dfa2950e
+  wants_keywords:
+    - Steel Chain
+  text_lines_count: 5
 - name: American Arm Stretch
   db_uuid: 735186ddfc59430fa27c34c1558162f1
+  srg_url: https://supershowthegame.com/product/18-american-arm-stretch/
   srgpc_url: https://www.srgpc.net/cards/18/american-arm-stretch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25382,6 +25443,7 @@
   text_lines_count: 7
 - name: Back Bender
   db_uuid: 5166d51c90274d9d8ed02dcf0c70a92b
+  srg_url: https://supershowthegame.com/product/18-back-bender/
   srgpc_url: https://www.srgpc.net/cards/18/back-bender/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25394,18 +25456,22 @@
   text_lines_count: 3
 - name: Behind-the-Back Choke
   db_uuid: 9ce1ebeb67c04dacb3b976d0514d3a42
+  srg_url: https://supershowthegame.com/product/18-behind-the-back-choke/
   srgpc_url: https://www.srgpc.net/cards/18/behind-the-back-choke/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: If you have another Submission in play, look at the top 3 cards of your opponent's deck, you may flip any number of them, put the others back on top in any order.
+  card_text: If you have another Submission in play, look at the top 3 cards of your opponent's deck. You may flip any number of them, put the others back on top in any order.
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
   text_lines_count: 5
 - name: Berserker Dragon Rack
   db_uuid: 70d0fcda73894f7ebc517ef911523c48
+  srg_url: https://supershowthegame.com/product/18-berserker-drago-rack-non-miso/
   srgpc_url: https://www.srgpc.net/cards/18/berserker-dragon-rack/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25418,6 +25484,7 @@
   text_lines_count: 2
 - name: Blind Tag
   db_uuid: be5533b00b8742ac97bac23f20edd19a
+  srg_url: https://supershowthegame.com/product/18-blind-tag/
   srgpc_url: https://www.srgpc.net/cards/18/blind-tag/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25428,8 +25495,21 @@
   art_year: 2019
   tags: []
   text_lines_count: 4
+- name: Blind Tag (ALT-1)
+  db_uuid: 976881d3f67549c88338244ac3ea8812
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: If you have another Follow Up in play, your Tag Team partner may play a Lead or Follow Up this turn.
+  artist: Michael Denoya
+  art_year: 2020
+  tags: []
+  alt_art_of: be5533b00b8742ac97bac23f20edd19a
+  text_lines_count: 4
 - name: Body Crush (V1)
   db_uuid: 6096704f4338401c8652a3746505155a
+  srg_url: https://supershowthegame.com/product/18-body-crush/
   srgpc_url: https://www.srgpc.net/cards/18/body-crush/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25447,10 +25527,13 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Submission in play your next turn roll is +2. If this match has no disqualifications, your next turn roll is +1.
+  artist: Juan Pablo Massa
+  art_year: 2025
   tags: []
   text_lines_count: 5
 - name: Board, Pillage, Plunder!
   db_uuid: 393d3ddb280749519027c181bfcbb4d3
+  srg_url: https://supershowthegame.com/product/18-board-pillage-plunder/
   srgpc_url: https://www.srgpc.net/cards/18/raid-pillage-plunder/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25465,6 +25548,7 @@
   text_lines_count: 5
 - name: Body Stretch (V1)
   db_uuid: 70a3f3159eaa469fb5801bd4c7c45195
+  srg_url: https://supershowthegame.com/product/18-body-stretch/
   srgpc_url: https://www.srgpc.net/cards/18/body-stretch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25482,10 +25566,13 @@
   play_order: Followup
   deck_card_number: 18
   card_text: Your next turn roll is +1 for each Submission you have in play.
+  artist: Lada
+  art_year: 2025
   tags: []
   text_lines_count: 3
 - name: Choke Hold
   db_uuid: 9731cdb78db74098a21fde5f6041bab1
+  srg_url: https://supershowthegame.com/product/18-choke-hold/
   srgpc_url: https://www.srgpc.net/cards/18/choke-hold/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25498,6 +25585,7 @@
   text_lines_count: 2
 - name: Clutching Stomps
   db_uuid: e617633b735f4395a9f05f4ed61fe3c2
+  srg_url: https://supershowthegame.com/product/18-clutching-stomps/
   srgpc_url: https://www.srgpc.net/cards/18/clutching-stomps/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25510,6 +25598,7 @@
   text_lines_count: 3
 - name: Cravate
   db_uuid: ab7a4ce2470645e1878bb70d3dc34d71
+  srg_url: https://supershowthegame.com/product/18-cravate/
   srgpc_url: https://www.srgpc.net/cards/18/cravate/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25533,9 +25622,23 @@
   art_year: 2018
   tags: []
   text_lines_count: 3
+- name: Dragon Leg Lock (ALT-1)
+  db_uuid: 1af28c8ea9024c4dac190f422c10ace4
+  srg_url: https://supershowthegame.com/product/18-dragon-leg-lock-2/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: If you have another Follow Up in play, your opponent buries 1 card in their hand.
+  artist: C.J. Sparra
+  art_year: 2021
+  tags: []
+  alt_art_of: c3804dbe611b43a0b85c7c5a7694857e
+  text_lines_count: 3
 - name: Feeling Dangerous (V1)
   db_uuid: 70bc7806864a424fa99a21177c8d5b06
   spotlight: true
+  srg_url: https://supershowthegame.com/product/18-feeling-dangerous/
   srgpc_url: https://www.srgpc.net/cards/18/feeling-dangerous/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25575,8 +25678,22 @@
   art_year: 2021
   tags: []
   text_lines_count: 2
+- name: Figure-4 Leg Lock (ALT-1)
+  db_uuid: 66b4975a61de4f8396bf617a8e483a07
+  srg_url: https://supershowthegame.com/product/18-figure-4-leg-lock/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 18
+  card_text: Your next turn roll is +1 for each Lead your opponent has in play.
+  artist: Michael Denoya
+  art_year: 2023
+  tags: []
+  alt_art_of: db40d60bfeb44e4aa95b7c1725197097
+  text_lines_count: 2
 - name: Finger Lock
   db_uuid: faee5d7df96249cfacccc246d0b37e4a
+  srg_url: https://supershowthegame.com/product/18-finger-lock/
   srgpc_url: https://www.srgpc.net/cards/18/finger-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25589,6 +25706,7 @@
   text_lines_count: 2
 - name: Fish Hook
   db_uuid: f82a79cf664e45d9986a2a45d936789f
+  srg_url: https://supershowthegame.com/product/18-fish-hook/
   srgpc_url: https://www.srgpc.net/cards/18/fish-hook/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25610,10 +25728,13 @@
   card_text: 'If you have another Submission in play your opponent''s next turn roll is -2.
 
     If you are a Tag Team or Trio, your next turn roll is +2.'
+  artist: Michael Denoya
+  art_year: 2023
   tags: []
   text_lines_count: 5
 - name: Flying Head Scissors (Agility)
   db_uuid: ee70e768f539477eb5af803fcd28d8b6
+  srg_url: https://supershowthegame.com/product/18-flying-head-scissors-2/
   srgpc_url: https://www.srgpc.net/cards/18/flying-head-scissors/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25630,18 +25751,22 @@
   text_lines_count: 5
 - name: Fog Breaker
   db_uuid: e4ac685647b3430a825f97deea9c7457
+  srg_url: https://supershowthegame.com/product/18-fog-breaker/
   srgpc_url: https://www.srgpc.net/cards/18/fog-breaker/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: Cannot be stopped by "Rejected".  If you have another Follow Up in play, draw 1 card.
+  card_text: 'Cannot be stopped by "Rejected."
+
+    If you have another Follow Up in play, draw 1 card.'
   artist: Juan Pablo Massa
   art_year: 2020
   tags: []
   text_lines_count: 3
 - name: Half Nelson Headlock
   db_uuid: a35050be02f74b8d88cae4d650cd0067
+  srg_url: https://supershowthegame.com/product/18-half-nelson-headlock/
   srgpc_url: https://www.srgpc.net/cards/18/half-nelson-headlock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25654,6 +25779,7 @@
   text_lines_count: 4
 - name: Hanging Headlock
   db_uuid: 2ac63c6211324b24947736cdfad2005a
+  srg_url: https://supershowthegame.com/product/18-hanging-headlock/
   srgpc_url: https://www.srgpc.net/cards/18/hanging-headlock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25667,6 +25793,7 @@
   text_lines_count: 2
 - name: Head Crunch
   db_uuid: 4bdf6a555cf548f2a62dc2aaf16dc404
+  srg_url: https://supershowthegame.com/product/18-head-crunch/
   srgpc_url: https://www.srgpc.net/cards/18/head-crunch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25679,6 +25806,7 @@
   text_lines_count: 3
 - name: High Impact Face-Off (Submission)
   db_uuid: 18eac3ff8b8a41d888e4112df04b4999
+  srg_url: https://supershowthegame.com/product/18-high-impact-face-off/
   srgpc_url: https://www.srgpc.net/cards/18/high-impact-face-off/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25701,6 +25829,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have a Follow Up in play, add 1 Stop from your discard pile to your hand.
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 2
     - Old School Wave 3
@@ -25712,7 +25842,9 @@
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: If you have 2 other Follow Ups in play, shuffle 2 cards from your discard pile into your deck and draw 2 cards.
+  card_text: If you have 2 other Follow Ups in play, shuffle 2 cards from your discard pile into your deck, and draw 2 cards.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 4
@@ -25724,6 +25856,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have a Follow Up in play, look at your opponent's hand.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   text_lines_count: 2
@@ -25747,21 +25881,27 @@
   play_order: Followup
   deck_card_number: 18
   card_text: Your next turn roll is +1 for each Stop in play.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 2
 - name: King's Wrench
   db_uuid: 0df1a55f54e54ba9a9e5005a7caafcd5
+  srg_url: https://supershowthegame.com/product/18-kings-wrench/
   srgpc_url: https://www.srgpc.net/cards/18/kings-wrench/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
   card_text: If your opponent has a Stop in play, draw 2 cards.
+  artist: Manal O
+  art_year: 2022
   tags: []
   text_lines_count: 2
 - name: Legendary Triangle
   db_uuid: 9583e4cd3d7c41dabb2feec49c999293
+  srg_url: https://supershowthegame.com/product/18-legendary-triangle/
   srgpc_url: https://www.srgpc.net/cards/18/legendary-triangle/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25774,6 +25914,7 @@
   text_lines_count: 3
 - name: Leveling Back Up
   db_uuid: 3b09e27af2014de3b3007a8610655999
+  srg_url: https://supershowthegame.com/product/18-leveling-back-up/
   srgpc_url: https://www.srgpc.net/cards/18/leveling-back-up/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25805,11 +25946,14 @@
   play_order: Followup
   deck_card_number: 18
   card_text: Draw 1 card for each Stop you have in play.
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   text_lines_count: 2
 - name: Mop Twist Clutch
   db_uuid: 526e5935f2ef4d9aa25cbeb8c57c4547
+  srg_url: https://supershowthegame.com/product/18-mop-twist-clutch/
   srgpc_url: https://www.srgpc.net/cards/18/mop-twist-clutch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25822,6 +25966,7 @@
   text_lines_count: 4
 - name: Neck Burner
   db_uuid: 508c6aeeb79d4bcb9b029f2b52b6418f
+  srg_url: https://supershowthegame.com/product/18-neck-burner/
   srgpc_url: https://www.srgpc.net/cards/18/neck-burner/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25830,10 +25975,13 @@
   card_text: 'Your opponent flips 1 card for each Submission you have in play.
 
     You may bury 1 card in your opponent''s discard pile.'
+  artist: Kieran Squires
+  art_year: 2023
   tags: []
   text_lines_count: 4
 - name: Over The Top Choke
   db_uuid: df15a1077d714fdc93f2c89cb1b9aa46
+  srg_url: https://supershowthegame.com/product/18-over-the-top-choke/
   srgpc_url: https://www.srgpc.net/cards/18/over-the-top-choke/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25846,6 +25994,7 @@
   text_lines_count: 3
 - name: Pasture Bedtime (Technique)
   db_uuid: c0ae3aadac0d484faa56658714b65491
+  srg_url: https://supershowthegame.com/product/18-pasture-bed-time/
   srgpc_url: https://www.srgpc.net/cards/18/pasture-bedtime/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25862,6 +26011,7 @@
   text_lines_count: 5
 - name: Peg Leg Shanghai
   db_uuid: 4742bc528df74d14902420fc4b8a1c1c
+  srg_url: https://supershowthegame.com/product/18-peg-leg-shanghai/
   srgpc_url: https://www.srgpc.net/cards/18/peg-leg-shanghai/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25876,6 +26026,7 @@
   text_lines_count: 5
 - name: Pretzel Knot
   db_uuid: ae58fc2975ff4361aae77532ea0b5225
+  srg_url: https://supershowthegame.com/product/18-pretzel-knot/
   srgpc_url: https://www.srgpc.net/cards/18/pretzel-knot/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25888,6 +26039,7 @@
   text_lines_count: 3
 - name: Repeating Stomps
   db_uuid: 329f74c3a88b44298ef4ff45955f0873
+  srg_url: https://supershowthegame.com/product/18-repeating-stomps/
   srgpc_url: https://www.srgpc.net/cards/18/repeating-stomps/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25916,7 +26068,8 @@
   text_lines_count: 5
 - name: Rest Hold (V1)
   db_uuid: 974603edacbe44ad9c3091022849fd08
-  srgpc_url: https://www.srgpc.net/cards/18/rest-hold-2/
+  srg_url: https://supershowthegame.com/product/18-rest-hold/
+  srgpc_url: https://www.srgpc.net/cards/18/rest-hold/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
@@ -25928,6 +26081,8 @@
   text_lines_count: 3
 - name: Rest Hold (V2)
   db_uuid: 0ccedd94e240407b8abba007d34e70f3
+  srg_url: https://supershowthegame.com/product/18-rest-hold-2/
+  srgpc_url: https://www.srgpc.net/cards/18/rest-hold-2/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
@@ -25939,6 +26094,7 @@
   text_lines_count: 2
 - name: Ride The Ropes
   db_uuid: 41d2afd6ed894674a4fab0b3301b17f2
+  srg_url: https://supershowthegame.com/product/18-ride-the-ropes/
   srgpc_url: https://www.srgpc.net/cards/18/ride-the-ropes/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25951,6 +26107,7 @@
   text_lines_count: 3
 - name: Rolling Leg Lock
   db_uuid: 6b7f064321d64e158e9c1802579ea102
+  srg_url: https://supershowthegame.com/product/18-rolling-leg-lock/
   srgpc_url: https://www.srgpc.net/cards/18/rolling-leg-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -25963,12 +26120,13 @@
   text_lines_count: 3
 - name: Rope Choke (Submission)
   db_uuid: ee379d4a00a049d5afe366eea5d593c2
+  srg_url: https://supershowthegame.com/product/18-rope-choke/
   srgpc_url: https://www.srgpc.net/cards/18/rope-choke/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: 'Stop "The 718".
+  card_text: 'Stop "The 718."
 
     Draw 1 card for each Follow Up you have in play.'
   artist: C.J. Sparra
@@ -25994,6 +26152,7 @@
   text_lines_count: 4
 - name: Sheep And Cat Stretch
   db_uuid: fe541f43f10f4bf69efb2493c163be07
+  srg_url: https://supershowthegame.com/product/18-sheep-and-cat-stretch/
   srgpc_url: https://www.srgpc.net/cards/18/sheep-and-cat-stretch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26006,6 +26165,7 @@
   text_lines_count: 3
 - name: Sleeper Hold
   db_uuid: 7e232d4350c44522a1a28c211b5e2903
+  srg_url: https://supershowthegame.com/product/18-sleeper-hold/
   srgpc_url: https://www.srgpc.net/cards/18/sleeper-hold/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26018,6 +26178,7 @@
   text_lines_count: 2
 - name: Soaring Surfing Hold
   db_uuid: b31218ee2ad3439d9b760f3b3f586bcb
+  srg_url: https://supershowthegame.com/product/18-soaring-surfing-hold/
   srgpc_url: https://www.srgpc.net/cards/18/soaring-surfing-hold/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26030,6 +26191,7 @@
   text_lines_count: 3
 - name: Soup'r Angled Crab
   db_uuid: f42eb6454c7e41b089ba563fdd333ab5
+  srg_url: https://supershowthegame.com/product/18-soupr-angled-crab/
   srgpc_url: https://www.srgpc.net/cards/18/soupr-angled-crab/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26042,6 +26204,7 @@
   text_lines_count: 3
 - name: Spinning Head Twist
   db_uuid: deca348de3fc4b69b8e80de86c708ce8
+  srg_url: https://supershowthegame.com/product/18-spinning-head-twist/
   srgpc_url: https://www.srgpc.net/cards/18/spinning-head-twist/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26054,6 +26217,7 @@
   text_lines_count: 3
 - name: Straddle Over The Top Rope
   db_uuid: 786000894c2b469dbd7f04148a6a7e5d
+  srg_url: https://supershowthegame.com/product/18-stradle-over-the-top-rope/
   srgpc_url: https://www.srgpc.net/cards/18/straddle-over-the-top-rope/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26082,22 +26246,26 @@
   text_lines_count: 3
 - name: Strong Island Tabletop Clutch
   db_uuid: 9677ed825ce8429ba9ee4d2f48cbc06b
+  srg_url: https://supershowthegame.com/product/18-strong-island-tabletop-clutch/
   srgpc_url: https://www.srgpc.net/cards/18/strong-island-tabletop-clutch/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
   card_text: Draw 1 card for each Lead your opponent has in play.
+  artist: Neil Daryl Osorio
+  art_year: 2024
   tags: []
   text_lines_count: 2
 - name: Surfboard Kick
   db_uuid: 638513ebcbc24b1aa663cca7185f01c2
+  srg_url: https://supershowthegame.com/product/18-surfboard-kick/
   srgpc_url: https://www.srgpc.net/cards/18/surfboard-kick/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
-  card_text: 'Stop "The 718".
+  card_text: 'Stop "The 718."
 
     Bury 1 card in your hand for each Follow Up you have in play.'
   artist: Arnav Panda
@@ -26107,6 +26275,7 @@
   text_lines_count: 3
 - name: Surfboard Stretch
   db_uuid: 15ad488671a040729c857ff349606e66
+  srg_url: https://supershowthegame.com/product/18-surfboard-stretch/
   srgpc_url: https://www.srgpc.net/cards/18/surfboard-stretch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26121,6 +26290,7 @@
   text_lines_count: 2
 - name: Swinging Full Nelson
   db_uuid: 93bebf246f1d403dad1ed4db2c6a38e7
+  srg_url: https://supershowthegame.com/product/18-swinging-full-nelson/
   srgpc_url: https://www.srgpc.net/cards/18/swinging-full-nelson/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26133,6 +26303,7 @@
   text_lines_count: 3
 - name: The Final Dungeon Lock
   db_uuid: 7813b9372f5f48b6ba725303efa36013
+  srg_url: https://supershowthegame.com/product/18-the-final-dungeon-lock/
   srgpc_url: https://www.srgpc.net/cards/18/the-final-dungeon-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26161,6 +26332,7 @@
   text_lines_count: 4
 - name: Torture Rack Backbreaker
   db_uuid: f745e63f7ce24c788cfefaf128db3abc
+  srg_url: https://supershowthegame.com/product/18-torture-rack-back-breaker/
   srgpc_url: https://www.srgpc.net/cards/18/torture-rack-backbreaker/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26173,6 +26345,7 @@
   text_lines_count: 2
 - name: Trap In The Trash Can
   db_uuid: dd564b05c934403aa1bef4e293343267
+  srg_url: https://supershowthegame.com/product/18-trap-in-the-trashcan/
   srgpc_url: https://www.srgpc.net/cards/18/trap-in-the-trash-can/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26187,6 +26360,7 @@
   text_lines_count: 4
 - name: Trap In The Turnbuckle
   db_uuid: 778bbbddf05e451ea54eeba0b8900581
+  srg_url: https://supershowthegame.com/product/18-trap-in-the-turnbuckle/
   srgpc_url: https://www.srgpc.net/cards/18/trap-in-the-turnbuckle/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26202,6 +26376,7 @@
   text_lines_count: 5
 - name: Trap With The Cage Door (Technique)
   db_uuid: d2ee7f06ecb5438381bd019c3638ecc6
+  srg_url: https://supershowthegame.com/product/18-trap-with-the-cage-door/
   srgpc_url: https://www.srgpc.net/cards/18/trap-with-the-cage-door/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26218,6 +26393,7 @@
   text_lines_count: 5
 - name: Tree Of Woe
   db_uuid: 247289d34ac84cffa3eaff7dcaaae616
+  srg_url: https://supershowthegame.com/product/18-tree-of-woe/
   srgpc_url: https://www.srgpc.net/cards/18/tree-of-woe/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26232,6 +26408,7 @@
   text_lines_count: 3
 - name: Work The Leg
   db_uuid: f07e65b8ff3c4dbb86eebe0419ef192b
+  srg_url: https://supershowthegame.com/product/18-work-the-leg/
   srgpc_url: https://www.srgpc.net/cards/18/work-the-leg/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26244,6 +26421,7 @@
   text_lines_count: 3
 - name: Work, Trashman, Work
   db_uuid: c4ed84178c9e4266871eede4d18174b1
+  srg_url: https://supershowthegame.com/product/18-work-trashman-work/
   srgpc_url: https://www.srgpc.net/cards/18/work-trashman-work/
   card_type: MainDeckCard
   atk_type: Submission
@@ -26256,6 +26434,7 @@
   text_lines_count: 3
 - name: Working On The Knee (V1)
   db_uuid: 034ffd96fca043c9b52b5438c6614091
+  srg_url: https://supershowthegame.com/product/18-working-on-the-knee/
   srgpc_url: https://www.srgpc.net/cards/18/working-on-the-knee/
   card_type: MainDeckCard
   atk_type: Submission
@@ -117513,6 +117692,7 @@
   text_lines_count: 6
 - name: I'll Beat You To Death
   db_uuid: 6c7549598f4a4f2299d98dd6c1cd82d3
+  srg_url: https://supershowthegame.com/product/18-ill-beat-you-to-death/
   srgpc_url: https://www.srgpc.net/cards/18/ill-beat-you-to-death/
   card_type: MainDeckCard
   atk_type: Submission
@@ -117521,6 +117701,8 @@
   card_text: 'If you have another Submission or Follow Up in play, your next turn roll is +1.
 
     Your opponent''s Submissions with "If Stopped" in the text have blanked text.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
   text_lines_count: 6
 - name: Death Shooter
@@ -117530,6 +117712,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: If you have another Submission in play, draw 1 card or add 1 Submission from your discard pile to your hand.
+  artist: Neil Daryl Osorio
+  art_year: 2026
   tags: []
   text_lines_count: 4
 - name: Breather Hold
@@ -117554,9 +117738,11 @@
   deck_card_number: 18
   card_text: 'If you have another Follow Up in play, draw 1 card.
 
-    Stop "Apocalypse".
+    Stop "Apocalypse."
 
     "Apocalypse" has blank text.'
+  artist: Juan Pablo Massa
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -117569,6 +117755,8 @@
   play_order: Followup
   deck_card_number: 18
   card_text: Draw 1 card for each Stop your opponent has in play.
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   text_lines_count: 2
 - name: Light The Table On Fire
@@ -117582,6 +117770,8 @@
   card_text: 'Flip 2 cards for each Follow Up you have in play.
 
     Add 1 card with "Table" in the name from your discard pile to your hand.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   weapon_line:
     - Table
@@ -117613,6 +117803,8 @@
   card_text: 'If you have another Submission in play, shuffle 1 Submission from your discard pile into your deck and draw 1 card.
 
     If you have "Reverse Hold" in play, your Finish rolls are +1.'
+  artist: Kieran Squires
+  art_year: 2024
   tags: []
   text_lines_count: 6
 - name: Chest Buster
@@ -119346,6 +119538,8 @@
   card_text: 'If you have another card with "Barbed Wire" in the name, look at the top 3 cards of your deck, add 1 to your hand, put the others on the top or bottom of your deck in any order.
 
     Reveal the top card of your deck: If it has "Barbed Wire" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Barbed Wire
@@ -120801,6 +120995,8 @@
   card_text: 'If you have another Follow Up in play, discard 1 card your opponent has in play.
 
     If your opponent hit a Strike this turn, stop any Strike.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -130991,12 +131187,15 @@
   text_lines_count: 8
 - name: High Sea's Heel Hold
   db_uuid: fa3ba4b9aebf4c54bb58a0b2a3d677a0
+  srg_url: https://supershowthegame.com/product/18-high-seas-heel-hold-captain-con-promo-card/
   srgpc_url: https://www.srgpc.net/cards/18/high-seas-heel-hold/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Followup
   deck_card_number: 18
   card_text: For each Submission you have in play, choose up to 1 non-Finish card in your opponent's discard pile and put it into play.
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   text_lines_count: 4
 - name: Master Stretch

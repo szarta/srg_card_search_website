@@ -34688,11 +34688,13 @@
   card_text: 'Stop any Grapple.
 
     If either player has fewer than 4 cards in their hand, they draw 2 cards.'
+  art_year: 2026
   tags: []
   is_stop: true
   text_lines_count: 4
 - name: A Rabbit Out Of A Hat
   db_uuid: 56c451a5edc74d2caec72363e28fe1df
+  srg_url: https://supershowthegame.com/product/25-a-rabbit-out-of-a-hat/
   srgpc_url: https://www.srgpc.net/cards/25/a-rabbit-out-of-a-hat
   card_type: MainDeckCard
   atk_type: Strike
@@ -34719,6 +34721,8 @@
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     Bury 1 card in your discard pile.'
+  artist: Juan Pablo Massa
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 4
@@ -34739,6 +34743,7 @@
   text_lines_count: 4
 - name: Ax Kick
   db_uuid: 85acf559e7aa4924b82acd6028837015
+  srg_url: https://supershowthegame.com/product/25-ax-kick/
   srgpc_url: https://www.srgpc.net/cards/25/ax-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34754,6 +34759,7 @@
   text_lines_count: 3
 - name: Back Splash
   db_uuid: 0cf2fff11e27442394e16a17e83fb30d
+  srg_url: https://supershowthegame.com/product/25-back-splash/
   srgpc_url: https://www.srgpc.net/cards/25/back-splash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34776,6 +34782,8 @@
   card_text: 'Stop any Grapple.
 
     Reveal the top card of your deck: If it has "Baseball Bat" in the name, add that card to your hand, and you may re-roll your next turn roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Baseball Bat
@@ -34785,6 +34793,7 @@
   text_lines_count: 5
 - name: Bash In The Corner
   db_uuid: 42b81bfb4b6e408ba32e79dd3c09ad96
+  srg_url: https://supershowthegame.com/product/25-bash-in-the-corner/
   srgpc_url: https://www.srgpc.net/cards/25/bash-in-the-corner/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34800,14 +34809,14 @@
   text_lines_count: 3
 - name: Backlash With The Drumstick
   db_uuid: e3cf7a89aacd45269a2473e80f7e04d0
-  srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-kendo-stick-v2/
+  srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-drumstick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
   card_text: 'Stop any Grapple.
 
-    Randomly reveal 1 card in your hand; If that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
+    Randomly reveal 1 card in your hand: if that card has "Drumstick" in the name, bury 1 card in any player''s discard pile.'
   artist: Juan Pablo Massa
   art_year: 2024
   tags: []
@@ -34836,6 +34845,7 @@
   text_lines_count: 5
 - name: Backlash With The Ladder
   db_uuid: c74ab0024bfb41c2b0708763d2f382a4
+  srg_url: https://supershowthegame.com/product/25-backlash-with-the-ladder/
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-ladder/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34843,7 +34853,7 @@
   deck_card_number: 25
   card_text: 'If the Crowd Meter is 1 or greater, stop any Finish Grapple.
 
-    Draw 2 cards, discard 1 card your opponent has in play.'
+    Draw 2 cards. Discard 1 card your opponent has in play.'
   artist: Juan Pablo Massa
   art_year: 2019
   tags: []
@@ -34851,8 +34861,26 @@
     - Ladder
   is_stop: true
   text_lines_count: 4
+- name: Backlash With The Ladder (ALT-1)
+  db_uuid: ba0a06fc49594cda83b921939b7944bd
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: 'If the Crowd Meter is 1 or greater, stop any Finish Grapple.
+
+    Draw 2 cards. Discard 1 card your opponent has in play.'
+  artist: Manal O
+  art_year: 2020
+  tags: []
+  weapon_line:
+    - Ladder
+  alt_art_of: c74ab0024bfb41c2b0708763d2f382a4
+  is_stop: true
+  text_lines_count: 4
 - name: Backlash With The Pineapple
   db_uuid: a0d28bbe23ef46e9bbf6e54cba50ee35
+  srg_url: https://supershowthegame.com/product/25-backlash-with-the-pineapple/
   srgpc_url: https://www.srgpc.net/cards/25/backlash-with-the-pineapple/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34860,7 +34888,9 @@
   deck_card_number: 25
   card_text: 'If you have a card in play with "Pineapple" in the name, stop any Grapple.
 
-    Draw 2 cards, discard 1 card your opponent has in play.'
+    Draw 2 cards. Discard 1 card your opponent has in play.'
+  artist: Michael Denoya
+  art_year: 2021
   tags: []
   weapon_line:
     - Pineapple
@@ -34886,6 +34916,7 @@
   text_lines_count: 5
 - name: Burning Spear
   db_uuid: ec9867cfb1a3479e9b208d37706091de
+  srg_url: https://supershowthegame.com/product/25-burning-spear/
   srgpc_url: https://www.srgpc.net/cards/25/burning-spear/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34903,6 +34934,7 @@
   text_lines_count: 6
 - name: Butt Stomp
   db_uuid: 8d76d18c377342ac8004c88679ea87f4
+  srg_url: https://supershowthegame.com/product/25-butt-stomp/
   srgpc_url: https://www.srgpc.net/cards/25/butt-stomp/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34948,6 +34980,7 @@
   text_lines_count: 4
 - name: Double Ax Handle
   db_uuid: 33a3c902db094726b7fa706684831a8c
+  srg_url: https://supershowthegame.com/product/25-double-ax-handle/
   srgpc_url: https://www.srgpc.net/cards/25/double-ax-handle/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34963,6 +34996,7 @@
   text_lines_count: 3
 - name: Double Dropkick
   db_uuid: 93d23387cb9244a494310c617790054e
+  srg_url: https://supershowthegame.com/product/25-double-dropkick/
   srgpc_url: https://www.srgpc.net/cards/25/double-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -34976,12 +35010,13 @@
   text_lines_count: 2
 - name: Double Heel Kick
   db_uuid: df924e5962fc402088ee34a8e498c622
+  srg_url: https://supershowthegame.com/product/25-double-heel-kick/
   srgpc_url: https://www.srgpc.net/cards/25/double-heel-kick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
-  card_text: Stop any Finish Grapple even if it cannot be stopped.
+  card_text: Stop any Finish Grapple, even if it cannot be stopped.
   artist: Arnav Panda
   art_year: 2019
   tags: []
@@ -34989,12 +35024,13 @@
   text_lines_count: 2
 - name: Dragon Kick
   db_uuid: 45b8ed9716ed4dbebe85185b4fbfb52d
+  srg_url: https://supershowthegame.com/product/25-dragon-kick/
   srgpc_url: https://www.srgpc.net/cards/25/dragon-kick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
-  card_text: +1 to Technique
+  card_text: +1 to Technique.
   artist: Manish
   art_year: 2019
   tags: []
@@ -35006,13 +35042,14 @@
   atk_type: Strike
   play_order: Lead
   deck_card_number: 25
-  card_text: +1 to Strike
+  card_text: +1 to Strike.
   artist: Ahmed Rashad
   art_year: 2020
   tags: []
   text_lines_count: 1
 - name: Dropkick
   db_uuid: 1541769e71fa45da97417b60a5d207c3
+  srg_url: https://supershowthegame.com/product/25-dropkick/
   srgpc_url: https://www.srgpc.net/cards/25/dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35025,8 +35062,34 @@
     - Old School Wave 1
   is_stop: true
   text_lines_count: 1
+- name: Dropkick (ALT-3)
+  db_uuid: 8b1c349a1ca045e2bdee32b28c85c899
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: Stop any Grapple card.
+  art_year: 2021
+  tags: []
+  alt_art_of: 1541769e71fa45da97417b60a5d207c3
+  is_stop: true
+  text_lines_count: 1
+- name: Dropkick (ALT-2)
+  db_uuid: 5b7c7de0ee8f4b28ade4a7db62b59157
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: Stop any Grapple card.
+  artist: Ed Taub
+  art_year: 2020
+  tags: []
+  alt_art_of: 1541769e71fa45da97417b60a5d207c3
+  is_stop: true
+  text_lines_count: 1
 - name: Elbow To The Face
   db_uuid: 8d55705bf5c9439f90a199405c5c3875
+  srg_url: https://supershowthegame.com/product/25-elbow-to-the-face/
   srgpc_url: https://www.srgpc.net/cards/25/elbow-to-the-face/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35042,6 +35105,7 @@
   text_lines_count: 3
 - name: Gamengiri
   db_uuid: 098b843196b3432a84a4c4b184df905e
+  srg_url: https://supershowthegame.com/product/25-gamengiri/
   srgpc_url: https://www.srgpc.net/cards/25/gamengiri/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35050,6 +35114,8 @@
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     You may re-roll your next turn roll.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 1
     - Old School Wave 2
@@ -35057,7 +35123,7 @@
   text_lines_count: 3
 - name: Head Stomp (V1)
   db_uuid: 1b911719eecb49e7ae10343b3ab1c913
-  srgpc_url: https://www.srgpc.net/cards/25/head-stomp-v2/
+  srgpc_url: https://www.srgpc.net/cards/25/head-stomp/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -35069,6 +35135,8 @@
   text_lines_count: 1
 - name: Head Stomp (V2)
   db_uuid: 3c1c9f7c51b740039ac7d76e7a32693c
+  srg_url: https://supershowthegame.com/product/25-head-stomp/
+  srgpc_url: https://www.srgpc.net/cards/25/head-stomp-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -35083,6 +35151,7 @@
   text_lines_count: 2
 - name: Leg Lariat (#25)
   db_uuid: ce07a294014844098cf4481ef341d651
+  srg_url: https://supershowthegame.com/product/25-leg-lariat/
   srgpc_url: https://www.srgpc.net/cards/25/leg-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35100,6 +35169,7 @@
   text_lines_count: 3
 - name: Lightning Kick
   db_uuid: 0cdae6f6c84d4799913c57feeda9a721
+  srg_url: https://supershowthegame.com/product/25-lightning-kick/
   srgpc_url: https://www.srgpc.net/cards/25/lightning-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35115,6 +35185,7 @@
   text_lines_count: 3
 - name: Lightning Lariat
   db_uuid: 2c077ae88e5a4c69abeb0683c764036c
+  srg_url: https://supershowthegame.com/product/25-lightning-lariat/
   srgpc_url: https://www.srgpc.net/cards/25/lightning-lariat/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35130,6 +35201,7 @@
   text_lines_count: 4
 - name: Low Blow
   db_uuid: c1f4280f169e4862b166f6f47d4acd2e
+  srg_url: https://supershowthegame.com/product/25-low-blow/
   srgpc_url: https://www.srgpc.net/cards/25/low-blow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35141,8 +35213,21 @@
   tags:
     - Old School Wave 1
   text_lines_count: 1
+- name: Low Blow (ALT-1)
+  db_uuid: 71df4a184e2849eb9915012fa535cbaa
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Lead
+  deck_card_number: 25
+  card_text: Your opponent's Gimmick is blank.
+  artist: Arnav Panda
+  art_year: 2021
+  tags: []
+  alt_art_of: c1f4280f169e4862b166f6f47d4acd2e
+  text_lines_count: 1
 - name: Lunge Punch
   db_uuid: c4eafe4f020a4014be35ac77d34a14f1
+  srg_url: https://supershowthegame.com/product/25-lunge-punch/
   srgpc_url: https://www.srgpc.net/cards/25/lunge-punch/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35158,6 +35243,7 @@
   text_lines_count: 4
 - name: Mayhem Maul
   db_uuid: d908d9173f934beb844d9540b1f0087b
+  srg_url: https://supershowthegame.com/product/25-mayhem-maul/
   srgpc_url: https://www.srgpc.net/cards/25/mayhem-maul/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35198,6 +35284,8 @@
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Discard 1 card your opponent has in play.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
@@ -35212,12 +35300,15 @@
   card_text: 'Stop any Grapple.
 
     Each player''s maximum handsize is -1.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
   text_lines_count: 3
 - name: On Deck
   db_uuid: aaeb5a4b70824b87bce940cdacb6ba0e
+  srg_url: https://supershowthegame.com/product/25-on-deck/
   srgpc_url: https://www.srgpc.net/cards/25/on-deck/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35235,6 +35326,7 @@
   text_lines_count: 4
 - name: Pele Kick
   db_uuid: 6634fece29dd453b8c3355a821fc9a36
+  srg_url: https://supershowthegame.com/product/25-pele-kick/
   srgpc_url: https://www.srgpc.net/cards/25/pele-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35250,6 +35342,7 @@
   text_lines_count: 3
 - name: Pop Up Dropkick
   db_uuid: 704880b404a34f208c3c0f487a8bf0cf
+  srg_url: https://supershowthegame.com/product/25-pop-up-dropkick/
   srgpc_url: https://www.srgpc.net/cards/25/pop-up-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35263,6 +35356,7 @@
   text_lines_count: 3
 - name: Roaring Elbow
   db_uuid: 9c30906a4adc4c9db0c20ac56095c486
+  srg_url: https://supershowthegame.com/product/25-roaring-elbow/
   srgpc_url: https://www.srgpc.net/cards/25/roaring-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35278,6 +35372,7 @@
   text_lines_count: 4
 - name: Running Knee Strikes
   db_uuid: 0092eefa61d14fc0ae3038f9ff2b84eb
+  srg_url: https://supershowthegame.com/product/25-running-knees-strike/
   srgpc_url: https://www.srgpc.net/cards/25/running-knee-strikes/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35295,6 +35390,7 @@
   text_lines_count: 3
 - name: Shotgun Kick
   db_uuid: 7b9a65cc871e43da941d8a30f01113cb
+  srg_url: https://supershowthegame.com/product/25-shotgun-kick/
   srgpc_url: https://www.srgpc.net/cards/25/shotgun-kick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35310,6 +35406,7 @@
   text_lines_count: 3
 - name: Skull-Crushing Knee
   db_uuid: 7d13b92f22de49d197e2687e7c704ea8
+  srg_url: https://supershowthegame.com/product/25-skull-crushing-knee/
   srgpc_url: https://www.srgpc.net/cards/25/skull-crushing-knee/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35323,6 +35420,7 @@
   text_lines_count: 4
 - name: Spinning Elbow
   db_uuid: a0880cf81bac4707b2a75c56890d2d1a
+  srg_url: https://supershowthegame.com/product/25-spinning-elbow/
   srgpc_url: https://www.srgpc.net/cards/25/spinning-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35338,6 +35436,7 @@
   text_lines_count: 2
 - name: Springboard Moonsault
   db_uuid: b6bfc307fe29475aa561ba8c7094ffa4
+  srg_url: https://supershowthegame.com/product/25-springboard-moonsault/
   srgpc_url: https://www.srgpc.net/cards/25/springboard-moonsault/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35353,6 +35452,7 @@
   text_lines_count: 4
 - name: Stalling Dropkick
   db_uuid: 61563cf784844717bb8b6941eb2403aa
+  srg_url: https://supershowthegame.com/product/25-stalling-dropkick/
   srgpc_url: https://www.srgpc.net/cards/25/stalling-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35370,6 +35470,7 @@
   text_lines_count: 3
 - name: Strike A Pose, Snap A Selfie
   db_uuid: 829c591a0f1d4b358521ebcb9ae79c24
+  srg_url: https://supershowthegame.com/product/25-strike-a-pose-snap-a-selfie/
   srgpc_url: https://www.srgpc.net/cards/25/strike-a-pose-snap-a-selfie/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35393,11 +35494,14 @@
   card_text: 'Stop any Finish Grapple.
 
     Your next turn roll is +1.'
+  artist: Nunoh
+  art_year: 2014
   tags: []
   is_stop: true
   text_lines_count: 2
 - name: Superman Punch (V2)
   db_uuid: f57515122ed34b24a37096de183e1822
+  srg_url: https://supershowthegame.com/product/25-superman-punch/
   srgpc_url: https://www.srgpc.net/cards/25/superman-punch-v2/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35421,11 +35525,14 @@
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Your next turn roll is +2.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
 - name: Supersonic Slap (Strike)
   db_uuid: 3eeadbda73264d15badba997eda3dadc
+  srg_url: https://supershowthegame.com/product/25-supersonic-slap/
   srgpc_url: https://www.srgpc.net/cards/25/supersonic-slap/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35443,6 +35550,7 @@
   text_lines_count: 2
 - name: Swinging Double Axe Handle
   db_uuid: 2779b1cb80af4936be3dd155a5281329
+  srg_url: https://supershowthegame.com/product/25-swinging-double-axe-handle/
   srgpc_url: https://www.srgpc.net/cards/25/swinging-double-axe-handle/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35458,6 +35566,7 @@
   text_lines_count: 4
 - name: Tethered Knee Strike
   db_uuid: 33da147912be49ce85b59348b5d110d2
+  srg_url: https://supershowthegame.com/product/25-tethered-knee-strike/
   srgpc_url: https://www.srgpc.net/cards/25/tethered-knee-strike/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35473,6 +35582,7 @@
   text_lines_count: 5
 - name: Throat Chop
   db_uuid: 206f86d6c2d142e38ee895ea3235d383
+  srg_url: https://supershowthegame.com/product/25-throat-chop/
   srgpc_url: https://www.srgpc.net/cards/25/throat-chop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -35494,6 +35604,8 @@
   card_text: 'Stop any Grapple.
 
     Each player''s minimum handsize is +3.'
+  artist: Nomeat
+  art_year: 2023
   tags:
     - Old School Wave 2
     - Old School Wave 3
@@ -35518,7 +35630,8 @@
   text_lines_count: 4
 - name: Universal Dropkick (V1)
   db_uuid: c58b5c6d4561479c8c6ce8cf63344414
-  srgpc_url: https://www.srgpc.net/cards/25/universal-dropkick-v2/
+  srg_url: https://supershowthegame.com/product/25-universal-dropkick/
+  srgpc_url: https://www.srgpc.net/cards/25/universal-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -35533,6 +35646,8 @@
   text_lines_count: 5
 - name: Universal Dropkick (V2)
   db_uuid: 702d7d214a094197b193d34e4af7850c
+  srg_url: https://supershowthegame.com/product/25-universal-dropkick-2/
+  srgpc_url: https://www.srgpc.net/cards/25/universal-dropkick-v2/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Lead
@@ -35555,6 +35670,8 @@
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     Draw 1 card.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2024
   tags:
     - Super Lucha
   is_stop: true
@@ -116971,6 +117088,7 @@
   text_lines_count: 5
 - name: Simple Dropkick
   db_uuid: a206df7a223846d59bcfeb1c1ebc4eac
+  srg_url: https://supershowthegame.com/product/25-simple-drop-kick/
   srgpc_url: https://www.srgpc.net/cards/25/simple-dropkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -116979,6 +117097,8 @@
   card_text: 'Stop any Grapple.
 
     This card counts as 2 Lead Strikes in play.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
@@ -119940,12 +120060,15 @@
   card_text: 'Stop any Follow Up Grapple or Finish Grapple.
 
     This card cannot be moved from in play by your opponent''s effects.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Old School Wave 3
   is_stop: true
   text_lines_count: 5
 - name: Aviating Ladder-Sault
   db_uuid: eb9198d527394d678280f10ac8564b69
+  srg_url: https://supershowthegame.com/product/25-aviating-laddersault/
   srgpc_url: https://www.srgpc.net/cards/25/aviating-ladder-sault/
   card_type: MainDeckCard
   atk_type: Strike
@@ -119954,6 +120077,8 @@
   card_text: 'Stop any Follow Up Grapple.
 
     If you have "Set Up the Ladder" or "Ladder" in play, this card is also a Finish.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Ladder
@@ -119976,6 +120101,7 @@
   text_lines_count: 3
 - name: Double Elbow
   db_uuid: a258c7e8de07493a8f646384c8cd0127
+  srg_url: https://supershowthegame.com/product/25-double-elbow/
   srgpc_url: https://www.srgpc.net/cards/25/double-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -120003,7 +120129,6 @@
   text_lines_count: 4
 - name: Unchained Hammer Strike
   db_uuid: a9a7f26d9a97438a99cec4e1493de561
-  srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
   srgpc_url: https://www.srgpc.net/cards/25/unchained-hammer-strike/
   card_type: MainDeckCard
   atk_type: Strike
@@ -120012,6 +120137,8 @@
   card_text: 'If the Crowd Meter is 1 or greater, stop any Finish Grapple.
 
     Draw 2 cards. Shuffle 1 card from your discard pile into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags: []
   is_stop: true
   text_lines_count: 5
@@ -124785,12 +124912,15 @@
   card_text: 'Stop any Lead Grapple or Finish Grapple.
 
     Add 1 Follow Up Strike from your discard pile to your hand.'
+  artist: Ridho Sarasdiyanto
+  art_year: 2025
   tags:
     - Super Lucha
   is_stop: true
   text_lines_count: 5
 - name: Guitar To Head
   db_uuid: 8817f1d6c9a44023a650d0bec9c93eff
+  srg_url: https://supershowthegame.com/product/25-guitar-to-the-head/
   srgpc_url: https://www.srgpc.net/cards/25/guitar-to-head/
   card_type: MainDeckCard
   atk_type: Strike
@@ -124799,6 +124929,8 @@
   card_text: 'Stop any Grapple.
 
     The Crowd Meter is considered -1 for all Stop text.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   is_stop: true
   text_lines_count: 3
@@ -126839,6 +126971,8 @@
     Reveal the bottom card of your deck:
 
     If it has "Wrapping Paper" in the name, add that card to your hand.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   weapon_line:
     - Holiday Wrapping Paper

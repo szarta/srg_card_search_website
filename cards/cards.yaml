@@ -89265,6 +89265,8 @@
   text_lines_count: 4
 - name: Guillotine Choke (Submission)
   db_uuid: 7f29f88e9e194e2faa1ac66a20d54dac
+  srg_url: https://supershowthegame.com/product/30-guillotine-choke/
+  srgpc_url: https://www.srgpc.net/cards/30/guillotine-choke/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -117674,6 +117676,7 @@
 - name: Sharpshooter (#30)
   db_uuid: dbfcd2fc470046ae9c39666d91a7958a
   srg_url: https://supershowthegame.com/product/30-sharpshooter/
+  srgpc_url: https://www.srgpc.net/cards/30/sharpshooter/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -117685,14 +117688,31 @@
     - Logoless
   related_cards: []
   text_lines_count: 2
+- name: Sharpshooter (#30) (ALT-1)
+  db_uuid: cb5269c4f26b413a9beb2c338f70aaca
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: If your Finish Roll is 7 or less it is +2.
+  artist: Juan Pablo Massa
+  art_year: 2018
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: dbfcd2fc470046ae9c39666d91a7958a
+  text_lines_count: 2
 - name: The Plot Twist
   db_uuid: 3994f5c4852b46f48b7f9af1827ff4fa
+  srg_url: https://supershowthegame.com/product/30-the-plot-twist/
   srgpc_url: https://www.srgpc.net/cards/30/the-plot-twist/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
   card_text: Copy the text of a card in your opponent's discard pile.
+  artist: Kieran Squires
+  art_year: 2022
   tags:
     - Logoless
   related_cards: []
@@ -120802,6 +120822,8 @@
   card_text: 'Your lowest printed skill is +4.
 
     If you have 2 cards in play with "Level" or "Dungeon" in the name: this card cannot be stopped by printed Finish cards and your opponent cannot prevent you from playing this card.'
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Logoless
   related_cards: []
@@ -120830,13 +120852,14 @@
   text_lines_count: 8
 - name: Crush With The Table
   db_uuid: 3e46783da4dc4c299b339d5a6a0cead7
-  srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
   srgpc_url: https://www.srgpc.net/cards/30/crush-with-the-table/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
   card_text: Your Grapple and Submission are +1 for each other card you have in play with "Table" in the name.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags:
     - Logoless
   weapon_line:
@@ -121297,7 +121320,9 @@
   deck_card_number: 30
   card_text: 'Choose Technique or Submission. If you roll that skill for your Finish roll, it is +3.
 
-    Reveal the top card of your deck: If it has "Barbed Wire" in the name, you may re-roll your Finish roll.'
+    Reveal the top card of your deck, if it has "Barbed Wire" in the name, you may re-roll your Finish roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -123512,6 +123537,7 @@
   text_lines_count: 5
 - name: Barbaric Bear Hug
   db_uuid: ca17e65212d548129b913267de30cf25
+  srg_url: https://supershowthegame.com/product/30-barbaric-bear-hug/
   srgpc_url: https://www.srgpc.net/cards/30/barbaric-bear-hug/
   card_type: MainDeckCard
   atk_type: Submission
@@ -123530,6 +123556,7 @@
   text_lines_count: 6
 - name: Camel Clutch
   db_uuid: f4521408b3904cffb867467aedf2c436
+  srg_url: https://supershowthegame.com/product/30-camel-clutch/
   srgpc_url: https://www.srgpc.net/cards/30/camel-clutch/
   card_type: MainDeckCard
   atk_type: Submission
@@ -123546,7 +123573,45 @@
     - Logoless
   related_cards: []
   text_lines_count: 4
-- name: Crippling Crossface (Power)
+- name: Camel Clutch (ALT-1)
+  db_uuid: 523d0db25df541c4870e1b01d94a08ce
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Power
+
+    +1 to Submission
+
+    Your opponent buries 1 card in their hand.'
+  artist: Steven D. Fain
+  art_year: 2017
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: f4521408b3904cffb867467aedf2c436
+  text_lines_count: 4
+- name: Crippling Crossface (V1)
+  db_uuid: 2d6b48a49e764900802f38cfd4be6a66
+  srg_url: https://supershowthegame.com/product/30-crippling-crossface/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+1 to Technique
+
+    +1 to Submission
+
+    If you have 10 or more cards in your hand, your opponent gets 2 Breakout rolls this turn.'
+  artist: Lada
+  art_year: 2019
+  tags:
+    - Logoless
+  requirements:
+    - min_power: 8
+  related_cards: []
+  text_lines_count: 5
+- name: Crippling Crossface (V2)
   db_uuid: 444a4df533a9446e93210c38de3a8475
   srgpc_url: https://www.srgpc.net/cards/30/crippling-crossface
   card_type: MainDeckCard
@@ -123568,6 +123633,7 @@
   text_lines_count: 5
 - name: Crush With The Ring Step
   db_uuid: f5fe914f2af94600a78b15fc24afe3de
+  srg_url: https://supershowthegame.com/product/30-crush-with-the-ring-step/
   srgpc_url: https://www.srgpc.net/cards/30/crush-with-the-ring-step/
   card_type: MainDeckCard
   atk_type: Submission
@@ -123584,8 +123650,27 @@
   wants_keywords:
     - Ring Step
   text_lines_count: 4
+- name: Crush With The Ring Step (ALT-1)
+  db_uuid: b50bedd6e08d430eb3e289eefc6b42c9
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your Power and Submission are +1 for each other card you have in play with "Ring Step" in the name.
+  artist: Manal O
+  art_year: 2021
+  tags:
+    - Logoless
+  weapon_line:
+    - Ring Step
+  related_cards: []
+  alt_art_of: f5fe914f2af94600a78b15fc24afe3de
+  wants_keywords:
+    - Ring Step
+  text_lines_count: 4
 - name: Dangerous Ankle Lock
   db_uuid: 9bbba4b97458410d95dee1314459dfdf
+  srg_url: https://supershowthegame.com/product/30-dangerous-ankle-lock/
   srgpc_url: https://www.srgpc.net/cards/30/dangerous-ankle-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -123604,6 +123689,7 @@
   text_lines_count: 6
 - name: Figure Four Leg Lock
   db_uuid: e988b842ebd64ba7ab2bec40f4ffa54b
+  srg_url: https://supershowthegame.com/product/30-figure-four-leg-lock/
   srgpc_url: https://www.srgpc.net/cards/30/figure-four-leg-lock/
   card_type: MainDeckCard
   atk_type: Submission
@@ -123628,8 +123714,12 @@
     Draw 1 card.
 
     If your Finish roll is 6 or less, it is +2.'
+  artist: Val Tarroza
+  art_year: 2025
   tags:
     - Logoless
+  requirements:
+    - min_submission: 8
   related_cards: []
 - name: Carter Clutch (Technique)
   db_uuid: 1d1879b8859149399921fff5aac46895
@@ -123660,7 +123750,7 @@
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: Look at your opponent's hand, choose 2 cards and bury them.
+  card_text: Look at your opponent's hand. Choose 2 cards and bury them.
   artist: Nunoh
   art_year: 2014
   tags:
@@ -123714,6 +123804,7 @@
 - name: Sheepshooter (Submission)
   db_uuid: 1f5265c1f7074d908a08850ce3e542f6
   srg_url: https://supershowthegame.com/product/30-sheepshooter/
+  srgpc_url: https://www.srgpc.net/cards/30/sheepshooter/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
@@ -124801,12 +124892,15 @@
   text_lines_count: 7
 - name: FTL
   db_uuid: ee0defe517514f26860c5b695dbdd159
+  srg_url: https://supershowthegame.com/product/30-ftl/
   srgpc_url: https://www.srgpc.net/cards/30/ftl/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish
   deck_card_number: 30
-  card_text: Your opponent's Power, Technique, and Agility skills are -1.  Blank all Spotlights for the rest of the match.  If stopped, you lose the match via disqualification.
+  card_text: Your opponent's Power, Technique, and Agility skills are -1. Blank all Spotlights for the rest of the match. If stopped, you lose the match via disqualification.
+  artist: Neil Daryl Osorio
+  art_year: 2024
   tags:
     - Logoless
   related_cards: []
@@ -129083,6 +129177,8 @@
   play_order: Finish
   deck_card_number: 30
   card_text: Your Grapple and Submission are +1 for each other card you have in play with "Ladder" in the name.
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -130802,6 +130898,24 @@
   wants_keywords:
     - Steel Chain
   text_lines_count: 4
+- name: Super Steel Chain Hold (ALT-1)
+  db_uuid: 6d88d5709f924723b4c049651e571472
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: Your Technique and Submission are +1 for each other card you have in play with "Steel Chain" in the name.
+  artist: Michael Denoya
+  art_year: 2020
+  tags:
+    - Logoless
+  weapon_line:
+    - Steel Chain
+  related_cards: []
+  alt_art_of: 96825e75eabd468b9fb5630fad6ac474
+  wants_keywords:
+    - Steel Chain
+  text_lines_count: 4
 - name: Flying Through The Stars With The Sabers Of Light
   db_uuid: 2dfd268aaafc420d83e34055f7510eda
   srgpc_url: https://www.srgpc.net/29-flying-through-the-stars-with-the-sabers-of-light/
@@ -131119,6 +131233,8 @@
   text_lines_count: 4
 - name: Full Mounted Choke Hold
   db_uuid: 3bf76d23cafa4f228b3340ba9d5cb004
+  srg_url: https://supershowthegame.com/product/30-full-mounted-choke-hold/
+  srgpc_url: https://www.srgpc.net/cards/30/full-mounted-choke-hold/
   card_type: MainDeckCard
   atk_type: Submission
   play_order: Finish

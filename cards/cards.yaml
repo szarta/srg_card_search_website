@@ -4453,8 +4453,21 @@
   tags: []
 - name: Giant Swing
   db_uuid: 1567aeb20b0248478fb9844cc5a0d41c
-  srg_url: https://supershowthegame.com/product/batting-practice-with-aunt-cathy-bundle/
+  srg_url: https://supershowthegame.com/product/29-giant-swing/
   srgpc_url: https://www.srgpc.net/cards/29/giant-swing/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: +4 to Grapple
+  artist: Roval
+  art_year: 2020
+  tags:
+    - Logoless
+  related_cards: []
+  text_lines_count: 1
+- name: Giant Swing (ALT-1)
+  db_uuid: 3adf5355d34542bca287a9111f7f5a1f
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -4465,6 +4478,7 @@
   tags:
     - Logoless
   related_cards: []
+  alt_art_of: 1567aeb20b0248478fb9844cc5a0d41c
   text_lines_count: 1
 - name: Chip's Stable Leveling Up
   db_uuid: 07125f93c19f46db867e15900ce0ef88
@@ -54875,6 +54889,8 @@
   card_text: 'Each player buries 4 cards in their hand.
 
     +1 to all your skills.'
+  artist: Nunoh
+  art_year: 2014
   tags:
     - Logoless
   related_cards: []
@@ -120741,12 +120757,13 @@
   text_lines_count: 7
 - name: Slam Through The Table
   db_uuid: 25d85a61d8824d5cb63b6ef0baac7f00
-  srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
   card_text: Your Power and Grapple are +1 for each other card you have in play with "Table" in the name.
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags:
     - Logoless
   weapon_line:
@@ -123961,6 +123978,44 @@
   related_cards: []
   comment: This card comes in variants on the mask of red, black, and green.
   text_lines_count: 5
+- name: Death Drop (V2) (ALT-1)
+  db_uuid: 52796efae87b47b8a8797bee7fecc72f
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +1 to Grapple
+
+    Look at the top 4 cards of your deck, choose 1 and add it to your hand, then bury the rest.'
+  artist: Nunoh
+  art_year: 2016
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: 14e0925ccb0846e0bcd9e5e78df956dd
+  comment: This card comes in variants on the mask of red, black, and green.
+  text_lines_count: 5
+- name: Death Drop (V2) (ALT-2)
+  db_uuid: bea812bf85924906879bebf51cc03003
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+2 to Technique
+
+    +1 to Grapple
+
+    Look at the top 4 cards of your deck, choose 1 and add it to your hand, then bury the rest.'
+  artist: Nunoh
+  art_year: 2016
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: 14e0925ccb0846e0bcd9e5e78df956dd
+  comment: This card comes in variants on the mask of red, black, and green.
+  text_lines_count: 5
 - name: Death Drop (V1)
   db_uuid: 920138df047940a0824be042d36110d7
   srgpc_url: https://www.srgpc.net/cards/29/death-drop-black/
@@ -124723,6 +124778,7 @@
   text_lines_count: 2
 - name: Viledriver
   db_uuid: 65adf4ffaea6454cbcf65025a1a1f69e
+  srg_url: https://supershowthegame.com/product/29-viledriver/
   srgpc_url: https://www.srgpc.net/cards/29/viledriver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124771,6 +124827,7 @@
   text_lines_count: 3
 - name: Impact Bomb (Submission)
   db_uuid: 024fdce22d404154b4a8560d6cc1d0da
+  srg_url: https://supershowthegame.com/product/29-impact-bomb/
   srgpc_url: https://www.srgpc.net/cards/29/impact-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124793,6 +124850,7 @@
   text_lines_count: 6
 - name: Jack Knife Powerbomb (Power)
   db_uuid: 5f062df25b7c4807988b7488534bd529
+  srg_url: https://supershowthegame.com/product/29-jack-knife-powerbomb/
   srgpc_url: https://www.srgpc.net/cards/29/jack-knife-powerbomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124813,6 +124871,7 @@
   text_lines_count: 4
 - name: Lariat Bomb
   db_uuid: e0e5e556d6514095baaac5b69b699850
+  srg_url: https://supershowthegame.com/product/29-lariat-bomb/
   srgpc_url: https://www.srgpc.net/cards/29/lariat-bomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124833,6 +124892,7 @@
   text_lines_count: 5
 - name: Oklahoma F5
   db_uuid: ce94de81922e47a9998451a770f079d3
+  srg_url: https://supershowthegame.com/product/29-oklahoma-f5/
   srgpc_url: https://www.srgpc.net/cards/29/oklahoma-f5/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124847,6 +124907,7 @@
   text_lines_count: 1
 - name: Over The Top Trash Can Jam
   db_uuid: ca70ecc8300e4781918c670ba64f548c
+  srg_url: https://supershowthegame.com/product/29-over-the-top-trash-can-jam/
   srgpc_url: https://www.srgpc.net/cards/29/over-the-top-trash-can-jam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124865,6 +124926,7 @@
   text_lines_count: 4
 - name: Powerslam
   db_uuid: edf293f1acd549deb705aa05e8ebceae
+  srg_url: https://supershowthegame.com/product/29-powerslam/
   srgpc_url: https://www.srgpc.net/cards/29/powerslam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124881,6 +124943,7 @@
   text_lines_count: 3
 - name: Press Slam Over The Top
   db_uuid: 8e28c549556749488f9ab5da9a45bee5
+  srg_url: https://supershowthegame.com/product/29-press-slam-over-the-top/
   srgpc_url: https://www.srgpc.net/cards/29/press-slam-over-the-top
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124895,6 +124958,7 @@
   text_lines_count: 3
 - name: Roll Up
   db_uuid: 89d798b1025543ec88269c3cb78a9e99
+  srg_url: https://supershowthegame.com/product/29-roll-up/
   srgpc_url: https://www.srgpc.net/cards/29/roll-up/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124911,6 +124975,7 @@
   text_lines_count: 3
 - name: Sky-High Powerbomb
   db_uuid: a10ee7a9182c4f1c890cf31213f3850c
+  srg_url: https://supershowthegame.com/product/29-sky-high-powerbomb/
   srgpc_url: https://www.srgpc.net/cards/29/sky-high-powerbomb/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124927,6 +124992,7 @@
   text_lines_count: 2
 - name: Slam Through A Table
   db_uuid: b1389d659af8409a86a0f5bc8953cf0a
+  srg_url: https://supershowthegame.com/product/29-slam-through-a-table/
   srgpc_url: https://www.srgpc.net/cards/29/slam-through-a-table/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124943,8 +125009,27 @@
   wants_keywords:
     - Table
   text_lines_count: 4
+- name: Slam Through A Table (ALT-1)
+  db_uuid: b491f2585ad144a09a8afe1fc330ac9e
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: Your Power and Grapple are +1 for each other card you have in play with "Table" in the name.
+  artist: Shawn Wilson
+  art_year: 2021
+  tags:
+    - Logoless
+  weapon_line:
+    - Table
+  related_cards: []
+  alt_art_of: b1389d659af8409a86a0f5bc8953cf0a
+  wants_keywords:
+    - Table
+  text_lines_count: 4
 - name: Stunning Steel Chair Drop
   db_uuid: 479b00804cde4f36845a1c89e6cc5949
+  srg_url: https://supershowthegame.com/product/29-stunning-steel-chair-drop/
   srgpc_url: https://www.srgpc.net/cards/29/stunning-steel-chair-drop/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124963,6 +125048,7 @@
   text_lines_count: 4
 - name: Super Diving Face Drop Out Of Nowhere!
   db_uuid: 7efaeabb27684e549d48f72d06a340b9
+  srg_url: https://supershowthegame.com/product/29-super-diving-face-drop-out-of-nowhere/
   srgpc_url: https://www.srgpc.net/cards/29/super-diving-face-drop-out-of-nowhere
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124977,6 +125063,7 @@
   text_lines_count: 3
 - name: Super Snap Brainbuster
   db_uuid: b3a189a4043e4bd2899e5857f16c42fe
+  srg_url: https://supershowthegame.com/product/29-super-snap-brainbuster/
   srgpc_url: https://www.srgpc.net/cards/29/super-snap-brainbuster/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -124988,7 +125075,7 @@
 
     +1 to Strike
 
-    Bury 3 cards in your opponent''s discard pile, your opponent buries 1 card in their hand.'
+    Bury 3 cards in your opponent''s discard pile. Your opponent buries 1 card in their hand.'
   artist: Nunoh
   art_year: 2018
   tags:
@@ -124997,6 +125084,7 @@
   text_lines_count: 6
 - name: Surprise Guitar Smash
   db_uuid: 9f7280ee873b49c9b0ddb33757e47173
+  srg_url: https://supershowthegame.com/product/29-surprise-guitar-smash/
   srgpc_url: https://www.srgpc.net/cards/29/surprise-guitar-smash/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -125019,18 +125107,22 @@
   text_lines_count: 7
 - name: The Big Finish
   db_uuid: 69eed4c711a548b8b4711b9569786260
+  srg_url: https://supershowthegame.com/product/29-the-big-finish/
   srgpc_url: https://www.srgpc.net/cards/29/the-big-finish/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
   card_text: Your Finish roll is +1 for each "Swift Kick", "Drop Out of the Ring" or "Grab Hold" you have in play.
+  artist: Kieran Squires
+  art_year: 2022
   tags:
     - Logoless
   related_cards: []
   text_lines_count: 3
 - name: The Big Wave
   db_uuid: d033fec1ffbd4afe911ca3d510c9eaaf
+  srg_url: https://supershowthegame.com/product/29-the-big-wave/
   srgpc_url: https://www.srgpc.net/cards/29/the-big-wave/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -125047,7 +125139,23 @@
   text_lines_count: 4
 - name: The Filibuster
   db_uuid: 2a5ea318d1804cafb56b5a8163ba6943
+  srg_url: https://supershowthegame.com/product/29-the-filibuster/
   srgpc_url: https://www.srgpc.net/cards/29/the-filibuster/
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Grapple
+
+    Draw 1 card for each Follow Up you have in play, or your opponent buries 1 card in their hand for each Follow Up you have in play.'
+  artist: Nunoh
+  art_year: 2016
+  tags:
+    - Logoless
+  related_cards: []
+  text_lines_count: 5
+- name: The Filibuster (ALT-1)
+  db_uuid: 940797e1223f44faa53cfeb622470f12
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -125060,9 +125168,11 @@
   tags:
     - Logoless
   related_cards: []
+  alt_art_of: 2a5ea318d1804cafb56b5a8163ba6943
   text_lines_count: 5
 - name: Thunder Driver (Grapple)
   db_uuid: 85f8fb36a57a4df4b65b8c5ce247553b
+  srg_url: https://supershowthegame.com/product/29-thunder-driver/
   srgpc_url: https://www.srgpc.net/cards/29/thunder-driver/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -125070,7 +125180,7 @@
   deck_card_number: 29
   card_text: '+1 to Grapple
 
-    +3 to your lowest skill
+    +3 to your lowest skill.
 
     Add 1 card from your discard pile to your hand.'
   artist: Nunoh
@@ -125083,6 +125193,7 @@
   text_lines_count: 4
 - name: Super Steel Chain-Plex
   db_uuid: 7c9fe053618f49d6bd83969b40e7a4eb
+  srg_url: https://supershowthegame.com/product/29-super-steel-chain-plex/
   srgpc_url: https://www.srgpc.net/cards/29/super-steel-chain-plex/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -125090,9 +125201,7 @@
   deck_card_number: 29
   card_text: '+1 to Power
 
-    Look at the top 4 cards of your deck.
-
-    Add 2 cards to your hand and flip the others.
+    Look at the top 4 cards of your deck, add 2 cards to your hand and flip the others.
 
     If this match has "Chain" in the name, +2 to Grapple.'
   artist: Elvis Nagrampa
@@ -125121,6 +125230,7 @@
   text_lines_count: 4
 - name: Drag To The Underworld
   db_uuid: fb324e0fce0c466198ba4b61ee2e3aa5
+  srg_url: https://supershowthegame.com/product/29-drag-to-the-underworld/
   srgpc_url: https://www.srgpc.net/cards/29/drag-to-the-underworld/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -126390,6 +126500,7 @@
   card_text: 'You may discard 1 card from your hand.
 
     Copy the text of 1 card in your discard pile until the end of the turn.'
+  art_year: 2026
   tags:
     - Logoless
   related_cards: []
@@ -128954,6 +129065,8 @@
     +1 to Strike
 
     If you have 2 cards in play with "Ladder" in the name, this card is considered to have your Competitor logo.'
+  artist: Val Tarroza
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -129516,6 +129629,7 @@
   text_lines_count: 5
 - name: Popa Press Slam (Power)
   db_uuid: 34cc3de073f14d2ab8f6b8327d84f595
+  srg_url: https://supershowthegame.com/product/29-popa-press-slam/
   srgpc_url: https://www.srgpc.net/cards/29/popa-press-slam/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -130652,6 +130766,7 @@
   text_lines_count: 2
 - name: The Cardiac Arrest (Strike)
   db_uuid: f448bfba718140d78b92c7691d1d64f4
+  srg_url: https://supershowthegame.com/product/29-the-cardiac-arrest/
   srgpc_url: https://www.srgpc.net/cards/29/the-cardiac-arrest/
   card_type: MainDeckCard
   atk_type: Grapple
@@ -130699,6 +130814,8 @@
     Once per turn:
 
     If you have another Saber of Light card in play, you may discard 1 card from your hand to re-roll your Finish roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -130964,6 +131081,8 @@
     - Saber of Light
 - name: Total Recall (#29)
   db_uuid: e7e82ddc89284d25bac9a36960c18c13
+  srg_url: https://supershowthegame.com/product/29-total-recall/
+  srgpc_url: https://www.srgpc.net/cards/29/total-recall/
   card_type: MainDeckCard
   atk_type: Grapple
   play_order: Finish
@@ -134088,9 +134207,11 @@
   atk_type: Grapple
   play_order: Finish
   deck_card_number: 29
-  card_text: 'Choose Power or Grapple; If you roll that skill for your Finish roll, it is +3.
+  card_text: 'Choose Power or Grapple; if you roll that skill for your Finish roll, it is +3.
 
-    Reveal the top card of your deck: If it has "Thumbtack" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
+    Reveal the top card of your deck: if it has "Thumbtack" in the name, add that card to your hand, and you may force your opponent to re-roll their next turn roll.'
+  artist: Michael Denoya
+  art_year: 2026
   tags:
     - Logoless
   weapon_line:
@@ -137804,6 +137925,8 @@
     Draw 1 card.
 
     If your Finish roll is 6 or less, it is +2.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags:
     - Logoless
   requirements:

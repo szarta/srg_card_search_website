@@ -37912,10 +37912,29 @@
   related_cards:
     - b5a305c0f693405f8cb43b4e5864e559
   text_lines_count: 6
-- name: Loaded Gut Punch
-  db_uuid: 1b251025059948b482ebba1d38ff9e79
-  srg_url: https://supershowthegame.com/product/everything-halloween/
+- name: Loaded Gut Punch (V1)
+  db_uuid: 9f3780aa6a0d48b589b261725c1a8f52
+  srg_url: https://supershowthegame.com/product/28-loaded-gut-punch/
   srgpc_url: https://www.srgpc.net/cards/28/loaded-gut-punch/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Technique
+
+    +1 to Strike
+
+    Your opponent buries 1 random card in their hand.
+
+    If this card is stopped, you lose the match via Disqualification.'
+  artist: Nunoh
+  art_year: 2018
+  tags:
+    - Logoless
+  related_cards: []
+  text_lines_count: 6
+- name: Loaded Gut Punch (V2)
+  db_uuid: 1b251025059948b482ebba1d38ff9e79
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -37927,6 +37946,8 @@
     Your opponent randomly discards 1 card from their hand.
 
     If stopped, you lose the match via disqualification.'
+  artist: Val Tarroza
+  art_year: 2024
   tags:
     - Logoless
   related_cards: []
@@ -51523,6 +51544,28 @@
     - Logoless
   related_cards: []
   text_lines_count: 6
+- name: Smack With A Shovel (ALT-1)
+  db_uuid: af694780c9794612ab052157a1de852a
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Power
+
+    +2 to Strike
+
+    When this card is flipped, add it to your hand.
+
+    If this card is stopped you lose the match via Disqualification.'
+  errata_text: This is a Spotlight card.
+  artist: Juan Pablo Massa
+  art_year: 2018
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: 12812fac9b5042c99da9cb3f85421e3b
+  text_lines_count: 6
 - name: Smash With A Trash Can
   db_uuid: ddbbc94d627240bcb702bc4a137d9c08
   srg_url: https://supershowthegame.com/product/28-smash-with-a-trash-can/
@@ -51534,12 +51577,15 @@
   card_text: '+5 to Strike
 
     If this card is stopped you lose the match via Disqualification.'
+  artist: Nunoh
+  art_year: 2014
   tags:
     - Logoless
   related_cards: []
   text_lines_count: 3
 - name: Snap Superkick
   db_uuid: 251b0a546b484f50ae8d71acac396b0c
+  srg_url: https://supershowthegame.com/product/28-snap-superkick/
   srgpc_url: https://www.srgpc.net/cards/28/snap-superkick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -51554,6 +51600,7 @@
   text_lines_count: 1
 - name: Spear Through The Cage
   db_uuid: 6d65c29adff24b8caa918fceba183a28
+  srg_url: https://supershowthegame.com/product/28-spear-through-the-cage/
   srgpc_url: https://www.srgpc.net/cards/28/spear-through-the-cage/
   card_type: MainDeckCard
   atk_type: Strike
@@ -54804,12 +54851,13 @@
   text_lines_count: 4
 - name: Superkick Over The Top
   db_uuid: 6069f8d118324728a4d8a741dda84d8c
+  srg_url: https://supershowthegame.com/product/28-superkick-over-the-top/
   srgpc_url: https://www.srgpc.net/cards/28/superkick-over-the-top/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
-  card_text: When the Crowd Meter is 4 or greater, this card is also a Follow Up.
+  card_text: When the Crowd Meter is 4 or greater this card is also a Follow Up.
   artist: Lada
   art_year: 2019
   tags:
@@ -117553,6 +117601,7 @@
   text_lines_count: 5
 - name: Death By Elbow (#28)
   db_uuid: 63dee69bb6034a0f8bcd9386d1ae2009
+  srg_url: https://supershowthegame.com/product/28-death-by-elbow/
   srgpc_url: https://www.srgpc.net/cards/28/death-by-elbow/
   card_type: MainDeckCard
   atk_type: Strike
@@ -117569,8 +117618,27 @@
   wants_keywords:
     - Elbow
   text_lines_count: 5
+- name: Death By Elbow (#28) (ALT-1)
+  db_uuid: 3eb86f4d05a94409882e58607daa417a
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: 'Your skills are +1 for each other card you have in play with "Elbow" in the name.
+
+    When your opponent has 0 cards in play this card cannot be stopped.'
+  artist: Michael Denoya
+  art_year: 2020
+  tags:
+    - Logoless
+  related_cards: []
+  alt_art_of: 63dee69bb6034a0f8bcd9386d1ae2009
+  wants_keywords:
+    - Elbow
+  text_lines_count: 5
 - name: Doomsday Machine (Power)
   db_uuid: 9643cdf7f800456d8495a6e39410dbd2
+  srg_url: https://supershowthegame.com/product/28-doomsday-machine/
   srgpc_url: https://www.srgpc.net/cards/28/doomsday-machine/
   card_type: MainDeckCard
   atk_type: Strike
@@ -120579,6 +120647,8 @@
     Draw 1 card.
 
     If your Finish roll is 6 or less, it is +2.'
+  artist: Val Tarroza
+  art_year: 2025
   tags:
     - Logoless
   requirements:
@@ -120587,6 +120657,7 @@
   text_lines_count: 4
 - name: Beat & Batter With The Kendo Stick
   db_uuid: 63118ae7468047ab910e79aca98967cb
+  srg_url: https://supershowthegame.com/product/28-beat-batter-with-the-kendo-stick/
   srgpc_url: https://www.srgpc.net/cards/28/beat-batter-with-the-kendo-stick/
   card_type: MainDeckCard
   atk_type: Strike
@@ -120605,7 +120676,6 @@
   text_lines_count: 3
 - name: Splash Through The Table
   db_uuid: ac963b55d4124150bdece95f2be7744e
-  srg_url: https://supershowthegame.com/product/stipulation-pack-tables/
   srgpc_url: https://www.srgpc.net/cards/28/splash-through-the-table/
   card_type: MainDeckCard
   atk_type: Strike
@@ -120616,6 +120686,8 @@
     +1 to Strike
 
     If you have 2 cards in play with "Table" in the name, this card is considered to have your competitor logo.'
+  artist: Elvis Nagrampa
+  art_year: 2024
   tags:
     - Logoless
   weapon_line:
@@ -123916,7 +123988,9 @@
 
     If you roll the chosen skill for your Finish roll, it is +3.
 
-    Reveal the top card of your deck, if it has "Baseball Bat" in the name, you may re-roll your Finish roll.'
+    Reveal the top card of your deck. If it has "Baseball Bat" in the name, you may re-roll your Finish roll.'
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -123960,6 +124034,7 @@
   text_lines_count: 2
 - name: Atomic Leg Drop
   db_uuid: 9ca8effe071b4c90a2f670e22efd4c1a
+  srg_url: https://supershowthegame.com/product/28-atomic-leg-drop/
   srgpc_url: https://www.srgpc.net/cards/28/atomic-leg-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -125064,6 +125139,7 @@
   text_lines_count: 6
 - name: Moonsault Leg Drop (Agility)
   db_uuid: 0e34e6bb7dad4bc1b725eb8b12262685
+  srg_url: https://supershowthegame.com/product/28-moonsault-leg-drop/
   srgpc_url: https://www.srgpc.net/cards/28/moonsault-leg-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -125071,7 +125147,7 @@
   deck_card_number: 28
   card_text: '+1 to Agility
 
-    Draw 1 card
+    Draw 1 card.
 
     If your Finish roll is 6 or less, it is +2.'
   artist: Michael Denoya
@@ -125084,6 +125160,7 @@
   text_lines_count: 4
 - name: Raging Roundhouse (Strike)
   db_uuid: 7936f5b0481f4112bbfe1c5ed1bff2a0
+  srg_url: https://supershowthegame.com/product/28-raging-roundhouse/
   srgpc_url: https://www.srgpc.net/cards/28/raging-roundhouse/
   card_type: MainDeckCard
   atk_type: Strike
@@ -125104,6 +125181,7 @@
   text_lines_count: 4
 - name: Senton Splash
   db_uuid: 1518fd517fd7405dba4b7246768395ca
+  srg_url: https://supershowthegame.com/product/28-senton-splash/
   srgpc_url: https://www.srgpc.net/cards/28/senton-splash/
   card_type: MainDeckCard
   atk_type: Strike
@@ -127167,6 +127245,8 @@
   card_text: 'Choose Technique or Strike, the chosen skill is +3.
 
     Reveal the bottom card of your deck, if it has "Holiday" in the name, you may choose both skills.'
+  artist: Michael Denoya
+  art_year: 2025
   tags:
     - Logoless
   weapon_line:
@@ -128809,17 +128889,56 @@
     - Belt
 - name: Leg Drop Off The Ladder
   db_uuid: 1058cc731d0f4785bdf97e27de64bfcb
+  srg_url: https://supershowthegame.com/product/28-leg-drop-off-the-ladder/
   srgpc_url: https://www.srgpc.net/cards/28/leg-drop-off-the-ladder/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
   deck_card_number: 28
   card_text: Your Agility and Strike are +1 for each other card you have in play with "Ladder" in the name.
+  artist: Lada
+  art_year: 2019
   tags:
     - Logoless
   weapon_line:
     - Ladder
   related_cards: []
+  wants_keywords:
+    - Ladder
+  text_lines_count: 4
+- name: Leg Drop Off The Ladder (ALT-1)
+  db_uuid: 8b620af3467f4dc3b53189a3b9014886
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: Your Agility and Strike are +1 for each other card you have in play with "Ladder" in the name.
+  artist: Widodo
+  art_year: 2021
+  tags:
+    - Logoless
+  weapon_line:
+    - Ladder
+  related_cards: []
+  alt_art_of: 1058cc731d0f4785bdf97e27de64bfcb
+  wants_keywords:
+    - Ladder
+  text_lines_count: 4
+- name: Leg Drop Off The Ladder (ALT-2)
+  db_uuid: 89e036ee664f43ff9e65adfc64862d90
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: Your Agility and Strike are +1 for each other card you have in play with "Ladder" in the name.
+  artist: Val Tarroza
+  art_year: 2025
+  tags:
+    - Logoless
+  weapon_line:
+    - Ladder
+  related_cards: []
+  alt_art_of: 1058cc731d0f4785bdf97e27de64bfcb
   wants_keywords:
     - Ladder
   text_lines_count: 4
@@ -130863,6 +130982,8 @@
   text_lines_count: 4
 - name: Shining Wizard (#28)
   db_uuid: 5379161d50d5479daad33ff37fa836d1
+  srg_url: https://supershowthegame.com/product/28-shining-wizard/
+  srgpc_url: https://www.srgpc.net/cards/28/shining-wizard/
   card_type: MainDeckCard
   atk_type: Strike
   play_order: Finish
@@ -130894,6 +131015,7 @@
   text_lines_count: 4
 - name: Stocking Stuffer Stomping
   db_uuid: 5bf62cdf79084fa3ace1838a337c4a97
+  srg_url: https://supershowthegame.com/product/28-stocking-stuffer-stomping/
   srgpc_url: https://www.srgpc.net/cards/28/stocking-stuffer-stomping/
   card_type: MainDeckCard
   atk_type: Strike
@@ -130912,6 +131034,7 @@
   text_lines_count: 5
 - name: Top Rope Flying Elbow Drop
   db_uuid: c3939e387fd74403907c45aa853e1085
+  srg_url: https://supershowthegame.com/product/28-top-rope-flying-elbow-drop/
   srgpc_url: https://www.srgpc.net/cards/28/top-rope-flying-elbow-drop/
   card_type: MainDeckCard
   atk_type: Strike
@@ -130926,7 +131049,27 @@
     - Logoless
   related_cards: []
   text_lines_count: 2
-- name: Top Rope Flying Headband Drop
+- name: Top Rope Flying Headband Drop (V1)
+  db_uuid: c00954d8b1004bddb079fd9292a6b6bb
+  srg_url: https://supershowthegame.com/product/28-top-rope-flying-headband-drop/
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Technique
+
+    +1 to Strike
+
+    When you have 10 or more cards in your hand, this card cannot be stopped.'
+  artist: Widodo
+  art_year: 2019
+  tags:
+    - Logoless
+  requirements:
+    - min_power: 8
+  related_cards: []
+  text_lines_count: 5
+- name: Top Rope Flying Headband Drop (V2)
   db_uuid: 0cdc76d3bd1543f6b513fdafa75d7cb3
   srgpc_url: https://www.srgpc.net/cards/28/top-rope-flying-headband-drop/
   card_type: MainDeckCard
@@ -130942,10 +131085,13 @@
   art_year: 2021
   tags:
     - Logoless
+  requirements:
+    - min_power: 8
   related_cards: []
   text_lines_count: 5
 - name: The Whip Heard Around The World
   db_uuid: f1dc295c35c44fbdbdafc4082a3f040c
+  srg_url: https://supershowthegame.com/product/28-the-whip-heard-around-the-world/
   srgpc_url: https://www.srgpc.net/cards/28/the-whip-heard-around-the-world/
   card_type: MainDeckCard
   atk_type: Strike
@@ -130955,7 +131101,7 @@
 
     Look at the top 4 cards of your deck, add 2 cards to your hand and flip the others.
 
-    If this match has "Chain" in the name, +2 to Agility'
+    If this match has "Chain" in the name, +2 to Agility.'
   artist: Elvis Nagrampa
   art_year: 2023
   tags:

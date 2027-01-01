@@ -227,6 +227,12 @@ No. A turning point is chosen instead of a spectacle team, before the match.
 **Is a turning point a spectacle?**
 No. It behaves like one, but cards that mention spectacles don't affect it.
 
+**Can a turning point win me a turn roll?**
+Yes, any turning point can, if you would otherwise lose the roll, you have no
+cards in play and your opponent has a Follow Up in play. That is its one use
+for the match, so you don't get its listed effect.
+[Spectacles / Turning Points](spectacles-and-turning-points.md#turning-points) [SRG-APP]
+
 **My partner used a spectacle. Can I use one too?**
 No. A team uses at most one spectacle per match.
 [Spectacles / Turning Points](spectacles-and-turning-points.md#spectacles) [GD]

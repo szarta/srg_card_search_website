@@ -21,7 +21,8 @@ the competitors and cards that use each one. [PC]
 ## Rules keywords
 
 Newer cards use a one-word rule and explain it in brackets on the card. The
-bracket text is the definition. [CARD]
+bracket text is the definition. [CARD] SRG has also published definitions for
+all of these except Break. [SRG-APP]
 
 | Keyword | Means | Printed on |
 |---|---|---|
@@ -31,8 +32,8 @@ bracket text is the definition. [CARD]
 | **Download *N*** | Search a deck for *N* card(s) and put them in that player's discard pile; shuffle the deck. | High-Speed Download, Sonar Mapping |
 | **Recharge *N*** | Shuffle your hand into your deck, then add the top *N* cards of your deck to your hand. | Recharge And Reload |
 | **Rush *N* [Class card]** | For each card of that class you have in play, draw *N* cards. | Rushing Barrage |
-| **Stun** | The next card your opponent hits has blank text. | Smoke Screen |
-| **Recover *N*** | *Not explained on the card.* See [open questions](open-questions.md#recover). | Smoke Screen |
+| **Stun** | The next card your opponent hits has blank text until the end of the turn. | Smoke Screen |
+| **Recover *N*** | Shuffle *N* card(s) from your discard pile into your deck. The card itself doesn't explain it. | Smoke Screen |
 
 ## Common rules words
 

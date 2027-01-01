@@ -4,7 +4,7 @@ Each rule names its source in brackets. Where two sources agree, both are
 named; where they disagree, the rule says so and links the open question.
 
 Steve Resk, SRG's designer (the SRG Boss), is the final authority on the
-rules. His rulings, [RB] and [SRG-D], settle any question the other sources
+rules. His rulings, [RB], [SRG-D] and [SRG-APP], settle any question the other sources
 leave open or disagree on, and get-diced's own rulings [GD] give way to them.
 
 | Tag | Source | Date |
@@ -20,6 +20,7 @@ leave open or disagree on, and get-diced's own rulings [GD] give way to them.
 | [PC-TERM] | srgpc.net/community-terminology/ | read 2026-12-21 |
 | [LTS1]–[LTS5] | srgpc.net "Let's Talk Shop!" parts 1–5, by Chugganomics | 2023-09 to 2024-09 |
 | [SRG-D] | Steve Resk, SRG's designer, answering rules questions on the SRG community Discord | 2026-03-22, 2026-12-10 |
+| [SRG-APP] | Steve Resk, "Ikuzo Terms" on the Supershow App message board: supershow-scoring.app/message-board/0663af01-4756-4023-8b49-d8abdb5795ca | 2026-12-30 |
 | [CARD] | the card's own printed text | |
 | [GD] | get-diced's own rulings, used by get-diced.com and decks.get-diced.com, where the sources are silent; some await SRG's confirmation | |
 | [SIM] | the rules get-diced's match engine follows | |

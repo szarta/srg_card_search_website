@@ -48,14 +48,9 @@ Disqualifications follow the match's Crowd Meter or stipulation (Brandon,
 Count outs in general also need confirming: see [Count out](#count-out).
 **Awaiting confirmation from SRG.**
 
-## Recover
-
-Smoke Screen says "Recover 2" and "Recover 1" without explaining Recover.
-We don't know yet what it means. **Awaiting confirmation from SRG.**
-
 ## Turning Points
 
-Settled (Brandon, 2026-12-21): chosen before the match and public; not
-spectacles; once per game; one per team; classes scale. Still open: **when** a
-turning point can be used. They aren't tournament legal until 2027, so leave
-this until then.
+SRG has settled how a turning point can win a turn roll; see
+[Turning Points](spectacles-and-turning-points.md#turning-points). [SRG-APP]
+Still open: **when** you can use a turning point's listed effect.
+**Awaiting confirmation from SRG.**

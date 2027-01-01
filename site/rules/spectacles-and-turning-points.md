@@ -30,15 +30,21 @@ finishes the sentence on its team's card (for example
 Turning Points are a newer **alternative to a spectacle team**. Instead of
 Newman or Valiant, you choose a turning point. (Brandon, 2026-12-21) [GD]
 
-- **Not legal in tournaments until 2027.**
-- **Chosen before the match**, like a spectacle team, and public from then on.
+- **Legal in tournaments** since 2027-01-01. (Brandon, 2027-01-01) [GD]
+- **Chosen before the match**, like a spectacle team. Reveal it at the start of
+  the match alongside your competitor. [SRG-APP]
+- **Not in play.** A turning point doesn't count as a card in play. [SRG-APP]
 - **Not spectacles.** Turning points don't say "Spectacle", so cards and
   gimmicks that mention spectacles don't affect them. They behave much like
   spectacles.
 - **Class.** Each turning point belongs to a class. You may use it only if your
   competitor is that class. For tornado tag teams and trios the class's 10 and
   9 double or triple (20 / 18, 30 / 27). [CARD]
-- **Once per game.**
+- **Once per match**, for one of two uses [SRG-APP]:
+  - **Its listed effect**, from the table below; or
+  - **Winning a turn roll you would otherwise lose.** Any turning point can do
+    this, if you have no cards in play and your opponent has a Follow Up in
+    play. Used this way, its listed effect is negated.
 - **One per team** in team play, as with spectacles.
 
 [GD]

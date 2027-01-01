@@ -32,6 +32,7 @@ Terminology page and the "Let's Talk Shop!" series.
 | **Swing and a miss** | A botched roll, or a wrong ruling. [PC-TERM] |
 | **Toolbox card** | A card that shuts off one of your opponent's mechanics. [LTS2] |
 | **Tunnel** | The cards in play between two players. [RB] |
+| **Turning point** | A class card chosen instead of a spectacle team, used once per match. See [Turning Points](spectacles-and-turning-points.md#turning-points). [GD] [SRG-APP] |
 | **Tutor** | Add a specific card from your deck to your hand. [LTS1] |
 | **20/20 Vision** | SRG's list of competitors moved up to tag team or changed, and cards tuned; the old versions aren't tournament-legal. [SSG-2020] |
 | **V1 / V2** | Versions of a card; V1 is the older printing. [GD] |

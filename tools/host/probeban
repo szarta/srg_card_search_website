@@ -1,0 +1,116 @@
+#!/usr/bin/perl
+# probeban: ban addresses that ask the web server for things no visitor wants
+# (/.env, wp-config.php, ...). Follows httpd's access log and adds them to the
+# pf table <probes>; pf.conf blocks that table on ports 80 and 443 only, so a
+# mistaken ban can never lock anyone out of ssh.
+#
+#   probeban                follow the log and ban (root, OpenBSD)
+#   probeban -n FILE...     test: print who would be banned, change nothing
+#
+# /etc/probeban.allow: addresses that are never banned, one per line.
+use strict;
+use warnings;
+
+my $LOG    = '/var/www/logs/access.log';
+my $ALLOW  = '/etc/probeban.allow';
+my $TABLE  = 'probes';
+my $EXPIRE = 3600;     # seconds a ban lasts: short, since addresses are often shared
+
+# Matched against the path only, never the query string: links carry arbitrary
+# text there. Nothing the site, the apps or the decks site asks for matches.
+# No .aspx: Facebook's crawler (link previews) tries /SiteMap.aspx.
+my $PROBE = qr{
+    /\.(?:env|git|svn|hg|aws|ssh|docker|bedrock|claude|htpasswd|vscode)(?:[/._~-]|$)
+  | /[\w-]+\.env$
+  | \.(?:php\d?|phtml|cgi|sql|bak)(?:[./~]|$)
+  | /(?:wp-(?:admin|content|includes|login|config|json)|phpinfo|phpmyadmin|cgi-bin
+       |boaform|goform|GponForm|HNAP1|_profiler|actuator|vendor/phpunit)(?:[/.]|$)
+  | /(?:docker-compose\.ya?ml|appsettings\.json|credentials\.json)$
+}xi;
+
+# The address is httpd's own record of the peer ($2), not the client-supplied
+# X-Forwarded-For at the end of the line.
+sub parse {
+    my ($line) = @_;
+    return unless $line =~ m{^\S+ (\d{1,3}(?:\.\d{1,3}){3}) \S+ .*?\[([^\]]+)\] "[A-Z]+ ([^ "?]+)};
+    my ($ip, $when, $path) = ($1, $2, $3);
+    return if grep { $_ > 255 } split /\./, $ip;
+    for (1 .. 2) { $path =~ s/%([0-9a-f]{2})/chr hex $1/gie }
+    return ($ip, $when, $path);
+}
+
+sub allowed {
+    my %ok = ('127.0.0.1' => 1);
+    if (open my $fh, '<', $ALLOW) {
+        while (<$fh>) { $ok{$1} = 1 if /^\s*(\d+\.\d+\.\d+\.\d+)\s*(?:#|$)/ }
+    }
+    return \%ok;
+}
+
+if (@ARGV && $ARGV[0] eq '-n') {
+    shift;
+    my $ok = allowed();
+    my %seen;
+    for my $file (@ARGV) {
+        open my $fh, '-|', $file =~ /\.gz$/ ? ('zcat', $file) : ('cat', $file) or die "$file: $!\n";
+        while (my $line = <$fh>) {
+            my ($ip, $when, $path) = parse($line) or next;
+            next if $seen{$ip} || $ok->{$ip} || $path !~ $PROBE;
+            $seen{$ip} = 1;
+            $path =~ s/[^!-~]/?/g;
+            print "$ip\t$when\t", substr($path, 0, 100), "\n";
+        }
+    }
+    exit 0;
+}
+
+require Sys::Syslog;
+Sys::Syslog::openlog('probeban', 'ndelay,pid', 'daemon');
+require OpenBSD::Unveil;
+require OpenBSD::Pledge;
+OpenBSD::Unveil::unveil(@$_) or die "unveil: $!\n"
+    for ['/sbin/pfctl', 'x'], ['/var/www/logs', 'r'], [$ALLOW, 'r'], ['/dev/null', 'rw'];
+OpenBSD::Unveil::unveil() or die "unveil: $!\n";
+OpenBSD::Pledge::pledge(qw(rpath wpath proc exec)) or die "pledge: $!\n";
+
+sub pfctl { return system('/sbin/pfctl', '-q', @_) == 0 }
+
+my ($fh, $inode, $buf, $next_expire, $first) = (undef, 0, '', 0, 1);
+my %recent;
+while (1) {
+    if (!$fh && open $fh, '<', $LOG) {
+        $inode = (stat $fh)[1];
+        seek $fh, 0, 2 if $first;    # start at the end; after rotation, at the top
+        ($first, $buf) = (0, '');
+    }
+    my $ok;
+    while ($fh && defined(my $part = readline $fh)) {
+        $buf .= $part;
+        $buf = '', next if length $buf > 65536;
+        next unless $buf =~ /\n\z/;
+        my ($ip, undef, $path) = parse($buf);
+        $buf = '';
+        next unless defined $ip && $path =~ $PROBE;
+        $ok //= allowed();
+        next if $ok->{$ip} || ($recent{$ip} // 0) > time - 60;
+        $recent{$ip} = time;
+        if (pfctl('-t', $TABLE, '-T', 'add', $ip)) {
+            pfctl('-k', $ip);        # drop the connections it has open
+            $path =~ s/[^!-~]/?/g;
+            Sys::Syslog::syslog('info', '%s', "ban $ip for " . substr($path, 0, 100));
+        } else {
+            Sys::Syslog::syslog('err', '%s', "pfctl failed for $ip");
+        }
+    }
+    if (time >= $next_expire) {
+        pfctl('-t', $TABLE, '-T', 'expire', $EXPIRE);
+        delete @recent{ grep { $recent{$_} < time - 60 } keys %recent };
+        $next_expire = time + 600;
+    }
+    sleep 1;
+    if ($fh) {
+        my @st = stat $LOG;
+        if (@st && ($st[1] != $inode || $st[7] < tell $fh)) { close $fh; undef $fh }
+        else { seek $fh, 0, 1 }      # clear end-of-file
+    }
+}

@@ -1,0 +1,14 @@
+#!/bin/ksh
+#
+# probeban: bans addresses that probe the web server (see probeban).
+# Install as /etc/rc.d/probeban (root:wheel 555), then `rcctl enable probeban`.
+
+daemon="/usr/local/sbin/probeban"
+
+. /etc/rc.d/rc.subr
+
+pexp="/usr/bin/perl ${daemon}"
+rc_bg=YES
+rc_reload=NO
+
+rc_cmd $1

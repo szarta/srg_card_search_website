@@ -28,12 +28,19 @@ my $PROBE = qr{
   | /(?:docker-compose\.ya?ml|appsettings\.json|credentials\.json)$
 }xi;
 
-# The address is httpd's own record of the peer ($2), not the client-supplied
-# X-Forwarded-For at the end of the line.
+# The address is httpd's own record of the peer ($2). Behind relayd on this
+# host the peer is 127.0.0.1, and the address is the X-Forwarded-For that relayd
+# sets. httpd doesn't escape quotes in the client's headers, so that field is
+# used only when the line has exactly the six quotes of a normal one: otherwise
+# a client could write someone else's address there and get them banned.
 sub parse {
     my ($line) = @_;
     return unless $line =~ m{^\S+ (\d{1,3}(?:\.\d{1,3}){3}) \S+ .*?\[([^\]]+)\] "[A-Z]+ ([^ "?]+)};
     my ($ip, $when, $path) = ($1, $2, $3);
+    if ($ip eq '127.0.0.1') {
+        return unless $line =~ /^[^"]*"[^"]*"[^"]*"[^"]*" "[^"]*" (\d{1,3}(?:\.\d{1,3}){3}) [^"]*$/;
+        $ip = $1;
+    }
     return if grep { $_ > 255 } split /\./, $ip;
     for (1 .. 2) { $path =~ s/%([0-9a-f]{2})/chr hex $1/gie }
     return ($ip, $when, $path);

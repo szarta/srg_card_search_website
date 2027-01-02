@@ -11,6 +11,19 @@ or less" reads the raw finish roll, without bonuses from the Crowd Meter or
 cards. This matches get-diced's match engine. srgpc's Sharpshooter Formula applies the finish
 card's skill boosts first. [PC] **Awaiting confirmation from SRG.**
 
+Similar wording seems to mean something else on other finishes. The High C
+("If your Finish roll is 11 or greater, your opponent cannot breakout"), It's
+High Noon (12 or greater) and 11 Ways To Russia (exactly 11) read the **total**
+finish roll, with skill boosts and the Crowd Meter included. (Brandon,
+2027-01-02) [GD] Sharpshooter ("If your Finish Roll is 7 or less it is +2")
+uses nearly the same words for a check made before the Crowd Meter is added.
+
+- Which number does each wording read: the number rolled, the number with skill
+  boosts, or the total with the Crowd Meter?
+- How can a player tell from the card which one is meant?
+
+**Awaiting clarification from SRG.**
+
 srgpc's rulings page also orders the finish two ways: its "Finish Roll" entry
 rolls first and then resolves the card's effects, while its Sharpshooter
 Formula resolves the card's effects first. get-diced follows the rulebook:

@@ -34,9 +34,20 @@ nothing. When a finish hits (even as a stop), there is a finish roll. A finish
 3. **Checks** on the finish roll resolve ("if your finish roll is 7 or
    less…"). A check reads the raw finish roll, without bonuses from the Crowd
    Meter or from cards. (Brandon, 2026-12-21; awaiting confirmation) [SIM]
+   The exception is "if your finish roll is 11 or greater, your opponent cannot
+   breakout" (see **Checks on the total** below).
 4. **Add your bonuses**: skill boosts from your cards in play, including the
    finish itself, and the Crowd Meter. The total is what your opponent must
    tie or beat. [RB]
+
+**Checks on the total.** The High C (11 or greater), It's High Noon (12 or
+greater) and 11 Ways To Russia (exactly 11) read the total finish roll, with
+your bonuses and the Crowd Meter included. (Brandon, 2027-01-02; awaiting
+clarification) [GD] See [Open questions](open-questions.md#finish-roll-checks).
+
+**A finish that changes the Crowd Meter** does so before its own finish roll,
+because its text resolves first. Light's End ("The Crowd Meter is +2") gets the
+higher Crowd Meter on its roll. (Brandon, 2027-01-02) [GD]
 
 A card that changes the Crowd Meter "for all effects", such as Takeover With
 The Ring Steps (V2) ("The Crowd Meter is considered -1 for all effects"),

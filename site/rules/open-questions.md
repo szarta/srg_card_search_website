@@ -21,6 +21,10 @@ uses nearly the same words for a check made before the Crowd Meter is added.
 - Which number does each wording read: the number rolled, the number with skill
   boosts, or the total with the Crowd Meter?
 - How can a player tell from the card which one is meant?
+- Sheepy-Sheepy Baa-Baa has "+1 to Submission" and "If your Finish roll is 6 or
+  less, it is +2." On a competitor with Submission 6, is the check made on 6 or
+  on 7? These pages say 6 (the number rolled). The finish odds on
+  decks.get-diced.com use 7, because the card's text resolves before the roll.
 
 **Awaiting clarification from SRG.**
 

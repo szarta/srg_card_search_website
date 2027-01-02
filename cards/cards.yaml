@@ -118535,7 +118535,7 @@
   art_year: 2024
   tags: []
   text_lines_count: 4
-- name: Anointed
+- name: Anointed (V1)
   db_uuid: c638775034e248b8a4e34099963be10b
   srgpc_url: https://www.srgpc.net/cards/12/anointed/
   card_type: MainDeckCard
@@ -118543,6 +118543,19 @@
   play_order: Lead
   deck_card_number: 12
   card_text: 'If you have 3 other Leads in play, your opponent''s Gimmick is blank.
+
+    Your minimum handsize is +1 for each Lead you have in play.'
+  artist: Michael Denoya
+  art_year: 2024
+  tags: []
+  text_lines_count: 4
+- name: Anointed (V2)
+  db_uuid: 93b9d2a394194135a1226d1d3c5730b2
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Lead
+  deck_card_number: 12
+  card_text: 'If you have 2 other Leads in play, your opponent''s Gimmick is blank.
 
     Your minimum handsize is +1 for each Lead you have in play.'
   artist: Michael Denoya
@@ -129035,6 +129048,8 @@
     Once per match:
 
     It is considered Crowd Meter 2 for your card effects with "Ladder" in the name.'
+  artist: Neil Daryl Osorio
+  art_year: 2025
   tags: []
 - name: L.F.F. Triple Threat Triad Title Belt
   db_uuid: 60d4b2edad4c47e8a9195497ec97a733
@@ -132596,6 +132611,8 @@
     Once per match:
 
     When you hit a card with "Union", "Fire", or "Safety" in the name, choose 1 card your opponent has in play and discard it.'
+  artist: Michael Denoya
+  art_year: 2026
   tags: []
 - name: V.I.P. Treatment
   db_uuid: 308933a2d191428997806de320b370de
@@ -137644,6 +137661,22 @@
   tags: []
   alt_art_of: e22c784373b5495bb95d5b19ff8c9a9e
   text_lines_count: 5
+- name: Union Sensitivity Training From HR
+  db_uuid: 1c503bce4d574a5abbdc7370e1db4470
+  srgpc_url: https://www.srgpc.net/24-union-sensitivity-training-from-hr/
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Followup
+  deck_card_number: 24
+  card_text: 'Choose 1 card your opponent has in play and discard it.
+
+    When this card is in your discard pile and you roll Power for your turn roll, you may add it to your hand.'
+  artist: Michael Denoya
+  art_year: 2026
+  tags: []
+  requirements:
+    - min_power: 8
+  text_lines_count: 6
 - name: The Big Shot (V1) (ALT-1)
   db_uuid: f8e14c56c4ff4039966700b8393e1293
   card_type: SingleCompetitorCard

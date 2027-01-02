@@ -66439,6 +66439,8 @@
   card_text: 'At the start of a Single or a Tag Team match:
 
     You may replace all Crowd Meter cards with either: Steel Cage, Psycho Circus, Lumberjack, No DQ, or Submission Match Crowd Meters.'
+  artist: Nunoh
+  art_year: 2019
   tags: []
   logos:
     - gm-john-calace
@@ -66450,6 +66452,7 @@
     - 6c66f931266b49bfb7ca54e3d1ffa194
     - e6e3e7bcfb7f48b9916e7ae5b21cc97d
     - 7d30fd37823749158efb0843310993f1
+    - 67d943ca7fa342c487334388fa5d5931
 - name: General Manager John Calace (V2)
   db_uuid: c4a11e2c1cc1428c82d6c46a4f1f3646
   card_type: SingleCompetitorCard
@@ -66472,6 +66475,7 @@
     - 6c66f931266b49bfb7ca54e3d1ffa194
     - e6e3e7bcfb7f48b9916e7ae5b21cc97d
     - 7d30fd37823749158efb0843310993f1
+    - 67d943ca7fa342c487334388fa5d5931
   wants_keywords:
     - Bar
     - Shot
@@ -66503,6 +66507,8 @@
     - a28b9f5e3a034f3fb375477b6c07ea34
     - e6db65933cde485eaa9c848bc29140ba
     - e18ebfba1579417aaea354b0c4168969
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 4
 - name: Peasant Driver
   db_uuid: bc93b9104435414d96d28be0549ce63c
@@ -66529,6 +66535,8 @@
     - a28b9f5e3a034f3fb375477b6c07ea34
     - e6db65933cde485eaa9c848bc29140ba
     - e18ebfba1579417aaea354b0c4168969
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: Sorry, Charlie
   db_uuid: 6c66f931266b49bfb7ca54e3d1ffa194
@@ -66555,6 +66563,8 @@
     - a28b9f5e3a034f3fb375477b6c07ea34
     - e6db65933cde485eaa9c848bc29140ba
     - e18ebfba1579417aaea354b0c4168969
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: After Dark Bender
   db_uuid: e6e3e7bcfb7f48b9916e7ae5b21cc97d
@@ -66579,6 +66589,8 @@
     - 711c8f31d1f448a2afba2bfc60f227ed
     - e6db65933cde485eaa9c848bc29140ba
     - e18ebfba1579417aaea354b0c4168969
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   wants_keywords:
     - Bender
     - Shot
@@ -66592,6 +66604,8 @@
   card_text: '+2 to Submission
 
     When the Crowd Meter is 3 or greater, your opponent cannot breakout.'
+  artist: Elvis Nagrampa
+  art_year: 2023
   tags: []
   logos:
     - gm-john-calace
@@ -66604,6 +66618,35 @@
     - 711c8f31d1f448a2afba2bfc60f227ed
     - e6db65933cde485eaa9c848bc29140ba
     - e18ebfba1579417aaea354b0c4168969
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+  text_lines_count: 4
+- name: Death Choke (ALT-1)
+  db_uuid: 67d943ca7fa342c487334388fa5d5931
+  card_type: MainDeckCard
+  atk_type: Submission
+  play_order: Finish
+  deck_card_number: 30
+  card_text: '+2 to Submission
+
+    When the Crowd Meter is 3 or greater, your opponent cannot breakout.'
+  artist: Arnav Panda
+  art_year: 2022
+  tags: []
+  logos:
+    - gm-john-calace
+  related_cards:
+    - c3a4f97f97024dc7aba6e6321cf47bd2
+    - c4a11e2c1cc1428c82d6c46a4f1f3646
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 711c8f31d1f448a2afba2bfc60f227ed
+    - 027a8e6e5826403fa92ea3a76a1985b5
+    - a28b9f5e3a034f3fb375477b6c07ea34
+    - e6db65933cde485eaa9c848bc29140ba
+    - e18ebfba1579417aaea354b0c4168969
+  alt_art_of: 7d30fd37823749158efb0843310993f1
   text_lines_count: 4
 - name: GGP
   db_uuid: 6ac028b8730a4e77a303e04ddd9efc8a
@@ -76089,6 +76132,8 @@
     - 3995bf9b97ce4a3f84d525094f36dfbb
     - fe782bffac044ac3852154a6c55c01db
     - 07ed20d2f1534c058dc7542838a3d89a
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
 - name: The Party Trick
   db_uuid: 4b0dc5b5789a4fb596424de22e1ee3a1
   card_type: MainDeckCard
@@ -76112,12 +76157,14 @@
     - 1d9dad26329f45f9927bc4137f903f82
     - e18ebfba1579417aaea354b0c4168969
     - d04c3aed8aea4fc6a34812eba6a33d6c
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   wants_keywords:
     - Hype
     - Crowd
     - Taunt
   text_lines_count: 5
-- name: The Sky Fall (Loudmouth Leo Larynx)
+- name: The Sky Fall (Loudmouth Leo Larynx) (V1)
   db_uuid: 861f6ccd96d04377a4bcac8e6d4fd83d
   spotlight: true
   card_type: MainDeckCard
@@ -76129,6 +76176,8 @@
     +1 to Strike
 
     When this card is in your discard pile and either player breaks out, you may shuffle it into your deck.'
+  artist: Elvis Nagrampa
+  art_year: 2023
   tags: []
   logos:
     - loudmouth-leo-larynx
@@ -76139,7 +76188,65 @@
     - 1d9dad26329f45f9927bc4137f903f82
     - e18ebfba1579417aaea354b0c4168969
     - d04c3aed8aea4fc6a34812eba6a33d6c
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
+- name: The Sky Fall (Loudmouth Leo Larynx) (V1) (ALT-1)
+  db_uuid: dba36c8aa6ed44f49acd7c0ff0254205
+  spotlight: true
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    When this card is in your discard pile and either player breaks out, you may shuffle it into your deck.'
+  artist: Arnav Panda
+  art_year: 2022
+  tags: []
+  logos:
+    - loudmouth-leo-larynx
+  related_cards:
+    - def74dd5530540ce8a9e903bc10fd620
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 1759b84ecbf34e998e68524d3d3a0862
+    - 1d9dad26329f45f9927bc4137f903f82
+    - e18ebfba1579417aaea354b0c4168969
+    - d04c3aed8aea4fc6a34812eba6a33d6c
+  alt_art_of: 861f6ccd96d04377a4bcac8e6d4fd83d
+  text_lines_count: 6
+- name: The Sky Fall (Loudmouth Leo Larynx) (V2)
+  db_uuid: fe0c1602e9b64420b95a6d2b100eebca
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+2 to Agility
+
+    +1 to Strike
+
+    If your opponent breaks out, all players shuffle all cards in play into their decks.
+
+    Draw 1 card.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  logos:
+    - loudmouth-leo-larynx
+  related_cards:
+    - def74dd5530540ce8a9e903bc10fd620
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 1759b84ecbf34e998e68524d3d3a0862
+    - 1d9dad26329f45f9927bc4137f903f82
+    - e18ebfba1579417aaea354b0c4168969
+    - d04c3aed8aea4fc6a34812eba6a33d6c
+  text_lines_count: 6
 - name: 2:10 To Albany
   db_uuid: 3995bf9b97ce4a3f84d525094f36dfbb
   card_type: MainDeckCard
@@ -76165,6 +76272,8 @@
     - 1d9dad26329f45f9927bc4137f903f82
     - e18ebfba1579417aaea354b0c4168969
     - d04c3aed8aea4fc6a34812eba6a33d6c
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 7
 - name: 2:10 To NYC
   db_uuid: fe782bffac044ac3852154a6c55c01db
@@ -76189,6 +76298,8 @@
     - 1d9dad26329f45f9927bc4137f903f82
     - e18ebfba1579417aaea354b0c4168969
     - d04c3aed8aea4fc6a34812eba6a33d6c
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   wants_keywords:
     - Taunt
   text_lines_count: 5
@@ -76215,6 +76326,8 @@
     - 1d9dad26329f45f9927bc4137f903f82
     - e18ebfba1579417aaea354b0c4168969
     - d04c3aed8aea4fc6a34812eba6a33d6c
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 4
 - name: Luchamaniacal Überstar
   db_uuid: 72b5e77d43f04fa698236a65d51bde24
@@ -78404,6 +78517,8 @@
     - 426cb6e5acba479d81211a14c08f4fda
     - 008a69befa074a0f99556e773fdc4315
     - 1759b84ecbf34e998e68524d3d3a0862
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: Power Mad Toss
   db_uuid: 90b2a5e4058948d6953ee3fce5874767
@@ -78426,6 +78541,8 @@
     - 426cb6e5acba479d81211a14c08f4fda
     - 008a69befa074a0f99556e773fdc4315
     - 1759b84ecbf34e998e68524d3d3a0862
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 6
 - name: Death Choke (Master Dosmodious)
   db_uuid: e5616e131f114f7ab922d75049cc3fd9
@@ -78446,6 +78563,8 @@
     - 426cb6e5acba479d81211a14c08f4fda
     - 008a69befa074a0f99556e773fdc4315
     - 1759b84ecbf34e998e68524d3d3a0862
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 4
 - name: Mastermind
   db_uuid: 31b5d4f1aa0743b4bc3d0622d81b0d92
@@ -93620,6 +93739,8 @@
   submission: 8
   grapple: 7
   card_text: At the start of the match you may reveal 2 different additional Entrance cards.
+  artist: Nunoh
+  art_year: 2019
   tags: []
   logos:
     - srg-boss
@@ -93633,6 +93754,10 @@
     - cc97ddd2f6964da9be0038fee59d6132
     - d243d5dd68b746eba617695db228bf28
     - 44cb89f64a234337a7897fad2983fdc2
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: The SRG Boss (V2)
   db_uuid: 40ab70187ff14a7f8989d2b248d63b94
   srg_url: https://supershowthegame.com/product/the-srg-boss/
@@ -93659,6 +93784,10 @@
     - cc97ddd2f6964da9be0038fee59d6132
     - d243d5dd68b746eba617695db228bf28
     - 44cb89f64a234337a7897fad2983fdc2
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: The SRG Boss (V3)
   db_uuid: 99cde573585c4f14a5f96ba210488578
   card_type: SingleCompetitorCard
@@ -93683,6 +93812,10 @@
     - cc97ddd2f6964da9be0038fee59d6132
     - d243d5dd68b746eba617695db228bf28
     - 44cb89f64a234337a7897fad2983fdc2
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: The SRG Boss (V4)
   db_uuid: 4e660d98fc8d4aadbe5ec367a0ef272e
   card_type: SingleCompetitorCard
@@ -93694,6 +93827,8 @@
   submission: 8
   grapple: 7
   card_text: 'When you have a card in play with "Boss" and a card in play with "Chop" in the name: +1 to Strike and +2 to Submission.'
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   logos:
     - srg-boss
@@ -93707,6 +93842,10 @@
     - cc97ddd2f6964da9be0038fee59d6132
     - d243d5dd68b746eba617695db228bf28
     - 44cb89f64a234337a7897fad2983fdc2
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
   wants_keywords:
     - Boss
     - Chop
@@ -93739,6 +93878,8 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: The Grand Grappling
   db_uuid: 8eaa9062ab254dc3a982d360be505977
@@ -93769,6 +93910,8 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: Throw In The Towels
   db_uuid: 67c80af7d2654cb5bf744cefee698736
@@ -93801,6 +93944,8 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 6
 - name: The Golden Gun
   db_uuid: 8beed0a833584e6ab17b96eb46542464
@@ -93811,6 +93956,8 @@
   card_text: '+4 to Technique
 
     If you roll Strike for your Finish roll, your opponent cannot break out.'
+  artist: Val Tarroza
+  art_year: 2024
   tags: []
   logos:
     - srg-boss
@@ -93826,6 +93973,38 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+  text_lines_count: 4
+- name: The Golden Gun (ALT-1)
+  db_uuid: 3ae30672add4431da85a381a27649f84
+  card_type: MainDeckCard
+  atk_type: Strike
+  play_order: Finish
+  deck_card_number: 28
+  card_text: '+4 to Technique
+
+    If you roll Strike for your Finish roll, your opponent cannot break out.'
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  logos:
+    - srg-boss
+  related_cards:
+    - 5bb1291d12d94245872efd166cdd72fc
+    - 40ab70187ff14a7f8989d2b248d63b94
+    - 99cde573585c4f14a5f96ba210488578
+    - 4e660d98fc8d4aadbe5ec367a0ef272e
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+    - 8f2c00bb6fdd44a4aa6742ddd90650eb
+    - a28b9f5e3a034f3fb375477b6c07ea34
+    - b11f4afc1d924ecbb63a978a156b8d7d
+    - e6db65933cde485eaa9c848bc29140ba
+    - d188fa4daa4846e69b72ea6e238f66da
+  alt_art_of: 8beed0a833584e6ab17b96eb46542464
   text_lines_count: 4
 - name: It's The Back Claw!
   db_uuid: 052f3107fc894070bd6cbdab7d52549f
@@ -93835,6 +94014,8 @@
   play_order: Finish
   deck_card_number: 30
   card_text: For each Entrance card you have revealed, you may re-roll your Finish roll.
+  artist: Michael Denoya
+  art_year: 2025
   tags: []
   logos:
     - srg-boss
@@ -93850,6 +94031,8 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 3
 - name: Sensei-tional Slam
   db_uuid: cc97ddd2f6964da9be0038fee59d6132
@@ -93861,6 +94044,8 @@
   card_text: '+1 to Grapple
 
     Your Finish roll is +1.'
+  artist: Widodo
+  art_year: 2025
   tags: []
   logos:
     - srg-boss
@@ -93876,6 +94061,38 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+  text_lines_count: 2
+- name: Sensei-tional Slam (ALT-1)
+  db_uuid: 759ab44b4e7d418097ee734be323394a
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Grapple
+
+    Your Finish roll is +1.'
+  artist: Michael Denoya
+  art_year: 2025
+  tags: []
+  logos:
+    - srg-boss
+  related_cards:
+    - 5bb1291d12d94245872efd166cdd72fc
+    - 40ab70187ff14a7f8989d2b248d63b94
+    - 99cde573585c4f14a5f96ba210488578
+    - 4e660d98fc8d4aadbe5ec367a0ef272e
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+    - 8f2c00bb6fdd44a4aa6742ddd90650eb
+    - a28b9f5e3a034f3fb375477b6c07ea34
+    - b11f4afc1d924ecbb63a978a156b8d7d
+    - e6db65933cde485eaa9c848bc29140ba
+    - d188fa4daa4846e69b72ea6e238f66da
+  alt_art_of: cc97ddd2f6964da9be0038fee59d6132
   text_lines_count: 2
 - name: Steve Gibki
   db_uuid: 8dbd7a4a04414c9ba2fe1604567c8acc
@@ -99672,7 +99889,7 @@
     - c3fe9806c9c14f4f844a8c904c2969ab
     - bbc1bb0cc4c44517be749b6e93c3945e
   text_lines_count: 5
-- name: The Zookeeper
+- name: The Zookeeper (V2)
   db_uuid: 008a69befa074a0f99556e773fdc4315
   srgpc_url: https://www.srgpc.net/cards/competitors/the-zookeeper/
   card_type: SingleCompetitorCard
@@ -99684,6 +99901,8 @@
   submission: 7
   grapple: 10
   card_text: It is considered a Liger's Den match for your card effects.
+  artist: Elvis Nagrampa
+  art_year: 2023
   tags:
     - Finishless
   logos:
@@ -99714,6 +99933,116 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 67d943ca7fa342c487334388fa5d5931
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
+- name: The Zookeeper (V1)
+  db_uuid: ee8cceb1119e4c8baba372e7a02e4649
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-zookeeper/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 8
+  technique: 10
+  agility: 5
+  strike: 7
+  submission: 9
+  grapple: 6
+  card_text: It is considered a Liger's Den match for your card effects.
+  artist: Arnav Panda
+  art_year: 2022
+  tags:
+    - Finishless
+  logos:
+    - gm-john-calace
+    - loudmouth-leo-larynx
+    - master-dosmodious
+    - srg-boss
+  related_finishes:
+    - 044e4a87082a40598f5795d540f51591
+    - bc93b9104435414d96d28be0549ce63c
+    - 6c66f931266b49bfb7ca54e3d1ffa194
+    - e6e3e7bcfb7f48b9916e7ae5b21cc97d
+    - 7d30fd37823749158efb0843310993f1
+    - 67d943ca7fa342c487334388fa5d5931
+    - 4b0dc5b5789a4fb596424de22e1ee3a1
+    - 861f6ccd96d04377a4bcac8e6d4fd83d
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
+    - 3995bf9b97ce4a3f84d525094f36dfbb
+    - fe782bffac044ac3852154a6c55c01db
+    - 07ed20d2f1534c058dc7542838a3d89a
+    - 8cbd2bdedb7740b488b69aa03b27b2b8
+    - 90b2a5e4058948d6953ee3fce5874767
+    - e5616e131f114f7ab922d75049cc3fd9
+    - dc2ccd83babb45c1b44616489c3fe841
+    - 8eaa9062ab254dc3a982d360be505977
+    - 67c80af7d2654cb5bf744cefee698736
+    - 8beed0a833584e6ab17b96eb46542464
+    - 3ae30672add4431da85a381a27649f84
+    - 052f3107fc894070bd6cbdab7d52549f
+    - cc97ddd2f6964da9be0038fee59d6132
+    - 759ab44b4e7d418097ee734be323394a
+    - 44cb89f64a234337a7897fad2983fdc2
+    - d8daf9788cef4fd99edd43d23c0b4c82
+    - d243d5dd68b746eba617695db228bf28
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
+- name: The Zookeeper (V2) (ALT-1)
+  db_uuid: 321009fba59546b1b268e41402a44508
+  srgpc_url: https://www.srgpc.net/cards/competitors/the-zookeeper/
+  card_type: SingleCompetitorCard
+  division: United States
+  power: 9
+  technique: 8
+  agility: 5
+  strike: 6
+  submission: 7
+  grapple: 10
+  card_text: It is considered a Liger's Den match for your card effects.
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags:
+    - Finishless
+  logos:
+    - gm-john-calace
+    - loudmouth-leo-larynx
+    - master-dosmodious
+    - srg-boss
+  related_finishes:
+    - 044e4a87082a40598f5795d540f51591
+    - bc93b9104435414d96d28be0549ce63c
+    - 6c66f931266b49bfb7ca54e3d1ffa194
+    - e6e3e7bcfb7f48b9916e7ae5b21cc97d
+    - 7d30fd37823749158efb0843310993f1
+    - 67d943ca7fa342c487334388fa5d5931
+    - 4b0dc5b5789a4fb596424de22e1ee3a1
+    - 861f6ccd96d04377a4bcac8e6d4fd83d
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
+    - 3995bf9b97ce4a3f84d525094f36dfbb
+    - fe782bffac044ac3852154a6c55c01db
+    - 07ed20d2f1534c058dc7542838a3d89a
+    - 8cbd2bdedb7740b488b69aa03b27b2b8
+    - 90b2a5e4058948d6953ee3fce5874767
+    - e5616e131f114f7ab922d75049cc3fd9
+    - dc2ccd83babb45c1b44616489c3fe841
+    - 8eaa9062ab254dc3a982d360be505977
+    - 67c80af7d2654cb5bf744cefee698736
+    - 8beed0a833584e6ab17b96eb46542464
+    - 3ae30672add4431da85a381a27649f84
+    - 052f3107fc894070bd6cbdab7d52549f
+    - cc97ddd2f6964da9be0038fee59d6132
+    - 759ab44b4e7d418097ee734be323394a
+    - 44cb89f64a234337a7897fad2983fdc2
+    - d8daf9788cef4fd99edd43d23c0b4c82
+    - d243d5dd68b746eba617695db228bf28
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
+  alt_art_of: 008a69befa074a0f99556e773fdc4315
 - name: Mr. Sunday Night Ron Rumble
   db_uuid: 01294f0b05eb48ddaf8dd763b852a7ad
   srg_url: https://supershowthegame.com/product/mr-sunday-night/
@@ -103421,6 +103750,8 @@
     - 8cbd2bdedb7740b488b69aa03b27b2b8
     - 90b2a5e4058948d6953ee3fce5874767
     - e5616e131f114f7ab922d75049cc3fd9
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
 - name: Dirty Jerz
   db_uuid: b977d5c8af7e479c938661bacbc52fa4
   srg_url: https://supershowthegame.com/product/dirty-jerz/
@@ -106203,6 +106534,7 @@
     - 22f087899c1140f59956e80a8c73f37d
     - 2764d03f5fd448eeb67ca7bfb00a622f
     - 61aed6acb1254880b58a606e6b194b4e
+    - 67d943ca7fa342c487334388fa5d5931
 - name: King Of Strikes
   db_uuid: a2d8b8302a564a068f18f2d00239f1b8
   srgpc_url: https://www.srgpc.net/competitor/king-of-strikes/
@@ -106319,6 +106651,10 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: Boss-Raaaaaa-teeeeee Chop!!! (Kings Of Crime)
   db_uuid: eb5f57616cdd48d4be5e5f2a17ef728c
   srgpc_url: https://www.srgpc.net/cards/competitors/kings-of-crime/
@@ -106929,6 +107265,7 @@
     - 841038f531984bd0899a626cc3f820f8
     - 68c0e08262964b17baa39c93ea6433eb
     - 5bd10cf85a5d445d993a16851fbc5c84
+    - 67d943ca7fa342c487334388fa5d5931
   wants_keywords:
     - Bar
     - Shot
@@ -110084,6 +110421,10 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: The Starbreaker
   db_uuid: e9f8f5ac87b046d787401602e5730749
   srg_url: https://supershowthegame.com/product/star-breaker/
@@ -110384,6 +110725,11 @@
     - 67c80af7d2654cb5bf744cefee698736
     - 8beed0a833584e6ab17b96eb46542464
     - d243d5dd68b746eba617695db228bf28
+    - 67d943ca7fa342c487334388fa5d5931
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: Boss-Rate Beatdown
   db_uuid: 44cb89f64a234337a7897fad2983fdc2
   srg_url: https://supershowthegame.com/product/founding-fathers/
@@ -110392,6 +110738,8 @@
   play_order: Finish
   deck_card_number: 28
   card_text: Your Finish roll is + Triple the Crowd Meter.
+  artist: Widodo
+  art_year: 2025
   tags: []
   logos:
     - srg-boss
@@ -110407,8 +110755,10 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 2
-- name: Power-Mad Toss (V2)
+- name: Power-Mad Toss (V3)
   db_uuid: d8daf9788cef4fd99edd43d23c0b4c82
   srg_url: https://supershowthegame.com/product/founding-fathers/
   card_type: MainDeckCard
@@ -110422,6 +110772,8 @@
     Bury 3 cards in your opponent''s discard pile.
 
     Draw 3 cards.'
+  artist: Elvis Nagrampa
+  art_year: 2025
   tags: []
   logos:
     - srg-boss
@@ -110437,6 +110789,8 @@
     - b11f4afc1d924ecbb63a978a156b8d7d
     - e6db65933cde485eaa9c848bc29140ba
     - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
   text_lines_count: 5
 - name: Thinky And The Brain
   db_uuid: dd9c19e211af423fb22f621910a75393
@@ -110645,6 +110999,10 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: Star Struck
   db_uuid: 386aa741e99a452b8ad736d19b121cf5
   srg_url: https://supershowthegame.com/product/boss-and-fauxtista-halloween/
@@ -115499,6 +115857,8 @@
     When you end your turn without playing a card:
 
     Look at the top 3 cards of your deck, add 2 to your hand and shuffle the other into your deck.'
+  artist: Nunoh
+  art_year: 2019
   tags: []
   logos:
     - srg-universe
@@ -115526,6 +115886,11 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 67d943ca7fa342c487334388fa5d5931
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
   wants_keywords:
     - Rolling
 - name: Star Spangled Slammers
@@ -116236,6 +116601,8 @@
     - 841038f531984bd0899a626cc3f820f8
     - 68c0e08262964b17baa39c93ea6433eb
     - 5bd10cf85a5d445d993a16851fbc5c84
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
 - name: The Higher Class (V2)
   db_uuid: e18ebfba1579417aaea354b0c4168969
   srg_url: https://supershowthegame.com/product/the-higher-class-v2/
@@ -116279,6 +116646,9 @@
     - 3995bf9b97ce4a3f84d525094f36dfbb
     - fe782bffac044ac3852154a6c55c01db
     - 07ed20d2f1534c058dc7542838a3d89a
+    - 67d943ca7fa342c487334388fa5d5931
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
 - name: Baa-Nomenal Forearm (The Higher Class)
   db_uuid: d662ff94de5d49f4a10a36c81d1f2804
   srgpc_url: https://www.srgpc.net/cards/competitors/the-higher-class/
@@ -116467,6 +116837,8 @@
     - 3995bf9b97ce4a3f84d525094f36dfbb
     - fe782bffac044ac3852154a6c55c01db
     - 07ed20d2f1534c058dc7542838a3d89a
+    - dba36c8aa6ed44f49acd7c0ff0254205
+    - fe0c1602e9b64420b95a6d2b100eebca
 - name: The Party Trick (The Low Rollers)
   db_uuid: eeadbddf08f94f7181afb90fe8556c90
   srgpc_url: https://www.srgpc.net/cards/competitors/the-low-rollers/
@@ -135347,6 +135719,10 @@
     - 44cb89f64a234337a7897fad2983fdc2
     - d8daf9788cef4fd99edd43d23c0b4c82
     - d243d5dd68b746eba617695db228bf28
+    - 3ae30672add4431da85a381a27649f84
+    - 759ab44b4e7d418097ee734be323394a
+    - 784a669478664f4a9227b91ce5211eb3
+    - 74317fda48964937a130b04cdbe07e0b
 - name: Grandmachine Got Run Over By A Reindeer
   db_uuid: 7b93a36fead24318a2f01ec4ba0e5ca6
   srgpc_url: https://www.srgpc.net/competitor-santa-boss/
@@ -135830,6 +136206,8 @@
     Draw 1 card. Bury 1 card in your opponent''s discard pile.
 
     When you have "Gut Wrench" in play, triple these bonuses.'
+  artist: Elvis Nagrampa
+  art_year: 2023
   tags: []
   logos:
     - srg-boss
@@ -135839,6 +136217,75 @@
     - 99cde573585c4f14a5f96ba210488578
     - 4e660d98fc8d4aadbe5ec367a0ef272e
     - 008a69befa074a0f99556e773fdc4315
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+    - 8f2c00bb6fdd44a4aa6742ddd90650eb
+    - a28b9f5e3a034f3fb375477b6c07ea34
+    - b11f4afc1d924ecbb63a978a156b8d7d
+    - e6db65933cde485eaa9c848bc29140ba
+    - d188fa4daa4846e69b72ea6e238f66da
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+  text_lines_count: 6
+- name: Power-Mad Toss (V1) (ALT-1)
+  db_uuid: 784a669478664f4a9227b91ce5211eb3
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    Your opponent flips 1 card.
+
+    Draw 1 card. Bury 1 card in your opponent''s discard pile.
+
+    When you have "Gut Wrench" in play, triple these bonuses.'
+  artist: Arnav Panda
+  art_year: 2022
+  tags: []
+  logos:
+    - srg-boss
+  related_cards:
+    - 5bb1291d12d94245872efd166cdd72fc
+    - 40ab70187ff14a7f8989d2b248d63b94
+    - 99cde573585c4f14a5f96ba210488578
+    - 4e660d98fc8d4aadbe5ec367a0ef272e
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
+    - 7485c8e2dbb5471c8deb31d50fc42f56
+    - 8f2c00bb6fdd44a4aa6742ddd90650eb
+    - a28b9f5e3a034f3fb375477b6c07ea34
+    - b11f4afc1d924ecbb63a978a156b8d7d
+    - e6db65933cde485eaa9c848bc29140ba
+    - d188fa4daa4846e69b72ea6e238f66da
+  alt_art_of: d243d5dd68b746eba617695db228bf28
+  text_lines_count: 6
+- name: Power-Mad Toss (V2)
+  db_uuid: 74317fda48964937a130b04cdbe07e0b
+  card_type: MainDeckCard
+  atk_type: Grapple
+  play_order: Finish
+  deck_card_number: 29
+  card_text: '+1 to Power
+
+    Your opponent flips 1 card.
+
+    Draw 1 card. Bury 1 card in your opponent''s discard pile.
+
+    If this is a Liger''s Den match, triple these bonuses.'
+  artist: Elvis Nagrampa
+  art_year: 2024
+  tags: []
+  logos:
+    - srg-boss
+  related_cards:
+    - 5bb1291d12d94245872efd166cdd72fc
+    - 40ab70187ff14a7f8989d2b248d63b94
+    - 99cde573585c4f14a5f96ba210488578
+    - 4e660d98fc8d4aadbe5ec367a0ef272e
+    - 008a69befa074a0f99556e773fdc4315
+    - ee8cceb1119e4c8baba372e7a02e4649
+    - 321009fba59546b1b268e41402a44508
     - 7485c8e2dbb5471c8deb31d50fc42f56
     - 8f2c00bb6fdd44a4aa6742ddd90650eb
     - a28b9f5e3a034f3fb375477b6c07ea34
